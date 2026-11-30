@@ -25,6 +25,7 @@ export function Cursor() {
   const enabled = fine && settings.cursor;
   const pathname = usePathname();
 
+  const layer = useRef<HTMLDivElement>(null);
   const dot = useRef<HTMLDivElement>(null);
   const ring = useRef<HTMLDivElement>(null);
   const label = useRef<HTMLSpanElement>(null);
@@ -47,6 +48,21 @@ export function Cursor() {
     let visible = false;
     let raf = 0;
     let cur: State = 'default';
+    let light = false;
+
+    /**
+     * Light or dark under the pointer? The nearest surface decides: `.paper` sections (and anything
+     * marked data-surface="light") are light; the ink panels — including dark panels inside paper
+     * pages, like the games — are dark. Blending can't do this: the cursor sits in its own fixed
+     * layer, which isolates mix-blend-mode from the page behind it.
+     */
+    const SURFACE = '.paper, .bg-ink-0, .bg-ink-1, .bg-ink-2, [data-surface]';
+    const isLight = (t: Element | null) => {
+      const s = t?.closest<HTMLElement>(SURFACE);
+      if (!s) return false;
+      if (s.dataset.surface) return s.dataset.surface === 'light';
+      return s.classList.contains('paper');
+    };
 
     const tick = () => {
       const k = reducedMotion ? 1 : 0.2;
@@ -96,6 +112,11 @@ export function Cursor() {
         ringPos.y = pos.y;
       }
       show(true);
+      const l2 = isLight(e.target as Element);
+      if (l2 !== light) {
+        light = l2;
+        layer.current?.toggleAttribute('data-light', light);
+      }
       const { s, l } = classify(e.target as Element);
       if (s !== cur) {
         cur = s;
@@ -146,7 +167,7 @@ export function Cursor() {
   const lbl = loading ? 'Loading' : text;
 
   return (
-    <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-[120]">
+    <div ref={layer} aria-hidden="true" className="wf-layer pointer-events-none fixed inset-0 z-[120]">
       <div ref={ring} className="wf-ring" data-state={shown} style={{ opacity: 0 }}>
         <svg viewBox="0 0 80 80" className="wf-ring-svg">
           <circle cx="40" cy="40" r="38" className="wf-ring-circle" pathLength="1" />

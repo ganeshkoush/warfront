@@ -6,6 +6,10 @@ import { Sources } from '@/components/ui/Sources';
 import { COUNTRIES, DATA_META, WORLD } from '@/data/countries';
 import { SRC } from '@/data/sources';
 import { usdShort } from '@/lib/format';
+import { NUCLEAR, NUCLEAR_SOURCE } from '@/data/nuclear';
+import { conflictWorld, CONFLICTS_SOURCE, CONFLICTS_RANGE } from '@/data/conflicts';
+import { NuclearTable } from '@/components/country/NuclearPanel';
+import { ConflictTrend } from '@/components/map/ConflictTrend';
 
 export const metadata: Metadata = {
   title: 'Global Defence',
@@ -41,6 +45,39 @@ export default function GlobalDefencePage() {
             </p>
           </div>
           <RankingTable rows={Object.values(COUNTRIES)} />
+        </div>
+      </section>
+
+      <section className="border-t border-[var(--line)] bg-ink-1 py-[clamp(64px,9vw,120px)]" aria-labelledby="conflict-trend-h">
+        <div className="wrap">
+          <div className="mb-10 grid gap-6 md:grid-cols-12 md:items-end">
+            <h2 id="conflict-trend-h" className="display text-[clamp(44px,5vw,88px)] md:col-span-6">
+              Armed conflict, {CONFLICTS_RANGE[0]}–{CONFLICTS_RANGE[1]}
+            </h2>
+            <p className="text-[15px] leading-relaxed text-sand md:col-span-5 md:col-start-8">
+              Active state-based armed conflicts each year, as recorded by the Uppsala Conflict Data Program and PRIO: fighting between two organised parties, at least one of them a government, that causes at least 25 battle-related deaths in the year.
+            </p>
+          </div>
+          <ConflictTrend years={conflictWorld()} />
+          <p className="mono-sm mt-4 text-steel">
+            {CONFLICTS_SOURCE.name} v{CONFLICTS_SOURCE.version} ·{' '}
+            <a href={CONFLICTS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="link-u">
+              UCDP / PRIO
+            </a>{' '}
+            · {CONFLICTS_SOURCE.licence.name} · counts conflicts, not deaths · non-state conflict and one-sided violence are separate datasets
+          </p>
+        </div>
+      </section>
+
+      <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(64px,9vw,120px)]" aria-labelledby="nuclear-table-h">
+        <div className="wrap">
+          <div className="mb-10 grid gap-6 md:grid-cols-12 md:items-end">
+            <h2 id="nuclear-table-h" className="display text-[clamp(44px,5vw,88px)] md:col-span-6">
+              Nuclear forces <span className="display-italic text-sand">(estimates)</span>
+            </h2>
+            <p className="text-[15px] leading-relaxed text-sand md:col-span-5 md:col-start-8">{NUCLEAR_SOURCE.caveat}</p>
+          </div>
+          <NuclearTable rows={NUCLEAR} />
         </div>
       </section>
 

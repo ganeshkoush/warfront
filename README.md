@@ -21,13 +21,18 @@ Every script is reproducible and writes JSON into `src/data/` (committed, so the
 ```bash
 npm run data:indicators  # World Bank WDI 1988–latest: SIPRI spending (US$, % GDP), IISS personnel, SIPRI arms imports/exports, UN population
                          #   → src/data/generated/indicators.json, with licence + last-updated metadata per indicator
+npm run data:conflicts   # UCDP/PRIO Armed Conflict Dataset (CC BY 4.0), public CSV → src/data/generated/conflicts.json
+                         #   (conflicts per year by type; each country's record). Unmatched location names fail the build.
 npm run data:countries   # latest-year World Bank figures → src/data/countries.generated.json
 npm run data:world       # 197 countries (mledoze/world-countries, ODbL) + flag SVGs (flag-icons, MIT)
 npm run data:images      # Commons metadata + credits → WebP plates in public/plates/ → aircraft silhouettes in public/silhouettes/
 node scripts/check-sources.mjs   # verifies every cited Wikipedia article exists
 ```
 
-Pure transform helpers live in `scripts/lib/wb.mjs` and are unit-tested in `scripts/lib/wb.test.mjs`. Every dataset, licence and date is listed on **/data-sources**.
+Nuclear warhead estimates (FAS, *Status of World Nuclear Forces 2026*) have no data file, so they are transcribed by hand in
+`src/data/nuclear.ts` with source, date and caveats — re-read the FAS page to update them.
+
+Pure transform helpers live in `scripts/lib/` (`wb.mjs`, `ucdp.mjs`, `unzip.mjs`) and are unit-tested beside them. Every dataset, licence and date is listed on **/data-sources**.
 
 ## Structure
 

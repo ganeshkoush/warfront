@@ -5,6 +5,8 @@ import { WORLD_META } from '@/data/world';
 import { SRC } from '@/data/sources';
 import { allImages } from '@/lib/images';
 import { Sources } from '@/components/ui/Sources';
+import { CONFLICTS_SOURCE, CONFLICTS_RANGE, CONFLICTS_GENERATED, CONFLICTS_HISTORICAL, conflictCountryCount } from '@/data/conflicts';
+import { NUCLEAR, NUCLEAR_SOURCE } from '@/data/nuclear';
 
 export const metadata: Metadata = {
   title: 'Data sources',
@@ -185,6 +187,69 @@ export default function DataSourcesPage() {
               </article>
             );
           })}
+        </div>
+      </section>
+
+      {/* Conflict and nuclear data */}
+      <section className="wrap border-t border-[var(--line)] py-14" aria-labelledby="cn-h">
+        <h2 id="cn-h" className="font-display text-[clamp(32px,3vw,52px)] leading-none">
+          Armed conflict &amp; nuclear forces
+        </h2>
+        <div className="mt-10 grid gap-x-10 gap-y-12 md:grid-cols-2">
+          <article className="border-t border-[var(--line)] pt-5">
+            <h3 className="text-[18px] text-paper">
+              {CONFLICTS_SOURCE.name} <span className="text-steel">v{CONFLICTS_SOURCE.version}</span>
+            </h3>
+            <dl className="mt-3">
+              <Row label="Published by">{CONFLICTS_SOURCE.publisher}</Row>
+              <Row label="Licence">
+                <a href={CONFLICTS_SOURCE.licence.url} target="_blank" rel="noopener noreferrer" className="link-u">
+                  {CONFLICTS_SOURCE.licence.name}
+                </a>
+              </Row>
+              <Row label="Last updated">
+                {CONFLICTS_SOURCE.fileUpdated ? new Date(CONFLICTS_SOURCE.fileUpdated).toISOString().slice(0, 10) : 'Not stated'} (source file) · {CONFLICTS_GENERATED} (snapshot)
+              </Row>
+              <Row label="Coverage">
+                {CONFLICTS_RANGE[0]}–{CONFLICTS_RANGE[1]} · {conflictCountryCount()} countries
+              </Row>
+              <Row label="Definition">{CONFLICTS_SOURCE.definition}</Row>
+              <Row label="How it is used">
+                Country pages list the conflicts UCDP records for each country — its “location” field means the government with a primary claim in the dispute, not where the fighting happened. Historical locations
+                with no single present-day successor ({CONFLICTS_HISTORICAL.join(', ')}) are not attributed to any country.
+              </Row>
+              <Row label="Pipeline">
+                <code className="mono-sm text-paper">npm run data:conflicts</code> (public CSV download; the UCDP API needs a token)
+              </Row>
+              <Row label="Cite as">{CONFLICTS_SOURCE.citation}</Row>
+              <Row label="Used on">Country pages · Global defence</Row>
+            </dl>
+          </article>
+          <article className="border-t border-[var(--line)] pt-5">
+            <h3 className="text-[18px] text-paper">
+              {NUCLEAR_SOURCE.title} <span className="tag-est ml-1 align-middle">Estimate</span>
+            </h3>
+            <dl className="mt-3">
+              <Row label="Published by">
+                {NUCLEAR_SOURCE.publisher} — {NUCLEAR_SOURCE.authors}
+              </Row>
+              <Row label="Licence">{NUCLEAR_SOURCE.licence}</Row>
+              <Row label="Last updated">
+                Estimates as of the {NUCLEAR_SOURCE.asOf} (page byline {NUCLEAR_SOURCE.bylineDate}, which the page does not reconcile) · accessed {NUCLEAR_SOURCE.accessed}
+              </Row>
+              <Row label="Coverage">{NUCLEAR.length} nuclear-armed states</Row>
+              <Row label="How it is used">
+                Transcribed by hand into <code className="mono-sm text-paper">src/data/nuclear.ts</code> — FAS publishes no data file. Every figure is shown as an estimate; FAS’s two different world totals are both
+                shown.
+              </Row>
+              <Row label="Source">
+                <a href={NUCLEAR_SOURCE.url} target="_blank" rel="noopener noreferrer" className="link-u">
+                  {NUCLEAR_SOURCE.url} ↗
+                </a>
+              </Row>
+              <Row label="Used on">Country pages (nine states) · Global defence</Row>
+            </dl>
+          </article>
         </div>
       </section>
 

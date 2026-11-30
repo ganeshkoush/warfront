@@ -89,7 +89,7 @@ What I'd leave out:
 ## Status (30 Nov 2026)
 All seven phases are implemented. Notes on what changed from the plan:
 - **Ballistics** became a projectile-physics lab with a generic ball. The library has no sourced historic cannon ranges, so none are shown.
-- **Nuclear arsenals (FAS) and conflicts (UCDP)** are not yet in the data pipeline, because no page uses them yet. Both are good next sources.
+- **Nuclear arsenals (FAS) and conflicts (UCDP)** were added afterwards: UCDP/PRIO v26.1 through `npm run data:conflicts`, and FAS 2026 estimates transcribed into `src/data/nuclear.ts`. Both appear on country pages, Global defence and /data-sources.
 - **Sound** uses the existing synthesised Web Audio cues instead of Howler, so there are no audio files and no licences to track.
 - **The 2D `/countries` globe** is unchanged; the new 3D globe is on the home page.
 

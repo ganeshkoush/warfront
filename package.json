@@ -11,7 +11,8 @@
     "data:images": "node scripts/build-images.mjs && node scripts/self-host-images.mjs && node scripts/build-silhouettes.mjs",
     "data:world": "node scripts/build-world.mjs",
     "test": "vitest run",
-    "data:indicators": "node scripts/build-indicators.mjs"
+    "data:indicators": "node scripts/build-indicators.mjs",
+    "data:conflicts": "node scripts/build-conflicts.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

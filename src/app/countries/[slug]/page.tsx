@@ -12,6 +12,10 @@ import { Sources } from '@/components/ui/Sources';
 import { Plate } from '@/components/ui/Plate';
 import { Discover } from '@/components/experience/Toaster';
 import { usdShort, num, cls } from '@/lib/format';
+import { conflictsFor, CONFLICTS_SOURCE } from '@/data/conflicts';
+import { nuclearFor, NUCLEAR_SOURCE } from '@/data/nuclear';
+import { ConflictRecord } from '@/components/country/ConflictRecord';
+import { NuclearPanel } from '@/components/country/NuclearPanel';
 import type { Figure, Source, TechEntry } from '@/lib/types';
 
 export const instant = false;
@@ -136,11 +140,14 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
   const next = regionList[(i + 1) % regionList.length];
   const neighbours = c.borders.map((b) => BY_ISO3[b]).filter(Boolean);
 
+  const nuclear = nuclearFor(c.iso3);
   const sources: Source[] = [
     ...(s?.spendUsd || s?.spendGdp ? [SRC.sipri, SRC.wbSpend, SRC.wbGdp] : []),
     ...(s?.personnel ? [SRC.wbPers, SRC.iiss] : []),
     ...(p?.sources ?? []),
     { label: `Country reference data — ${WORLD_META.dataset} (${WORLD_META.license})`, url: 'https://github.com/mledoze/countries' },
+    { label: `${CONFLICTS_SOURCE.name} v${CONFLICTS_SOURCE.version} — UCDP/PRIO (${CONFLICTS_SOURCE.licence.name})`, url: CONFLICTS_SOURCE.url },
+    ...(nuclear ? [{ label: `${NUCLEAR_SOURCE.publisher} — ${NUCLEAR_SOURCE.title} (estimates)`, url: NUCLEAR_SOURCE.url }] : []),
   ];
 
   return (
@@ -337,6 +344,9 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
           </div>
         </div>
       </section>
+
+      <ConflictRecord name={c.name} record={conflictsFor(c.iso3)} />
+      {nuclear && <NuclearPanel row={nuclear} />}
 
       {neighbours.length > 0 && (
         <section className="border-t border-[var(--line)] bg-ink-0 py-12" aria-labelledby="nb-h">

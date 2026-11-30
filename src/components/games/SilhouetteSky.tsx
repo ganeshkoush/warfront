@@ -142,7 +142,7 @@ export default function SilhouetteSky({ seed, daily, onExit, onAgain, pool }: Ga
     <GameShell n="02" title="Identify the Silhouette 2.0" status={`${i + 1} / ${ROUNDS} · streak ${streak} · ${round.sky.name}`} onExit={onExit}>
       <div className="grid gap-6 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <div className="relative aspect-[16/10] overflow-hidden" style={{ background: round.sky.bg, perspective: '900px' }}>
+          <div className="relative aspect-[16/10] overflow-hidden" data-surface={round.sky.name === 'Midday' || round.sky.name === 'Dawn' ? 'light' : 'dark'} style={{ background: round.sky.bg, perspective: '900px' }}>
             {/* Mirroring sits on the wrapper; the 3D bank-and-turn animation runs on the image. */}
             <div className="absolute inset-[12%]" style={{ transform: round.mirror ? 'scaleX(-1)' : undefined, mixBlendMode: round.sky.blend }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}

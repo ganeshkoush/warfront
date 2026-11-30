@@ -391,7 +391,7 @@ html.wf-cursor textarea {
   margin: -2px 0 0 -2px;
   background: var(--paper);
   border-radius: 50%;
-  mix-blend-mode: difference;
+  transition: opacity 0.2s, background-color 0.25s;
 }
 .wf-dot[data-state="text"] { opacity: 0 !important; }
 .wf-ring {
@@ -399,7 +399,7 @@ html.wf-cursor textarea {
   height: 34px;
   margin: -17px 0 0 -17px;
   color: var(--paper);
-  mix-blend-mode: difference;
+  transition: opacity 0.2s, color 0.25s;
 }
 .wf-ring-svg {
   width: 100%;
@@ -442,6 +442,11 @@ html.wf-cursor textarea {
   white-space: nowrap;
   color: var(--paper);
 }
+/* On light (paper) surfaces the reticle switches to dark ink — see isLight() in Cursor.tsx. */
+.wf-layer[data-light] .wf-dot { background: var(--ink-1); }
+.wf-layer[data-light] .wf-ring { color: var(--ink-1); }
+.wf-layer[data-light] .wf-ring-circle { stroke-opacity: 0.75; }
+.wf-layer[data-light] .wf-label { color: var(--ink-1); }
 .wf-ring[data-state="nav"] .wf-ring-svg { transform: scale(1.65); }
 .wf-ring[data-state="nav"] .wf-ticks { opacity: 0; }
 .wf-ring[data-state="interactive"] .wf-ring-svg { transform: scale(1.3); }
