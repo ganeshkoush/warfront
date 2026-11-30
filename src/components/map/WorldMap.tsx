@@ -131,7 +131,7 @@ export function WorldMap({ compactMode = false, initial }: { compactMode?: boole
                   setQuery('');
                 }
               }}
-              aria-controls={resultsId}
+              aria-controls={matches.length > 0 ? resultsId : undefined}
             />
             {matches.length > 0 && (
               <ul id={resultsId} role="listbox" className="absolute inset-x-0 top-full z-20 border border-[var(--line)] bg-ink-1 shadow-2xl">

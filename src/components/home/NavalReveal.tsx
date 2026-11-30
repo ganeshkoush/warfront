@@ -1,13 +1,14 @@
 'use client';
 
-import { useLayoutEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { Plate, Credit } from '@/components/ui/Plate';
 import { getGsap, prefersReducedMotion } from '@/lib/gsap';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 /** Signature moment: a narrow letterbox window onto a night carrier deck expands to full-bleed. */
 export function NavalReveal() {
   const root = useRef<HTMLDivElement>(null);
-  useLayoutEffect(() => {
+  useIdleEffect(() => {
     const el = root.current;
     if (!el) return;
     const { gsap } = getGsap();

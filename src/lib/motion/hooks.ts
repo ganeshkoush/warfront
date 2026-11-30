@@ -11,10 +11,11 @@
  *   const ref = useScrollReveal<HTMLDivElement>({ selector: '.card', stagger: 0.1 });
  *   return <div ref={ref}>{cards.map(c => <div className="card" …/>)}</div>;
  */
-import { useEffect, useEffectEvent, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { getGsap, motionLevel, EASE } from '@/lib/gsap';
 import { useExperience } from '@/lib/experience/Experience';
 import { attachMagnetic, attachScramble, attachTilt } from './interactions';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 /** Current effective motion level and render quality, for render-time decisions. */
 export function useMotion() {
@@ -32,7 +33,7 @@ export function useScrollReveal<T extends HTMLElement>(
   const ref = useRef<T>(null);
   const { motion } = useExperience();
   const { selector, y = 32, clip = false, stagger = 0.08, start = 'top 85%' } = opts;
-  useEffect(() => {
+  useIdleEffect(() => {
     const el = ref.current;
     const level = motionLevel();
     if (!el || level === 'off') return;
@@ -76,9 +77,8 @@ export function usePinnedSection<T extends HTMLElement>(
   const ref = useRef<T>(null);
   const { motion } = useExperience();
   const { end = '+=150%', scrub = 0.6, minWidth = 768, start = 'top top' } = opts;
-  // useEffectEvent: always calls the latest `build` without re-running the effect on each render.
-  const onBuild = useEffectEvent((tl: gsap.core.Timeline, el: T) => build(tl, el));
-  useEffect(() => {
+  // useIdleEffect always runs the latest version of this callback, so `build` is never stale.
+  useIdleEffect(() => {
     const el = ref.current;
     if (!el || motionLevel() !== 'full') return;
     const { gsap } = getGsap();
@@ -88,7 +88,7 @@ export function usePinnedSection<T extends HTMLElement>(
         defaults: { ease: 'none' },
         scrollTrigger: { trigger: el, start, end, scrub, pin: true, anticipatePin: 1, invalidateOnRefresh: true },
       });
-      onBuild(tl, el);
+      build(tl, el);
     });
     return () => mm.revert();
   }, [motion, end, scrub, minWidth, start]);
@@ -115,7 +115,7 @@ export function useCountUp<T extends HTMLElement>(
   const ref = useRef<T>(null);
   const { motion } = useExperience();
   const { decimals = 0, prefix = '', suffix = '', duration = 1.6 } = opts;
-  useEffect(() => {
+  useIdleEffect(() => {
     const el = ref.current;
     if (!el) return;
     const final = formatCount(value, decimals, prefix, suffix);

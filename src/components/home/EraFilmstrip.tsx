@@ -1,10 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { useLayoutEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { ERAS } from '@/data/history';
 import { Plate } from '@/components/ui/Plate';
 import { getGsap, motionLevel } from '@/lib/gsap';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 /** First year of each era, read from its span ("c. 1300 BCE – 476 CE" → -1300). BCE is negative. */
 const START = ERAS.map((e) => {
@@ -39,7 +40,7 @@ export function EraFilmstrip() {
   const track = useRef<HTMLDivElement>(null);
   const year = useRef<HTMLSpanElement>(null);
 
-  useLayoutEffect(() => {
+  useIdleEffect(() => {
     const el = root.current;
     const tr = track.current;
     if (!el || !tr || motionLevel() !== 'full') return;

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { Hero } from '@/components/home/Hero';
 import { Manifesto } from '@/components/home/Manifesto';
 import { EraFilmstrip } from '@/components/home/EraFilmstrip';
@@ -11,6 +12,7 @@ import { LandEvolution } from '@/components/tech/LandEvolution';
 import { SystemsIndex } from '@/components/tech/SystemsIndex';
 import { RadarDiagram } from '@/components/tech/RadarDiagram';
 import { WorldMap } from '@/components/map/WorldMap';
+import { WhenNear } from '@/components/ui/WhenNear';
 import { ArticleCard } from '@/components/articles/ArticleCard';
 import { Reveal } from '@/components/ui/Reveal';
 import { techByDomain } from '@/data/tech';
@@ -23,6 +25,10 @@ import { ChapterRail } from '@/components/experience/ChapterRail';
 import { TECH } from '@/data/tech';
 import { atlasCountries, regionalLeaders, atlasSources } from '@/data/atlas';
 import { GlobeTour } from '@/components/globe3d/GlobeTour';
+import { AirShowpiece } from '@/components/showpieces/AirShowpiece';
+import { airShowcase, navalLineup, tankShowcase } from '@/data/showpieces';
+import { NavalScale } from '@/components/showpieces/NavalScale';
+import { TankCutaway } from '@/components/showpieces/TankCutaway';
 import { INDICATOR_META, INDICATOR_RANGE, worldSeries, countrySeries, type IndicatorKey } from '@/data/indicators';
 import type { TrendSource } from '@/components/home/SpendTrend';
 
@@ -101,127 +107,154 @@ export default function Home() {
 
   return (
     <>
+      {/* Each chapter below the hero sits in its own Suspense boundary. React then hydrates and runs
+          effects chapter by chapter (selective hydration) instead of in one long task, which keeps
+          the page responsive while dozens of scroll scenes are set up. */}
       <ChapterRail chapters={RAIL} />
       <Hero />
-      <Manifesto />
-      <ChapterLaunch compact href="#eras" variant="reel" index="01" title="History" teaser="Three thousand years of military history across every continent — dated facts, kept apart from interpretation." />
-      <EraFilmstrip />
-      <div id="figures">
-        <Figures figures={figures} bars={bars} year={year} worldTotal={total} barSource={usdSrc} trend={trend} />
-      </div>
-      <ChapterLaunch compact href="#air" variant="flyby" index="03" title="Air power" teaser={`Fighters, transports, helicopters and drones from ${airCountries} countries of origin.`} />
-
-      {/* AIR */}
-      <section id="air" aria-label="Air power" className="bg-ink-0">
-        <SectionHead index="03" label="Air power" id="air" />
-        <AircraftExplorer items={techByDomain('air')} />
-        <div className="wrap pb-10">
-          <p className="mono-sm text-steel">
-            Aircraft from {airCountries} countries of origin. For scale: the United States accounted for about {Math.round((usa.spendUsd!.value / total) * 100)}% of world military expenditure in {year} (SIPRI), so many widely used types are American — but most of the world’s air forces fly a mix from several suppliers.
-          </p>
+      <Suspense fallback={null}>
+        <Manifesto />
+        <ChapterLaunch compact href="#eras" variant="reel" index="01" title="History" teaser="Three thousand years of military history across every continent — dated facts, kept apart from interpretation." />
+      </Suspense>
+      <Suspense fallback={null}>
+        <EraFilmstrip />
+      </Suspense>
+      <Suspense fallback={null}>
+        <div id="figures">
+          <Figures figures={figures} bars={bars} year={year} worldTotal={total} barSource={usdSrc} trend={trend} />
         </div>
-      </section>
+        <ChapterLaunch compact href="#air" variant="flyby" index="03" title="Air power" teaser={`Fighters, transports, helicopters and drones from ${airCountries} countries of origin.`} />
+      </Suspense>
 
-      <ChapterLaunch compact href="#naval" variant="wave" index="04" title="Naval power" teaser="Carriers, destroyers, frigates and submarines — from Mumbai and Ulsan to Itaguaí and Shanghai." />
-
-      {/* NAVAL */}
-      <section id="naval" aria-label="Naval power" className="bg-ink-0">
-        <NavalReveal />
-        <div className="pt-16">
-          <div className="wrap mb-6 flex items-end justify-between gap-6">
-            <h3 className="font-display text-[clamp(32px,3.4vw,56px)] leading-none">The ship register</h3>
-            <Link href="/technology/naval" className="mono-sm link-u text-sand hover:text-paper">Naval chapter →</Link>
-          </div>
-          <NavalExplorer items={techByDomain('naval')} />
-        </div>
-      </section>
-
-      <ChapterLaunch compact href="#land" variant="armour" index="05" title="Land systems" teaser="A century of armour, from the first tanks of 1916 to today’s tracked and wheeled vehicles." />
-
-      {/* LAND */}
-      <section id="land" aria-label="Land systems" className="bg-[#0e120d]">
-        <SectionHead index="05" label="Land systems" id="land" />
-        <LandEvolution items={techByDomain('land').filter((t) => LAND_MILESTONES.includes(t.slug))} />
-        <div className="wrap pb-20 pt-10">
-          <Link href="/technology/land" className="btn">All {techByDomain('land').length} land systems — the full chapter →</Link>
-        </div>
-      </section>
-
-      <ChapterLaunch compact href="#systems" variant="orbit" index="06" title="Defence technology" teaser="Radar, satellites, communications and cyberspace — explained at a conceptual level." />
-
-      {/* SYSTEMS */}
-      <section id="systems" aria-labelledby="systems-h" className="bg-ink-1 py-[clamp(80px,12vw,160px)]">
-        <div className="wrap grid gap-14 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <div className="lg:sticky lg:top-[calc(var(--nav-h)+32px)]">
-              <p className="mono text-steel" data-scramble>§ 06 — Defence technology</p>
-              <h2 id="systems-h" className="display mt-4 text-[clamp(56px,7vw,124px)]">
-                The invisible<br /><span className="display-italic text-sand">battlefield</span>
-              </h2>
-              <RadarDiagram className="mt-10 max-w-md" />
-            </div>
-          </div>
-          <div className="lg:col-span-7">
-            <p className="lede max-w-2xl text-paper/90">{domainById('systems')!.intro}</p>
-            <div className="mt-12">
-              <SystemsIndex items={techByDomain('systems')} />
-            </div>
-            <Link href="/technology/systems" className="btn mt-10">Defence technology chapter →</Link>
-          </div>
-        </div>
-      </section>
-
-      <ChapterLaunch compact href="#global" variant="map" index="07" title="The world, measured" teaser="Sourced figures for every country that publishes them, with clear gaps where none exist." />
-
-      {/* GLOBAL */}
-      <div id="global" className="border-t border-[var(--line)]">
-        <GlobeTour countries={atlas} leaders={regionalLeaders(atlas)} sources={atlasSources()} />
-        <section aria-labelledby="global-map-h" className="bg-ink-0 pb-[clamp(80px,12vw,160px)] pt-[clamp(48px,6vw,80px)]">
-          <div className="wrap">
-            <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
-              <h3 id="global-map-h" className="font-display text-[clamp(32px,3.4vw,56px)] leading-none">
-                Every country, <span className="display-italic text-sand">ranked</span>
-              </h3>
-              <Link href="/global-defence" className="mono-sm link-u text-paper">
-                Full map, rankings and methodology →
-              </Link>
-            </div>
-            <WorldMap compactMode />
-          </div>
-        </section>
-      </div>
-
-      <ChapterLaunch href="/countries" variant="rocket" index="08" title="World explorer" prompt="Ready to explore the next frontier?" teaser="Turn the globe, open any of 197 countries and follow its story — then compare, test yourself and build your field log." />
-
-      {/* ARTICLES */}
-      <section className="paper py-[clamp(80px,12vw,160px)]" aria-labelledby="articles-h">
-        <div className="wrap">
-          <div className="mb-14 flex flex-col justify-between gap-6 border-b border-[var(--line-dark)] pb-8 md:flex-row md:items-end">
-            <div>
-              <p className="mono text-[#5b5f57]" data-scramble>§ 09 — Explainers</p>
-              <h2 id="articles-h" className="display mt-4 text-[clamp(56px,8vw,140px)]">The briefing</h2>
-            </div>
-            <p className="max-w-sm text-[15px] text-[#3e423b]">
-              Long-form explainers compiled from public sources and cited in full. Analysis is marked as such. No news, no live intelligence.
+      <Suspense fallback={null}>
+        {/* AIR */}
+        <section id="air" aria-label="Air power" className="bg-ink-0">
+          <SectionHead index="03" label="Air power" id="air" />
+          <AirShowpiece fighters={airShowcase()} />
+          <AircraftExplorer items={techByDomain('air')} />
+          <div className="wrap pb-10">
+            <p className="mono-sm text-steel">
+              Aircraft from {airCountries} countries of origin. For scale: the United States accounted for about {Math.round((usa.spendUsd!.value / total) * 100)}% of world military expenditure in {year} (SIPRI), so many widely used types are American — but most of the world’s air forces fly a mix from several suppliers.
             </p>
           </div>
-          <div className="grid gap-12 lg:grid-cols-12">
-            <ArticleCard a={lead} size="lg" className="lg:col-span-7" />
-            <div className="grid gap-12 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
-              <ArticleCard a={second} />
-              <ArticleCard a={third} />
+        </section>
+
+        <ChapterLaunch compact href="#naval" variant="wave" index="04" title="Naval power" teaser="Carriers, destroyers, frigates and submarines — from Mumbai and Ulsan to Itaguaí and Shanghai." />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        {/* NAVAL */}
+        <section id="naval" aria-label="Naval power" className="bg-ink-0">
+          <NavalReveal />
+          <NavalScale ships={navalLineup()} />
+          <div className="pt-16">
+            <div className="wrap mb-6 flex items-end justify-between gap-6">
+              <h3 className="font-display text-[clamp(32px,3.4vw,56px)] leading-none">The ship register</h3>
+              <Link href="/technology/naval" className="mono-sm link-u text-sand hover:text-paper">Naval chapter →</Link>
+            </div>
+            <NavalExplorer items={techByDomain('naval')} />
+          </div>
+        </section>
+
+        <ChapterLaunch compact href="#land" variant="armour" index="05" title="Land systems" teaser="A century of armour, from the first tanks of 1916 to today’s tracked and wheeled vehicles." />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        {/* LAND */}
+        <section id="land" aria-label="Land systems" className="bg-[#0e120d]">
+          <SectionHead index="05" label="Land systems" id="land" />
+          <TankCutaway tanks={tankShowcase()} />
+          <LandEvolution items={techByDomain('land').filter((t) => LAND_MILESTONES.includes(t.slug))} />
+          <div className="wrap pb-20 pt-10">
+            <Link href="/technology/land" className="btn">All {techByDomain('land').length} land systems — the full chapter →</Link>
+          </div>
+        </section>
+
+        <ChapterLaunch compact href="#systems" variant="orbit" index="06" title="Defence technology" teaser="Radar, satellites, communications and cyberspace — explained at a conceptual level." />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        {/* SYSTEMS */}
+        <section id="systems" aria-labelledby="systems-h" className="bg-ink-1 py-[clamp(80px,12vw,160px)]">
+          <div className="wrap grid gap-14 lg:grid-cols-12">
+            <div className="lg:col-span-5">
+              <div className="lg:sticky lg:top-[calc(var(--nav-h)+32px)]">
+                <p className="mono text-steel" data-scramble>§ 06 — Defence technology</p>
+                <h2 id="systems-h" className="display mt-4 text-[clamp(56px,7vw,124px)]">
+                  The invisible<br /><span className="display-italic text-sand">battlefield</span>
+                </h2>
+                <RadarDiagram className="mt-10 max-w-md" />
+              </div>
+            </div>
+            <div className="lg:col-span-7">
+              <p className="lede max-w-2xl text-paper/90">{domainById('systems')!.intro}</p>
+              <div className="mt-12">
+                <SystemsIndex items={techByDomain('systems')} />
+              </div>
+              <Link href="/technology/systems" className="btn mt-10">Defence technology chapter →</Link>
             </div>
           </div>
-          <div className="mt-16 grid gap-x-12 md:grid-cols-2">
-            {rest.slice(0, 4).map((a) => (
-              <ArticleCard key={a.slug} a={a} size="row" />
-            ))}
-          </div>
-          <Link href="/articles" className="btn mt-12 text-ink-1">All explainers →</Link>
-        </div>
-      </section>
+        </section>
 
-      <Closing />
+        <ChapterLaunch compact href="#global" variant="map" index="07" title="The world, measured" teaser="Sourced figures for every country that publishes them, with clear gaps where none exist." />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        {/* GLOBAL */}
+        <div id="global" className="border-t border-[var(--line)]">
+          <GlobeTour countries={atlas} leaders={regionalLeaders(atlas)} sources={atlasSources()} />
+          <section aria-labelledby="global-map-h" className="bg-ink-0 pb-[clamp(80px,12vw,160px)] pt-[clamp(48px,6vw,80px)]">
+            <div className="wrap">
+              <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+                <h3 id="global-map-h" className="font-display text-[clamp(32px,3.4vw,56px)] leading-none">
+                  Every country, <span className="display-italic text-sand">ranked</span>
+                </h3>
+                <Link href="/global-defence" className="mono-sm link-u text-paper">
+                  Full map, rankings and methodology →
+                </Link>
+              </div>
+              {/* Heavy and interactive, and last on the page: mounted only as it approaches. */}
+              <WhenNear minHeight={700} label="Loading the map…">
+                <WorldMap compactMode />
+              </WhenNear>
+            </div>
+          </section>
+        </div>
+
+        <ChapterLaunch href="/countries" variant="rocket" index="08" title="World explorer" prompt="Ready to explore the next frontier?" teaser="Turn the globe, open any of 197 countries and follow its story — then compare, test yourself and build your field log." />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        {/* ARTICLES */}
+        <section className="paper py-[clamp(80px,12vw,160px)]" aria-labelledby="articles-h">
+          <div className="wrap">
+            <div className="mb-14 flex flex-col justify-between gap-6 border-b border-[var(--line-dark)] pb-8 md:flex-row md:items-end">
+              <div>
+                <p className="mono text-[#5b5f57]" data-scramble>§ 09 — Explainers</p>
+                <h2 id="articles-h" className="display mt-4 text-[clamp(56px,8vw,140px)]">The briefing</h2>
+              </div>
+              <p className="max-w-sm text-[15px] text-[#3e423b]">
+                Long-form explainers compiled from public sources and cited in full. Analysis is marked as such. No news, no live intelligence.
+              </p>
+            </div>
+            <div className="grid gap-12 lg:grid-cols-12">
+              <ArticleCard a={lead} size="lg" className="lg:col-span-7" />
+              <div className="grid gap-12 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+                <ArticleCard a={second} />
+                <ArticleCard a={third} />
+              </div>
+            </div>
+            <div className="mt-16 grid gap-x-12 md:grid-cols-2">
+              {rest.slice(0, 4).map((a) => (
+                <ArticleCard key={a.slug} a={a} size="row" />
+              ))}
+            </div>
+            <Link href="/articles" className="btn mt-12 text-ink-1">All explainers →</Link>
+          </div>
+        </section>
+
+        <Closing />
+      </Suspense>
     </>
   );
 }

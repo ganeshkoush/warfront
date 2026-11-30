@@ -23,7 +23,7 @@ export const GLOBE_COLORS = {
   low: '#262b1f', // smallest budgets
   high: '#e2c58a', // largest budgets
   hover: '#e9e8e0',
-  selected: '#d0564a',
+  selected: '#d55d51',
 };
 
 export function makeGlowScale(values: number[]) {

@@ -9,8 +9,8 @@ export function RadarDiagram({ className }: { className?: string }) {
         </desc>
         <defs>
           <radialGradient id="sweep" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 200) scale(180)">
-            <stop offset="0" stopColor="#d0564a" stopOpacity=".45" />
-            <stop offset="1" stopColor="#d0564a" stopOpacity="0" />
+            <stop offset="0" stopColor="#d55d51" stopOpacity=".45" />
+            <stop offset="1" stopColor="#d55d51" stopOpacity="0" />
           </radialGradient>
         </defs>
         {[45, 90, 135, 180].map((r) => (
@@ -25,7 +25,7 @@ export function RadarDiagram({ className }: { className?: string }) {
         ))}
         <g className="origin-[200px_200px] motion-safe:animate-[spin_6s_linear_infinite]">
           <path d="M200 200 L380 200 A180 180 0 0 0 355 110 Z" fill="url(#sweep)" />
-          <line x1="200" y1="200" x2="380" y2="200" stroke="#d0564a" strokeWidth="1.2" />
+          <line x1="200" y1="200" x2="380" y2="200" stroke="#d55d51" strokeWidth="1.2" />
         </g>
         {/* Pulse out / echo back */}
         <circle cx="200" cy="200" r="4" fill="#e9e8e0" />

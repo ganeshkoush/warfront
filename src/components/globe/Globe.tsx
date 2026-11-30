@@ -44,7 +44,7 @@ const C = {
   landDim: '#171c16',
   landRegion: '#56674a',
   hover: '#8a956f',
-  selected: '#d0564a',
+  selected: '#d55d51',
   border: '#0a0d0a',
   avail: { profile: '#76866a', statistics: '#3d4833', limited: '#1d231b' } as Record<string, string>,
 };
@@ -431,7 +431,7 @@ export function Globe({ countries, initial }: { countries: GlobeCountry[]; initi
               autoComplete="off"
               role="combobox"
               aria-expanded={results.length > 0}
-              aria-controls={listId}
+              aria-controls={results.length > 0 ? listId : undefined}
               aria-activedescendant={results[active] ? `${listId}-${results[active].iso3}` : undefined}
               onChange={(e) => {
                 setQuery(e.target.value);

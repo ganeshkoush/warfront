@@ -1,9 +1,10 @@
 'use client';
 
-import { useLayoutEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { getGsap, motionLevel } from '@/lib/gsap';
 import { useMotion } from '@/lib/motion/hooks';
 import { cls } from '@/lib/format';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 const TEXT =
   'For three thousand years, advantage in war has belonged to those who best understood the technology of their age — the chariot, the longbow, the rifle, the radar, the satellite. WARFRONT is a field guide to that evolution: what was built, why it mattered, and what the record actually shows.';
@@ -82,7 +83,7 @@ export function Manifesto() {
   const root = useRef<HTMLElement>(null);
   const { full } = useMotion();
 
-  useLayoutEffect(() => {
+  useIdleEffect(() => {
     const el = root.current;
     if (!el || motionLevel() !== 'full') return;
     const { gsap } = getGsap();
@@ -99,7 +100,8 @@ export function Manifesto() {
       let prev: HTMLElement | null = null;
       words.forEach((w, i) => {
         const at = i * 0.3;
-        tl.fromTo(w, { opacity: 0.12 }, { opacity: 1, duration: 0.6 }, at);
+        // 0.42 keeps unlit words at 3.5:1 — enough for large text (WCAG AA) before you scroll.
+        tl.fromTo(w, { opacity: 0.42 }, { opacity: 1, duration: 0.6 }, at);
         const k = w.dataset.emph;
         if (k !== undefined) {
           const icon = icons[Number(k)];

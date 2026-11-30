@@ -32,7 +32,7 @@ export function SmoothScroll() {
       if (Math.abs(h - lastH) < 2) return;
       lastH = h;
       window.clearTimeout(t);
-      t = window.setTimeout(() => ScrollTrigger.refresh(), 200);
+      t = window.setTimeout(() => ScrollTrigger.refresh(), 450); // debounced: images keep loading for a while
     });
     ro.observe(document.body);
 
@@ -65,8 +65,14 @@ export function SmoothScroll() {
     };
   }, [motion]);
 
-  // A new page: anything pinned on the old page is gone, so recompute every trigger.
+  // A new page (client navigation): anything pinned on the old page is gone, so recompute every
+  // trigger. Skipped on the first load, where ScrollTrigger already refreshes on the load event.
+  const firstPath = useRef(true);
   useEffect(() => {
+    if (firstPath.current) {
+      firstPath.current = false;
+      return;
+    }
     const id = window.setTimeout(() => getGsap().ScrollTrigger.refresh(), 100);
     return () => window.clearTimeout(id);
   }, [pathname]);

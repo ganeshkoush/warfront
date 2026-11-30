@@ -63,6 +63,17 @@ export const BADGES: Badge[] = [
   { id: 'games:first', title: 'First challenge', detail: 'Complete any challenge.', test: (p) => Object.keys(p.games).length >= 1 },
   { id: 'games:perfect', title: 'Perfect round', detail: 'Score full marks in a challenge.', test: (p) => Object.values(p.games).some((s) => s >= 1) },
   { id: 'compare:1', title: 'Analyst', detail: 'Compare two or more countries.', test: (p) => p.compared },
+  { id: 'sim:radar', title: 'Scope reader', detail: 'Classify at least 6 of 8 radar contacts correctly.', test: (p) => (p.games['radar'] ?? 0) >= 0.75 },
+  { id: 'sim:deck', title: 'Flight deck', detail: 'Complete a round of Carrier Deck Control.', test: (p) => p.games['deck'] !== undefined },
+  { id: 'sim:physics', title: 'Ballistic curve', detail: 'Land the probe in every zone of the Projectile Lab.', test: (p) => (p.games['physics'] ?? 0) >= 1 },
+  { id: 'sim:britain', title: 'Filter room', detail: 'Play the Battle of Britain scenario to the end.', test: (p) => p.games['britain'] !== undefined },
+  {
+    id: 'sim:all',
+    title: 'Full simulator',
+    detail: 'Play all seven simulations.',
+    test: (p) => ['radar', 'silhouette2', 'physics', 'deck', 'order', 'place', 'britain'].every((g) => p.games[g] !== undefined),
+  },
+  { id: 'daily:3', title: 'Regular', detail: 'Complete three daily challenges.', test: (p) => Object.keys(p.games).filter((k) => k.startsWith('daily:')).length >= 3 },
 ];
 
 export const badgeById = (id: string) => BADGES.find((b) => b.id === id);

@@ -97,7 +97,7 @@ export function Nav() {
             <Link href="/explore" className="mono-sm hidden text-sand hover:text-paper xl:inline" aria-label="Search everything">
               Search
             </Link>
-            <Link href="/explore?tab=saved" className="mono-sm hidden items-center gap-2 text-sand hover:text-paper sm:inline-flex" aria-label={`Saved items: ${items.length}`}>
+            <Link href="/explore?tab=saved" className="mono-sm hidden items-center gap-2 text-sand hover:text-paper sm:inline-flex" aria-label={`Saved ${items.length} items`}>
               <svg width="10" height="13" viewBox="0 0 12 15" aria-hidden="true">
                 <path d="M1 1h10v13L6 10.5 1 14z" fill={items.length ? 'var(--signal)' : 'none'} stroke="currentColor" strokeWidth="1.2" />
               </svg>

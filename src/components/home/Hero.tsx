@@ -54,6 +54,14 @@ export function Hero() {
   const root = useRef<HTMLElement>(null);
   const [plate, setPlate] = useState(0);
   const { full, quality } = useMotion();
+  // Start the WebGL haze only once the browser is idle, so it never competes with loading.
+  const [idle, setIdle] = useState(false);
+  useEffect(() => {
+    const ric = window.requestIdleCallback ?? ((cb: () => void) => window.setTimeout(cb, 1200));
+    const cancel = window.cancelIdleCallback ?? window.clearTimeout;
+    const id = ric(() => setIdle(true), { timeout: 3000 });
+    return () => cancel(id);
+  }, []);
 
   useEffect(() => {
     if (prefersReducedMotion()) return;
@@ -191,7 +199,7 @@ export function Hero() {
               />
             ))}
             {/* Heat haze + atmosphere (WebGL), only with Motion = full and Quality = high. */}
-            {full && quality === 'high' && <HeroHaze plates={HAZE} index={plate} />}
+            {full && quality === 'high' && idle && <HeroHaze plates={HAZE} index={plate} />}
           </div>
         </div>
       </div>

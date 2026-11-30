@@ -19,6 +19,7 @@ import { max as d3max } from 'd3-array';
 import { getGsap, motionLevel } from '@/lib/gsap';
 import { useExperience } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 export type Series = [number, number][];
 export interface TrendCountry {
@@ -141,7 +142,7 @@ export function SpendTrend({
   // Scroll-drawn reveal (Motion = full). One clip rectangle sweeps left → right, so every line and
   // the area reveal year by year in sync, and a marker rides the world line showing the year reached.
   // (Animating each path's dash instead would draw each line by its own length, out of step.)
-  useEffect(() => {
+  useIdleEffect(() => {
     const el = svg.current;
     if (!el || !width || motionLevel() !== 'full') return;
     const { gsap } = getGsap();

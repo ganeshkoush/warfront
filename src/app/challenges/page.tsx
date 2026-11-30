@@ -5,10 +5,11 @@ import { ERAS } from '@/data/history';
 import { WORLD_COUNTRIES } from '@/data/world';
 import { defaultSrc } from '@/lib/images';
 import silhouettes from '@/data/silhouettes.generated.json';
+import { Simulations } from '@/components/games/Simulations';
 
 export const metadata: Metadata = {
   title: 'Challenges',
-  description: 'Short educational challenges: identify aircraft silhouettes, match equipment to its country of origin, place technology in time and order historical events.',
+  description: 'Educational simulations and quizzes: radar operator, aircraft recognition, projectile physics, carrier deck operations, timelines and a Battle of Britain scenario — plus a daily challenge.',
 };
 
 /** Sortable year from dates such as "c. 1274 BCE", "12th century", "6 Jun 1944" or "1853–1856". */
@@ -49,11 +50,24 @@ export default function ChallengesPage() {
           </h1>
         </div>
         <p className="lede text-[#2c302a] lg:col-span-5">
-          Five short challenges built from the library, the timeline and the world atlas. Each answer comes with an explanation and a link to read
-          more. Hints are always available.
+          Seven simulations and five quick quizzes built from the library, the timeline and the world atlas. Every answer comes with an explanation
+          and a link to read more. Nothing to shoot — the skill is reading the evidence.
         </p>
       </header>
-      <section className="wrap pb-[clamp(64px,9vw,140px)]">
+      <section className="wrap pb-16" aria-labelledby="sims-h">
+        <h2 id="sims-h" className="mono mb-5 text-[#5b5f57]">
+          Simulations
+        </h2>
+        <Simulations
+          sil={tech.filter((t) => t.domain === 'air' && t.silhouette).map((t) => ({ slug: t.slug, name: t.name, category: t.category, country: t.country, silhouette: t.silhouette!, milestone: t.milestone }))}
+          events={events}
+          tech={tech.map((t) => ({ slug: t.slug, name: t.name, domain: t.domain, year: t.year, milestone: t.milestone }))}
+        />
+      </section>
+      <section className="wrap pb-[clamp(64px,9vw,140px)]" aria-labelledby="quiz-h">
+        <h2 id="quiz-h" className="mono mb-5 text-[#5b5f57]">
+          Quick quizzes
+        </h2>
         <Challenges tech={tech} events={events} countries={countries} />
       </section>
     </div>

@@ -137,7 +137,7 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
   }, [query, all, picked]);
 
   return (
-    <div>
+    <div className="min-h-[70vh]">
       {/* Selection */}
       <div className="sticky top-[var(--nav-h)] z-20 -mx-[var(--gutter)] border-b border-[var(--line)] bg-ink-0/92 px-[var(--gutter)] py-4 backdrop-blur">
         <div className="flex flex-wrap items-center gap-3">
@@ -274,7 +274,7 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
                         const t = get(r);
                         return (
                           <td key={r.iso3} className="border-b border-[var(--line)] px-4 py-4 align-top text-sand">
-                            {t ?? <span className="mono-sm text-steel/70">Not documented</span>}
+                            {t ?? <span className="mono-sm text-steel">Not documented</span>}
                           </td>
                         );
                       })}

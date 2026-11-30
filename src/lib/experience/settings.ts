@@ -53,13 +53,32 @@ export function liveMotion(): MotionPref {
   return effectiveMotion(settingsStore.get().motion, window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 }
 
-/** Rough low-end check: few cores, little memory, or a small touch screen. */
+/**
+ * True when WebGL is drawn by the CPU (SwiftShader, llvmpipe…): no GPU, blocked drivers or some
+ * remote/virtual machines. 3D scenes would then compete with the page for the main thread.
+ */
+let softwareGL: boolean | null = null;
+function isSoftwareGL(): boolean {
+  if (softwareGL !== null) return softwareGL;
+  try {
+    const gl = document.createElement('canvas').getContext('webgl');
+    const info = gl?.getExtension('WEBGL_debug_renderer_info');
+    const renderer = gl && info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : '';
+    softwareGL = /swiftshader|llvmpipe|software|basic render/i.test(renderer);
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
+  } catch {
+    softwareGL = false;
+  }
+  return softwareGL;
+}
+
+/** Rough low-end check: few cores, little memory, a small touch screen, or no GPU for WebGL. */
 export function detectLowEnd(): boolean {
   const nav = navigator as Navigator & { deviceMemory?: number };
   const cores = nav.hardwareConcurrency ?? 8;
   const mem = nav.deviceMemory ?? 8;
   const smallTouch = window.matchMedia('(pointer: coarse) and (max-width: 767px)').matches;
-  return cores <= 4 || mem <= 4 || smallTouch;
+  return cores <= 4 || mem <= 4 || smallTouch || isSoftwareGL();
 }
 
 // Runs once when the JavaScript bundle loads, before React hydrates: puts the level on

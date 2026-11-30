@@ -1,12 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { cls } from '@/lib/format';
 import { getGsap, motionLevel } from '@/lib/gsap';
 import { useExperience } from '@/lib/experience/Experience';
 import { useCountUp, formatCount } from '@/lib/motion/hooks';
 import { SpendTrend, type TrendCountry, type TrendSource, type Series } from './SpendTrend';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 export interface FigureItem {
   value: number;
@@ -60,7 +61,7 @@ export function Figures({
   const max = bars[0]?.value ?? 1;
 
   // Bars grow from the baseline one after another when the list scrolls into view.
-  useEffect(() => {
+  useIdleEffect(() => {
     const el = list.current;
     if (!el) return;
     const level = motionLevel();

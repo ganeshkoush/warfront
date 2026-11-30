@@ -85,3 +85,21 @@ What I'd leave out:
   - I'd start with a clean procedural model labelled "generic jet fighter".
   - If you'd prefer a real model, approve the download, and I'll show you the file and its licence first.
 - **E. `/sources` already exists.** I'll add `/data-sources` as the full catalogue and redirect `/sources` to it.
+
+## Status (30 Nov 2026)
+All seven phases are implemented. Notes on what changed from the plan:
+- **Ballistics** became a projectile-physics lab with a generic ball. The library has no sourced historic cannon ranges, so none are shown.
+- **Nuclear arsenals (FAS) and conflicts (UCDP)** are not yet in the data pipeline, because no page uses them yet. Both are good next sources.
+- **Sound** uses the existing synthesised Web Audio cues instead of Howler, so there are no audio files and no licences to track.
+- **The 2D `/countries` globe** is unchanged; the new 3D globe is on the home page.
+
+Lighthouse (desktop, production build, localhost) is noisy on the development laptop because other apps share the CPU.
+- **Inner pages:** 91–100 for performance, 96–100 for accessibility, and 100 for best practices and SEO.
+- **Home page:** 59–87 for performance across runs. The main-thread work comes from many interactive scenes on one page.
+- **Mitigations in place:**
+  - Suspense boundaries hydrate each chapter separately.
+  - Scroll scenes are set up in the browser's idle time (`src/lib/motion/idle.ts`).
+  - Below the fold, the quality setting is applied only when a section comes near.
+  - The world map mounts when it approaches.
+  - The WebGL haze starts once the page is idle, and software WebGL counts as low quality.
+- **Next step:** measure a deployed build on PageSpeed Insights.

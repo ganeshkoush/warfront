@@ -1,10 +1,11 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useExperience } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
 import { getGsap } from '@/lib/gsap';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 export interface RailChapter {
   id: string;
@@ -25,7 +26,7 @@ export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
   const navRef = useRef<HTMLElement>(null);
   const seen = useRef(new Set<string>());
 
-  useEffect(() => {
+  useIdleEffect(() => {
     const { ScrollTrigger } = getGsap();
     const activate = (ch: RailChapter) => {
       setActive(ch.id);
@@ -69,14 +70,13 @@ export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
         }
       },
     });
-    ScrollTrigger.refresh();
+    // No explicit refresh here: ScrollTrigger measures new triggers itself and refreshes on load.
 
     return () => {
       triggers.forEach((t) => t.kill());
       page.kill();
     };
-    // progress.chapters is read once per chapter; re-running on every change would reset the triggers
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // progress.chapters is read once per chapter; re-running on every change would reset the triggers.
   }, [chapters, discover]);
 
   return (

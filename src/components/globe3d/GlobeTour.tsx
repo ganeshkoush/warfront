@@ -22,6 +22,7 @@ import { cls, usdShort } from '@/lib/format';
 import { ProfileCard } from './ProfileCard';
 import { GLOBE_COLORS } from './texture';
 import { FOCUS_DIST, OVERVIEW_DIST, type TourState, type View } from './shared';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 const GlobeScene = dynamic(() => import('./GlobeScene'), { ssr: false, loading: () => <GlobeSkeleton /> });
 
@@ -70,12 +71,14 @@ export function GlobeTour({ countries, leaders, sources }: { countries: AtlasCou
   const { motion, quality, discover, play } = useExperience();
   const hasGL = useSyncExternalStore(noSub, webglOK, () => true);
   const wide = useSyncExternalStore(subWide, () => window.matchMedia(wideQuery).matches, () => true);
-  const use3D = quality === 'high' && hasGL;
+  // Below the fold, the quality setting is applied only once the section is about a screen away,
+  // so a switch to low quality never costs a big re-render while the page is loading.
+  const [near, setNear] = useState(false);
+  const use3D = (near ? quality === 'high' : true) && hasGL;
   const pinned = use3D && wide && motion === 'full';
 
   const root = useRef<HTMLElement>(null);
   const tour = useRef<TourState>({ progress: null });
-  const [near, setNear] = useState(false);
   const [visible, setVisible] = useState(false);
   const [stop, setStop] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
@@ -95,7 +98,7 @@ export function GlobeTour({ countries, leaders, sources }: { countries: AtlasCou
   // Load three.js when the section is within a screen of the viewport; render frames only while visible.
   useEffect(() => {
     const el = root.current;
-    if (!el || !use3D) return;
+    if (!el) return;
     const ioNear = new IntersectionObserver(([e]) => e.isIntersecting && setNear(true), { rootMargin: '100% 0px' });
     const ioVis = new IntersectionObserver(([e]) => setVisible(e.isIntersecting));
     ioNear.observe(el);
@@ -104,10 +107,10 @@ export function GlobeTour({ countries, leaders, sources }: { countries: AtlasCou
       ioNear.disconnect();
       ioVis.disconnect();
     };
-  }, [use3D]);
+  }, []);
 
   // The pinned, scroll-driven tour.
-  useEffect(() => {
+  useIdleEffect(() => {
     const el = root.current;
     if (!el || !pinned || motionLevel() !== 'full') return;
     const { ScrollTrigger } = getGsap();

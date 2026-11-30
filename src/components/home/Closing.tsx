@@ -1,14 +1,15 @@
 'use client';
 
 import Link from 'next/link';
-import { useLayoutEffect, useRef } from 'react';
+import { useRef } from 'react';
 import { Plate, Credit } from '@/components/ui/Plate';
 import { getGsap, prefersReducedMotion } from '@/lib/gsap';
+import { useIdleEffect } from '@/lib/motion/idle';
 
 /** Closing visual: letterbox photograph opens as the wordmark rises into the footer. */
 export function Closing() {
   const root = useRef<HTMLElement>(null);
-  useLayoutEffect(() => {
+  useIdleEffect(() => {
     const el = root.current;
     if (!el || prefersReducedMotion()) return;
     const { gsap } = getGsap();

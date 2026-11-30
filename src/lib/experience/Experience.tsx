@@ -1,13 +1,12 @@
 'use client';
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { createContext, startTransition, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { settingsStore, effectiveMotion, liveMotion, detectLowEnd, type Settings, type MotionPref, type Quality } from './settings';
 import { progressStore, BADGES, type Progress } from './progress';
 import { play as playCue, setAmbient, type Cue } from './sound';
 
 export type { Settings, MotionPref, QualityPref, Quality } from './settings';
 export { effectiveMotion } from './settings';
-const noSubscribe = () => () => {};
 
 export type Variant = 'rocket' | 'flyby' | 'wave' | 'armour' | 'orbit' | 'reel' | 'map';
 export interface LaunchRequest {
@@ -61,7 +60,13 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
   const settings = useSyncExternalStore(settingsStore.subscribe, settingsStore.get, settingsStore.server);
   const progress = useSyncExternalStore(progressStore.subscribe, progressStore.get, progressStore.server);
   const osReduced = useSyncExternalStore(subscribeMotion, () => window.matchMedia(mq).matches, () => false);
-  const lowEnd = useSyncExternalStore(noSubscribe, detectLowEnd, () => false);
+  // Device check, applied as a transition: if it flips quality to low, React re-renders the
+  // affected sections in small interruptible slices instead of one long blocking update.
+  const [lowEnd, setLowEnd] = useState(false);
+  useEffect(() => {
+    const low = detectLowEnd();
+    if (low) startTransition(() => setLowEnd(true));
+  }, []);
   const motion = effectiveMotion(settings.motion, osReduced);
   const reducedMotion = motion !== 'full';
   const quality: Quality = settings.quality === 'auto' ? (lowEnd ? 'low' : 'high') : settings.quality;

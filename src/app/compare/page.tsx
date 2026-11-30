@@ -89,7 +89,7 @@ export default function ComparePage() {
       </header>
       <section className="bg-ink-0 pb-16">
         <div className="wrap">
-          <Suspense fallback={<p className="mono-sm py-20 text-steel">Loading comparison…</p>}>
+          <Suspense fallback={<p className="mono-sm min-h-[70vh] py-20 text-steel">Loading comparison…</p>}>
             <CompareClient all={all} />
           </Suspense>
           <Sources className="mt-10 text-paper" title="Sources" sources={[SRC.sipri, SRC.wbSpend, SRC.wbGdp, SRC.wbPers, SRC.iiss, { label: 'World Bank WDI — Arms imports / exports (SIPRI TIV), MS.MIL.MPRT.KD · MS.MIL.XPRT.KD', url: 'https://data.worldbank.org/indicator/MS.MIL.MPRT.KD' }, { label: 'World Bank WDI — Population, SP.POP.TOTL (UN)', url: 'https://data.worldbank.org/indicator/SP.POP.TOTL' }]} />
