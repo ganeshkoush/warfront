@@ -7,16 +7,37 @@ import { techFor } from '@/data/country-links';
 import { Sources } from '@/components/ui/Sources';
 import { SRC } from '@/data/sources';
 import { ChapterLaunch } from '@/components/experience/ChapterLaunch';
+import { atlasCountries } from '@/data/atlas';
+import { valueAt } from '@/data/indicators';
+import { METRICS, percentiles, type MetricId, type Fig } from '@/components/compare/metrics';
 
 export const metadata: Metadata = {
   title: 'Compare countries',
   description: 'Compare defence expenditure, personnel estimates, capability categories and history for two or more countries — each metric with its year and source.',
 };
 
+/** A derived ratio, only when both inputs exist for the same year. */
+function ratio(num: Fig | null, iso3: string, scale: number): Fig | null {
+  if (!num) return null;
+  const pop = valueAt(iso3, 'population', num.y);
+  return pop ? { v: (num.v / pop) * scale, y: num.y } : null;
+}
+
 function compareData(): CompareCountry[] {
-  return globeCountries().map((g) => {
+  const atlas = new Map(atlasCountries().map((a) => [a.iso3, a]));
+  const rows = globeCountries().map((g) => {
     const p = profileFor(g.iso3);
     const t = techFor(g.iso3);
+    const a = atlas.get(g.iso3);
+    const values: Record<MetricId, Fig | null> = {
+      spend: g.spend,
+      gdp: g.gdp,
+      perHead: ratio(g.spend, g.iso3, 1),
+      personnel: g.personnel,
+      per1000: ratio(g.personnel, g.iso3, 1000),
+      imports: a?.imports ?? null,
+      exports: a?.exports ?? null,
+    };
     return {
       iso3: g.iso3,
       iso2: g.iso2,
@@ -24,9 +45,9 @@ function compareData(): CompareCountry[] {
       name: g.name,
       region: g.region,
       availability: g.availability,
-      spend: g.spend,
-      gdp: g.gdp,
-      personnel: g.personnel,
+      spendEst: g.spend?.est ?? false,
+      values,
+      pct: {} as Record<MetricId, number | null>,
       trend: statsFor(g.iso3)?.trend ?? [],
       profile: p ? { overview: p.overview, air: p.air, naval: p.naval, land: p.land, history: p.history, inventory: p.inventory, industry: p.industry } : null,
       library: {
@@ -38,6 +59,12 @@ function compareData(): CompareCountry[] {
       },
     };
   });
+  // Percentile of every country on every metric, among the countries that report it.
+  for (const m of METRICS) {
+    const pct = percentiles(new Map(rows.filter((r) => r.values[m.id]).map((r) => [r.iso3, r.values[m.id]!.v])));
+    for (const r of rows) r.pct[m.id] = pct.get(r.iso3) ?? null;
+  }
+  return rows;
 }
 
 export default function ComparePage() {
@@ -55,7 +82,7 @@ export default function ComparePage() {
             </h1>
           </div>
           <p className="lede text-paper/90 lg:col-span-5">
-            Choose up to five countries. Every category is compared on its own terms — with its unit, year and source — and gaps in the data are shown
+            Choose two or three countries. Every metric is compared on its own terms — with its unit, year and source — and gaps in the data are shown
             as gaps.
           </p>
         </div>
@@ -65,7 +92,10 @@ export default function ComparePage() {
           <Suspense fallback={<p className="mono-sm py-20 text-steel">Loading comparison…</p>}>
             <CompareClient all={all} />
           </Suspense>
-          <Sources className="mt-10 text-paper" title="Sources" sources={[SRC.sipri, SRC.wbSpend, SRC.wbGdp, SRC.wbPers, SRC.iiss]} />
+          <Sources className="mt-10 text-paper" title="Sources" sources={[SRC.sipri, SRC.wbSpend, SRC.wbGdp, SRC.wbPers, SRC.iiss, { label: 'World Bank WDI — Arms imports / exports (SIPRI TIV), MS.MIL.MPRT.KD · MS.MIL.XPRT.KD', url: 'https://data.worldbank.org/indicator/MS.MIL.MPRT.KD' }, { label: 'World Bank WDI — Population, SP.POP.TOTL (UN)', url: 'https://data.worldbank.org/indicator/SP.POP.TOTL' }]} />
+          <p className="mono-sm mt-4 text-steel">
+            All series via World Bank WDI under CC BY 4.0 · annual snapshots, not live data · <a href="/data-sources" className="link-u">Data sources & methodology</a>
+          </p>
         </div>
       </section>
       <ChapterLaunch href="/challenges" variant="reel" index="10" title="Challenges" teaser="Test what you have learned — identify aircraft, match vehicles to their country of origin and put history in order." />

@@ -4,7 +4,9 @@ import Link from 'next/link';
 import { useEffect, useId, useMemo, useState } from 'react';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useExperience } from '@/lib/experience/Experience';
-import { usdShort, compact, num, cls } from '@/lib/format';
+import { usdShort, num, cls } from '@/lib/format';
+import { METRICS, type MetricId, type Fig } from './metrics';
+import { Radar, RadarTable, MetricBars, EquipmentGap, COLORS } from './CompareCharts';
 
 export interface CompareCountry {
   iso3: string;
@@ -13,31 +15,27 @@ export interface CompareCountry {
   name: string;
   region: string;
   availability: 'profile' | 'statistics' | 'limited';
-  spend: { v: number; y: number; est: boolean } | null;
-  gdp: { v: number; y: number } | null;
-  personnel: { v: number; y: number } | null;
+  /** SIPRI marks this country's expenditure as its own estimate */
+  spendEst: boolean;
+  /** Latest published value of each metric (null = none published) */
+  values: Record<MetricId, Fig | null>;
+  /** Percentile rank among all reporting countries, 0–100 (radar only) */
+  pct: Record<MetricId, number | null>;
   /** [year, US$ millions] */
   trend: [number, number][];
   profile: { overview: string; air: string; naval: string; land?: string; history: string; inventory: string[]; industry?: string[] } | null;
   library: { air: number; naval: number; land: number; systems: number; names: string[] };
 }
 
-const MAX = 5;
-const COLORS = ['#d0564a', '#c9c0a9', '#7e9168', '#8b8e86', '#e9e8e0'];
+const MAX = 3;
 const PRESETS: { label: string; iso: string[] }[] = [
-  { label: 'Five regions', iso: ['IND', 'POL', 'SAU', 'NGA', 'BRA'] },
-  { label: 'Asia-Pacific navies', iso: ['JPN', 'KOR', 'IDN', 'AUS', 'SGP'] },
-  { label: 'Africa', iso: ['EGY', 'DZA', 'NGA', 'ZAF', 'KEN'] },
-  { label: 'South America', iso: ['BRA', 'ARG', 'CHL', 'COL'] },
-  { label: 'Nordic', iso: ['SWE', 'NOR', 'FIN', 'DNK'] },
+  { label: 'Three continents', iso: ['IND', 'NGA', 'BRA'] },
+  { label: 'Asia-Pacific', iso: ['JPN', 'KOR', 'AUS'] },
+  { label: 'Africa', iso: ['EGY', 'NGA', 'ZAF'] },
+  { label: 'South America', iso: ['BRA', 'ARG', 'CHL'] },
+  { label: 'Nordic', iso: ['SWE', 'NOR', 'FIN'] },
 ];
 
-type MetricId = 'spend' | 'gdp' | 'personnel';
-const METRICS: { id: MetricId; title: string; unit: string; source: string; fmt: (v: number) => string }[] = [
-  { id: 'spend', title: 'Defence expenditure', unit: 'Current US$', source: 'SIPRI via World Bank', fmt: usdShort },
-  { id: 'gdp', title: 'Expenditure as share of GDP', unit: '% of GDP', source: 'SIPRI via World Bank', fmt: (v) => `${v.toFixed(1)}%` },
-  { id: 'personnel', title: 'Armed forces personnel', unit: 'Persons, incl. paramilitary (estimate)', source: 'IISS via World Bank', fmt: compact },
-];
 
 function Flag({ iso2, className }: { iso2: string; className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element
@@ -201,48 +199,28 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
             deliberately does not combine them into a single “military strength” score.
           </p>
 
-          {METRICS.map((m) => {
-            const vals = rows.map((r) => r[m.id]);
-            const max = Math.max(...vals.map((v) => v?.v ?? 0)) || 1;
-            const years = new Set(vals.filter(Boolean).map((v) => v!.y));
-            return (
-              <section key={m.id} aria-labelledby={`${uid}-${m.id}`}>
-                <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--line)] pb-3">
-                  <h2 id={`${uid}-${m.id}`} className="font-display text-[clamp(30px,3vw,48px)] leading-none">{m.title}</h2>
-                  <p className="mono-sm text-steel">{m.unit} · {m.source}</p>
-                </div>
-                {years.size > 1 && <p className="mono-sm mt-3 text-signal">Data years differ between countries — compare with care.</p>}
-                <ul className="mt-5 space-y-4">
-                  {rows.map((r, i) => {
-                    const v = r[m.id];
-                    return (
-                      <li key={r.iso3} className="grid items-center gap-x-5 gap-y-1 sm:grid-cols-[200px_1fr_170px]">
-                        <span className="flex items-center gap-2 text-[15px]"><Flag iso2={r.iso2} className="h-3 w-4" /> {r.name}</span>
-                        <span className="relative block h-7 bg-[var(--line)]/40">
-                          {v ? (
-                            <span className="absolute inset-y-0 left-0 block transition-[width] duration-700" style={{ width: `${Math.max(0.6, (v.v / max) * 100)}%`, background: COLORS[i] }} />
-                          ) : (
-                            <span className="mono-sm absolute inset-0 flex items-center px-3 text-steel" style={{ backgroundImage: 'repeating-linear-gradient(135deg, transparent 0 6px, rgba(233,232,224,.06) 6px 12px)' }}>No published figure</span>
-                          )}
-                        </span>
-                        <span className="mono-sm flex flex-wrap items-center gap-2 sm:justify-end">
-                          {v ? (
-                            <>
-                              <span className="text-[14px] text-paper">{m.fmt(v.v)}</span>
-                              <span className="text-steel">{v.y}</span>
-                              {(m.id === 'personnel' || r.spend?.est) && <span className="tag-est">Est.</span>}
-                            </>
-                          ) : (
-                            <span className="text-steel">—</span>
-                          )}
-                        </span>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </section>
-            );
-          })}
+          {/* Where each sits: radar of percentile ranks + the same numbers as a table */}
+          <section aria-labelledby={`${uid}-radar`} className="grid gap-10 lg:grid-cols-12 lg:items-center">
+            <div className="min-w-0 lg:col-span-6">
+              <Radar rows={rows} />
+            </div>
+            <div className="min-w-0 lg:col-span-6">
+              <h2 id={`${uid}-radar`} className="font-display text-[clamp(30px,3vw,48px)] leading-none">
+                Where each sits
+              </h2>
+              <p className="mb-5 mt-3 max-w-lg text-[15px] text-sand">
+                Each axis ranks a country among all those that publish that figure: 100 is the highest, 50 the middle. It shows shape, not strength — the axes measure different
+                things and are never added up. A cross marks a figure that is not published.
+              </p>
+              <RadarTable rows={rows} />
+            </div>
+          </section>
+
+          {METRICS.map((m) => (
+            <MetricBars key={m.id} metric={m} rows={rows} uid={uid} />
+          ))}
+
+          <EquipmentGap uid={uid} />
 
           <section aria-labelledby={`${uid}-trend`}>
             <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--line)] pb-3">
@@ -319,7 +297,7 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
           </section>
 
           <p className="mono-sm text-steel">
-            Personnel figures: IISS estimates including paramilitary forces, {num(new Set(rows.map((r) => r.personnel?.y).filter(Boolean)).size)} distinct data year(s). Expenditure: SIPRI; estimates for China, Russia and Saudi Arabia are labelled by SIPRI.
+            Personnel figures: IISS estimates including paramilitary forces, {num(new Set(rows.map((r) => r.values.personnel?.y).filter(Boolean)).size)} distinct data year(s). Expenditure: SIPRI; estimates for China, Russia and Saudi Arabia are labelled by SIPRI. Per-person figures are WARFRONT calculations using UN population for the same year.
           </p>
         </div>
       )}

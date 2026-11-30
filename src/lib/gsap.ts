@@ -2,6 +2,7 @@
 
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { liveMotion, type MotionPref } from '@/lib/experience/settings';
 
 let registered = false;
 export function getGsap() {
@@ -15,7 +16,16 @@ export function getGsap() {
   return { gsap, ScrollTrigger };
 }
 
-export const prefersReducedMotion = () =>
-  typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+export type MotionLevel = MotionPref;
+
+/**
+ * The motion level in force right now: `full` = everything; `reduced` = gentle fades only, no
+ * pins/parallax/smooth scroll; `off` = nothing moves. Reads storage directly, so it is correct
+ * inside any effect, including during hydration.
+ */
+export const motionLevel = (): MotionLevel => liveMotion();
+
+/** Kept for existing components: true unless motion is `full`. */
+export const prefersReducedMotion = () => typeof window !== 'undefined' && motionLevel() !== 'full';
 
 export const EASE = 'power3.out';

@@ -44,7 +44,7 @@ export function Closing() {
           <div>
             <div className="mb-6 flex flex-wrap items-center gap-5">
               <Link href="/explore" className="btn text-paper">Explore the archive →</Link>
-              <Link href="/sources" className="mono-sm link-u text-sand">How we source our facts</Link>
+              <Link href="/data-sources" className="mono-sm link-u text-sand">How we source our facts</Link>
             </div>
             <Credit id="closing-hornet" label="Plate 099 — F/A-18F, USS Kitty Hawk" />
           </div>

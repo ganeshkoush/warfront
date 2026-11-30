@@ -27,7 +27,7 @@ export function Footer() {
       title: 'WARFRONT',
       links: [
         { href: '/about', label: 'About' },
-        { href: '/sources', label: 'Sources & methodology' },
+        { href: '/data-sources', label: 'Data sources & methodology' },
         { href: '/privacy', label: 'Privacy' },
         { href: '/about#contact', label: 'Contact & corrections' },
       ],

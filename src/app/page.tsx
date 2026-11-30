@@ -21,6 +21,17 @@ import { usdShort } from '@/lib/format';
 import { ChapterLaunch } from '@/components/experience/ChapterLaunch';
 import { ChapterRail } from '@/components/experience/ChapterRail';
 import { TECH } from '@/data/tech';
+import { atlasCountries, regionalLeaders, atlasSources } from '@/data/atlas';
+import { GlobeTour } from '@/components/globe3d/GlobeTour';
+import { INDICATOR_META, INDICATOR_RANGE, worldSeries, countrySeries, type IndicatorKey } from '@/data/indicators';
+import type { TrendSource } from '@/components/home/SpendTrend';
+
+/** Source line for an indicator: compiler via the World Bank, licence, update date. */
+function sourceOf(k: IndicatorKey): TrendSource {
+  const m = INDICATOR_META[k];
+  const org = m.organization.match(/\(([A-Z]+)\)/)?.[1] ?? m.organization.split(',')[0];
+  return { label: `${org} via World Bank WDI`, url: m.url, licence: m.licence.name, licenceUrl: m.licence.url, updated: m.lastUpdated };
+}
 
 const RAIL = [
   { id: 'intro', n: '00', label: 'Prologue' },
@@ -40,7 +51,7 @@ function SectionHead({ index, label, id }: { index: string; label: string; id: s
   return (
     <div className="wrap grid gap-8 pb-10 pt-[clamp(80px,12vw,160px)] md:grid-cols-12">
       <div className="md:col-span-5">
-        <p className="mono text-steel">§ {index} — {label}</p>
+        <p className="mono text-steel" data-scramble>{`§ ${index} — ${label}`}</p>
         <h2 className="display mt-4 text-[clamp(64px,10vw,180px)]">{d.title.split(' ')[0]}<br /><span className="display-italic text-sand">{d.title.split(' ').slice(1).join(' ')}</span></h2>
       </div>
       <Reveal className="md:col-span-6 md:col-start-7 md:self-end">
@@ -54,25 +65,36 @@ function SectionHead({ index, label, id }: { index: string; label: string; id: s
 
 export default function Home() {
   const ranked = rankedBySpend();
+  const atlas = atlasCountries();
   const year = WORLD.spendUsd.y;
   const total = WORLD.spendUsd.v;
   const usa = ranked.find((r) => r.iso3 === 'USA')!;
   const top5 = ranked.slice(0, 5).reduce((s, c) => s + c.spendUsd!.value, 0);
 
+  const usdSrc = sourceOf('spendUsd');
+  const lic = usdSrc.licence;
   const [y0, v0] = WORLD.trend[0];
   const figures: FigureItem[] = [
-    { value: Math.round((total / 1e6 / v0 - 1) * 100), prefix: '+', suffix: '%', label: `Change in world spending since ${y0}`, note: `${y0}–${year} · nominal US$ · SIPRI via World Bank` },
-    { value: WORLD.spendGdp.v, decimals: 1, suffix: '%', label: 'Share of world GDP', note: `${WORLD.spendGdp.y} · SIPRI via World Bank` },
-    { value: Math.round((top5 / total) * 100), suffix: '%', label: 'Spent by the five largest spenders', note: `${year} · WARFRONT calculation` },
-    { value: WORLD.personnel.v / 1e6, decimals: 1, suffix: ' m', label: 'Armed forces personnel worldwide', note: `${WORLD.personnel.y} · IISS via World Bank`, estimate: true },
+    { value: Math.round((total / 1e6 / v0 - 1) * 100), prefix: '+', suffix: '%', label: `Change in world spending since ${y0}`, note: `${y0}–${year} · nominal US$ · SIPRI via World Bank · ${lic}` },
+    { value: WORLD.spendGdp.v, decimals: 1, suffix: '%', label: 'Share of world GDP', note: `${WORLD.spendGdp.y} · SIPRI via World Bank · ${lic}` },
+    { value: Math.round((top5 / total) * 100), suffix: '%', label: 'Spent by the five largest spenders', note: `${year} · WARFRONT calculation from SIPRI data · ${lic}` },
+    { value: WORLD.personnel.v / 1e6, decimals: 1, suffix: ' m', label: 'Armed forces personnel worldwide', note: `${WORLD.personnel.y} · IISS via World Bank · ${lic}`, estimate: true },
   ];
   const bars: BarItem[] = ranked.slice(0, 10).map((c) => ({
     iso3: c.iso3,
     name: c.name,
     value: c.spendUsd!.value,
     label: usdShort(c.spendUsd!.value),
+    share: (c.spendUsd!.value / total) * 100,
     estimate: SIPRI_ESTIMATE.has(c.iso3),
   }));
+  // Long-run series for the trend chart: the world plus the ten largest spenders (the reader picks up to three).
+  const trend = {
+    world: { usd: worldSeries('spendUsd'), gdp: worldSeries('spendGdp') },
+    countries: ranked.slice(0, 10).map((c) => ({ iso3: c.iso3, name: c.name, usd: countrySeries(c.iso3, 'spendUsd'), gdp: countrySeries(c.iso3, 'spendGdp') })),
+    range: INDICATOR_RANGE,
+    sources: { usd: usdSrc, gdp: sourceOf('spendGdp') },
+  };
 
   const [lead, second, third, ...rest] = ARTICLES;
   const airCountries = new Set(TECH.filter((t) => t.domain === 'air').flatMap((t) => t.country.split(/\s*\/\s*/))).size;
@@ -85,7 +107,7 @@ export default function Home() {
       <ChapterLaunch compact href="#eras" variant="reel" index="01" title="History" teaser="Three thousand years of military history across every continent — dated facts, kept apart from interpretation." />
       <EraFilmstrip />
       <div id="figures">
-        <Figures figures={figures} bars={bars} year={year} worldLabel={`${usdShort(total)}`} />
+        <Figures figures={figures} bars={bars} year={year} worldTotal={total} barSource={usdSrc} trend={trend} />
       </div>
       <ChapterLaunch compact href="#air" variant="flyby" index="03" title="Air power" teaser={`Fighters, transports, helicopters and drones from ${airCountries} countries of origin.`} />
 
@@ -132,7 +154,7 @@ export default function Home() {
         <div className="wrap grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-[calc(var(--nav-h)+32px)]">
-              <p className="mono text-steel">§ 06 — Defence technology</p>
+              <p className="mono text-steel" data-scramble>§ 06 — Defence technology</p>
               <h2 id="systems-h" className="display mt-4 text-[clamp(56px,7vw,124px)]">
                 The invisible<br /><span className="display-italic text-sand">battlefield</span>
               </h2>
@@ -152,25 +174,22 @@ export default function Home() {
       <ChapterLaunch compact href="#global" variant="map" index="07" title="The world, measured" teaser="Sourced figures for every country that publishes them, with clear gaps where none exist." />
 
       {/* GLOBAL */}
-      <section id="global" aria-labelledby="global-h" className="border-t border-[var(--line)] bg-ink-0 py-[clamp(80px,12vw,160px)]">
-        <div className="wrap">
-          <div className="mb-12 grid gap-8 md:grid-cols-12">
-            <div className="md:col-span-6">
-              <p className="mono text-steel">§ 07 — Global defence</p>
-              <h2 id="global-h" className="display mt-4 text-[clamp(56px,8vw,140px)]">
-                The world,<br /><span className="display-italic text-sand">measured</span>
-              </h2>
+      <div id="global" className="border-t border-[var(--line)]">
+        <GlobeTour countries={atlas} leaders={regionalLeaders(atlas)} sources={atlasSources()} />
+        <section aria-labelledby="global-map-h" className="bg-ink-0 pb-[clamp(80px,12vw,160px)] pt-[clamp(48px,6vw,80px)]">
+          <div className="wrap">
+            <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+              <h3 id="global-map-h" className="font-display text-[clamp(32px,3.4vw,56px)] leading-none">
+                Every country, <span className="display-italic text-sand">ranked</span>
+              </h3>
+              <Link href="/global-defence" className="mono-sm link-u text-paper">
+                Full map, rankings and methodology →
+              </Link>
             </div>
-            <Reveal className="md:col-span-5 md:col-start-8 md:self-end">
-              <p className="text-[17px] leading-relaxed text-sand">
-                Select any country to open its dossier: military expenditure, share of GDP and personnel estimates — each with its source and year. Annual figures from SIPRI and the IISS via the World Bank; nothing here is real-time.
-              </p>
-              <Link href="/global-defence" className="mono-sm link-u mt-5 inline-block text-paper">Full map, rankings and methodology →</Link>
-            </Reveal>
+            <WorldMap compactMode />
           </div>
-          <WorldMap compactMode />
-        </div>
-      </section>
+        </section>
+      </div>
 
       <ChapterLaunch href="/countries" variant="rocket" index="08" title="World explorer" prompt="Ready to explore the next frontier?" teaser="Turn the globe, open any of 197 countries and follow its story — then compare, test yourself and build your field log." />
 
@@ -179,7 +198,7 @@ export default function Home() {
         <div className="wrap">
           <div className="mb-14 flex flex-col justify-between gap-6 border-b border-[var(--line-dark)] pb-8 md:flex-row md:items-end">
             <div>
-              <p className="mono text-[#5b5f57]">§ 09 — Explainers</p>
+              <p className="mono text-[#5b5f57]" data-scramble>§ 09 — Explainers</p>
               <h2 id="articles-h" className="display mt-4 text-[clamp(56px,8vw,140px)]">The briefing</h2>
             </div>
             <p className="max-w-sm text-[15px] text-[#3e423b]">

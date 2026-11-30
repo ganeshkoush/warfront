@@ -66,7 +66,7 @@ export default function AboutPage() {
               This build of WARFRONT is a static educational prototype: it does not collect messages, run accounts or store personal data, so there is deliberately no contact form here. To propose a correction, reference the page, the statement and a citable source through the channel of whoever is publishing this site.
             </p>
             <p>
-              See <Link href="/sources" className="link-u font-medium">Sources & methodology</Link> and <Link href="/privacy" className="link-u font-medium">Privacy</Link>.
+              See <Link href="/data-sources" className="link-u font-medium">Data sources & methodology</Link> and <Link href="/privacy" className="link-u font-medium">Privacy</Link>.
             </p>
           </div>
         </div>

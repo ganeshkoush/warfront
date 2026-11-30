@@ -2,10 +2,11 @@
 
 import Link from 'next/link';
 import { useEffect, useId, useRef, useState } from 'react';
-import { useExperience, type Settings } from '@/lib/experience/Experience';
+import { useExperience, type MotionPref, type QualityPref } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
 
-const ROWS: { k: keyof Settings; label: string; hint: string }[] = [
+type BoolKey = 'sound' | 'ambient' | 'cinematic' | 'cursor';
+const ROWS: { k: BoolKey; label: string; hint: string }[] = [
   { k: 'sound', label: 'Sound effects', hint: 'Off by default' },
   { k: 'ambient', label: 'Ambient soundscape', hint: 'Needs sound on' },
   { k: 'cinematic', label: 'Cinematic transitions', hint: 'Off when your system reduces motion' },
@@ -28,9 +29,40 @@ function Toggle({ on, onChange, label, disabled }: { on: boolean; onChange: (v: 
   );
 }
 
-/** Mute control (always visible) + a settings panel for sound, transitions and the cursor. */
+/** A row of mutually exclusive options; each is a toggle button, so Tab and Enter work as usual. */
+function Segmented<T extends string>({ label, value, options, onChange }: { label: string; value: T; options: { v: T; label: string }[]; onChange: (v: T) => void }) {
+  return (
+    <div role="group" aria-label={label} className="mt-2 grid border border-[var(--line)]" style={{ gridTemplateColumns: `repeat(${options.length}, 1fr)` }}>
+      {options.map((o) => (
+        <button
+          key={o.v}
+          type="button"
+          aria-pressed={value === o.v}
+          onClick={() => onChange(o.v)}
+          className={cls('mono-sm py-1.5 transition-colors', value === o.v ? 'bg-signal text-ink-0' : 'text-sand hover:text-paper')}
+        >
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+const MOTION_OPTS: { v: MotionPref; label: string }[] = [
+  { v: 'full', label: 'Full' },
+  { v: 'reduced', label: 'Reduced' },
+  { v: 'off', label: 'Off' },
+];
+const QUALITY_OPTS: { v: QualityPref; label: string }[] = [
+  { v: 'auto', label: 'Auto' },
+  { v: 'high', label: 'High' },
+  { v: 'low', label: 'Low' },
+];
+
+/** Mute control (always visible) + a settings panel for motion, quality, sound, transitions and the cursor. */
 export function SettingsMenu() {
-  const { settings, setSetting, reducedMotion, progress } = useExperience();
+  const { settings, setSetting, reducedMotion, motion, quality, progress } = useExperience();
+  const osCapped = settings.motion === 'full' && motion !== 'full';
   const [open, setOpen] = useState(false);
   const panel = useRef<HTMLDivElement>(null);
   const id = useId();
@@ -86,14 +118,24 @@ export function SettingsMenu() {
         </svg>
       </button>
       {open && (
-        <div ref={panel} id={id} className="absolute right-0 top-[calc(100%+12px)] w-[300px] border border-[var(--line)] bg-ink-1/97 p-5 shadow-[0_30px_80px_rgba(0,0,0,.6)] backdrop-blur">
+        <div ref={panel} id={id} data-lenis-prevent className="absolute right-0 top-[calc(100%+12px)] max-h-[calc(100vh-90px)] w-[300px] overflow-y-auto border border-[var(--line)] bg-ink-1/97 p-5 shadow-[0_30px_80px_rgba(0,0,0,.6)] backdrop-blur">
           <p className="mono-sm text-steel">Experience settings</p>
-          <ul className="mt-4 space-y-4">
+          <div className="mt-4">
+            <span className="block text-[14px] text-paper">Motion</span>
+            <span className="mono-sm text-steel">{osCapped ? 'Your system asks for reduced motion' : 'Full adds smooth scroll, pinned scenes and parallax'}</span>
+            <Segmented label="Motion" value={settings.motion} options={MOTION_OPTS} onChange={(v) => setSetting('motion', v)} />
+          </div>
+          <div className="mt-4">
+            <span className="block text-[14px] text-paper">Quality</span>
+            <span className="mono-sm text-steel">{settings.quality === 'auto' ? `Auto picked ${quality} for this device` : 'For 3D and canvas scenes'}</span>
+            <Segmented label="Quality" value={settings.quality} options={QUALITY_OPTS} onChange={(v) => setSetting('quality', v)} />
+          </div>
+          <ul className="mt-5 space-y-4 border-t border-[var(--line)] pt-4">
             {ROWS.map((r) => (
               <li key={r.k} className="flex items-center justify-between gap-4">
                 <span>
                   <span className="block text-[14px] text-paper">{r.label}</span>
-                  <span className="mono-sm text-steel">{r.k === 'cinematic' && reducedMotion ? 'Your system asks for reduced motion' : r.hint}</span>
+                  <span className="mono-sm text-steel">{r.k === 'cinematic' && reducedMotion ? 'Needs motion set to Full' : r.hint}</span>
                 </span>
                 <Toggle on={settings[r.k]} onChange={(v) => setSetting(r.k, v)} label={r.label} disabled={(r.k === 'ambient' && !settings.sound) || (r.k === 'cinematic' && reducedMotion)} />
               </li>

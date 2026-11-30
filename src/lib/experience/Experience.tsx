@@ -1,31 +1,13 @@
 'use client';
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import { createStore } from './store';
+import { settingsStore, effectiveMotion, liveMotion, detectLowEnd, type Settings, type MotionPref, type Quality } from './settings';
 import { progressStore, BADGES, type Progress } from './progress';
 import { play as playCue, setAmbient, type Cue } from './sound';
 
-export interface Settings {
-  /** UI sound effects — off until the visitor opts in */
-  sound: boolean;
-  /** Quiet ambient drone — separate opt-in */
-  ambient: boolean;
-  /** Custom cursor on fine-pointer devices */
-  cursor: boolean;
-  /** Full cinematic chapter transitions (also off when the OS asks for reduced motion) */
-  cinematic: boolean;
-}
-
-const DEFAULT_SETTINGS: Settings = { sound: false, ambient: false, cursor: true, cinematic: true };
-const settingsStore = createStore<Settings>('warfront:settings:v1', DEFAULT_SETTINGS, (v) => {
-  const o = (v && typeof v === 'object' ? v : {}) as Partial<Settings>;
-  return {
-    sound: o.sound === true,
-    ambient: o.ambient === true,
-    cursor: o.cursor !== false,
-    cinematic: o.cinematic !== false,
-  };
-});
+export type { Settings, MotionPref, QualityPref, Quality } from './settings';
+export { effectiveMotion } from './settings';
+const noSubscribe = () => () => {};
 
 export type Variant = 'rocket' | 'flyby' | 'wave' | 'armour' | 'orbit' | 'reel' | 'map';
 export interface LaunchRequest {
@@ -44,7 +26,14 @@ export interface Toast {
 interface Ctx {
   settings: Settings;
   setSetting: <K extends keyof Settings>(k: K, v: Settings[K]) => void;
+  /** true whenever motion is not `full` (OS preference or the visitor's setting) */
   reducedMotion: boolean;
+  /** Effective motion level: full / reduced / off */
+  motion: MotionPref;
+  /** Effective render quality */
+  quality: Quality;
+  /** Bumped when the visitor changes the motion setting; used to rebuild page animations */
+  motionGen: number;
   progress: Progress;
   discover: (kind: 'country' | 'tech' | 'era' | 'chapter', id: string, meta?: { label?: string; region?: string }) => void;
   recordGame: (id: string, score: number) => void;
@@ -71,7 +60,12 @@ const subscribeMotion = (cb: () => void) => {
 export function ExperienceProvider({ children }: { children: React.ReactNode }) {
   const settings = useSyncExternalStore(settingsStore.subscribe, settingsStore.get, settingsStore.server);
   const progress = useSyncExternalStore(progressStore.subscribe, progressStore.get, progressStore.server);
-  const reducedMotion = useSyncExternalStore(subscribeMotion, () => window.matchMedia(mq).matches, () => false);
+  const osReduced = useSyncExternalStore(subscribeMotion, () => window.matchMedia(mq).matches, () => false);
+  const lowEnd = useSyncExternalStore(noSubscribe, detectLowEnd, () => false);
+  const motion = effectiveMotion(settings.motion, osReduced);
+  const reducedMotion = motion !== 'full';
+  const quality: Quality = settings.quality === 'auto' ? (lowEnd ? 'low' : 'high') : settings.quality;
+  const [motionGen, setMotionGen] = useState(0);
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [launch, setLaunch] = useState<LaunchRequest | null>(null);
   const toastId = useRef(0);
@@ -79,6 +73,14 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
   useEffect(() => {
     soundOn.current = settings.sound;
   }, [settings.sound]);
+
+  // Keep <html data-motion / data-quality> in sync for CSS and for effects that read it.
+  useEffect(() => {
+    // liveMotion() reads storage directly, so this is right even during hydration,
+    // when `motion` above still holds the server default.
+    document.documentElement.dataset.motion = liveMotion();
+    document.documentElement.dataset.quality = quality;
+  }, [motion, quality]);
 
   useEffect(() => {
     setAmbient(settings.sound && settings.ambient);
@@ -91,6 +93,12 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
   const setSetting = useCallback(<K extends keyof Settings>(k: K, v: Settings[K]) => {
     settingsStore.set((cur) => ({ ...cur, [k]: v }));
     if (k === 'sound' && v === true) playCue('tick'); // confirms the toggle, and is a user gesture
+    if (k === 'motion') {
+      // Write the new level before the page remounts so every effect reads it.
+      document.documentElement.dataset.motion = effectiveMotion(v as MotionPref, window.matchMedia(mq).matches);
+      // (the store was updated just above, so liveMotion() agrees with this value)
+      setMotionGen((g) => g + 1);
+    }
   }, []);
 
   const pushToast = useCallback(
@@ -153,6 +161,9 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
       settings,
       setSetting,
       reducedMotion,
+      motion,
+      quality,
+      motionGen,
       progress,
       discover,
       recordGame,
@@ -166,7 +177,7 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
       startLaunch,
       endLaunch,
     }),
-    [settings, setSetting, reducedMotion, progress, discover, recordGame, markCompared, resetProgress, play, toasts, pushToast, dismissToast, launch, startLaunch, endLaunch],
+    [settings, setSetting, reducedMotion, motion, quality, motionGen, progress, discover, recordGame, markCompared, resetProgress, play, toasts, pushToast, dismissToast, launch, startLaunch, endLaunch],
   );
 
   return <ExperienceCtx.Provider value={value}>{children}</ExperienceCtx.Provider>;

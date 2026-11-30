@@ -38,7 +38,7 @@ export function ArticleCard({ a, size = 'md', className }: { a: Article; size?: 
   }
   return (
     <article className={cls('group', className)}>
-      <Link href={`/articles/${a.slug}`} tabIndex={-1} aria-hidden="true" className="block overflow-hidden">
+      <Link href={`/articles/${a.slug}`} tabIndex={-1} aria-hidden="true" className="block overflow-hidden" data-tilt="3">
         <Plate
           id={a.image}
           alt=""

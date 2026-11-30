@@ -64,7 +64,7 @@ export function ChapterLaunch({
       <div className="wrap relative grid items-center gap-12 md:grid-cols-12">
         <div className="md:col-span-7">
           <p className={cls('mono', paper ? 'text-[#5b5f57]' : 'text-steel')}>{prompt}</p>
-          <p className="mono-sm mt-8 text-signal">Next · Chapter {index}</p>
+          <p className="mono-sm mt-8 text-signal" data-scramble>{`Next · Chapter ${index}`}</p>
           <h2 className={cls('display mt-3', compact ? 'text-[clamp(44px,6vw,104px)]' : 'text-[clamp(52px,8vw,140px)]')}>{title}</h2>
           <p className={cls('mt-5 max-w-lg text-[16px] leading-relaxed', paper ? 'text-[#3e423b]' : 'text-sand')}>{teaser}</p>
         </div>
@@ -74,11 +74,16 @@ export function ChapterLaunch({
             onClick={onClick}
             data-cursor="launch"
             data-cursor-label="Launch"
+            data-magnetic="0.18"
             className={cls('launch-btn group relative grid aspect-square place-items-center rounded-full', compact ? 'w-[min(200px,52vw)]' : 'w-[min(260px,62vw)]', charging && 'is-charging', paper ? 'text-ink-1' : 'text-paper')}
             aria-label={`Open chapter ${index}: ${title}`}
           >
+            {/* Radar sweep: a rotating conic wedge between the outer ring and the core. */}
+            <span className="launch-sweep pointer-events-none absolute inset-[6%] rounded-full" aria-hidden="true" />
+            <span className="launch-ping pointer-events-none absolute inset-[23%] rounded-full border border-signal" aria-hidden="true" />
             <svg viewBox="0 0 200 200" className="absolute inset-0 h-full w-full" aria-hidden="true">
               <circle cx="100" cy="100" r="98" fill="none" stroke="currentColor" strokeOpacity=".22" />
+              <circle cx="100" cy="100" r="66" fill="none" stroke="currentColor" strokeOpacity=".12" />
               <circle className="launch-ring" cx="100" cy="100" r="88" fill="none" stroke="currentColor" strokeOpacity=".5" strokeDasharray="2 10" />
               <circle className="launch-charge" cx="100" cy="100" r="98" fill="none" stroke="var(--signal)" strokeWidth="2" pathLength="1" strokeDasharray="1" strokeDashoffset="1" transform="rotate(-90 100 100)" />
               {[0, 90, 180, 270].map((a) => (

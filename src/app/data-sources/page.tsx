@@ -1,0 +1,274 @@
+import type { Metadata } from 'next';
+import { INDICATOR_META, INDICATORS_GENERATED, coverage, type IndicatorKey } from '@/data/indicators';
+import { DATA_META } from '@/data/countries';
+import { WORLD_META } from '@/data/world';
+import { SRC } from '@/data/sources';
+import { allImages } from '@/lib/images';
+import { Sources } from '@/components/ui/Sources';
+
+export const metadata: Metadata = {
+  title: 'Data sources',
+  description: 'Every dataset, licence and last-updated date behind WARFRONT, with full image credits and the methodology for estimates and missing data.',
+};
+
+/** Where each indicator appears on the site. Empty = collected by the pipeline but not shown yet. */
+const USED_ON: Record<IndicatorKey, string[]> = {
+  spendUsd: ['Home — The figures', 'Global defence map', 'Country pages', 'Compare'],
+  spendGdp: ['Home — The figures', 'Global defence map', 'Country pages', 'Compare'],
+  personnel: ['Home — The figures', 'Country pages', 'Compare'],
+  armsImports: [],
+  armsExports: [],
+  population: [],
+};
+
+/** Other datasets and libraries whose data appears on the site. Licences checked against each project. */
+const OTHER = [
+  {
+    name: 'Country names, capitals, regions and coordinates',
+    by: 'mledoze/world-countries',
+    version: WORLD_META.dataset,
+    licence: 'ODbL 1.0',
+    licenceUrl: 'https://opendatacommons.org/licenses/odbl/1-0/',
+    url: 'https://github.com/mledoze/countries',
+    updated: WORLD_META.generated,
+    used: 'Country pages, globe, explore, compare',
+  },
+  {
+    name: 'Flags',
+    by: 'lipis/flag-icons',
+    version: WORLD_META.flags,
+    licence: 'MIT',
+    licenceUrl: 'https://github.com/lipis/flag-icons/blob/main/LICENSE',
+    url: 'https://github.com/lipis/flag-icons',
+    updated: WORLD_META.generated,
+    used: 'Country pages, globe, compare',
+  },
+  {
+    name: 'Country outlines (1:110m)',
+    by: 'Natural Earth via the world-atlas package',
+    version: 'world-atlas 2.0.2',
+    licence: 'Public domain (Natural Earth); ISC (world-atlas)',
+    licenceUrl: 'https://www.naturalearthdata.com/about/terms-of-use/',
+    url: 'https://github.com/topojson/world-atlas',
+    updated: null,
+    used: 'Globe and maps',
+  },
+  {
+    name: 'ISO 3166 numeric ↔ alpha-3 codes',
+    by: 'lukes/ISO-3166-Countries-with-Regional-Codes',
+    version: null,
+    licence: 'CC BY-SA 4.0',
+    licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    url: 'https://github.com/lukes/ISO-3166-Countries-with-Regional-Codes',
+    updated: DATA_META.generated,
+    used: 'Matching map shapes to countries',
+  },
+];
+
+function Row({ label, children }: { label: string; children: React.ReactNode }) {
+  return (
+    <div className="grid grid-cols-[8.5rem_1fr] gap-4 py-1.5">
+      <dt className="mono-sm pt-0.5 text-steel">{label}</dt>
+      <dd className="text-[14px] text-sand">{children}</dd>
+    </div>
+  );
+}
+
+export default function DataSourcesPage() {
+  const images = allImages().sort((a, b) => a[0].localeCompare(b[0]));
+  const keys = Object.keys(INDICATOR_META) as IndicatorKey[];
+
+  return (
+    <div className="bg-ink-0 pb-24">
+      <header className="wrap pb-12 pt-[calc(var(--nav-h)+64px)]">
+        <p className="mono text-signal">Data sources · licences · methodology</p>
+        <h1 className="display mt-4 text-[clamp(56px,9vw,160px)]">The record</h1>
+        <p className="lede mt-6 max-w-3xl text-sand">
+          Everything on WARFRONT comes from public sources whose licences allow reuse. This page lists every dataset with its licence and when it was last updated, explains how estimates
+          and gaps are handled, and credits every photograph.
+        </p>
+        <p className="mono-sm mt-6 text-steel">
+          Data snapshot built {INDICATORS_GENERATED} · nothing on this site is real-time
+        </p>
+      </header>
+
+      {/* Methodology */}
+      <section className="wrap grid gap-10 border-t border-[var(--line)] py-14 lg:grid-cols-12" aria-labelledby="method-h">
+        <h2 id="method-h" className="font-display text-[clamp(32px,3vw,52px)] leading-none lg:col-span-4">
+          How figures are handled
+        </h2>
+        <ul className="space-y-4 text-[16px] leading-relaxed text-sand lg:col-span-7 lg:col-start-6">
+          <li>
+            <span className="text-paper">Snapshots, not live data.</span> Scripts in <code className="mono-sm text-paper">/scripts</code> download each dataset, and the result is saved in the
+            repository with its build date. Run <code className="mono-sm text-paper">npm run data:indicators</code> to refresh.
+          </li>
+          <li>
+            <span className="text-paper">Estimates are labelled.</span> Armed-forces personnel figures are IISS estimates; SIPRI also marks some expenditure figures (for example China,
+            Russia and Saudi Arabia) as its own estimates. Both carry an “Estimate” tag or asterisk wherever they appear.
+          </li>
+          <li>
+            <span className="text-paper">Missing stays missing.</span> If a year or a country has no published figure, the site shows “No reliable data” or a gap in the chart. Nothing
+            is interpolated or guessed.
+          </li>
+          <li>
+            <span className="text-paper">Money is in current US dollars.</span> Expenditure series are not adjusted for inflation, so long-run growth includes price changes; the share of
+            GDP is shown alongside to give a scale-free view.
+          </li>
+          <li>
+            <span className="text-paper">When sources disagree, both are shown.</span> Where two datasets give different values for the same thing, both appear with their sources and the
+            difference is noted.
+          </li>
+          <li>
+            <span className="text-paper">Not available openly.</span> Counts of aircraft, ships and tanks per country are published by the IISS Military Balance (paid) and are not
+            reproduced here.
+          </li>
+        </ul>
+      </section>
+
+      {/* Indicator catalogue */}
+      <section className="wrap border-t border-[var(--line)] py-14" aria-labelledby="ind-h">
+        <div className="grid gap-6 lg:grid-cols-12">
+          <h2 id="ind-h" className="font-display text-[clamp(32px,3vw,52px)] leading-none lg:col-span-4">
+            Country statistics
+          </h2>
+          <p className="text-[15px] text-sand lg:col-span-7 lg:col-start-6">
+            Six indicators from the World Bank World Development Indicators, which republishes figures compiled by SIPRI, the IISS and the UN. Built by{' '}
+            <code className="mono-sm text-paper">scripts/build-indicators.mjs</code>; transformation logic is unit-tested.
+          </p>
+        </div>
+        <div className="mt-10 grid gap-x-10 gap-y-12 md:grid-cols-2">
+          {keys.map((k) => {
+            const m = INDICATOR_META[k];
+            const cov = coverage(k);
+            const used = USED_ON[k];
+            return (
+              <article key={k} className="border-t border-[var(--line)] pt-5">
+                <h3 className="text-[18px] text-paper">
+                  {m.name} {m.estimate && <span className="tag-est ml-1 align-middle">Estimate</span>}
+                </h3>
+                <dl className="mt-3">
+                  <Row label="Indicator">
+                    <a href={m.url} target="_blank" rel="noopener noreferrer" className="link-u font-mono text-[13px] text-paper">
+                      {m.id} ↗
+                    </a>
+                  </Row>
+                  <Row label="Compiled by">
+                    {m.organization}
+                  </Row>
+                  <Row label="Published by">
+                    {m.publisher}
+                  </Row>
+                  <Row label="Licence">
+                    <a href={m.licence.url} target="_blank" rel="noopener noreferrer" className="link-u">
+                      {m.licence.name}
+                    </a>
+                  </Row>
+                  <Row label="Last updated">
+                    {m.lastUpdated ?? 'Not stated'} (source) · {INDICATORS_GENERATED} (snapshot)
+                  </Row>
+                  <Row label="Coverage">
+                    {cov.countries} countries · {cov.from}–{cov.to}
+                  </Row>
+                  <Row label="Stored as">
+                    {m.unit}
+                  </Row>
+                  <Row label="Used on">
+                    {used.length ? used.join(' · ') : <span className="text-steel">Collected, not shown yet — planned for the compare tool</span>}
+                  </Row>
+                </dl>
+                {m.note && (
+                  <details className="mt-3">
+                    <summary className="mono-sm cursor-pointer text-steel hover:text-paper">Definition from the source</summary>
+                    <p className="mt-2 text-[13px] leading-relaxed text-steel">{m.note}</p>
+                  </details>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Other datasets */}
+      <section className="wrap border-t border-[var(--line)] py-14" aria-labelledby="other-h">
+        <h2 id="other-h" className="font-display text-[clamp(32px,3vw,52px)] leading-none">
+          Geography & reference data
+        </h2>
+        <div className="mt-10 overflow-x-auto" data-lenis-prevent>
+          <table className="w-full min-w-[760px] border-collapse text-left text-[14px]">
+            <thead>
+              <tr className="mono-sm text-steel">
+                <th scope="col" className="py-2 pr-6 font-normal">
+                  Data
+                </th>
+                <th scope="col" className="py-2 pr-6 font-normal">
+                  Source
+                </th>
+                <th scope="col" className="py-2 pr-6 font-normal">
+                  Licence
+                </th>
+                <th scope="col" className="py-2 pr-6 font-normal">
+                  Snapshot
+                </th>
+                <th scope="col" className="py-2 font-normal">
+                  Used on
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {OTHER.map((o) => (
+                <tr key={o.name} className="border-t border-[var(--line)] align-top">
+                  <th scope="row" className="py-3 pr-6 font-normal text-paper">
+                    {o.name}
+                  </th>
+                  <td className="py-3 pr-6 text-sand">
+                    <a href={o.url} target="_blank" rel="noopener noreferrer" className="link-u">
+                      {o.by}
+                    </a>
+                    {o.version && <span className="mono-sm block text-steel">{o.version}</span>}
+                  </td>
+                  <td className="py-3 pr-6 text-sand">
+                    <a href={o.licenceUrl} target="_blank" rel="noopener noreferrer" className="link-u">
+                      {o.licence}
+                    </a>
+                  </td>
+                  <td className="mono-sm py-3 pr-6 text-steel">{o.updated ?? 'Package release'}</td>
+                  <td className="py-3 text-sand">{o.used}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="mt-12 grid gap-10 lg:grid-cols-12">
+          <p className="text-[15px] leading-relaxed text-sand lg:col-span-5">
+            Technology specifications are limited to widely published values from manufacturer and service fact sheets and reference works, cited on each entry. Where no reliable
+            public value exists, none is shown.
+          </p>
+          <Sources sources={[SRC.sipri, SRC.iiss, SRC.usafFacts, SRC.navyFacts, SRC.gps]} title="Primary references" className="text-paper lg:col-span-6 lg:col-start-7" />
+        </div>
+      </section>
+
+      {/* Images */}
+      <section className="wrap border-t border-[var(--line)] py-14" aria-labelledby="img-h">
+        <div className="grid gap-6 lg:grid-cols-12">
+          <h2 id="img-h" className="font-display text-[clamp(32px,3vw,52px)] leading-none lg:col-span-4">
+            Image credits
+          </h2>
+          <p className="text-[15px] text-sand lg:col-span-7 lg:col-start-6">
+            {images.length} photographs and illustrations from Wikimedia Commons, each public domain or under a Creative Commons licence. Downloaded at build time and served from this
+            site as optimised WebP by <code className="mono-sm text-paper">scripts/self-host-images.mjs</code>; each credit links to the original Commons page with its full licence.
+          </p>
+        </div>
+        <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
+          {images.map(([id, im]) => (
+            <li key={id} className="grid grid-cols-[7rem_1fr] gap-4 border-b border-[var(--line)] py-3 text-[13px]">
+              <span className="mono-sm pt-0.5 text-steel">{id}</span>
+              <a href={im.page} target="_blank" rel="noopener noreferrer" className="link-u text-sand hover:text-paper">
+                {im.credit} <span className="text-steel">— {im.license}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  );
+}

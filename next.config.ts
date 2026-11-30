@@ -12,11 +12,15 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   async redirects() {
-    return world.countries.map((c) => ({
-      source: `/global-defence/${c.iso3.toLowerCase()}`,
-      destination: `/countries/${c.slug}`,
-      permanent: true,
-    }));
+    return [
+      // The sources page became the fuller /data-sources catalogue.
+      { source: '/sources', destination: '/data-sources', permanent: true },
+      ...world.countries.map((c) => ({
+        source: `/global-defence/${c.iso3.toLowerCase()}`,
+        destination: `/countries/${c.slug}`,
+        permanent: true,
+      })),
+    ];
   },
   async headers() {
     // Plate filenames contain a content hash, so they can be cached forever.

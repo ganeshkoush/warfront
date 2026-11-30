@@ -339,6 +339,29 @@ select.field option {
   }
 }
 
+/* ---------- Motion levels (Experience settings → Motion) ----------
+   <html data-motion> is full | reduced | off (set in src/lib/experience/settings.ts). */
+html[data-motion='reduced'] .rv,
+html[data-motion='off'] .rv {
+  transform: none;
+}
+html[data-motion='off'] .rv {
+  opacity: 1;
+}
+html[data-motion='reduced'] .grain::after,
+html[data-motion='reduced'] :is(.wf-ticks, .launch-ring, .launch-sweep),
+html[data-motion='off'] :is(.wf-ticks, .launch-ring, .launch-sweep) {
+  animation: none;
+}
+html[data-motion='off'] *,
+html[data-motion='off'] *::before,
+html[data-motion='off'] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
 .paper .text-signal { color: var(--alert); }
 
 /* ---------- Custom cursor ---------- */
@@ -455,6 +478,21 @@ html.wf-cursor textarea {
   animation: wf-spin 24s linear infinite;
 }
 .launch-btn:hover .launch-ring { animation-duration: 4s; }
+/* Radar sweep: a bright leading edge fading into a trail, rotating like a PPI scope. */
+.launch-sweep {
+  background: conic-gradient(from 0deg, transparent 0deg, transparent 290deg, color-mix(in srgb, var(--signal) 10%, transparent) 330deg, color-mix(in srgb, var(--signal) 45%, transparent) 359deg, transparent 360deg);
+  -webkit-mask: radial-gradient(circle, transparent 41%, #000 42%);
+  mask: radial-gradient(circle, transparent 41%, #000 42%);
+  animation: wf-spin 3.2s linear infinite;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+.launch-btn:hover .launch-sweep { animation-duration: 1.6s; opacity: 1; }
+.launch-btn.is-charging .launch-sweep { animation-duration: 0.45s; opacity: 1; }
+/* Pressed: a ping ring expands from the core, once. */
+.launch-ping { opacity: 0; transform: scale(1); }
+.launch-btn.is-charging .launch-ping { animation: launch-ping 0.42s ease-out forwards; }
+@keyframes launch-ping { from { opacity: 0.9; transform: scale(1); } to { opacity: 0; transform: scale(1.7); } }
 .launch-charge { transition: stroke-dashoffset 0.42s cubic-bezier(0.5, 0, 0.2, 1); }
 .launch-btn.is-charging .launch-charge { stroke-dashoffset: 0; }
 .launch-btn.is-charging .launch-core { transform: scale(0.9); }
@@ -472,4 +510,23 @@ html.wf-cursor textarea {
 @keyframes fadein {
   from { opacity: 0; transform: translateY(8px); }
   to { opacity: 1; transform: none; }
+}
+
+/* ---------- History filmstrip: era atmosphere (driven by --p, 0 to 1 across the strip) ---------- */
+.era-grain {
+  opacity: calc(1 - var(--p, 0) * 0.7); /* heavy film grain in antiquity, almost none today */
+}
+.era-scan {
+  /* scanlines appear only in the last quarter: the digital age */
+  background: repeating-linear-gradient(to bottom, rgb(255 255 255 / 0.035) 0 1px, transparent 1px 3px);
+  opacity: calc(clamp(0, (var(--p, 0) - 0.75) * 4, 1) * 0.8);
+}
+.era-tick > span:first-child { transition: background-color 0.3s, height 0.3s; }
+.era-tick > span:last-child { transition: color 0.3s; }
+.era-tick.is-past > span:first-child { background: var(--signal); height: 0.75rem; }
+.era-tick.is-past > span:last-child { color: var(--paper); }
+/* With Motion set to reduced/off the strip is not pinned on desktop either: let it scroll sideways. */
+html[data-motion='reduced'] [data-era-track],
+html[data-motion='off'] [data-era-track] {
+  overflow-x: auto;
 }

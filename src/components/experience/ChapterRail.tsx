@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useExperience } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
+import { getGsap } from '@/lib/gsap';
 
 export interface RailChapter {
   id: string;
@@ -13,7 +14,8 @@ export interface RailChapter {
 
 /**
  * Fixed chapter index for long pages: shows scroll progress, the current chapter, and plays a brief
- * "unlocked" cue the first time each chapter is reached. Hidden below the lg breakpoint.
+ * "unlocked" cue the first time each chapter is reached. Driven by ScrollTrigger, so it stays correct
+ * across pinned sections and Lenis smooth scroll. Hidden below the lg breakpoint.
  */
 export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
   const { progress, discover } = useExperience();
@@ -24,46 +26,56 @@ export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
   const seen = useRef(new Set<string>());
 
   useEffect(() => {
-    const io = new IntersectionObserver(
-      (entries) =>
-        entries.forEach((e) => {
-          if (!e.isIntersecting) return;
-          const id = e.target.id;
-          setActive(id);
-          const ch = chapters.find((c) => c.id === id);
-          if (ch && !seen.current.has(id)) {
-            seen.current.add(id);
-            if (!progress.chapters.includes(`home:${id}`)) {
-              setFlash(ch);
-              window.setTimeout(() => setFlash((f) => (f?.id === id ? null : f)), 2200);
-            }
-            discover('chapter', `home:${id}`);
-          }
-        }),
-      { rootMargin: '-45% 0px -50% 0px' },
-    );
-    chapters.forEach((c) => {
-      const el = document.getElementById(c.id);
-      if (el) io.observe(el);
-    });
-    const onScroll = () => {
-      const h = document.documentElement;
-      const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
-      if (bar.current) bar.current.style.transform = `scaleY(${p})`;
-      // Stay out of the way of the opening hero.
-      const show = h.scrollTop > window.innerHeight * 0.75;
-      if (navRef.current) {
-        navRef.current.style.opacity = show ? '1' : '0';
-        navRef.current.style.visibility = show ? 'visible' : 'hidden';
+    const { ScrollTrigger } = getGsap();
+    const activate = (ch: RailChapter) => {
+      setActive(ch.id);
+      if (seen.current.has(ch.id)) return;
+      seen.current.add(ch.id);
+      if (!progress.chapters.includes(`home:${ch.id}`)) {
+        setFlash(ch);
+        window.setTimeout(() => setFlash((f) => (f?.id === ch.id ? null : f)), 2200);
       }
+      discover('chapter', `home:${ch.id}`);
     };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // One ScrollTrigger per chapter: it is "active" while the chapter crosses the middle of the
+    // viewport. refreshPriority -1 makes these recalculate after the page's pinned sections,
+    // whose extra scroll distance shifts everything below them.
+    const triggers = chapters.flatMap((ch) => {
+      const el = document.getElementById(ch.id);
+      if (!el) return [];
+      return [
+        ScrollTrigger.create({
+          trigger: el,
+          start: 'top 50%',
+          end: 'bottom 50%',
+          refreshPriority: -1,
+          onToggle: (self) => self.isActive && activate(ch),
+        }),
+      ];
+    });
+
+    // Overall progress + hide the rail over the opening hero.
+    const page = ScrollTrigger.create({
+      start: 0,
+      end: 'max',
+      refreshPriority: -1,
+      onUpdate: (self) => {
+        if (bar.current) bar.current.style.transform = `scaleY(${self.progress})`;
+        const show = self.scroll() > window.innerHeight * 0.75;
+        if (navRef.current) {
+          navRef.current.style.opacity = show ? '1' : '0';
+          navRef.current.style.visibility = show ? 'visible' : 'hidden';
+        }
+      },
+    });
+    ScrollTrigger.refresh();
+
     return () => {
-      io.disconnect();
-      window.removeEventListener('scroll', onScroll);
+      triggers.forEach((t) => t.kill());
+      page.kill();
     };
-    // progress.chapters is read once per chapter; re-running on every change would reset observers
+    // progress.chapters is read once per chapter; re-running on every change would reset the triggers
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [chapters, discover]);
 

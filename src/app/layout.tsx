@@ -8,6 +8,8 @@ import { ExperienceProvider } from '@/lib/experience/Experience';
 import { Cursor } from '@/components/experience/Cursor';
 import { LaunchOverlay } from '@/components/experience/LaunchOverlay';
 import { Toaster } from '@/components/experience/Toaster';
+import { SmoothScroll, ScrollProgress, Interactions, MotionBoundary } from '@/components/experience/Motion';
+import 'lenis/dist/lenis.css';
 
 const display = Instrument_Serif({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], variable: '--font-instrument', display: 'swap' });
 const sans = Inter_Tight({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
@@ -23,12 +25,18 @@ export const viewport: Viewport = { themeColor: '#080b09' };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-GB" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
+    // suppressHydrationWarning: settings.ts adds data-motion to <html> before React hydrates.
+    <html lang="en-GB" className={`${display.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
       <body>
         <ExperienceProvider>
           <BookmarkProvider>
+            <SmoothScroll />
+            <ScrollProgress />
+            <Interactions />
             <Nav />
-            <main id="main">{children}</main>
+            <main id="main">
+              <MotionBoundary>{children}</MotionBoundary>
+            </main>
             <Footer />
             <LaunchOverlay />
             <Toaster />
