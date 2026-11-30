@@ -1,0 +1,30 @@
+WARFRONT — "Every figure sourced" · third-party material in this film
+
+Fonts (SIL Open Font License 1.1; licence texts in fonts/)
+  Inter, Inter Tight — The Inter Project Authors (github.com/rsms/inter)
+  JetBrains Mono — The JetBrains Mono Project Authors (github.com/JetBrains/JetBrainsMono)
+
+Voice
+  Synthesised with Kokoro-82M via kokoro-onnx (Apache 2.0), voice "bm_george". Checked with faster-whisper (MIT).
+
+Music samples (CC0 1.0)
+  Versilian Community Sample Library — Versilian Studios / Sam Gossner (github.com/sgossner/VCSL): marimba, vibraphone, glockenspiel
+  VS Chamber Orchestra: Community Edition — Versilian Studios / Sam Gossner (github.com/sgossner/VSCO-2-CE): upright piano
+  Score, sound effects and mix are original, synthesised in code.
+
+Map data
+  Land outlines: Natural Earth 1:110m land (public domain) via the world-atlas package (ISC), land only — no borders drawn.
+  The globe stays on the Atlantic hemisphere; no disputed areas are in frame.
+  Rendered with d3-geo and d3-array (ISC, Mike Bostock).
+
+Figures shown (from the WARFRONT site's data, World Bank WDI snapshot 2026-11-29)
+  India, military expenditure 2025: US$92.1 bn (current US$) — SIPRI via World Bank, indicator MS.MIL.XPND.CD
+  Nigeria, military expenditure 2025: US$2.1 bn (current US$) — SIPRI via World Bank, indicator MS.MIL.XPND.CD
+  197 = profiles on the WARFRONT site (UN member states, two UN observer states, Kosovo and Taiwan): "countries and regions"
+  Country list: mledoze/world-countries (ODbL 1.0) via the WARFRONT site
+
+Drawing engine
+  engine.js adapted from the Lemo-Opuscar library's Dark Tech Keynote style (MIT, © 2026 Lemomo).
+
+WARFRONT name and mark: the user's own project.
+The "ranking" cards in the opening are generic and fictional; they depict no real publication.

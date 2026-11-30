@@ -1,0 +1,13 @@
+import { init, renderFilm, subs, buildEvents, texts } from './film.js';
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+await Promise.all([400, 500, 600, 700].flatMap(w => [`${w} 40px Inter`, `${w} 40px InterTight`, `${w} 40px JBMono`]).map(f => document.fonts.load(f)));
+const get = async u => (await fetch(u)).json();
+const [TL, LINES, DUR_V, WORDS, TILES, LAND] = await Promise.all(['timeline.json', 'lines.json', 'voices/dur.json', 'voices/words.json', 'tiles.json', 'land.json'].map(get));
+init({ TL, LINES, DUR_V, WORDS, TILES, LAND });
+window.DUR = TL.dur;
+window.SUBS = subs();
+window.EV = buildEvents();
+window.TEXTS = texts;
+const Q = new URLSearchParams(location.search);
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub') });
+window.READY = true;

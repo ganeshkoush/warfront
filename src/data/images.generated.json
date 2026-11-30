@@ -1,0 +1,2259 @@
+{
+ "hero-f22": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/160411-F-DY859-368_%2825916313854%29.jpg/1920px-160411-F-DY859-368_%2825916313854%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/160411-F-DY859-368_%2825916313854%29.jpg/960px-160411-F-DY859-368_%2825916313854%29.jpg",
+  "w": 3000,
+  "h": 1800,
+  "credit": "U.S. Department of Defense Current Photos Senior Airman Alex Echols/325th Fighter Wing Public Affair",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:160411-F-DY859-368_(25916313854).jpg",
+  "local": {
+   "base": "hero-f22.7678f4fb",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1152
+  }
+ },
+ "closing-hornet": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/US_Navy_040804-N-5781F-146_An_F-A-18F_Super_Hornet_assigned_to_Strike_Fighter_Squadron_One_Zero_Two_%28VFA-102%29_throttles_up_to_afterburner_prior_to_being_launched_off_the_flight_deck_of_the_aircraft_carrier_USS_Kitty_Hawk_%28CV_63.jpg/1920px-thumbnail.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/US_Navy_040804-N-5781F-146_An_F-A-18F_Super_Hornet_assigned_to_Strike_Fighter_Squadron_One_Zero_Two_%28VFA-102%29_throttles_up_to_afterburner_prior_to_being_launched_off_the_flight_deck_of_the_aircraft_carrier_USS_Kitty_Hawk_%28CV_63.jpg/960px-thumbnail.jpg",
+  "w": 3008,
+  "h": 2000,
+  "credit": "U.S. Navy photo by Photographer's Mate Airman Bo J. Flannigan",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_040804-N-5781F-146_An_F-A-18F_Super_Hornet_assigned_to_Strike_Fighter_Squadron_One_Zero_Two_(VFA-102)_throttles_up_to_afterburner_prior_to_being_launched_off_the_flight_deck_of_the_aircraft_carrier_USS_Kitty_Hawk_(CV_63.jpg",
+  "local": {
+   "base": "closing-hornet.3a58cdb7",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1277
+  }
+ },
+ "carrier-night": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_080711-N-3659B-244_Aircraft_are_readied_for_launch_off_the_bow_catapults_of_the_Nimitz-class_aircraft_carrier_USS_Ronald_Reagan_%28CVN_76%29_during_night_flight_operations.jpg/1920px-thumbnail.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/US_Navy_080711-N-3659B-244_Aircraft_are_readied_for_launch_off_the_bow_catapults_of_the_Nimitz-class_aircraft_carrier_USS_Ronald_Reagan_%28CVN_76%29_during_night_flight_operations.jpg/960px-thumbnail.jpg",
+  "w": 4288,
+  "h": 2848,
+  "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class Joseph M. Buliavac",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_080711-N-3659B-244_Aircraft_are_readied_for_launch_off_the_bow_catapults_of_the_Nimitz-class_aircraft_carrier_USS_Ronald_Reagan_(CVN_76)_during_night_flight_operations.jpg",
+  "local": {
+   "base": "carrier-night.30de48bf",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1275
+  }
+ },
+ "f35": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/F-35A_flight_%28cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg",
+  "w": 1772,
+  "h": 1271,
+  "credit": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+  "local": {
+   "base": "f35.4eb68240",
+   "widths": [
+    640,
+    1280,
+    1772
+   ],
+   "w": 1772,
+   "h": 1271
+  }
+ },
+ "f22": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg/1920px-F-22_Raptor_edit1_%28cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg/960px-F-22_Raptor_edit1_%28cropped%29.jpg",
+  "w": 1988,
+  "h": 1491,
+  "credit": "F-22_Raptor.JPG: Master Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_edit1_(cropped).jpg",
+  "local": {
+   "base": "f22.19e67a12",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1440
+  }
+ },
+ "typhoon": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/960px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+  "w": 1280,
+  "h": 849,
+  "credit": "Chris Lofting",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
+  "local": {
+   "base": "typhoon.1bd92004",
+   "widths": [
+    640,
+    1280
+   ],
+   "w": 1280,
+   "h": 849
+  }
+ },
+ "rafale": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/1920px-Rafale_-_RIAT_2009_%283751416421%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/960px-Rafale_-_RIAT_2009_%283751416421%29.jpg",
+  "w": 2048,
+  "h": 1365,
+  "credit": "Tim Felce (Airwolfhound)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rafale_-_RIAT_2009_(3751416421).jpg",
+  "local": {
+   "base": "rafale.75bde8d9",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "gripen": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg/1920px-Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg/960px-Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg",
+  "w": 3362,
+  "h": 2180,
+  "credit": "Tuomo Salonen / SIMFinnish Aviation Museum",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show,_June_2017_(altered)_copy.jpg",
+  "local": {
+   "base": "gripen.084f323f",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1245
+  }
+ },
+ "su57": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg/960px-Sukhoi_Design_Bureau%2C_054%2C_Sukhoi_T-50_%28Su-57_prototype%29_%2849581303977%29.jpg",
+  "w": 1200,
+  "h": 800,
+  "credit": "Anna Zvereva from Tallinn, Estonia",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Design_Bureau,_054,_Sukhoi_T-50_(Su-57_prototype)_(49581303977).jpg",
+  "local": {
+   "base": "su57.71da19b1",
+   "widths": [
+    640,
+    1200
+   ],
+   "w": 1200,
+   "h": 800
+  }
+ },
+ "j20": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/J-20_at_CCAS2022_%2820220827103424%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/J-20_at_CCAS2022_%2820220827103424%29.jpg/960px-J-20_at_CCAS2022_%2820220827103424%29.jpg",
+  "w": 1379,
+  "h": 919,
+  "credit": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:J-20_at_CCAS2022_(20220827103424).jpg",
+  "local": {
+   "base": "j20.d8d31e47",
+   "widths": [
+    640,
+    1280,
+    1379
+   ],
+   "w": 1379,
+   "h": 919
+  }
+ },
+ "tejas": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Tejas_MK1_in_service_for_7_years.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Tejas_MK1_in_service_for_7_years.jpg/960px-Tejas_MK1_in_service_for_7_years.jpg",
+  "w": 1024,
+  "h": 768,
+  "credit": "Goverrnment of India",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:Tejas_MK1_in_service_for_7_years.jpg",
+  "local": {
+   "base": "tejas.9d510e5b",
+   "widths": [
+    640,
+    1024
+   ],
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "superhornet": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/US_Navy_071203-N-8923M-074_An_F-A-18F_Super_Hornet%2C_from_the_Red_Rippers_of_Strike_Fighter_Squadron_%28VFA%29_11%2C_makes_a_sharp_turn_above_the_flight_deck_aboard_the_Nimitz-class_nuclear-powered_aircraft_carrier_USS_Harry_S._Truman.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Navy_071203-N-8923M-074_An_F-A-18F_Super_Hornet%2C_from_the_Red_Rippers_of_Strike_Fighter_Squadron_%28VFA%29_11%2C_makes_a_sharp_turn_above_the_flight_deck_aboard_the_Nimitz-class_nuclear-powered_aircraft_carrier_USS_Harry_S._Truman.jpg/960px-thumbnail.jpg",
+  "w": 1050,
+  "h": 696,
+  "credit": "U.S. Navy photo by Seaman Kevin T. Murray Jr.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_071203-N-8923M-074_An_F-A-18F_Super_Hornet,_from_the_Red_Rippers_of_Strike_Fighter_Squadron_(VFA)_11,_makes_a_sharp_turn_above_the_flight_deck_aboard_the_Nimitz-class_nuclear-powered_aircraft_carrier_USS_Harry_S._Truman.jpg",
+  "local": {
+   "base": "superhornet.b20133a2",
+   "widths": [
+    640,
+    1050
+   ],
+   "w": 1050,
+   "h": 696
+  }
+ },
+ "c130": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lockheed_C-130_Hercules.jpg/1920px-Lockheed_C-130_Hercules.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lockheed_C-130_Hercules.jpg/960px-Lockheed_C-130_Hercules.jpg",
+  "w": 3000,
+  "h": 2142,
+  "credit": "U.S. Air Force photo by Tech. Sgt. Howard Blair",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockheed_C-130_Hercules.jpg",
+  "local": {
+   "base": "c130.8610966f",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1371
+  }
+ },
+ "c17": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/C-17_test_sortie.jpg/1920px-C-17_test_sortie.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/C-17_test_sortie.jpg/960px-C-17_test_sortie.jpg",
+  "w": 2100,
+  "h": 1500,
+  "credit": "U.S. Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:C-17_test_sortie.jpg",
+  "local": {
+   "base": "c17.a7795fa4",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1371
+  }
+ },
+ "a400m": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg/1920px-German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg/960px-German_Air_Force_Airbus_A400M_%28out_cropped%29.jpg",
+  "w": 2500,
+  "h": 1632,
+  "credit": "Peng Chen",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:German_Air_Force_Airbus_A400M_(out_cropped).jpg",
+  "local": {
+   "base": "a400m.8b3f269e",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1253
+  }
+ },
+ "e3": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/E-3_Sentry_Airborne_Warning_and_Control_System_%28AWACS%29_conducts_a_mission.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/E-3_Sentry_Airborne_Warning_and_Control_System_%28AWACS%29_conducts_a_mission.jpg/960px-E-3_Sentry_Airborne_Warning_and_Control_System_%28AWACS%29_conducts_a_mission.jpg",
+  "w": 1190,
+  "h": 767,
+  "credit": "Senior Airman Roslyn Ward",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:E-3_Sentry_Airborne_Warning_and_Control_System_(AWACS)_conducts_a_mission.jpg",
+  "local": {
+   "base": "e3.375e004e",
+   "widths": [
+    640,
+    1190
+   ],
+   "w": 1190,
+   "h": 767
+  }
+ },
+ "u2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Usaf.u2.750pix.jpg/1920px-Usaf.u2.750pix.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Usaf.u2.750pix.jpg/960px-Usaf.u2.750pix.jpg",
+  "w": 2830,
+  "h": 1890,
+  "credit": "United States Department of the Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Usaf.u2.750pix.jpg",
+  "local": {
+   "base": "u2.3374fef0",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1282
+  }
+ },
+ "sr71": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lockheed_SR-71_Blackbird.jpg/1920px-Lockheed_SR-71_Blackbird.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lockheed_SR-71_Blackbird.jpg/960px-Lockheed_SR-71_Blackbird.jpg",
+  "w": 5100,
+  "h": 3996,
+  "credit": "USAF / Judson Brohmer",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71_Blackbird.jpg",
+  "local": {
+   "base": "sr71.947ee357",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1504
+  }
+ },
+ "ah64": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/AH-64D_Apache_Longbow.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/AH-64D_Apache_Longbow.jpg/960px-AH-64D_Apache_Longbow.jpg",
+  "w": 1705,
+  "h": 1256,
+  "credit": "\"Photo Courtesy of U.S. Army\" - by Tech. Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:AH-64D_Apache_Longbow.jpg",
+  "local": {
+   "base": "ah64.9d3339fd",
+   "widths": [
+    640,
+    1280,
+    1705
+   ],
+   "w": 1705,
+   "h": 1256
+  }
+ },
+ "uh60": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg/960px-National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+  "w": 1378,
+  "h": 987,
+  "credit": "147th Aviation Regiment",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
+  "local": {
+   "base": "uh60.18dcca2b",
+   "widths": [
+    640,
+    1280,
+    1378
+   ],
+   "w": 1378,
+   "h": 987
+  }
+ },
+ "ch47": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg/1920px-CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg/960px-CH-47_assigned_to_3rd_General_Support_Aviation_Battalion%2C_82nd_Combat_Aviation_Brigade.jpg",
+  "w": 1950,
+  "h": 1228,
+  "credit": "Sgt. Steven Galimore",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:CH-47_assigned_to_3rd_General_Support_Aviation_Battalion,_82nd_Combat_Aviation_Brigade.jpg",
+  "local": {
+   "base": "ch47.e81b0186",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1209
+  }
+ },
+ "mq9": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/1920px-MQ-9_Reaper_UAV_%28cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/960px-MQ-9_Reaper_UAV_%28cropped%29.jpg",
+  "w": 3022,
+  "h": 1986,
+  "credit": "Lt. Col. Leslie Pratt",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg",
+  "local": {
+   "base": "mq9.684f1d4a",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1262
+  }
+ },
+ "rq4": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Global_Hawk_1.jpg/1920px-Global_Hawk_1.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Global_Hawk_1.jpg/960px-Global_Hawk_1.jpg",
+  "w": 3000,
+  "h": 1965,
+  "credit": "U.S. Air Force photo by Bobbi Zapka",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Global_Hawk_1.jpg",
+  "local": {
+   "base": "rq4.27b37c56",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1258
+  }
+ },
+ "b2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg/1920px-RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg/960px-RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg",
+  "w": 3600,
+  "h": 2400,
+  "credit": "Royal Air Force",
+  "license": "OGL v1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RAF_F-35B_integration_flying_training_with_USAF_B-2_30092019_-_4.jpg",
+  "local": {
+   "base": "b2.85c00d2d",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "tb2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bayraktar_TB2_Runway.jpg/1920px-Bayraktar_TB2_Runway.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bayraktar_TB2_Runway.jpg/960px-Bayraktar_TB2_Runway.jpg",
+  "w": 3129,
+  "h": 1305,
+  "credit": "Bayhaluk",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_Runway.jpg",
+  "local": {
+   "base": "tb2.e0b84f7d",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 801
+  }
+ },
+ "e2d": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/E-2D_Advanced_Hawkeye_aircraft_conduct_a_test_flight.jpg/1920px-E-2D_Advanced_Hawkeye_aircraft_conduct_a_test_flight.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/E-2D_Advanced_Hawkeye_aircraft_conduct_a_test_flight.jpg/960px-E-2D_Advanced_Hawkeye_aircraft_conduct_a_test_flight.jpg",
+  "w": 4464,
+  "h": 3054,
+  "credit": "US Navy",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:E-2D_Advanced_Hawkeye_aircraft_conduct_a_test_flight.jpg",
+  "local": {
+   "base": "e2d.baa73be1",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1314
+  }
+ },
+ "f117": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/F-117_Nighthawk_Front.jpg/1920px-F-117_Nighthawk_Front.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/F-117_Nighthawk_Front.jpg/960px-F-117_Nighthawk_Front.jpg",
+  "w": 2976,
+  "h": 1984,
+  "credit": "Staff Sgt. Aaron Allmon II",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-117_Nighthawk_Front.jpg",
+  "local": {
+   "base": "f117.c006915a",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "ford": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bow_view_of_USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG/1920px-Bow_view_of_USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bow_view_of_USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG/960px-Bow_view_of_USS_Gerald_R._Ford_%28CVN-78%29_underway_on_8_April_2017.JPG",
+  "w": 4729,
+  "h": 3148,
+  "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class Ridge Leoni",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Bow_view_of_USS_Gerald_R._Ford_(CVN-78)_underway_on_8_April_2017.JPG",
+  "local": {
+   "base": "ford.f88f36cf",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1278
+  }
+ },
+ "nimitz": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/USS_Nimitz_in_Victoria_Canada_036.jpg/1920px-USS_Nimitz_in_Victoria_Canada_036.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/USS_Nimitz_in_Victoria_Canada_036.jpg/960px-USS_Nimitz_in_Victoria_Canada_036.jpg",
+  "w": 3032,
+  "h": 2008,
+  "credit": "Unknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Nimitz_in_Victoria_Canada_036.jpg",
+  "local": {
+   "base": "nimitz.deffe569",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1272
+  }
+ },
+ "qe": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/HMS_Queen_Elizabeth_and_HMS_Prince_of_Wales_meet_at_sea_for_the_first_time.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/HMS_Queen_Elizabeth_and_HMS_Prince_of_Wales_meet_at_sea_for_the_first_time.jpg/960px-HMS_Queen_Elizabeth_and_HMS_Prince_of_Wales_meet_at_sea_for_the_first_time.jpg",
+  "w": 1500,
+  "h": 1000,
+  "credit": "Petty Officer Photographer Jay Allen",
+  "license": "OGL 3",
+  "page": "https://commons.wikimedia.org/wiki/File:HMS_Queen_Elizabeth_and_HMS_Prince_of_Wales_meet_at_sea_for_the_first_time.jpg",
+  "local": {
+   "base": "qe.924a4ca4",
+   "widths": [
+    640,
+    1280,
+    1500
+   ],
+   "w": 1500,
+   "h": 1000
+  }
+ },
+ "burke": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg/1920px-US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg/960px-US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_%28DDG_80%29_transits_the_Atlantic_Ocean.jpg",
+  "w": 2100,
+  "h": 1500,
+  "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class Jason R. Zalasky",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_080906-N-1082Z-067_The_guided-missile_destroyer_USS_Roosevelt_(DDG_80)_transits_the_Atlantic_Ocean.jpg",
+  "local": {
+   "base": "burke.ee34eaad",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1371
+  }
+ },
+ "type45": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/HMS_Daring-1.jpg/1920px-HMS_Daring-1.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/HMS_Daring-1.jpg/960px-HMS_Daring-1.jpg",
+  "w": 2048,
+  "h": 1340,
+  "credit": "This image photographed by Brian Burnell with permission was uploaded to Commons by George Hutchinson.To see his entire ",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HMS_Daring-1.jpg",
+  "local": {
+   "base": "type45.7d3e6667",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1256
+  }
+ },
+ "fremm": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nave_Bergamini_3.JPG/1920px-Nave_Bergamini_3.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nave_Bergamini_3.JPG/960px-Nave_Bergamini_3.JPG",
+  "w": 4146,
+  "h": 2739,
+  "credit": "Fabius1975",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Nave_Bergamini_3.JPG",
+  "local": {
+   "base": "fremm.d26b71f6",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1268
+  }
+ },
+ "virginia": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg/1920px-US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg/960px-US_Navy_040730-N-1234E-002_PCU_Virginia_%28SSN_774%29_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg",
+  "w": 3000,
+  "h": 2400,
+  "credit": "U.S. Navy photo by General Dynamics Electric Boat",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg",
+  "local": {
+   "base": "virginia.06dcfbc7",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1536
+  }
+ },
+ "astute": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/HMS_Ambush_long.jpg/1920px-HMS_Ambush_long.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/HMS_Ambush_long.jpg/960px-HMS_Ambush_long.jpg",
+  "w": 2055,
+  "h": 1539,
+  "credit": "LA(Phot) Will Haigh",
+  "license": "OGL v1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HMS_Ambush_long.jpg",
+  "local": {
+   "base": "astute.62e6e882",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1438
+  }
+ },
+ "wasp": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/USS_Wasp_%28LHD-1%29_Osprey_2.jpg/1920px-USS_Wasp_%28LHD-1%29_Osprey_2.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/USS_Wasp_%28LHD-1%29_Osprey_2.jpg/960px-USS_Wasp_%28LHD-1%29_Osprey_2.jpg",
+  "w": 2100,
+  "h": 1500,
+  "credit": "U.S. Navy photo by Mass Communication Specialist 2nd Class Zachary L. Borden (RELEASED)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Wasp_(LHD-1)_Osprey_2.jpg",
+  "local": {
+   "base": "wasp.01d26305",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1371
+  }
+ },
+ "mistral": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BPC_Dixmude.jpg/1920px-BPC_Dixmude.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/BPC_Dixmude.jpg/960px-BPC_Dixmude.jpg",
+  "w": 4161,
+  "h": 2764,
+  "credit": "Simon Ghesquiere/Marine Nationale",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BPC_Dixmude.jpg",
+  "local": {
+   "base": "mistral.d3e91521",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1275
+  }
+ },
+ "dreadnought": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/HMS_Dreadnought_1906_H61017.jpg/1920px-HMS_Dreadnought_1906_H61017.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/HMS_Dreadnought_1906_H61017.jpg/960px-HMS_Dreadnought_1906_H61017.jpg",
+  "w": 3001,
+  "h": 2258,
+  "credit": "Adam Cuerden",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:HMS_Dreadnought_1906_H61017.jpg",
+  "local": {
+   "base": "dreadnought.4818567b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1445
+  }
+ },
+ "nautilus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/USS_Nautilus_SSN-571_-underway.jpg/1920px-USS_Nautilus_SSN-571_-underway.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/USS_Nautilus_SSN-571_-underway.jpg/960px-USS_Nautilus_SSN-571_-underway.jpg",
+  "w": 2482,
+  "h": 1968,
+  "credit": "USN official photo # 199068",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Nautilus_SSN-571_-underway.jpg",
+  "local": {
+   "base": "nautilus.05d9c0ed",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1522
+  }
+ },
+ "vikrant": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/IAC1_Vikrant_at_Cochin.jpg/1920px-IAC1_Vikrant_at_Cochin.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/IAC1_Vikrant_at_Cochin.jpg/960px-IAC1_Vikrant_at_Cochin.jpg",
+  "w": 2048,
+  "h": 1223,
+  "credit": "Cochin Shipyard",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:IAC1_Vikrant_at_Cochin.jpg",
+  "local": {
+   "base": "vikrant.bd156bd4",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1147
+  }
+ },
+ "enterprise": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/USS_Enterprise_%28CVN-65%29_underway_in_the_Atlantic_Ocean_on_14_June_2004_%28040614-N-0119G-020%29.jpg/1920px-USS_Enterprise_%28CVN-65%29_underway_in_the_Atlantic_Ocean_on_14_June_2004_%28040614-N-0119G-020%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/USS_Enterprise_%28CVN-65%29_underway_in_the_Atlantic_Ocean_on_14_June_2004_%28040614-N-0119G-020%29.jpg/960px-USS_Enterprise_%28CVN-65%29_underway_in_the_Atlantic_Ocean_on_14_June_2004_%28040614-N-0119G-020%29.jpg",
+  "w": 2100,
+  "h": 1500,
+  "credit": "U.S. Navy photo by Photographer's Mate Airman Rob Gaston",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Enterprise_(CVN-65)_underway_in_the_Atlantic_Ocean_on_14_June_2004_(040614-N-0119G-020).jpg",
+  "local": {
+   "base": "enterprise.c6f6ae22",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1371
+  }
+ },
+ "abrams": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/M1A2_SEP_v3.jpg/1920px-M1A2_SEP_v3.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/M1A2_SEP_v3.jpg/960px-M1A2_SEP_v3.jpg",
+  "w": 6612,
+  "h": 3719,
+  "credit": "Spc. Kali Ecton",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:M1A2_SEP_v3.jpg",
+  "local": {
+   "base": "abrams.62a2a562",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1080
+  }
+ },
+ "leopard2": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG/960px-Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+  "w": 1024,
+  "h": 768,
+  "credit": "Boevaya mashina",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG",
+  "local": {
+   "base": "leopard2.716a6caf",
+   "widths": [
+    640,
+    1024
+   ],
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "challenger2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Challenger_2_Main_Battle_Tank_patrolling_outside_Basra%2C_Iraq_MOD_45148325.jpg/1920px-Challenger_2_Main_Battle_Tank_patrolling_outside_Basra%2C_Iraq_MOD_45148325.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Challenger_2_Main_Battle_Tank_patrolling_outside_Basra%2C_Iraq_MOD_45148325.jpg/960px-Challenger_2_Main_Battle_Tank_patrolling_outside_Basra%2C_Iraq_MOD_45148325.jpg",
+  "w": 4064,
+  "h": 2704,
+  "credit": "Graeme Main",
+  "license": "OGL v1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Challenger_2_Main_Battle_Tank_patrolling_outside_Basra,_Iraq_MOD_45148325.jpg",
+  "local": {
+   "base": "challenger2.cfa073e6",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1277
+  }
+ },
+ "k2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg/1920px-U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg/960px-U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg",
+  "w": 6430,
+  "h": 4292,
+  "credit": "Staff Sgt. Jason Cochran",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:U.S.,_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg",
+  "local": {
+   "base": "k2.a433f843",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1282
+  }
+ },
+ "merkava": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_Merkava_IV_Tank_in_the_7th_Armored_Brigade_%2815127809574%29.jpg/1920px-The_Merkava_IV_Tank_in_the_7th_Armored_Brigade_%2815127809574%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_Merkava_IV_Tank_in_the_7th_Armored_Brigade_%2815127809574%29.jpg/960px-The_Merkava_IV_Tank_in_the_7th_Armored_Brigade_%2815127809574%29.jpg",
+  "w": 5810,
+  "h": 3873,
+  "credit": "IDF Spokesperson's Unit photographer",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Merkava_IV_Tank_in_the_7th_Armored_Brigade_(15127809574).jpg",
+  "local": {
+   "base": "merkava.caef975c",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "t90": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/T-90M.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/T-90M.jpg/960px-T-90M.jpg",
+  "w": 1200,
+  "h": 800,
+  "credit": "Ministry of Defence of the Russian Federation",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:T-90M.jpg",
+  "local": {
+   "base": "t90.226108c5",
+   "widths": [
+    640,
+    1200
+   ],
+   "w": 1200,
+   "h": 800
+  }
+ },
+ "bradley": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg/1920px-US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg/960px-US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+  "w": 3250,
+  "h": 2200,
+  "credit": "SGT. Brian Cumper",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+  "local": {
+   "base": "bradley.ec2d2182",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1300
+  }
+ },
+ "cv90": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Stridsfordon_90_Revinge_2012-2.jpg/1920px-Stridsfordon_90_Revinge_2012-2.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Stridsfordon_90_Revinge_2012-2.jpg/960px-Stridsfordon_90_Revinge_2012-2.jpg",
+  "w": 3565,
+  "h": 2406,
+  "credit": "Jorchr",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Stridsfordon_90_Revinge_2012-2.jpg",
+  "local": {
+   "base": "cv90.d2563222",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1296
+  }
+ },
+ "bmp1": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/BWP-1_Baltops_2016_0283.jpg/1920px-BWP-1_Baltops_2016_0283.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/BWP-1_Baltops_2016_0283.jpg/960px-BWP-1_Baltops_2016_0283.jpg",
+  "w": 3611,
+  "h": 2314,
+  "credit": "Łukasz Golowanow, Konflikty.pl",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:BWP-1_Baltops_2016_0283.jpg",
+  "local": {
+   "base": "bmp1.5e6d1668",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1230
+  }
+ },
+ "m113": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Allied_Spirit_I_150126-A-LO967-001.jpg/1920px-Allied_Spirit_I_150126-A-LO967-001.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Allied_Spirit_I_150126-A-LO967-001.jpg/960px-Allied_Spirit_I_150126-A-LO967-001.jpg",
+  "w": 5760,
+  "h": 3840,
+  "credit": "Spc. Tyler Kingsbury",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Allied_Spirit_I_150126-A-LO967-001.jpg",
+  "local": {
+   "base": "m113.58b8eaab",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "stryker": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Stryker_ICV_front_q.jpg",
+  "srcSmall": "https://upload.wikimedia.org/wikipedia/commons/5/51/Stryker_ICV_front_q.jpg",
+  "w": 800,
+  "h": 634,
+  "credit": "U.S. Army",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Stryker_ICV_front_q.jpg",
+  "local": {
+   "base": "stryker.98fcceac",
+   "widths": [
+    640,
+    800
+   ],
+   "w": 800,
+   "h": 634
+  }
+ },
+ "boxer": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DSCN7330-crop_-_Copy.jpg/1920px-DSCN7330-crop_-_Copy.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/DSCN7330-crop_-_Copy.jpg/960px-DSCN7330-crop_-_Copy.jpg",
+  "w": 2899,
+  "h": 2418,
+  "credit": "SurfaceAgentX2Zero",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:DSCN7330-crop_-_Copy.jpg",
+  "local": {
+   "base": "boxer.99d3d8e3",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1601
+  }
+ },
+ "hemtt": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/HEMTT_M1120A4_in_B-kit_configuration.jpg/1920px-HEMTT_M1120A4_in_B-kit_configuration.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/HEMTT_M1120A4_in_B-kit_configuration.jpg/960px-HEMTT_M1120A4_in_B-kit_configuration.jpg",
+  "w": 2000,
+  "h": 1333,
+  "credit": "Staff Sgt. Charles Rivezzo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HEMTT_M1120A4_in_B-kit_configuration.jpg",
+  "local": {
+   "base": "hemtt.efcdae3b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "jltv": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/L-ATV_4.jpg/1920px-L-ATV_4.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/L-ATV_4.jpg/960px-L-ATV_4.jpg",
+  "w": 1979,
+  "h": 1857,
+  "credit": "https://oshkoshdefense.com/photo-gallery/?category=Vehicles",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:L-ATV_4.jpg",
+  "local": {
+   "base": "jltv.4d0b1db7",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1802
+  }
+ },
+ "wolverine": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/M104_Wolverine.jpg",
+  "srcSmall": "https://upload.wikimedia.org/wikipedia/commons/e/ee/M104_Wolverine.jpg",
+  "w": 638,
+  "h": 474,
+  "credit": "20th Engineers Bn",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:M104_Wolverine.jpg",
+  "local": {
+   "base": "wolverine.6bf75fa4",
+   "widths": [
+    638
+   ],
+   "w": 638,
+   "h": 474
+  }
+ },
+ "abv": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Combined_Resolve_III_141024-A-LO967-008.jpg/1920px-Combined_Resolve_III_141024-A-LO967-008.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Combined_Resolve_III_141024-A-LO967-008.jpg/960px-Combined_Resolve_III_141024-A-LO967-008.jpg",
+  "w": 5760,
+  "h": 3840,
+  "credit": "Spc. Tyler Kingsbury",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Combined_Resolve_III_141024-A-LO967-008.jpg",
+  "local": {
+   "base": "abv.850c19e3",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "marki": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/British_Mark_I_male_tank_Somme_25_September_1916.jpg/1920px-British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/British_Mark_I_male_tank_Somme_25_September_1916.jpg/960px-British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+  "w": 3503,
+  "h": 2480,
+  "credit": "Ernest Brooks",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+  "local": {
+   "base": "marki.3d0c7bc7",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1359
+  }
+ },
+ "chainhome": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Chain_Home_radar_installation_at_Poling%2C_Sussex%2C_1945._CH15173.jpg/1920px-Chain_Home_radar_installation_at_Poling%2C_Sussex%2C_1945._CH15173.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Chain_Home_radar_installation_at_Poling%2C_Sussex%2C_1945._CH15173.jpg/960px-Chain_Home_radar_installation_at_Poling%2C_Sussex%2C_1945._CH15173.jpg",
+  "w": 3244,
+  "h": 2480,
+  "credit": "Royal Air Force official photographer",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Chain_Home_radar_installation_at_Poling,_Sussex,_1945._CH15173.jpg",
+  "local": {
+   "base": "chainhome.225e7ba5",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1468
+  }
+ },
+ "spy1": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/USS_Antietam-AN-SPY-1_Antenna.JPG/1920px-USS_Antietam-AN-SPY-1_Antenna.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/USS_Antietam-AN-SPY-1_Antenna.JPG/960px-USS_Antietam-AN-SPY-1_Antenna.JPG",
+  "w": 4000,
+  "h": 2248,
+  "credit": "RoyKabanlit",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Antietam-AN-SPY-1_Antenna.JPG",
+  "local": {
+   "base": "spy1.4159c03a",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1079
+  }
+ },
+ "gps": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/1920px-GPS_Block_IIIA.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/960px-GPS_Block_IIIA.jpg",
+  "w": 3150,
+  "h": 3150,
+  "credit": "U.S. Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
+  "local": {
+   "base": "gps.a6c25e9b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1920
+  }
+ },
+ "sputnik": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg/1920px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg/960px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+  "w": 2048,
+  "h": 1536,
+  "credit": "Andrey Butko",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg",
+  "local": {
+   "base": "sputnik.14b614eb",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1440
+  }
+ },
+ "ew": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_%287426228%29.jpeg/1920px-BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_%287426228%29.jpeg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_%287426228%29.jpeg/960px-BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_%287426228%29.jpeg",
+  "w": 4170,
+  "h": 2780,
+  "credit": "U.S. Space Force photo by Tech. Sgt. Luke Kitterman",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:BLACK_SKIES_22-_STARCOM_debuts_new_cyber_warfare_exercise_(7426228).jpeg",
+  "local": {
+   "base": "ew.7af2698f",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "patriot": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/1920px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+  "w": 4256,
+  "h": 2316,
+  "credit": "DoD Photo By Glenn Fawcett",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+  "local": {
+   "base": "patriot.66c4e654",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1045
+  }
+ },
+ "aegis": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_%28CG_57%29_steams_in_the_Southern_California_operating_area.jpg/1920px-US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_%28CG_57%29_steams_in_the_Southern_California_operating_area.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_%28CG_57%29_steams_in_the_Southern_California_operating_area.jpg/960px-US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_%28CG_57%29_steams_in_the_Southern_California_operating_area.jpg",
+  "w": 2100,
+  "h": 1409,
+  "credit": "U.S. Navy photo by Photographer's Mate 2nd Class Jayme Pastoric.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:US_Navy_031109-N-9769P-076_Guided_missile_cruiser_USS_Lake_Champlain_(CG_57)_steams_in_the_Southern_California_operating_area.jpg",
+  "local": {
+   "base": "aegis.57a03d48",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1288
+  }
+ },
+ "irondome": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IDF_Iron_Dome_2021.jpg/1920px-IDF_Iron_Dome_2021.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IDF_Iron_Dome_2021.jpg/960px-IDF_Iron_Dome_2021.jpg",
+  "w": 2770,
+  "h": 2769,
+  "credit": "IDF Spokesperson's Unit photographer",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:IDF_Iron_Dome_2021.jpg",
+  "local": {
+   "base": "irondome.7dab604a",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1919
+  }
+ },
+ "wgs": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MC-2941_Wideband_Global_SATCOM_Satellite.png/1920px-MC-2941_Wideband_Global_SATCOM_Satellite.png",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/MC-2941_Wideband_Global_SATCOM_Satellite.png/960px-MC-2941_Wideband_Global_SATCOM_Satellite.png",
+  "w": 2613,
+  "h": 3000,
+  "credit": "United States Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:MC-2941_Wideband_Global_SATCOM_Satellite.png",
+  "local": {
+   "base": "wgs.854d4197",
+   "widths": [
+    558,
+    1115,
+    1673
+   ],
+   "w": 1920,
+   "h": 2204
+  }
+ },
+ "enigma": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg/960px-Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg",
+  "w": 1039,
+  "h": 1133,
+  "credit": "Alessandro Nassiri",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg",
+  "local": {
+   "base": "enigma.8d910d13",
+   "widths": [
+    587,
+    1039
+   ],
+   "w": 1039,
+   "h": 1133
+  }
+ },
+ "arpanet": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Arpanet_logical_map%2C_march_1977.png",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Arpanet_logical_map%2C_march_1977.png/960px-Arpanet_logical_map%2C_march_1977.png",
+  "w": 1000,
+  "h": 716,
+  "credit": "ARPANET",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png",
+  "local": {
+   "base": "arpanet.c7b7300a",
+   "widths": [
+    640,
+    1000
+   ],
+   "w": 1000,
+   "h": 716
+  }
+ },
+ "colossus": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Colossus.jpg/1920px-Colossus.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Colossus.jpg/960px-Colossus.jpg",
+  "w": 3504,
+  "h": 2337,
+  "credit": "Unknown author",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Colossus.jpg",
+  "local": {
+   "base": "colossus.a2c7bb5d",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1281
+  }
+ },
+ "kadesh": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Egypt_Abou_Simbel6.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Egypt_Abou_Simbel6.jpg/960px-Egypt_Abou_Simbel6.jpg",
+  "w": 1400,
+  "h": 1080,
+  "credit": "See source page",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Egypt_Abou_Simbel6.jpg",
+  "local": {
+   "base": "kadesh.148af751",
+   "widths": [
+    640,
+    1280,
+    1400
+   ],
+   "w": 1400,
+   "h": 1080
+  }
+ },
+ "trajan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Trajan%27s_Column_HD.jpg/1920px-Trajan%27s_Column_HD.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Trajan%27s_Column_HD.jpg/960px-Trajan%27s_Column_HD.jpg",
+  "w": 2340,
+  "h": 5456,
+  "credit": "Livioandronico2013",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trajan%27s_Column_HD.jpg",
+  "local": {
+   "base": "trajan.b5bb2ea7",
+   "widths": [
+    274,
+    549,
+    823
+   ],
+   "w": 1920,
+   "h": 4477
+  }
+ },
+ "agincourt": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Schlacht_von_Azincourt.jpg/1920px-Schlacht_von_Azincourt.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Schlacht_von_Azincourt.jpg/960px-Schlacht_von_Azincourt.jpg",
+  "w": 3501,
+  "h": 2333,
+  "credit": "See source page",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Schlacht_von_Azincourt.jpg",
+  "local": {
+   "base": "agincourt.471dca47",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1279
+  }
+ },
+ "trebuchet": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Trebuchet_Castelnaud.jpg/1920px-Trebuchet_Castelnaud.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Trebuchet_Castelnaud.jpg/960px-Trebuchet_Castelnaud.jpg",
+  "w": 2469,
+  "h": 1944,
+  "credit": "See source page",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trebuchet_Castelnaud.jpg",
+  "local": {
+   "base": "trebuchet.a38d6049",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1512
+  }
+ },
+ "bayeux": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Odo_bayeux_tapestry.png",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Odo_bayeux_tapestry.png/960px-Odo_bayeux_tapestry.png",
+  "w": 1500,
+  "h": 1088,
+  "credit": "See source page",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Odo_bayeux_tapestry.png",
+  "local": {
+   "base": "bayeux.e74c0c94",
+   "widths": [
+    640,
+    1280,
+    1500
+   ],
+   "w": 1500,
+   "h": 1088
+  }
+ },
+ "gettysburg": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Battle_of_Gettysburg%2C_by_Currier_and_Ives.png/960px-Battle_of_Gettysburg%2C_by_Currier_and_Ives.png",
+  "w": 1231,
+  "h": 787,
+  "credit": "Nathaniel Currier and James Merritt Ives",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Battle_of_Gettysburg,_by_Currier_and_Ives.png",
+  "local": {
+   "base": "gettysburg.741e59cd",
+   "widths": [
+    640,
+    1231
+   ],
+   "w": 1231,
+   "h": 787
+  }
+ },
+ "maxim": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Maxim_gun%2C_Georgian_national_museum.JPG/1920px-Maxim_gun%2C_Georgian_national_museum.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Maxim_gun%2C_Georgian_national_museum.JPG/960px-Maxim_gun%2C_Georgian_national_museum.JPG",
+  "w": 3195,
+  "h": 1799,
+  "credit": "Jonathan Cardy",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maxim_gun,_Georgian_national_museum.JPG",
+  "local": {
+   "base": "maxim.52049a78",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1081
+  }
+ },
+ "somme": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Going_over_the_top_01.jpg/1920px-Going_over_the_top_01.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Going_over_the_top_01.jpg/960px-Going_over_the_top_01.jpg",
+  "w": 2480,
+  "h": 1806,
+  "credit": "Ivor Castle",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Going_over_the_top_01.jpg",
+  "local": {
+   "base": "somme.580524f8",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1398
+  }
+ },
+ "normandy": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/1920px-Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/960px-Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "w": 2963,
+  "h": 2385,
+  "credit": "Chief Photographer's Mate (CPHoM) Robert F. Sargent",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "local": {
+   "base": "normandy.3ecea817",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1545
+  }
+ },
+ "midway": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/USS_Yorktown_%28CV-5%29_is_hit_by_a_torpedo_on_4_June_1942.jpg/1920px-USS_Yorktown_%28CV-5%29_is_hit_by_a_torpedo_on_4_June_1942.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/USS_Yorktown_%28CV-5%29_is_hit_by_a_torpedo_on_4_June_1942.jpg/960px-USS_Yorktown_%28CV-5%29_is_hit_by_a_torpedo_on_4_June_1942.jpg",
+  "w": 5660,
+  "h": 4467,
+  "credit": "USN, photographed from USS Pensacola (CA-24)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_is_hit_by_a_torpedo_on_4_June_1942.jpg",
+  "local": {
+   "base": "midway.da5b313b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1515
+  }
+ },
+ "minuteman": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Minuteman_III_Launch_%286777473%29.jpg/1920px-Minuteman_III_Launch_%286777473%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Minuteman_III_Launch_%286777473%29.jpg/960px-Minuteman_III_Launch_%286777473%29.jpg",
+  "w": 4248,
+  "h": 2832,
+  "credit": "U.S. Air Force photo by Senior Airman Tiarra Sibley",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Minuteman_III_Launch_(6777473).jpg",
+  "local": {
+   "base": "minuteman.17504345",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "desertstorm": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg/1920px-USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg/960px-USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg",
+  "w": 2000,
+  "h": 1274,
+  "credit": "US Air Force",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USAF_F-16A_F-15C_F-15E_Desert_Storm_edit2.jpg",
+  "local": {
+   "base": "desertstorm.c1bd585b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1223
+  }
+ },
+ "kf21": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/KF-21_Boramae_First_Production.jpg/1920px-KF-21_Boramae_First_Production.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/KF-21_Boramae_First_Production.jpg/960px-KF-21_Boramae_First_Production.jpg",
+  "w": 6566,
+  "h": 4377,
+  "credit": "대한민국 국방부 - Ministry of National Defense of the Republic of Korea",
+  "license": "KOGL Type 1",
+  "page": "https://commons.wikimedia.org/wiki/File:KF-21_Boramae_First_Production.jpg",
+  "local": {
+   "base": "kf21.7f5e0992",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "t50": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Philippine_Air_Force_FA-50PH.jpg/1920px-Philippine_Air_Force_FA-50PH.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Philippine_Air_Force_FA-50PH.jpg/960px-Philippine_Air_Force_FA-50PH.jpg",
+  "w": 5544,
+  "h": 3808,
+  "credit": "Senior Airman Mitchell Corley",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Philippine_Air_Force_FA-50PH.jpg",
+  "local": {
+   "base": "t50.0097439a",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1319
+  }
+ },
+ "f2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mitsubishi_F-2.jpg/1920px-Mitsubishi_F-2.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mitsubishi_F-2.jpg/960px-Mitsubishi_F-2.jpg",
+  "w": 3000,
+  "h": 2124,
+  "credit": "航空自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_F-2.jpg",
+  "local": {
+   "base": "f2.263e1e91",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1359
+  }
+ },
+ "jf17": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Pakistan_Air_Force_Chengdu_JF-17_Gu.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Pakistan_Air_Force_Chengdu_JF-17_Gu.jpg/960px-Pakistan_Air_Force_Chengdu_JF-17_Gu.jpg",
+  "w": 1024,
+  "h": 681,
+  "credit": "Shimin Gu",
+  "license": "GFDL 1.2",
+  "page": "https://commons.wikimedia.org/wiki/File:Pakistan_Air_Force_Chengdu_JF-17_Gu.jpg",
+  "local": {
+   "base": "jf17.5d3aaea8",
+   "widths": [
+    640,
+    1024
+   ],
+   "w": 1024,
+   "h": 681
+  }
+ },
+ "c390": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Embraer_KC-390%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0824%29.jpg/1920px-Embraer_KC-390%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0824%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Embraer_KC-390%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0824%29.jpg/960px-Embraer_KC-390%2C_Paris_Air_Show_2019%2C_Le_Bourget_%28SIAE0824%29.jpg",
+  "w": 4173,
+  "h": 2782,
+  "credit": "Matti Blume",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Embraer_KC-390,_Paris_Air_Show_2019,_Le_Bourget_(SIAE0824).jpg",
+  "local": {
+   "base": "c390.98ff67f6",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "supertucano": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Embraer_EMB-314_Super_Tucano_Brazilian_Air_Force_1.jpg/1920px-Embraer_EMB-314_Super_Tucano_Brazilian_Air_Force_1.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Embraer_EMB-314_Super_Tucano_Brazilian_Air_Force_1.jpg/960px-Embraer_EMB-314_Super_Tucano_Brazilian_Air_Force_1.jpg",
+  "w": 2000,
+  "h": 1333,
+  "credit": "Matt Morgan",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Embraer_EMB-314_Super_Tucano_Brazilian_Air_Force_1.jpg",
+  "local": {
+   "base": "supertucano.d2579e45",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "c2": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/JASDF_C-2_fly_over_at_Miho_Air_Base.jpg/1920px-JASDF_C-2_fly_over_at_Miho_Air_Base.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/JASDF_C-2_fly_over_at_Miho_Air_Base.jpg/960px-JASDF_C-2_fly_over_at_Miho_Air_Base.jpg",
+  "w": 2500,
+  "h": 1695,
+  "credit": "Hunini",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JASDF_C-2_fly_over_at_Miho_Air_Base.jpg",
+  "local": {
+   "base": "c2.24856a7b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1302
+  }
+ },
+ "p1": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/JMSDF_P-1_%289%29.jpg/1920px-JMSDF_P-1_%289%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/JMSDF_P-1_%289%29.jpg/960px-JMSDF_P-1_%289%29.jpg",
+  "w": 4256,
+  "h": 2832,
+  "credit": "海上自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JMSDF_P-1_(9).jpg",
+  "local": {
+   "base": "p1.86d3b10f",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1278
+  }
+ },
+ "us2": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/ShinMaywa_US-2_at_Atsugi.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/ShinMaywa_US-2_at_Atsugi.jpg/960px-ShinMaywa_US-2_at_Atsugi.jpg",
+  "w": 1200,
+  "h": 768,
+  "credit": "Toshiro Aoki",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ShinMaywa_US-2_at_Atsugi.jpg",
+  "local": {
+   "base": "us2.c1ffa4a0",
+   "widths": [
+    640,
+    1200
+   ],
+   "w": 1200,
+   "h": 768
+  }
+ },
+ "y20": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/PLAAF_Y-20_-_1_%28cropped%29.jpg/1920px-PLAAF_Y-20_-_1_%28cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/PLAAF_Y-20_-_1_%28cropped%29.jpg/960px-PLAAF_Y-20_-_1_%28cropped%29.jpg",
+  "w": 4340,
+  "h": 3071,
+  "credit": "中華民國國防部",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:PLAAF_Y-20_-_1_(cropped).jpg",
+  "local": {
+   "base": "y20.aaf27164",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1359
+  }
+ },
+ "mi8": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mil_Mi-8P%2C_Baltic_Airlines_%28cropped%29.jpg",
+  "srcSmall": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Mil_Mi-8P%2C_Baltic_Airlines_%28cropped%29.jpg",
+  "w": 816,
+  "h": 562,
+  "credit": "Igor Dvurekov",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mil_Mi-8P,_Baltic_Airlines_(cropped).jpg",
+  "local": {
+   "base": "mi8.0a0fbb5a",
+   "widths": [
+    640,
+    816
+   ],
+   "w": 816,
+   "h": 562
+  }
+ },
+ "prachand": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/HAL_Prachand_%28ZF_4834%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/HAL_Prachand_%28ZF_4834%29.jpg/960px-HAL_Prachand_%28ZF_4834%29.jpg",
+  "w": 1423,
+  "h": 1044,
+  "credit": "IAF",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:HAL_Prachand_(ZF_4834).jpg",
+  "local": {
+   "base": "prachand.3057c779",
+   "widths": [
+    640,
+    1280,
+    1423
+   ],
+   "w": 1423,
+   "h": 1044
+  }
+ },
+ "dhruv": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Indian_air_force_dhruv_helicopter_j4042_arp.jpg/1920px-Indian_air_force_dhruv_helicopter_j4042_arp.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Indian_air_force_dhruv_helicopter_j4042_arp.jpg/960px-Indian_air_force_dhruv_helicopter_j4042_arp.jpg",
+  "w": 2673,
+  "h": 1884,
+  "credit": "Arpingstone",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Indian_air_force_dhruv_helicopter_j4042_arp.jpg",
+  "local": {
+   "base": "dhruv.bd2309c0",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1353
+  }
+ },
+ "rooivalk": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Rooivalk_in_flight_%28cropped%29.jpg",
+  "srcSmall": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Rooivalk_in_flight_%28cropped%29.jpg",
+  "w": 837,
+  "h": 588,
+  "credit": "Vaughan Leiberum",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rooivalk_in_flight_(cropped).jpg",
+  "local": {
+   "base": "rooivalk.687dd0f2",
+   "widths": [
+    640,
+    837
+   ],
+   "w": 837,
+   "h": 588
+  }
+ },
+ "type055": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/PLANS_Nanchang_%28DDG-101%29_20211021.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/PLANS_Nanchang_%28DDG-101%29_20211021.jpg/960px-PLANS_Nanchang_%28DDG-101%29_20211021.jpg",
+  "w": 1196,
+  "h": 405,
+  "credit": "日本防衛省・統合幕僚監部",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:PLANS_Nanchang_(DDG-101)_20211021.jpg",
+  "local": {
+   "base": "type055.9c95fabb",
+   "widths": [
+    640,
+    1196
+   ],
+   "w": 1196,
+   "h": 405
+  }
+ },
+ "liaoning": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Aircraft_Carrier_Liaoning_CV-16.jpg/1920px-Aircraft_Carrier_Liaoning_CV-16.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Aircraft_Carrier_Liaoning_CV-16.jpg/960px-Aircraft_Carrier_Liaoning_CV-16.jpg",
+  "w": 2400,
+  "h": 1600,
+  "credit": "Baycrest",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_Liaoning_CV-16.jpg",
+  "local": {
+   "base": "liaoning.906a60dc",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "kuznetsov": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/MilitarySportsHoliday2017-02.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/MilitarySportsHoliday2017-02.jpg/960px-MilitarySportsHoliday2017-02.jpg",
+  "w": 1200,
+  "h": 800,
+  "credit": "Сергей Федюнин",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MilitarySportsHoliday2017-02.jpg",
+  "local": {
+   "base": "kuznetsov.4c9e5a40",
+   "widths": [
+    640,
+    1200
+   ],
+   "w": 1200,
+   "h": 800
+  }
+ },
+ "izumo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/JS_Izumo%EF%BC%88DDH-183%EF%BC%89seen_from_the_sky_10-03-2021.jpg/1920px-JS_Izumo%EF%BC%88DDH-183%EF%BC%89seen_from_the_sky_10-03-2021.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/JS_Izumo%EF%BC%88DDH-183%EF%BC%89seen_from_the_sky_10-03-2021.jpg/960px-JS_Izumo%EF%BC%88DDH-183%EF%BC%89seen_from_the_sky_10-03-2021.jpg",
+  "w": 3000,
+  "h": 2000,
+  "credit": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:JS_Izumo%EF%BC%88DDH-183%EF%BC%89seen_from_the_sky_10-03-2021.jpg",
+  "local": {
+   "base": "izumo.a876d6b7",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "sejong": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/ROKS_Sejong_the_Great_%28DDG-991%29%2C_broadside_view_in_July_2010.jpg/1920px-ROKS_Sejong_the_Great_%28DDG-991%29%2C_broadside_view_in_July_2010.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/ROKS_Sejong_the_Great_%28DDG-991%29%2C_broadside_view_in_July_2010.jpg/960px-ROKS_Sejong_the_Great_%28DDG-991%29%2C_broadside_view_in_July_2010.jpg",
+  "w": 1933,
+  "h": 845,
+  "credit": "U.S. Navy photo by Mass Communication Specialist 1st Class Brandon Raile",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ROKS_Sejong_the_Great_(DDG-991),_broadside_view_in_July_2010.jpg",
+  "local": {
+   "base": "sejong.0158b7db",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 839
+  }
+ },
+ "kolkata": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/INS_Kolkata_steams_alongside_the_guided-missile_destroyer_USS_Sterett_%28DDG_104%29_during_Malabar_2020_%28cropped%29.jpg/1920px-INS_Kolkata_steams_alongside_the_guided-missile_destroyer_USS_Sterett_%28DDG_104%29_during_Malabar_2020_%28cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/INS_Kolkata_steams_alongside_the_guided-missile_destroyer_USS_Sterett_%28DDG_104%29_during_Malabar_2020_%28cropped%29.jpg/960px-INS_Kolkata_steams_alongside_the_guided-missile_destroyer_USS_Sterett_%28DDG_104%29_during_Malabar_2020_%28cropped%29.jpg",
+  "w": 3266,
+  "h": 2178,
+  "credit": "U.S. Navy photo by Mass Communication Specialist Seaman Drace Wilson",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:INS_Kolkata_steams_alongside_the_guided-missile_destroyer_USS_Sterett_(DDG_104)_during_Malabar_2020_(cropped).jpg",
+  "local": {
+   "base": "kolkata.f76f7a84",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "hobart": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/HMAS_Hobart_December_2017.jpg/1920px-HMAS_Hobart_December_2017.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/HMAS_Hobart_December_2017.jpg/960px-HMAS_Hobart_December_2017.jpg",
+  "w": 4086,
+  "h": 3069,
+  "credit": "Nick-D",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HMAS_Hobart_December_2017.jpg",
+  "local": {
+   "base": "hobart.78f3d381",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1442
+  }
+ },
+ "valour": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/SAS_Spioenkop_during_Exercise_IBSAMAR_V_%28cropped%29.JPG",
+  "srcSmall": "https://upload.wikimedia.org/wikipedia/commons/6/67/SAS_Spioenkop_during_Exercise_IBSAMAR_V_%28cropped%29.JPG",
+  "w": 749,
+  "h": 515,
+  "credit": "Indian Navy",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:SAS_Spioenkop_during_Exercise_IBSAMAR_V_(cropped).JPG",
+  "local": {
+   "base": "valour.cf099a91",
+   "widths": [
+    640,
+    749
+   ],
+   "w": 749,
+   "h": 515
+  }
+ },
+ "kalvari": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/INS_Kalvari_%28S21%29_at_sea.jpg/1920px-INS_Kalvari_%28S21%29_at_sea.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/INS_Kalvari_%28S21%29_at_sea.jpg/960px-INS_Kalvari_%28S21%29_at_sea.jpg",
+  "w": 3840,
+  "h": 2560,
+  "credit": "Indian Navy",
+  "license": "CC BY 2.5 in",
+  "page": "https://commons.wikimedia.org/wiki/File:INS_Kalvari_(S21)_at_sea.jpg",
+  "local": {
+   "base": "kalvari.f6a1e105",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "riachuelo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Submarino_Riachuelo_%28S40%29_%2852816921064%29_%28cropped%29.jpg/1920px-Submarino_Riachuelo_%28S40%29_%2852816921064%29_%28cropped%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Submarino_Riachuelo_%28S40%29_%2852816921064%29_%28cropped%29.jpg/960px-Submarino_Riachuelo_%28S40%29_%2852816921064%29_%28cropped%29.jpg",
+  "w": 2083,
+  "h": 2030,
+  "credit": "Marinha do Brasil",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Submarino_Riachuelo_(S40)_(52816921064)_(cropped).jpg",
+  "local": {
+   "base": "riachuelo.3df9e273",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1871
+  }
+ },
+ "type212": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2019-05-02_-_U31-S181_in_der_Eckernf%C3%B6rder_Bucht.jpg/1920px-2019-05-02_-_U31-S181_in_der_Eckernf%C3%B6rder_Bucht.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/2019-05-02_-_U31-S181_in_der_Eckernf%C3%B6rder_Bucht.jpg/960px-2019-05-02_-_U31-S181_in_der_Eckernf%C3%B6rder_Bucht.jpg",
+  "w": 4608,
+  "h": 3456,
+  "credit": "Fabian Horst",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2019-05-02_-_U31-S181_in_der_Eckernf%C3%B6rder_Bucht.jpg",
+  "local": {
+   "base": "type212.6c997be1",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1440
+  }
+ },
+ "arjun": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arjun_MK1A_field_trials.jpg/1920px-Arjun_MK1A_field_trials.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arjun_MK1A_field_trials.jpg/960px-Arjun_MK1A_field_trials.jpg",
+  "w": 5760,
+  "h": 3840,
+  "credit": "w:Defence Research and Development Organisation",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:Arjun_MK1A_field_trials.jpg",
+  "local": {
+   "base": "arjun.74916d6d",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "type99": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/ZTZ-99A_tank_front_20170902.jpg/1920px-ZTZ-99A_tank_front_20170902.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/ZTZ-99A_tank_front_20170902.jpg/960px-ZTZ-99A_tank_front_20170902.jpg",
+  "w": 2700,
+  "h": 1800,
+  "credit": "Tyg728",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZTZ-99A_tank_front_20170902.jpg",
+  "local": {
+   "base": "type99.6babee45",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "type10": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Type10MBT.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Type10MBT.jpg/960px-Type10MBT.jpg",
+  "w": 1500,
+  "h": 1000,
+  "credit": "T.Goto",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Type10MBT.jpg",
+  "local": {
+   "base": "type10.116d868d",
+   "widths": [
+    640,
+    1280,
+    1500
+   ],
+   "w": 1500,
+   "h": 1000
+  }
+ },
+ "altay": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Altay_Tank.jpg/1920px-Altay_Tank.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Altay_Tank.jpg/960px-Altay_Tank.jpg",
+  "w": 4010,
+  "h": 5012,
+  "credit": "Emir GEÇİR",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Altay_Tank.jpg",
+  "local": {
+   "base": "altay.b27809fe",
+   "widths": [
+    512,
+    1024,
+    1536
+   ],
+   "w": 1920,
+   "h": 2400
+  }
+ },
+ "leclerc": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Leclerc-openphotonet_PICT6015.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Leclerc-openphotonet_PICT6015.JPG/960px-Leclerc-openphotonet_PICT6015.JPG",
+  "w": 1280,
+  "h": 851,
+  "credit": "Daniel Steger (Lausanne,Switzerland)",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Leclerc-openphotonet_PICT6015.JPG",
+  "local": {
+   "base": "leclerc.b9b95e34",
+   "widths": [
+    640,
+    1280
+   ],
+   "w": 1280,
+   "h": 851
+  }
+ },
+ "t72": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Alabino05042017-40.jpg/1920px-Alabino05042017-40.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Alabino05042017-40.jpg/960px-Alabino05042017-40.jpg",
+  "w": 2250,
+  "h": 1461,
+  "credit": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alabino05042017-40.jpg",
+  "local": {
+   "base": "t72.2a20e656",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1247
+  }
+ },
+ "alkhalid": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Al-Khalid_IDEAS_2012.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Al-Khalid_IDEAS_2012.jpg/960px-Al-Khalid_IDEAS_2012.jpg",
+  "w": 1000,
+  "h": 750,
+  "credit": "Photo by Guy Martin / Pakistan and China to jointly market Al Khalid tank",
+  "license": "CC BY 1.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Al-Khalid_IDEAS_2012.jpg",
+  "local": {
+   "base": "alkhalid.675f4b05",
+   "widths": [
+    640,
+    1000
+   ],
+   "w": 1000,
+   "h": 750
+  }
+ },
+ "ratel": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ratel_90_armyrecognition_South-Africa_008_%28cropped%29.jpg",
+  "srcSmall": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ratel_90_armyrecognition_South-Africa_008_%28cropped%29.jpg",
+  "w": 950,
+  "h": 600,
+  "credit": "See source page",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ratel_90_armyrecognition_South-Africa_008_(cropped).jpg",
+  "local": {
+   "base": "ratel.55c02404",
+   "widths": [
+    640,
+    950
+   ],
+   "w": 950,
+   "h": 600
+  }
+ },
+ "guarani": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/VBTP-MR_Guarani_%287810193370%29.jpg/1920px-VBTP-MR_Guarani_%287810193370%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/VBTP-MR_Guarani_%287810193370%29.jpg/960px-VBTP-MR_Guarani_%287810193370%29.jpg",
+  "w": 4785,
+  "h": 2921,
+  "credit": "André Gustavo Stumpf from Brasil",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:VBTP-MR_Guarani_(7810193370).jpg",
+  "local": {
+   "base": "guarani.7a043119",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1172
+  }
+ },
+ "amv": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg/1920px-Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg/960px-Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg",
+  "w": 4660,
+  "h": 3176,
+  "credit": "Jorchr",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pansarterr%C3%A4ngbil_360_Revinge_2015-7.jpg",
+  "local": {
+   "base": "amv.a8a1ca42",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1309
+  }
+ },
+ "k9": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg/1920px-2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg/960px-2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9%2Ck-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_%287633864346%29.jpg",
+  "w": 2953,
+  "h": 1769,
+  "credit": "대한민국 국군 Republic of Korea Armed Forces",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9,k-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_(7633864346).jpg",
+  "local": {
+   "base": "k9.1ef1b978",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1150
+  }
+ },
+ "glonass": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Glonass-M_-_MAKS2015part8-13.jpg/1920px-Glonass-M_-_MAKS2015part8-13.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Glonass-M_-_MAKS2015part8-13.jpg/960px-Glonass-M_-_MAKS2015part8-13.jpg",
+  "w": 2250,
+  "h": 1500,
+  "credit": "Vitaly V. Kuzmin",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Glonass-M_-_MAKS2015part8-13.jpg",
+  "local": {
+   "base": "glonass.63fcd17c",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "galileo": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/GalileoSatModel.jpg/1920px-GalileoSatModel.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/GalileoSatModel.jpg/960px-GalileoSatModel.jpg",
+  "w": 3264,
+  "h": 1840,
+  "credit": "Pouyana",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:GalileoSatModel.jpg",
+  "local": {
+   "base": "galileo.63e8525c",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1082
+  }
+ }
+}

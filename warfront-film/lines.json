@@ -1,0 +1,83 @@
+[
+ {
+  "id": "v01",
+  "t": 0.6,
+  "text": "Everyone has a ranking.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v02",
+  "t": 5.3,
+  "text": "Almost nobody shows a source.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v03",
+  "t": 12.5,
+  "text": "WARFRONT starts from the other end.",
+  "say": "Warfront starts from the other end.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v04",
+  "t": 15.2,
+  "text": "Every figure: a value, a unit, a year, a source.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v05",
+  "t": 19.1,
+  "text": "One honest number becomes a country profile.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v06",
+  "t": 22.95,
+  "text": "Then every country and region — honest about what's missing.",
+  "voice": "bm_george",
+  "speed": 1
+ },
+ {
+  "id": "v07",
+  "t": 30.3,
+  "text": "Turn the globe.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v08",
+  "t": 32,
+  "text": "Open the library: air, naval, land and technology.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v09",
+  "t": 36.5,
+  "text": "Then press launch.",
+  "voice": "bm_george",
+  "speed": 0.95
+ },
+ {
+  "id": "v10",
+  "t": 40,
+  "text": "The world. The technology. The history.",
+  "voice": "bm_george",
+  "speed": 0.95,
+  "typed": true
+ },
+ {
+  "id": "v11",
+  "t": 45.6,
+  "text": "WARFRONT. Every figure sourced.",
+  "say": "Warfront. Every figure sourced.",
+  "voice": "bm_george",
+  "speed": 0.95,
+  "typed": true
+ }
+]

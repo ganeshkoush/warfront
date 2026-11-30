@@ -1,0 +1,173 @@
+import type { Era } from '@/lib/types';
+import { wp } from './sources';
+
+/**
+ * Events are factual, dated statements drawn from standard references.
+ * Each era's `interpretation` is explicitly editorial analysis and is labelled as such in the UI.
+ */
+export const ERAS: Era[] = [
+  {
+    id: 'ancient',
+    index: 'I',
+    name: 'Ancient warfare',
+    span: 'c. 1300 BCE – 476 CE',
+    image: 'kadesh',
+    imageAlt: 'Relief at Abu Simbel depicting Ramesses II at the Battle of Kadesh',
+    summary: 'Bronze, iron, chariots and the disciplined infantry formation.',
+    events: [
+      { date: 'c. 1274 BCE', title: 'Battle of Kadesh', text: 'Egyptian and Hittite armies clash in Syria in what is often cited as the earliest battle whose tactics and formations are recorded in detail, including large chariot forces.' },
+      { date: '490 BCE', title: 'Marathon', text: 'Athenian and Plataean hoplites — heavily armoured citizen infantry fighting in a phalanx — defeat a Persian landing force.' },
+      { date: 'c. 5th century BCE', title: 'The Art of War', text: 'A Chinese treatise on strategy traditionally attributed to Sun Tzu. Its dating is debated; many scholars place its compilation in the Warring States period.' },
+      { date: '326 BCE', title: 'Battle of the Hydaspes', text: 'Alexander the Great’s army fights King Porus on the Jhelum river in the Punjab, where Porus deploys war elephants.' },
+      { date: '221 BCE', title: 'Qin unifies China', text: 'The state of Qin completes its conquest of the other Warring States, unifying China under its first emperor.' },
+      { date: '113 CE', title: 'Trajan’s Column', text: 'Rome completes a monument whose spiral relief depicts the Dacian Wars, one of the richest surviving visual records of Roman soldiers, engineering and logistics.' },
+    ],
+    interpretation:
+      'What tends to separate successful ancient armies is less a single weapon than organisation: drill, logistics and the ability to keep large numbers of soldiers fed and moving. Rome’s roads and engineers can be read as military technology in their own right.',
+    sources: [wp('Battle of Kadesh'), wp('Battle of Marathon'), wp('The Art of War'), wp('Battle of the Hydaspes'), wp('Qin\'s wars of unification'), wp('Trajan\'s Column')],
+  },
+  {
+    id: 'medieval',
+    index: 'II',
+    name: 'Medieval technology',
+    span: '476 – c. 1500',
+    image: 'agincourt',
+    imageAlt: 'Fifteenth-century miniature of the Battle of Agincourt',
+    summary: 'Castles, siege engines, the longbow — and the arrival of gunpowder.',
+    events: [
+      { date: '1066', title: 'Battle of Hastings', text: 'Norman cavalry, archers and infantry defeat the Anglo-Saxon shield wall; the campaign is recorded in the Bayeux Tapestry.' },
+      { date: '1044', title: 'Gunpowder written down', text: 'The Chinese military compendium Wujing Zongyao records some of the earliest known written formulas for gunpowder.' },
+      { date: '12th century', title: 'Counterweight trebuchet', text: 'Counterweight siege engines spread through the Mediterranean and Europe, hurling heavy stones against fortifications.' },
+      { date: '1260', title: 'Ain Jalut', text: 'Mamluk forces from Egypt defeat a Mongol army in the Jezreel Valley, halting the Mongol advance towards Egypt.' },
+      { date: '1274 & 1281', title: 'Mongol invasions of Japan', text: 'Two Yuan invasion fleets attempt landings on Kyushu; both are repelled, the second after being badly damaged by a typhoon.' },
+      { date: '25 Oct 1415', title: 'Agincourt', text: 'An English army relying heavily on longbowmen defeats a larger French force in muddy terrain.' },
+      { date: '1453', title: 'Fall of Constantinople', text: 'Ottoman forces use large gunpowder artillery during the siege that ends the Byzantine Empire.' },
+    ],
+    interpretation:
+      'Historians often describe the late medieval period as one where defensive architecture and offensive technology took turns to lead. Gunpowder artillery gradually undermined the high stone wall, forcing a redesign of fortification over the following century.',
+    sources: [wp('Battle of Hastings'), wp('Wujing Zongyao'), wp('Trebuchet'), wp('Battle of Ain Jalut'), wp('Mongol invasions of Japan'), wp('Battle of Agincourt'), wp('Fall of Constantinople')],
+  },
+  {
+    id: 'industrial',
+    index: 'III',
+    name: 'Firearms & industrial warfare',
+    span: 'c. 1500 – 1914',
+    image: 'gettysburg',
+    imageAlt: 'Currier and Ives lithograph of the Battle of Gettysburg',
+    summary: 'Matchlocks and field guns, then railways, telegraphs, ironclads and the machine gun.',
+    events: [
+      { date: '1526', title: 'First Battle of Panipat', text: 'Babur’s army, using matchlock firearms and field artillery, defeats the Delhi Sultanate in northern India, founding the Mughal Empire.' },
+      { date: '1575', title: 'Nagashino', text: 'Forces of Oda Nobunaga and Tokugawa Ieyasu use massed arquebusiers behind field fortifications against Takeda cavalry in Japan.' },
+      { date: '1592', title: 'Turtle ships', text: 'During the Japanese invasions of Korea, Admiral Yi Sun-sin’s fleet, including armoured “turtle ships”, wins a series of naval victories.' },
+      { date: '1853–1856', title: 'Crimean War', text: 'The electric telegraph and steam shipping connect governments to the front more directly than ever before; war correspondents and photographers report from the field.' },
+      { date: '1861–1865', title: 'American Civil War', text: 'Railways move armies and supplies at scale; rifled muskets increase the lethality of infantry fire.' },
+      { date: '9 Mar 1862', title: 'Ironclads at Hampton Roads', text: 'USS Monitor and CSS Virginia fight the first battle between ironclad warships.' },
+      { date: '1884', title: 'Maxim gun', text: 'Hiram Maxim demonstrates the first fully automatic, recoil-operated machine gun.' },
+      { date: '1 Mar 1896', title: 'Battle of Adwa', text: 'Ethiopian forces under Emperor Menelik II defeat an Italian army, securing Ethiopia’s independence.' },
+    ],
+    interpretation:
+      'The industrial era turned war into a contest of whole economies — factories, railways and finance. Many commanders were slow to absorb how much defensive firepower had grown, a lesson paid for at great cost in 1914.',
+    sources: [wp('First Battle of Panipat'), wp('Battle of Nagashino'), wp('Turtle ship'), wp('Crimean War'), wp('American Civil War'), wp('Battle of Hampton Roads'), wp('Maxim gun'), wp('Battle of Adwa')],
+  },
+  {
+    id: 'ww1',
+    index: 'IV',
+    name: 'World War I',
+    span: '1914 – 1918',
+    image: 'somme',
+    imageAlt: 'British troops going over the top during the Battle of the Somme, 1916',
+    summary: 'Trench deadlock, and the search for technologies to break it.',
+    events: [
+      { date: '28 Jul 1914', title: 'War begins', text: 'Austria-Hungary declares war on Serbia; within weeks the great powers of Europe are at war.' },
+      { date: '22 Apr 1915', title: 'Gas at Ypres', text: 'German forces release chlorine gas at the Second Battle of Ypres, the first large-scale use of lethal chemical weapons.' },
+      { date: '25 Apr 1915', title: 'Gallipoli', text: 'Allied forces, including Australian and New Zealand (ANZAC) troops, land on the Gallipoli peninsula; Ottoman forces hold them to a costly stalemate until the Allies withdraw in January 1916.' },
+      { date: '1 Jul 1916', title: 'The Somme', text: 'The Battle of the Somme begins; the British Army suffers some 57,000 casualties on its first day.' },
+      { date: '15 Sep 1916', title: 'First tanks', text: 'British Mark I tanks go into action for the first time at Flers–Courcelette.' },
+      { date: '11 Nov 1918', title: 'Armistice', text: 'Fighting on the Western Front ends.' },
+    ],
+    interpretation:
+      'The First World War is often remembered as static, but it was an intense period of military innovation: aircraft, tanks, artillery techniques and combined tactics all evolved rapidly. By 1918 armies were fighting in ways that foreshadowed the next war.',
+    sources: [wp('World War I'), wp('Second Battle of Ypres'), wp('Gallipoli campaign'), wp('First day on the Somme'), wp('Battle of Flers–Courcelette')],
+  },
+  {
+    id: 'ww2',
+    index: 'V',
+    name: 'World War II',
+    span: '1939 – 1945',
+    image: 'normandy',
+    imageAlt: 'US troops wading ashore at Omaha Beach, 6 June 1944',
+    summary: 'Mechanised war on a global scale: radar, carriers, codebreaking, the atomic bomb.',
+    events: [
+      { date: '1 Sep 1939', title: 'Invasion of Poland', text: 'Germany invades Poland; Britain and France declare war two days later.' },
+      { date: 'Jul–Oct 1940', title: 'Battle of Britain', text: 'RAF Fighter Command, guided by the Chain Home radar network and a ground-control system, contests the German air offensive.' },
+      { date: '4–7 Jun 1942', title: 'Midway', text: 'US carrier aircraft sink four Japanese fleet carriers, a turning point in the Pacific.' },
+      { date: 'Oct–Nov 1942', title: 'El Alamein', text: 'The British Eighth Army, with troops from across the Commonwealth, defeats Axis forces in Egypt at the Second Battle of El Alamein.' },
+      { date: 'Aug 1942 – Feb 1943', title: 'Stalingrad', text: 'The Soviet Red Army encircles and destroys the German Sixth Army in one of the largest and costliest battles in history.' },
+      { date: 'Mar–Jul 1944', title: 'Imphal and Kohima', text: 'A Japanese offensive into north-east India is defeated at Imphal and Kohima, largely by British and Indian troops.' },
+      { date: '6 Jun 1944', title: 'D-Day', text: 'Allied forces land in Normandy in the largest seaborne invasion in history.' },
+      { date: '6 & 9 Aug 1945', title: 'Hiroshima and Nagasaki', text: 'The United States uses atomic bombs against two Japanese cities. Japan announces its surrender on 15 August.' },
+    ],
+    interpretation:
+      'The Second World War made science an instrument of state power. Radar, operational research, codebreaking and nuclear physics gave rise to a permanent partnership between governments, universities and industry that shaped the rest of the century.',
+    sources: [wp('World War II'), wp('Battle of Britain'), wp('Battle of Midway'), wp('Second Battle of El Alamein'), wp('Battle of Stalingrad'), wp('Battle of Imphal'), wp('Normandy landings'), wp('Atomic bombings of Hiroshima and Nagasaki')],
+  },
+  {
+    id: 'coldwar',
+    index: 'VI',
+    name: 'Cold War',
+    span: '1947 – 1991',
+    image: 'minuteman',
+    imageAlt: 'Test launch of an unarmed Minuteman III intercontinental ballistic missile',
+    summary: 'Nuclear deterrence, the space race, and an arms race in electronics.',
+    events: [
+      { date: '4 Apr 1949', title: 'NATO founded', text: 'Twelve nations sign the North Atlantic Treaty.' },
+      { date: '25 Jun 1950', title: 'Korean War begins', text: 'North Korean forces invade South Korea; fighting continues until the armistice of 27 July 1953.' },
+      { date: 'Mar–May 1954', title: 'Dien Bien Phu', text: 'Viet Minh forces besiege and capture the French garrison at Dien Bien Phu, ending French rule in Indochina.' },
+      { date: '4 Oct 1957', title: 'Sputnik', text: 'The Soviet Union launches the first artificial satellite.' },
+      { date: 'Oct 1962', title: 'Cuban Missile Crisis', text: 'A thirteen-day confrontation over Soviet missiles in Cuba brings the superpowers close to nuclear war.' },
+      { date: '1968', title: 'Non-Proliferation Treaty', text: 'The NPT opens for signature, aiming to limit the spread of nuclear weapons.' },
+      { date: '1980–1988', title: 'Iran–Iraq War', text: 'One of the longest conventional wars of the 20th century, marked by trench warfare, attacks on cities and shipping, and the use of chemical weapons.' },
+      { date: '26 Dec 1991', title: 'Soviet Union dissolved', text: 'The USSR formally ceases to exist, ending the Cold War.' },
+    ],
+    interpretation:
+      'Because direct war between the superpowers risked nuclear catastrophe, much of the Cold War competition shifted into technology, intelligence and proxy conflicts. Many of today’s defence technologies — satellites, stealth, precision guidance, the internet — originated in that contest.',
+    sources: [wp('Cold War'), wp('North Atlantic Treaty'), wp('Korean War'), wp('Battle of Dien Bien Phu'), wp('Iran–Iraq War'), wp('Cuban Missile Crisis'), wp('Treaty on the Non-Proliferation of Nuclear Weapons')],
+  },
+  {
+    id: 'gulf',
+    index: 'VII',
+    name: 'Gulf War',
+    span: '1990 – 1991',
+    image: 'desertstorm',
+    imageAlt: 'US Air Force F-16, F-15C and F-15E aircraft over burning Kuwaiti oil fields, 1991',
+    summary: 'Precision, stealth, satellites — a war watched on live television.',
+    events: [
+      { date: '2 Aug 1990', title: 'Invasion of Kuwait', text: 'Iraqi forces invade and occupy Kuwait.' },
+      { date: '17 Jan 1991', title: 'Air campaign begins', text: 'A US-led coalition begins Operation Desert Storm with an extensive air campaign, including F-117 stealth aircraft.' },
+      { date: '24–28 Feb 1991', title: 'Ground campaign', text: 'Coalition ground forces liberate Kuwait in about 100 hours; GPS receivers help units navigate featureless desert.' },
+    ],
+    interpretation:
+      'Analysts widely saw the Gulf War as a demonstration of precision-guided munitions, stealth and space support. Some also cautioned that the conditions — open desert, months of preparation, a largely static opponent — were unusually favourable, and that lessons might not transfer.',
+    sources: [wp('Gulf War'), wp('Operation Desert Storm'), wp('Lockheed F-117 Nighthawk')],
+  },
+  {
+    id: 'modern',
+    index: 'VIII',
+    name: 'Modern military technology',
+    span: '1991 – today',
+    image: 'mq9',
+    imageAlt: 'MQ-9 Reaper remotely piloted aircraft in flight',
+    summary: 'Networks, drones, space and cyberspace.',
+    events: [
+      { date: '2001', title: 'Armed drones', text: 'Remotely piloted aircraft such as the MQ-1 Predator begin carrying weapons, a shift that expands rapidly over the following decade.' },
+      { date: '2010', title: 'Stuxnet & cyber commands', text: 'The Stuxnet malware is publicly identified; US Cyber Command reaches initial operations the same year.' },
+      { date: '2016', title: 'Cyberspace as a domain', text: 'NATO recognises cyberspace as a domain of operations.' },
+      { date: '2007', title: 'African-led peace operations', text: 'The African Union Mission in Somalia (AMISOM) deploys, with troops from Uganda and Burundi and later from Kenya, Ethiopia and Djibouti.' },
+      { date: '2020', title: 'Satellite navigation goes multipolar', text: 'China completes its global BeiDou constellation, joining the American GPS, Russian GLONASS and European Galileo systems.' },
+      { date: '2022', title: 'Drones at scale', text: 'Russia’s full-scale invasion of Ukraine sees widespread use of both military and adapted commercial drones, widely reported by open sources.' },
+    ],
+    interpretation:
+      'A recurring theme of recent decades is the spread of capabilities once limited to a few states — satellite imagery, precision navigation, uncrewed aircraft — to many states and non-state actors. Whether this favours attackers or defenders is still debated.',
+    sources: [wp('General Atomics MQ-1 Predator'), wp('Stuxnet'), wp('United States Cyber Command'), wp('African Union Mission to Somalia'), wp('BeiDou'), wp('Drone warfare')],
+  },
+];
