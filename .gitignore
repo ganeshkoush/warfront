@@ -49,3 +49,6 @@ next-env.d.ts
 /warfront-film/*.mp4
 *.tsbuildinfo
 next-env.d.ts
+
+# allow the example env file (fake values only)
+!.env.example

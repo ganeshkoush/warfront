@@ -1,0 +1,182 @@
+# WARFRONT data-expansion ledger
+
+Status per item: `not started` → `drafted` → `verified` (every number re-checked against ≥ 2 sources) → `published` (validated, built, viewed).
+Update this file at the end of every batch. Open questions go in the last column.
+
+Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profile in profiles.ts (+ world profiles). Validator: 0 errors, 129 warnings.
+
+## Phase A — upgrade existing naval and land entries (United States first)
+
+| domain | slug | country | specs now | sources now | status | date | notes / open questions |
+|---|---|---|---|---|---|---|---|
+| land | m113 | United States | 2 | 1 | not started | | |
+| land | m1-abrams | United States | 3 | 1 | not started | | |
+| land | m2-bradley | United States | 2 | 1 | not started | | |
+| land | stryker | United States | 2 | 1 | not started | | |
+| land | hemtt | United States | 2 | 1 | not started | | |
+| land | jltv | United States | 1 | 1 | not started | | |
+| land | m104-wolverine | United States | 2 | 1 | not started | | |
+| land | assault-breacher-vehicle | United States | 2 | 1 | not started | | |
+| naval | gerald-r-ford-class | United States | 4 | 2 | not started | | |
+| naval | nimitz-class | United States | 4 | 2 | not started | | |
+| naval | uss-enterprise-cvn-65 | United States | 3 | 1 | not started | | |
+| naval | arleigh-burke-class | United States | 3 | 2 | not started | | |
+| naval | virginia-class | United States | 2 | 2 | not started | | |
+| naval | uss-nautilus-ssn-571 | United States | 2 | 1 | not started | | |
+| naval | wasp-class | United States | 3 | 2 | not started | | |
+| land | mark-i-tank | United Kingdom | 3 | 1 | not started | | |
+| land | bmp-1 | Soviet Union | 2 | 1 | not started | | |
+| land | leopard-2 | Germany | 3 | 1 | not started | | |
+| land | merkava | Israel | 2 | 1 | not started | | |
+| land | t-90 | Russia | 2 | 1 | not started | | |
+| land | cv90 | Sweden | 2 | 1 | not started | | |
+| land | challenger-2 | United Kingdom | 2 | 1 | not started | | |
+| land | boxer | Germany / Netherlands | 1 | 1 | not started | | |
+| land | k2-black-panther | South Korea | 2 | 1 | not started | | |
+| land | arjun-tank | India | 4 | 1 | not started | | |
+| land | type-99-tank | China | 4 | 1 | not started | | |
+| land | type-10-tank | Japan | 4 | 1 | not started | | |
+| land | altay-tank | Türkiye | 4 | 1 | not started | | |
+| land | leclerc-tank | France | 4 | 1 | not started | | |
+| land | t-72 | Soviet Union | 3 | 1 | not started | | |
+| land | al-khalid-tank | Pakistan / China | 3 | 1 | not started | | |
+| land | ratel-ifv | South Africa | 3 | 1 | not started | | |
+| land | vbtp-mr-guarani | Brazil | 4 | 1 | not started | | |
+| land | patria-amv | Finland | 3 | 1 | not started | | |
+| land | k9-thunder | South Korea | 3 | 1 | not started | | |
+| naval | queen-elizabeth-class | United Kingdom | 4 | 1 | not started | | |
+| naval | ins-vikrant | India | 3 | 1 | not started | | |
+| naval | type-45-destroyer | United Kingdom | 3 | 1 | not started | | |
+| naval | fremm-frigate | France / Italy | 3 | 1 | not started | | |
+| naval | astute-class | United Kingdom | 2 | 1 | not started | | |
+| naval | mistral-class | France | 2 | 1 | not started | | |
+| naval | hms-dreadnought-1906 | United Kingdom | 4 | 1 | not started | | |
+| naval | type-055-destroyer | China | 3 | 1 | not started | | |
+| naval | liaoning-carrier | China | 3 | 1 | not started | | |
+| naval | admiral-kuznetsov | Soviet Union | 3 | 2 | not started | | |
+| naval | izumo-class | Japan | 3 | 1 | not started | | |
+| naval | sejong-the-great-class | South Korea | 3 | 1 | not started | | |
+| naval | kolkata-class | India | 3 | 1 | not started | | |
+| naval | hobart-class | Australia | 3 | 1 | not started | | |
+| naval | valour-class | South Africa | 3 | 1 | not started | | |
+| naval | kalvari-class | India | 3 | 1 | not started | | |
+| naval | riachuelo-class | Brazil | 3 | 1 | not started | | |
+| naval | type-212-submarine | Germany / Italy | 2 | 1 | not started | | |
+
+## Phase A — remaining domains
+
+| domain | slug | country | specs now | sources now | status | date | notes / open questions |
+|---|---|---|---|---|---|---|---|
+| air | f-35-lightning-ii | United States | 5 | 2 | not started | | |
+| air | f-22-raptor | United States | 5 | 2 | not started | | |
+| air | eurofighter-typhoon | Multinational (Europe) | 5 | 1 | not started | | |
+| air | dassault-rafale | France | 12 | 1 | not started | | |
+| air | saab-jas-39-gripen | Sweden | 12 | 1 | not started | | |
+| air | sukhoi-su-57 | Russia | 5 | 1 | not started | | |
+| air | chengdu-j-20 | China | 4 | 1 | not started | | |
+| air | hal-tejas | India | 12 | 1 | not started | | |
+| air | sukhoi-su-30mki | Russia / India | 12 | 1 | not started | | |
+| air | f-16-fighting-falcon | United States | 11 | 1 | not started | | |
+| air | chengdu-j-10 | China | 8 | 1 | not started | | |
+| air | fa-18ef-super-hornet | United States | 4 | 2 | not started | | |
+| air | f-117-nighthawk | United States | 3 | 1 | not started | | |
+| air | b-2-spirit | United States | 4 | 2 | not started | | |
+| air | lockheed-c-130-hercules | United States | 4 | 2 | not started | | |
+| air | boeing-c-17-globemaster-iii | United States | 4 | 2 | not started | | |
+| air | airbus-a400m-atlas | Multinational (Europe) | 5 | 1 | not started | | |
+| air | boeing-e-3-sentry | United States | 3 | 2 | not started | | |
+| air | lockheed-u-2 | United States | 3 | 2 | not started | | |
+| air | lockheed-sr-71-blackbird | United States | 3 | 1 | not started | | |
+| air | boeing-ah-64-apache | United States | 4 | 1 | not started | | |
+| air | sikorsky-uh-60-black-hawk | United States | 4 | 1 | not started | | |
+| air | boeing-ch-47-chinook | United States | 3 | 1 | not started | | |
+| air | general-atomics-mq-9-reaper | United States | 4 | 2 | not started | | |
+| air | northrop-grumman-rq-4-global-hawk | United States | 3 | 2 | not started | | |
+| air | bayraktar-tb2 | Türkiye | 2 | 1 | not started | | |
+| air | northrop-grumman-e-2-hawkeye | United States | 2 | 2 | not started | | |
+| systems | radar-fundamentals | Multiple | 2 | 3 | not started | | |
+| systems | aegis-spy-1 | United States | 2 | 2 | not started | | |
+| systems | gps | United States | 3 | 2 | not started | | |
+| systems | sputnik-1 | Soviet Union | 2 | 1 | not started | | |
+| systems | wideband-global-satcom | United States | 2 | 2 | not started | | |
+| systems | electronic-warfare | Multiple | 1 | 3 | not started | | |
+| systems | codebreaking-colossus | United Kingdom | 2 | 2 | not started | | |
+| systems | arpanet | United States | 2 | 1 | not started | | |
+| systems | cyber-defence | Multiple | 1 | 3 | not started | | |
+| systems | ai-in-defence | Multiple | 1 | 2 | not started | | |
+| systems | missile-defence | Multiple | 2 | 2 | not started | | |
+| systems | iron-dome | Israel | 1 | 1 | not started | | |
+| air | kai-kf-21-boramae | South Korea | 5 | 1 | not started | | |
+| air | kai-t-50-golden-eagle | South Korea | 5 | 1 | not started | | |
+| air | mitsubishi-f-2 | Japan | 5 | 1 | not started | | |
+| air | jf-17-thunder | Pakistan / China | 12 | 1 | not started | | |
+| air | embraer-c-390-millennium | Brazil | 5 | 1 | not started | | |
+| air | embraer-super-tucano | Brazil | 5 | 1 | not started | | |
+| air | kawasaki-c-2 | Japan | 5 | 1 | not started | | |
+| air | kawasaki-p-1 | Japan | 5 | 1 | not started | | |
+| air | shinmaywa-us-2 | Japan | 5 | 1 | not started | | |
+| air | xian-y-20 | China | 5 | 1 | not started | | |
+| air | mil-mi-8 | Soviet Union | 5 | 1 | not started | | |
+| air | hal-prachand | India | 5 | 1 | not started | | |
+| air | hal-dhruv | India | 4 | 1 | not started | | |
+| air | denel-rooivalk | South Africa | 4 | 1 | not started | | |
+| systems | glonass | Soviet Union | 2 | 1 | not started | | |
+| systems | galileo-gnss | Multinational (Europe) | 2 | 1 | not started | | |
+
+## Phase B — country by country
+
+| tier | country | air | naval | land | systems | history | notes / open questions |
+|---|---|---|---|---|---|---|---|
+| 1 | United States | not started | not started | not started | not started | not started | |
+| 1 | China | not started | not started | not started | not started | not started | |
+| 1 | Russia | not started | not started | not started | not started | not started | |
+| 1 | India | not started | not started | not started | not started | not started | |
+| 1 | United Kingdom | not started | not started | not started | not started | not started | |
+| 1 | France | not started | not started | not started | not started | not started | |
+| 1 | Germany | not started | not started | not started | not started | not started | |
+| 1 | Japan | not started | not started | not started | not started | not started | |
+| 1 | South Korea | not started | not started | not started | not started | not started | |
+| 1 | Israel | not started | not started | not started | not started | not started | |
+| 2 | Türkiye | not started | not started | not started | not started | not started | |
+| 2 | Italy | not started | not started | not started | not started | not started | |
+| 2 | Pakistan | not started | not started | not started | not started | not started | |
+| 2 | Brazil | not started | not started | not started | not started | not started | |
+| 2 | Australia | not started | not started | not started | not started | not started | |
+| 2 | Canada | not started | not started | not started | not started | not started | |
+| 2 | Saudi Arabia | not started | not started | not started | not started | not started | |
+| 2 | Iran | not started | not started | not started | not started | not started | |
+| 2 | Poland | not started | not started | not started | not started | not started | |
+| 2 | Spain | not started | not started | not started | not started | not started | |
+| 2 | Ukraine | not started | not started | not started | not started | not started | |
+| 2 | Egypt | not started | not started | not started | not started | not started | |
+| 2 | Taiwan | not started | not started | not started | not started | not started | |
+| 2 | Indonesia | not started | not started | not started | not started | not started | |
+| 2 | Sweden | not started | not started | not started | not started | not started | |
+| 2 | Netherlands | not started | not started | not started | not started | not started | |
+| 2 | Norway | not started | not started | not started | not started | not started | |
+| 2 | Greece | not started | not started | not started | not started | not started | |
+| 2 | United Arab Emirates | not started | not started | not started | not started | not started | |
+| 2 | Singapore | not started | not started | not started | not started | not started | |
+| 2 | South Africa | not started | not started | not started | not started | not started | |
+| 2 | Vietnam | not started | not started | not started | not started | not started | |
+| 2 | Thailand | not started | not started | not started | not started | not started | |
+| 2 | Mexico | not started | not started | not started | not started | not started | |
+| 2 | Argentina | not started | not started | not started | not started | not started | |
+| 3 | Remaining countries with an editorial profile | | | | | | listed when reached |
+| 4 | 126 statistics-only countries (short profiles) | | | | | | |
+| 5 | 25 limited-data countries | | | | | | write only what is reliably public |
+
+## Phase C — history
+
+| item | status | date | notes |
+|---|---|---|---|
+| More events per era (global balance) | not started | | |
+| Wars and conflicts by country | not started | | |
+| Weapons and systems used in each war | not started | | |
+
+## Phase D — connect everything
+
+| item | status | date | notes |
+|---|---|---|---|
+| Country “What it operates” tab from operators[] | not started | | |
+| Search index, filters, Compare, Challenges, Glossary, sitemap | not started | | |

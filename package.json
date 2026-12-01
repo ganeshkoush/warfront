@@ -13,7 +13,8 @@
     "test": "vitest run",
     "data:indicators": "node scripts/build-indicators.mjs",
     "data:conflicts": "node scripts/build-conflicts.mjs",
-    "data:violence": "node scripts/build-violence.mjs"
+    "data:violence": "node scripts/build-violence.mjs",
+    "data:validate": "vitest run src/data/validate.test.ts"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

@@ -1,0 +1,3980 @@
+[
+  {
+    "slug": "f-35-lightning-ii",
+    "name": "F-35 Lightning II",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "United States",
+    "manufacturer": "Lockheed Martin",
+    "year": 2006,
+    "milestone": "First flight 15 Dec 2006",
+    "image": "f35",
+    "summary": "A single-seat, single-engine stealth multirole fighter built in three variants: conventional take-off (F-35A), short take-off/vertical landing (F-35B) and carrier-based (F-35C).",
+    "significance": "The F-35 is the largest fighter programme of its era, developed with international partner nations and exported widely. Its defining idea is sensor fusion — combining radar, infrared and electronic-support data into a single picture for the pilot — rather than raw speed or agility.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.6"
+      },
+      {
+        "label": "Length (F-35A)",
+        "value": "15.7 m"
+      },
+      {
+        "label": "Wingspan (F-35A)",
+        "value": "10.7 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "2015 (F-35B, USMC)"
+      }
+    ],
+    "facts": [
+      "The F-35B combines a lift fan behind the cockpit with a swivelling rear nozzle to land vertically.",
+      "Three variants share one airframe family but differ in wings, landing gear and fuel capacity."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lockheed Martin F-35 Lightning II",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "f-22-raptor",
+    "name": "F-22 Raptor",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "United States",
+    "manufacturer": "Lockheed Martin / Boeing",
+    "year": 1997,
+    "milestone": "First flight 7 Sep 1997",
+    "image": "f22",
+    "summary": "A twin-engine stealth air-superiority fighter and the first operational aircraft of the so-called fifth generation.",
+    "significance": "The F-22 combined low observability, thrust-vectoring engines and supercruise — sustained supersonic flight without afterburner. Production ended in 2011, making it a rare case of a front-line fighter whose fleet was capped well below original plans.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 2.25 (at altitude)"
+      },
+      {
+        "label": "Length",
+        "value": "18.92 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "13.56 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "15 Dec 2005"
+      }
+    ],
+    "facts": [
+      "Pitch-axis thrust vectoring nozzles improve manoeuvrability at low speed and high angles of attack."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lockheed Martin F-22 Raptor",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "eurofighter-typhoon",
+    "name": "Eurofighter Typhoon",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "Multinational (Europe)",
+    "manufacturer": "Eurofighter GmbH",
+    "year": 1994,
+    "milestone": "First flight 27 Mar 1994",
+    "image": "typhoon",
+    "summary": "A twin-engine, canard-delta multirole fighter developed jointly by the United Kingdom, Germany, Italy and Spain.",
+    "significance": "The Typhoon is one of Europe’s largest collaborative defence programmes, with work shared across national industries. Its aerodynamically unstable canard-delta layout relies on fly-by-wire flight control for agility.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 or 2"
+      },
+      {
+        "label": "Max speed",
+        "value": "2,495 km/h"
+      },
+      {
+        "label": "Length",
+        "value": "15.96 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "10.95 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "4 Aug 2003"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Eurofighter Typhoon",
+        "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon"
+      }
+    ]
+  },
+  {
+    "slug": "dassault-rafale",
+    "name": "Dassault Rafale",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "France",
+    "manufacturer": "Dassault Aviation",
+    "year": 1986,
+    "milestone": "Demonstrator first flight 4 Jul 1986",
+    "image": "rafale",
+    "summary": "A twin-engine \"omnirole\" fighter flown by both the French Air and Space Force and the French Navy from the carrier Charles de Gaulle.",
+    "significance": "France chose to develop the Rafale nationally after leaving the multinational programme that became the Typhoon. A single type was designed to replace several specialised aircraft, covering air defence, strike, reconnaissance and the airborne nuclear deterrent role.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 or 2"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.8 (high altitude)"
+      },
+      {
+        "label": "Length",
+        "value": "15.27 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "10.90 m"
+      },
+      {
+        "label": "Height",
+        "value": "5.34 m"
+      },
+      {
+        "label": "Wing area",
+        "value": "45.7 m²"
+      },
+      {
+        "label": "Empty weight",
+        "value": "9,850 kg (C) · 10,300 kg (B) · 10,600 kg (M)"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "24,500 kg"
+      },
+      {
+        "label": "Engines",
+        "value": "2 × Snecma M88-4e turbofan, 50 kN dry / 75 kN with afterburner each"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "15,835 m"
+      },
+      {
+        "label": "g limits",
+        "value": "+9 / −3.6"
+      },
+      {
+        "label": "Entered service",
+        "value": "18 May 2001 (navy)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Dassault Rafale",
+        "url": "https://en.wikipedia.org/wiki/Dassault_Rafale"
+      }
+    ]
+  },
+  {
+    "slug": "saab-jas-39-gripen",
+    "name": "Saab JAS 39 Gripen",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "Sweden",
+    "manufacturer": "Saab AB",
+    "year": 1988,
+    "milestone": "First flight 9 Dec 1988",
+    "image": "gripen",
+    "summary": "A light single-engine multirole fighter designed to operate from dispersed road bases with small ground crews.",
+    "significance": "The Gripen reflects Sweden’s Cold War doctrine of dispersal: aircraft that could be refuelled and rearmed on public roads by conscript teams in minutes. The JAS designation stands for the Swedish words for fighter, attack and reconnaissance.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 (C) / 2 (D)"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 2"
+      },
+      {
+        "label": "Length",
+        "value": "14.9 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "8.4 m"
+      },
+      {
+        "label": "Height",
+        "value": "4.5 m"
+      },
+      {
+        "label": "Wing area",
+        "value": "30 m²"
+      },
+      {
+        "label": "Empty weight",
+        "value": "6,800 kg (C)"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "14,000 kg (C) · 16,500 kg (E)"
+      },
+      {
+        "label": "Engine",
+        "value": "1 × Volvo RM12 turbofan, 54 kN dry / 80.5 kN with afterburner (C/D)"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "15,240 m"
+      },
+      {
+        "label": "g limits",
+        "value": "+9 / −3"
+      },
+      {
+        "label": "Entered service",
+        "value": "9 Jun 1996"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Saab JAS 39 Gripen",
+        "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen"
+      }
+    ]
+  },
+  {
+    "slug": "sukhoi-su-57",
+    "name": "Sukhoi Su-57",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "Russia",
+    "manufacturer": "Sukhoi (United Aircraft Corporation)",
+    "year": 2010,
+    "milestone": "First flight 29 Jan 2010",
+    "image": "su57",
+    "summary": "Russia’s twin-engine fifth-generation multirole fighter, developed from the T-50 prototype programme.",
+    "significance": "The Su-57 is Russia’s first stealth-oriented fighter. Its development and production have been slower than originally announced, and published figures are largely manufacturer claims.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 2.0",
+        "estimate": true
+      },
+      {
+        "label": "Length",
+        "value": "20.1 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "14.1 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "2020"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sukhoi Su-57",
+        "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57"
+      }
+    ]
+  },
+  {
+    "slug": "chengdu-j-20",
+    "name": "Chengdu J-20",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "China",
+    "manufacturer": "Chengdu Aircraft Corporation",
+    "year": 2011,
+    "milestone": "First flight 11 Jan 2011",
+    "image": "j20",
+    "summary": "A twin-engine stealth fighter operated by the People’s Liberation Army Air Force.",
+    "significance": "The J-20 made China the third country to field an operational stealth fighter. Official specifications are not published; dimensions below are external estimates.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1"
+      },
+      {
+        "label": "Length",
+        "value": "c. 21.2 m",
+        "estimate": true
+      },
+      {
+        "label": "Wingspan",
+        "value": "c. 13.0 m",
+        "estimate": true
+      },
+      {
+        "label": "Entered service",
+        "value": "2017"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Chengdu J-20",
+        "url": "https://en.wikipedia.org/wiki/Chengdu_J-20"
+      }
+    ]
+  },
+  {
+    "slug": "hal-tejas",
+    "name": "HAL Tejas",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "India",
+    "manufacturer": "Hindustan Aeronautics Limited",
+    "year": 2001,
+    "milestone": "First flight 4 Jan 2001",
+    "image": "tejas",
+    "summary": "A light, single-engine, tailless delta multirole fighter developed in India.",
+    "significance": "Tejas is the centrepiece of India’s effort to build an indigenous combat-aircraft industry, with composite structures and a quadruplex fly-by-wire system developed domestically.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 or 2"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.8"
+      },
+      {
+        "label": "Length",
+        "value": "13.2 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "8.2 m"
+      },
+      {
+        "label": "Height",
+        "value": "4.4 m"
+      },
+      {
+        "label": "Wing area",
+        "value": "38.4 m²"
+      },
+      {
+        "label": "Empty weight",
+        "value": "6,560 kg"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "13,500 kg"
+      },
+      {
+        "label": "Engine",
+        "value": "1 × GE F404-GE-IN20 turbofan, 85 kN with afterburner"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "16,000 m"
+      },
+      {
+        "label": "g limits",
+        "value": "+9 / −3.5"
+      },
+      {
+        "label": "Entered service",
+        "value": "17 Jan 2015"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — HAL Tejas",
+        "url": "https://en.wikipedia.org/wiki/HAL_Tejas"
+      }
+    ]
+  },
+  {
+    "slug": "sukhoi-su-30mki",
+    "name": "Sukhoi Su-30MKI",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "Russia / India",
+    "manufacturer": "Hindustan Aeronautics Limited (licence-built; Sukhoi design)",
+    "year": 1997,
+    "milestone": "Su-30MK first flight 1 Jul 1997",
+    "image": "su30mki",
+    "summary": "A two-seat, twin-engine heavy multirole fighter developed by Sukhoi for India and built under licence by HAL.",
+    "significance": "Derived from the Su-27, the Su-30MKI added canard foreplanes and thrust-vectoring engine nozzles, with avionics from Russia, India, Israel and France. With nearly 260 in service by 2020, it is considered the backbone of the Indian Air Force’s fighter fleet.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 2.0 (high altitude)"
+      },
+      {
+        "label": "Length",
+        "value": "21.94 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "14.7 m"
+      },
+      {
+        "label": "Height",
+        "value": "6.36 m"
+      },
+      {
+        "label": "Wing area",
+        "value": "62 m²"
+      },
+      {
+        "label": "Empty weight",
+        "value": "18,400 kg"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "38,800 kg"
+      },
+      {
+        "label": "Engines",
+        "value": "2 × Lyulka AL-31FP turbofan with thrust vectoring, 123 kN with afterburner each"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "17,300 m"
+      },
+      {
+        "label": "g limits",
+        "value": "+9"
+      },
+      {
+        "label": "Entered service",
+        "value": "27 Sep 2002"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sukhoi Su-30MKI",
+        "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI"
+      }
+    ]
+  },
+  {
+    "slug": "f-16-fighting-falcon",
+    "name": "F-16 Fighting Falcon",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "United States",
+    "manufacturer": "General Dynamics, later Lockheed Martin",
+    "year": 1974,
+    "milestone": "Official first flight 2 Feb 1974",
+    "image": "f16",
+    "summary": "A single-engine multirole fighter that grew out of the US Air Force’s Lightweight Fighter programme. About 2,100 remain in service — roughly 15% of all active combat aircraft.",
+    "significance": "With 4,604 built and production restarted in 2019, the F-16 has been flown by the US Air Force and 25 other users. Its key features include a frameless bubble canopy for visibility, a side-stick controller and an ejection seat reclined 30 degrees to help the pilot tolerate high g.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 (D, F: 2)"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 2.05 (high altitude, clean)"
+      },
+      {
+        "label": "Length",
+        "value": "15.06 m (49 ft 5 in)"
+      },
+      {
+        "label": "Wingspan",
+        "value": "9.96 m (32 ft 8 in)"
+      },
+      {
+        "label": "Wing area",
+        "value": "27.9 m² (300 sq ft)"
+      },
+      {
+        "label": "Empty weight",
+        "value": "8,573 kg (18,900 lb)"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "19,187 kg (42,300 lb)"
+      },
+      {
+        "label": "Engine",
+        "value": "1 × GE F110-GE-129 turbofan (Block 50), 131 kN (29,500 lbf) with afterburner"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "15,240 m (50,000 ft)"
+      },
+      {
+        "label": "g limits",
+        "value": "+9"
+      },
+      {
+        "label": "Entered service",
+        "value": "17 Aug 1978"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — General Dynamics F-16 Fighting Falcon",
+        "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+      }
+    ]
+  },
+  {
+    "slug": "chengdu-j-10",
+    "name": "Chengdu J-10",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "China",
+    "manufacturer": "Chengdu Aircraft Corporation",
+    "year": 1998,
+    "milestone": "First flight 23 Mar 1998",
+    "image": "j10",
+    "summary": "A single-engine, delta-wing multirole fighter with canards, flown by China’s air force and exported to Pakistan and Uzbekistan.",
+    "significance": "An unusually high share of the J-10’s technology and parts was new when it was developed. The J-10A entered production with the Russian AL-31FN engine; later J-10Cs use the Chinese WS-10B. Official specifications are not published; the figures below are external estimates for the J-10C.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 (J-10S: 2)"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.8",
+        "estimate": true
+      },
+      {
+        "label": "Length",
+        "value": "16.9 m",
+        "estimate": true
+      },
+      {
+        "label": "Wingspan",
+        "value": "9.8 m",
+        "estimate": true
+      },
+      {
+        "label": "Height",
+        "value": "5.7 m",
+        "estimate": true
+      },
+      {
+        "label": "Wing area",
+        "value": "37 m²",
+        "estimate": true
+      },
+      {
+        "label": "Engine",
+        "value": "1 × WS-10B turbofan (J-10C)"
+      },
+      {
+        "label": "Entered service",
+        "value": "2004"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Chengdu J-10",
+        "url": "https://en.wikipedia.org/wiki/Chengdu_J-10"
+      }
+    ]
+  },
+  {
+    "slug": "fa-18ef-super-hornet",
+    "name": "F/A-18E/F Super Hornet",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "United States",
+    "manufacturer": "Boeing",
+    "year": 1995,
+    "milestone": "First flight 29 Nov 1995",
+    "image": "superhornet",
+    "summary": "A twin-engine carrier-based multirole fighter, larger and longer-ranged than the original F/A-18 Hornet.",
+    "significance": "The Super Hornet became the backbone of US Navy carrier air wings in the 2000s. Its \"F/A\" designation signals the dual fighter/attack role that carrier decks, short of space, have always demanded.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 (E) / 2 (F)"
+      },
+      {
+        "label": "Length",
+        "value": "18.31 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "13.62 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "1999"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Boeing F/A-18E/F Super Hornet",
+        "url": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "f-117-nighthawk",
+    "name": "F-117 Nighthawk",
+    "domain": "air",
+    "category": "Attack",
+    "country": "United States",
+    "manufacturer": "Lockheed",
+    "year": 1981,
+    "milestone": "First flight 18 Jun 1981",
+    "image": "f117",
+    "summary": "The first operational aircraft designed around low radar observability, using flat faceted surfaces to deflect radar energy.",
+    "significance": "Kept secret until 1988, the F-117 was shaped by the computing limits of the 1970s: designers could only calculate radar reflections for flat panels, which produced its unmistakable faceted form. It flew prominently in the 1991 Gulf War and was retired from front-line service in 2008.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1"
+      },
+      {
+        "label": "Entered service",
+        "value": "1983"
+      },
+      {
+        "label": "Retired",
+        "value": "2008"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lockheed F-117 Nighthawk",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+      }
+    ]
+  },
+  {
+    "slug": "b-2-spirit",
+    "name": "B-2 Spirit",
+    "domain": "air",
+    "category": "Bomber",
+    "country": "United States",
+    "manufacturer": "Northrop (Northrop Grumman)",
+    "year": 1989,
+    "milestone": "First flight 17 Jul 1989",
+    "image": "b2",
+    "summary": "A flying-wing strategic bomber designed for low observability. Only 21 were built.",
+    "significance": "The B-2 revived the flying-wing concept Northrop had explored in the 1940s, now made controllable by computer flight controls. The end of the Cold War cut planned production drastically, making it one of the costliest aircraft per unit ever built.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Length",
+        "value": "21.0 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "52.4 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "1 Jan 1997"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Northrop B-2 Spirit",
+        "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "lockheed-c-130-hercules",
+    "name": "C-130 Hercules",
+    "domain": "air",
+    "category": "Transport",
+    "country": "United States",
+    "manufacturer": "Lockheed / Lockheed Martin",
+    "year": 1954,
+    "milestone": "First flight 23 Aug 1954",
+    "image": "c130",
+    "summary": "A four-engine turboprop tactical transport able to operate from short, unprepared airstrips.",
+    "significance": "In continuous production since the 1950s, the Hercules is one of the longest-serving military aircraft designs in history and has been operated by dozens of air forces for cargo, paratroop, medical evacuation, firefighting and humanitarian relief.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "5 (typical)"
+      },
+      {
+        "label": "Length (C-130H)",
+        "value": "29.8 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "40.4 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "Dec 1956"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lockheed C-130 Hercules",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "boeing-c-17-globemaster-iii",
+    "name": "C-17 Globemaster III",
+    "domain": "air",
+    "category": "Transport",
+    "country": "United States",
+    "manufacturer": "McDonnell Douglas / Boeing",
+    "year": 1991,
+    "milestone": "First flight 15 Sep 1991",
+    "image": "c17",
+    "summary": "A large four-engine jet transport designed to deliver outsized cargo directly to short, austere airfields.",
+    "significance": "The C-17 blurred the line between strategic (intercontinental) and tactical (theatre) airlift. Its ability to land heavy loads on short runways changed how armed forces plan rapid deployments and disaster relief.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 (2 pilots, loadmaster)"
+      },
+      {
+        "label": "Length",
+        "value": "53.0 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "51.75 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "17 Jan 1995"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Boeing C-17 Globemaster III",
+        "url": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "airbus-a400m-atlas",
+    "name": "Airbus A400M Atlas",
+    "domain": "air",
+    "category": "Transport",
+    "country": "Multinational (Europe)",
+    "manufacturer": "Airbus Defence and Space",
+    "year": 2009,
+    "milestone": "First flight 11 Dec 2009",
+    "image": "a400m",
+    "summary": "A four-engine turboprop military transport developed for several European nations.",
+    "significance": "The A400M sits between the C-130 and C-17 in size. Its contra-rotating propeller pairs and multinational development reflect Europe’s attempt to build a shared airlift capability.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 or 4"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 0.72"
+      },
+      {
+        "label": "Length",
+        "value": "45.1 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "42.4 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "2013"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Airbus A400M Atlas",
+        "url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas"
+      }
+    ]
+  },
+  {
+    "slug": "boeing-e-3-sentry",
+    "name": "E-3 Sentry (AWACS)",
+    "domain": "air",
+    "category": "Surveillance",
+    "country": "United States",
+    "manufacturer": "Boeing",
+    "year": 1976,
+    "milestone": "E-3 first flight 25 May 1976",
+    "image": "e3",
+    "summary": "An airborne warning and control aircraft based on the Boeing 707, carrying a rotating radar dome above the fuselage.",
+    "significance": "Raising a radar to cruising altitude extends its horizon far beyond ground-based sets. AWACS aircraft turned air surveillance and battle management into a mobile, airborne function; NATO operates its own E-3 fleet.",
+    "specs": [
+      {
+        "label": "Base airframe",
+        "value": "Boeing 707-320"
+      },
+      {
+        "label": "Rotodome diameter",
+        "value": "9.1 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "Mar 1977"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Boeing E-3 Sentry",
+        "url": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "lockheed-u-2",
+    "name": "Lockheed U-2",
+    "domain": "air",
+    "category": "Reconnaissance",
+    "country": "United States",
+    "manufacturer": "Lockheed Skunk Works",
+    "year": 1955,
+    "milestone": "First flight 1 Aug 1955",
+    "image": "u2",
+    "summary": "A single-seat, very-high-altitude reconnaissance aircraft with a glider-like wing.",
+    "significance": "The U-2 was a central instrument of Cold War intelligence; the 1960 shoot-down of a U-2 over the Soviet Union and U-2 photographs of missile sites in Cuba in 1962 are landmark moments of the period. It remains in service decades later.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "Above 70,000 ft (21 km)"
+      },
+      {
+        "label": "Entered service",
+        "value": "1956"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lockheed U-2",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_U-2"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "lockheed-sr-71-blackbird",
+    "name": "SR-71 Blackbird",
+    "domain": "air",
+    "category": "Reconnaissance",
+    "country": "United States",
+    "manufacturer": "Lockheed",
+    "year": 1964,
+    "milestone": "First flight 22 Dec 1964",
+    "image": "sr71",
+    "summary": "A strategic reconnaissance aircraft that cruised above Mach 3, built largely from titanium to withstand aerodynamic heating.",
+    "significance": "The SR-71 remains the fastest air-breathing crewed aircraft to have entered operational service. Its retirement in the 1990s marked the shift of strategic reconnaissance towards satellites and uncrewed aircraft.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2 (pilot, RSO)"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 3.2 (operational limit)"
+      },
+      {
+        "label": "Entered service",
+        "value": "Jan 1966"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Lockheed SR-71 Blackbird",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+      }
+    ]
+  },
+  {
+    "slug": "boeing-ah-64-apache",
+    "name": "AH-64 Apache",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "United States",
+    "manufacturer": "Hughes / McDonnell Douglas / Boeing",
+    "year": 1975,
+    "milestone": "First flight 30 Sep 1975",
+    "image": "ah64",
+    "summary": "A twin-engine attack helicopter with a tandem cockpit for pilot and co-pilot/gunner.",
+    "significance": "Designed in the Cold War as an anti-armour helicopter, the Apache became the standard attack helicopter of the US Army and many allies. The AH-64D introduced the distinctive mast-mounted Longbow radar.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Length",
+        "value": "17.73 m"
+      },
+      {
+        "label": "Main rotor diameter",
+        "value": "14.63 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "Apr 1986"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Boeing AH-64 Apache",
+        "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache"
+      }
+    ]
+  },
+  {
+    "slug": "sikorsky-uh-60-black-hawk",
+    "name": "UH-60 Black Hawk",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "United States",
+    "manufacturer": "Sikorsky Aircraft",
+    "year": 1974,
+    "milestone": "First flight 17 Oct 1974",
+    "image": "uh60",
+    "summary": "A four-blade, twin-engine medium-lift utility helicopter.",
+    "significance": "The Black Hawk replaced the Vietnam-era UH-1 \"Huey\" as the US Army’s tactical transport helicopter and has been adapted for medical evacuation, search and rescue and special operations worldwide.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2 pilots + 2 crew"
+      },
+      {
+        "label": "Length",
+        "value": "19.76 m"
+      },
+      {
+        "label": "Main rotor diameter",
+        "value": "16.36 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "1979"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sikorsky UH-60 Black Hawk",
+        "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
+      }
+    ]
+  },
+  {
+    "slug": "boeing-ch-47-chinook",
+    "name": "CH-47 Chinook",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "United States",
+    "manufacturer": "Boeing (originally Boeing Vertol)",
+    "year": 1961,
+    "milestone": "First flight 21 Sep 1961",
+    "image": "ch47",
+    "summary": "A tandem-rotor heavy-lift helicopter.",
+    "significance": "Two counter-rotating rotors remove the need for a tail rotor, so all engine power goes into lift. More than six decades after its first flight, upgraded Chinooks remain in production and front-line service.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Rotor diameter",
+        "value": "18.29 m (each)"
+      },
+      {
+        "label": "Entered service",
+        "value": "1962"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Boeing CH-47 Chinook",
+        "url": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook"
+      }
+    ]
+  },
+  {
+    "slug": "general-atomics-mq-9-reaper",
+    "name": "MQ-9 Reaper",
+    "domain": "air",
+    "category": "Unmanned",
+    "country": "United States",
+    "manufacturer": "General Atomics Aeronautical Systems",
+    "year": 2001,
+    "milestone": "First flight 2 Feb 2001",
+    "image": "mq9",
+    "summary": "A medium-altitude, long-endurance remotely piloted aircraft, flown by a pilot and sensor operator from a ground station.",
+    "significance": "Developed from the MQ-1 Predator, the Reaper normalised persistent remotely piloted operations. Its use has also driven sustained public, legal and ethical debate about remote warfare.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "0 onboard / 2 in ground station"
+      },
+      {
+        "label": "Length",
+        "value": "11 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "20 m"
+      },
+      {
+        "label": "Entered service",
+        "value": "1 May 2007"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — General Atomics MQ-9 Reaper",
+        "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "northrop-grumman-rq-4-global-hawk",
+    "name": "RQ-4 Global Hawk",
+    "domain": "air",
+    "category": "Unmanned",
+    "country": "United States",
+    "manufacturer": "Northrop Grumman",
+    "year": 1998,
+    "milestone": "First flight 28 Feb 1998",
+    "image": "rq4",
+    "summary": "A high-altitude, long-endurance uncrewed surveillance aircraft.",
+    "significance": "With a wingspan wider than many airliners, the Global Hawk was designed to stay aloft for more than a day, taking on a share of the high-altitude reconnaissance mission long associated with the U-2.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "None onboard"
+      },
+      {
+        "label": "Length (RQ-4B)",
+        "value": "14.5 m"
+      },
+      {
+        "label": "Wingspan (RQ-4B)",
+        "value": "39.9 m"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Northrop Grumman RQ-4 Global Hawk",
+        "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk"
+      },
+      {
+        "label": "U.S. Air Force — Fact Sheets",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+      }
+    ]
+  },
+  {
+    "slug": "bayraktar-tb2",
+    "name": "Bayraktar TB2",
+    "domain": "air",
+    "category": "Unmanned",
+    "country": "Türkiye",
+    "manufacturer": "Baykar",
+    "year": 2014,
+    "milestone": "First flight Aug 2014",
+    "image": "tb2",
+    "summary": "A medium-altitude, long-endurance uncrewed aircraft developed by the Turkish company Baykar.",
+    "significance": "The TB2 has been exported to many countries and drew wide attention in conflicts from 2020 onwards as a comparatively low-cost armed drone — a marker of how uncrewed aviation has spread beyond a handful of major powers.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "None onboard"
+      },
+      {
+        "label": "Manufacturer",
+        "value": "Baykar"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Baykar Bayraktar TB2",
+        "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2"
+      }
+    ]
+  },
+  {
+    "slug": "northrop-grumman-e-2-hawkeye",
+    "name": "E-2 Hawkeye",
+    "domain": "air",
+    "category": "Surveillance",
+    "country": "United States",
+    "manufacturer": "Grumman / Northrop Grumman",
+    "year": 1960,
+    "milestone": "First flight 21 Oct 1960",
+    "image": "e2d",
+    "summary": "A twin-turboprop carrier-based airborne early warning aircraft with a rotating radar dome.",
+    "significance": "The Hawkeye gives a carrier group its long-range \"eyes\". It is one of the few fixed-wing radar aircraft designed to launch by catapult and land by arrested recovery on a carrier deck. The E-2D is the current variant.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "5"
+      },
+      {
+        "label": "Current variant",
+        "value": "E-2D Advanced Hawkeye"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Northrop Grumman E-2 Hawkeye",
+        "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "gerald-r-ford-class",
+    "name": "Gerald R. Ford class",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "United States",
+    "manufacturer": "Newport News Shipbuilding (HII)",
+    "year": 2017,
+    "milestone": "Lead ship commissioned 22 Jul 2017",
+    "image": "ford",
+    "summary": "The US Navy’s newest class of nuclear-powered aircraft carrier, succeeding the Nimitz class.",
+    "significance": "The Ford class replaced steam catapults with the Electromagnetic Aircraft Launch System (EMALS) and introduced Advanced Arresting Gear, redesigned flight-deck layouts and a new reactor plant generating far more electrical power than its predecessors.",
+    "specs": [
+      {
+        "label": "Displacement",
+        "value": "c. 100,000 t (full load)"
+      },
+      {
+        "label": "Length",
+        "value": "337 m"
+      },
+      {
+        "label": "Propulsion",
+        "value": "2 × A1B nuclear reactors"
+      },
+      {
+        "label": "Launch system",
+        "value": "EMALS (electromagnetic)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Gerald R. Ford-class aircraft carrier",
+        "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "nimitz-class",
+    "name": "Nimitz class",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "United States",
+    "manufacturer": "Newport News Shipbuilding",
+    "year": 1975,
+    "milestone": "Lead ship commissioned 3 May 1975",
+    "image": "nimitz",
+    "summary": "A class of ten nuclear-powered aircraft carriers that formed the core of US naval aviation from the late Cold War onwards.",
+    "significance": "For decades the Nimitz-class ships were the largest warships in the world. Nuclear propulsion gives them effectively unlimited range between refuellings, which take place roughly once in their service life.",
+    "specs": [
+      {
+        "label": "Ships",
+        "value": "10"
+      },
+      {
+        "label": "Displacement",
+        "value": "c. 100,000 t (full load)"
+      },
+      {
+        "label": "Length",
+        "value": "332.8 m"
+      },
+      {
+        "label": "Propulsion",
+        "value": "2 × A4W nuclear reactors"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Nimitz-class aircraft carrier",
+        "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "queen-elizabeth-class",
+    "name": "Queen Elizabeth class",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "United Kingdom",
+    "manufacturer": "Aircraft Carrier Alliance",
+    "year": 2017,
+    "milestone": "HMS Queen Elizabeth commissioned 7 Dec 2017",
+    "image": "qe",
+    "summary": "Two conventionally powered aircraft carriers — HMS Queen Elizabeth and HMS Prince of Wales — operating F-35B jets from a ski-jump bow.",
+    "significance": "The largest warships ever built for the Royal Navy. Their twin-island design separates ship navigation (forward island) from flight-deck control (aft island), an unusual arrangement among modern carriers.",
+    "specs": [
+      {
+        "label": "Ships",
+        "value": "2"
+      },
+      {
+        "label": "Displacement",
+        "value": "c. 65,000 t (design)"
+      },
+      {
+        "label": "Length",
+        "value": "284 m"
+      },
+      {
+        "label": "Air wing",
+        "value": "F-35B, helicopters (STOVL)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Queen Elizabeth-class aircraft carrier",
+        "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth-class_aircraft_carrier"
+      }
+    ]
+  },
+  {
+    "slug": "ins-vikrant",
+    "name": "INS Vikrant",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "India",
+    "manufacturer": "Cochin Shipyard",
+    "year": 2022,
+    "milestone": "Commissioned 2 Sep 2022",
+    "image": "vikrant",
+    "summary": "The first aircraft carrier designed and built in India, operating aircraft using a ski-jump and arrested recovery (STOBAR).",
+    "significance": "Vikrant made India one of a small group of nations able to design and build a carrier domestically. It shares its name with India’s first carrier, acquired from Britain and commissioned in 1961.",
+    "specs": [
+      {
+        "label": "Displacement",
+        "value": "c. 45,000 t"
+      },
+      {
+        "label": "Length",
+        "value": "262.5 m"
+      },
+      {
+        "label": "Configuration",
+        "value": "STOBAR"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — INS Vikrant (2013)",
+        "url": "https://en.wikipedia.org/wiki/INS_Vikrant_(2013)"
+      }
+    ]
+  },
+  {
+    "slug": "uss-enterprise-cvn-65",
+    "name": "USS Enterprise (CVN-65)",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "United States",
+    "manufacturer": "Newport News Shipbuilding",
+    "year": 1961,
+    "milestone": "Commissioned 25 Nov 1961",
+    "image": "enterprise",
+    "summary": "The world’s first nuclear-powered aircraft carrier.",
+    "significance": "Enterprise proved nuclear propulsion at carrier scale, using eight reactors — more than any other warship. She served for 51 years before inactivation in 2012.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "342 m"
+      },
+      {
+        "label": "Propulsion",
+        "value": "8 × A2W nuclear reactors"
+      },
+      {
+        "label": "Inactivated",
+        "value": "1 Dec 2012"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — USS Enterprise (CVN-65)",
+        "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)"
+      }
+    ]
+  },
+  {
+    "slug": "arleigh-burke-class",
+    "name": "Arleigh Burke class",
+    "domain": "naval",
+    "category": "Destroyer",
+    "country": "United States",
+    "manufacturer": "Bath Iron Works / Ingalls Shipbuilding",
+    "year": 1991,
+    "milestone": "Lead ship commissioned 4 Jul 1991",
+    "image": "burke",
+    "summary": "A large class of guided-missile destroyers built around the Aegis combat system and SPY-1 phased-array radar.",
+    "significance": "Built in successive \"flights\" over more than three decades, the class became the most numerous large surface combatant of the post-Cold War US Navy, providing air defence, anti-submarine and land-attack capabilities.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "c. 155 m"
+      },
+      {
+        "label": "Combat system",
+        "value": "Aegis / AN/SPY-1D"
+      },
+      {
+        "label": "Propulsion",
+        "value": "4 × gas turbines"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Arleigh Burke-class destroyer",
+        "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "type-45-destroyer",
+    "name": "Type 45 destroyer",
+    "domain": "naval",
+    "category": "Destroyer",
+    "country": "United Kingdom",
+    "manufacturer": "BAE Systems",
+    "year": 2009,
+    "milestone": "HMS Daring commissioned 23 Jul 2009",
+    "image": "type45",
+    "summary": "Six air-defence destroyers of the Royal Navy, known as the Daring class.",
+    "significance": "Designed primarily to defend a task group against air attack, the Type 45 carries the SAMPSON radar high on its foremast and uses an integrated electric propulsion system.",
+    "specs": [
+      {
+        "label": "Ships",
+        "value": "6"
+      },
+      {
+        "label": "Length",
+        "value": "152.4 m"
+      },
+      {
+        "label": "Primary role",
+        "value": "Area air defence"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Type 45 destroyer",
+        "url": "https://en.wikipedia.org/wiki/Type_45_destroyer"
+      }
+    ]
+  },
+  {
+    "slug": "fremm-frigate",
+    "name": "FREMM frigate",
+    "domain": "naval",
+    "category": "Frigate",
+    "country": "France / Italy",
+    "manufacturer": "Naval Group / Fincantieri",
+    "year": 2012,
+    "milestone": "First ship commissioned 2012",
+    "image": "fremm",
+    "summary": "A Franco-Italian family of multipurpose frigates built in national variants.",
+    "significance": "FREMM (\"frégate européenne multi-mission\") shows how allied navies share hull design and development costs while fitting national weapons and sensors. The design also formed the basis of the US Navy’s Constellation-class frigate.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "142–144 m (by national variant)"
+      },
+      {
+        "label": "Displacement",
+        "value": "c. 6,000 t",
+        "estimate": true
+      },
+      {
+        "label": "Roles",
+        "value": "Anti-submarine, air defence, general purpose"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — FREMM multipurpose frigate",
+        "url": "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate"
+      }
+    ]
+  },
+  {
+    "slug": "virginia-class",
+    "name": "Virginia class",
+    "domain": "naval",
+    "category": "Submarine",
+    "country": "United States",
+    "manufacturer": "General Dynamics Electric Boat / HII",
+    "year": 2004,
+    "milestone": "Lead boat commissioned 23 Oct 2004",
+    "image": "virginia",
+    "summary": "Nuclear-powered fast-attack submarines designed for both open-ocean and coastal operations.",
+    "significance": "Virginia-class boats replaced traditional periscopes with non-penetrating photonics masts and were designed for modular construction. The class is central to the AUKUS arrangement announced in 2021.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "115 m (early blocks)"
+      },
+      {
+        "label": "Propulsion",
+        "value": "S9G nuclear reactor, pump-jet"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Virginia-class submarine",
+        "url": "https://en.wikipedia.org/wiki/Virginia-class_submarine"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "astute-class",
+    "name": "Astute class",
+    "domain": "naval",
+    "category": "Submarine",
+    "country": "United Kingdom",
+    "manufacturer": "BAE Systems",
+    "year": 2010,
+    "milestone": "HMS Astute commissioned 27 Aug 2010",
+    "image": "astute",
+    "summary": "The Royal Navy’s nuclear-powered attack submarines.",
+    "significance": "The Astute class reactor is designed to last the boat’s entire service life without refuelling — a design choice that removes one of the longest and costliest maintenance periods in a submarine’s life.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "97 m"
+      },
+      {
+        "label": "Propulsion",
+        "value": "PWR2 nuclear reactor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Astute-class submarine",
+        "url": "https://en.wikipedia.org/wiki/Astute-class_submarine"
+      }
+    ]
+  },
+  {
+    "slug": "uss-nautilus-ssn-571",
+    "name": "USS Nautilus (SSN-571)",
+    "domain": "naval",
+    "category": "Submarine",
+    "country": "United States",
+    "manufacturer": "Electric Boat",
+    "year": 1954,
+    "milestone": "Commissioned 30 Sep 1954",
+    "image": "nautilus",
+    "summary": "The world’s first operational nuclear-powered submarine.",
+    "significance": "On 17 January 1955 Nautilus signalled \"underway on nuclear power\". In August 1958 she became the first vessel to reach the North Pole submerged — proving that a true submarine, independent of the surface, was now possible.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "97 m"
+      },
+      {
+        "label": "Decommissioned",
+        "value": "1980 (now a museum ship)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — USS Nautilus (SSN-571)",
+        "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+      }
+    ]
+  },
+  {
+    "slug": "wasp-class",
+    "name": "Wasp class",
+    "domain": "naval",
+    "category": "Amphibious",
+    "country": "United States",
+    "manufacturer": "Ingalls Shipbuilding",
+    "year": 1989,
+    "milestone": "Lead ship commissioned 29 Jul 1989",
+    "image": "wasp",
+    "summary": "Amphibious assault ships combining a full-length flight deck with a floodable well deck for landing craft.",
+    "significance": "Ships like the Wasp class resemble small aircraft carriers but are built around moving people and equipment ashore by air and sea — tiltrotors and helicopters above, landing craft below.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "257 m"
+      },
+      {
+        "label": "Displacement",
+        "value": "c. 41,000 t"
+      },
+      {
+        "label": "Aviation",
+        "value": "MV-22, helicopters, AV-8B / F-35B"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Wasp-class amphibious assault ship",
+        "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship"
+      },
+      {
+        "label": "U.S. Navy — Fact Files",
+        "url": "https://www.navy.mil/Resources/Fact-Files/"
+      }
+    ]
+  },
+  {
+    "slug": "mistral-class",
+    "name": "Mistral class",
+    "domain": "naval",
+    "category": "Amphibious",
+    "country": "France",
+    "manufacturer": "DCNS / STX France",
+    "year": 2006,
+    "milestone": "Lead ship commissioned 2006",
+    "image": "mistral",
+    "summary": "Helicopter landing docks of the French Navy, combining a flight deck, well deck and hospital facilities.",
+    "significance": "Built partly to commercial standards to reduce cost, the Mistrals are as useful for evacuation and disaster relief as for amphibious operations — an example of how navies design for a wide spectrum of tasks.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "199 m"
+      },
+      {
+        "label": "Displacement",
+        "value": "c. 21,000 t (full load)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Mistral-class landing helicopter dock",
+        "url": "https://en.wikipedia.org/wiki/Mistral-class_landing_helicopter_dock"
+      }
+    ]
+  },
+  {
+    "slug": "hms-dreadnought-1906",
+    "name": "HMS Dreadnought (1906)",
+    "domain": "naval",
+    "category": "Historic",
+    "country": "United Kingdom",
+    "manufacturer": "HM Dockyard Portsmouth",
+    "year": 1906,
+    "milestone": "Commissioned 2 Dec 1906",
+    "image": "dreadnought",
+    "summary": "The battleship whose name became a category: an \"all-big-gun\" design driven by steam turbines.",
+    "significance": "Dreadnought combined a uniform main battery of ten 12-inch guns with turbine propulsion, making earlier battleships obsolete almost overnight and intensifying the Anglo-German naval race before the First World War.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "160.6 m"
+      },
+      {
+        "label": "Main armament",
+        "value": "10 × 12-inch guns"
+      },
+      {
+        "label": "Speed",
+        "value": "21 knots"
+      },
+      {
+        "label": "Propulsion",
+        "value": "Parsons steam turbines"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — HMS Dreadnought (1906)",
+        "url": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)"
+      }
+    ]
+  },
+  {
+    "slug": "mark-i-tank",
+    "name": "Mark I tank",
+    "domain": "land",
+    "category": "Historic",
+    "country": "United Kingdom",
+    "manufacturer": "William Foster & Co. / Metropolitan",
+    "year": 1916,
+    "milestone": "First used in combat 15 Sep 1916",
+    "image": "marki",
+    "summary": "The world’s first tank used in combat, at Flers–Courcelette during the Battle of the Somme.",
+    "significance": "Conceived to cross trenches and barbed wire, the Mark I’s rhomboid shape let its tracks run around the whole hull. It was slow and unreliable, but it introduced the idea of protected, tracked firepower that defined land warfare for the century that followed.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "8"
+      },
+      {
+        "label": "Speed",
+        "value": "c. 6 km/h"
+      },
+      {
+        "label": "Variants",
+        "value": "\"Male\" (guns) / \"Female\" (machine guns)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Mark I tank",
+        "url": "https://en.wikipedia.org/wiki/Mark_I_tank"
+      }
+    ]
+  },
+  {
+    "slug": "bmp-1",
+    "name": "BMP-1",
+    "domain": "land",
+    "category": "Infantry fighting vehicle",
+    "country": "Soviet Union",
+    "year": 1966,
+    "milestone": "Entered service 1966",
+    "image": "bmp1",
+    "summary": "A tracked, amphibious Soviet vehicle widely regarded as the first mass-produced infantry fighting vehicle.",
+    "significance": "Unlike earlier \"battle taxis\", the BMP-1 let infantry fight from inside through firing ports and carried its own gun and anti-tank missile. It prompted Western armies to develop their own IFVs, including the Bradley and Marder.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 + 8 infantry"
+      },
+      {
+        "label": "Amphibious",
+        "value": "Yes"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — BMP-1",
+        "url": "https://en.wikipedia.org/wiki/BMP-1"
+      }
+    ]
+  },
+  {
+    "slug": "m113",
+    "name": "M113",
+    "domain": "land",
+    "category": "Armoured personnel carrier",
+    "country": "United States",
+    "manufacturer": "FMC Corporation",
+    "year": 1960,
+    "milestone": "Entered service 1960",
+    "image": "m113",
+    "summary": "A tracked armoured personnel carrier with an aluminium hull.",
+    "significance": "Light enough to be air-transported and simple to adapt, the M113 family became one of the most widely used armoured vehicles of all time, with tens of thousands built in many variants.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2 + 11 passengers"
+      },
+      {
+        "label": "Hull",
+        "value": "Aluminium armour"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — M113 armored personnel carrier",
+        "url": "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier"
+      }
+    ]
+  },
+  {
+    "slug": "leopard-2",
+    "name": "Leopard 2",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Germany",
+    "manufacturer": "Krauss-Maffei (KNDS Deutschland)",
+    "year": 1979,
+    "milestone": "Entered service 1979",
+    "image": "leopard2",
+    "summary": "A German main battle tank in service with many European and other armies.",
+    "significance": "The Leopard 2 has been continuously upgraded since 1979 and became a de facto common tank across much of Europe, simplifying training and logistics between allied armies.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "4"
+      },
+      {
+        "label": "Main gun",
+        "value": "120 mm smoothbore"
+      },
+      {
+        "label": "Engine",
+        "value": "MTU diesel, 1,500 PS"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Leopard 2",
+        "url": "https://en.wikipedia.org/wiki/Leopard_2"
+      }
+    ]
+  },
+  {
+    "slug": "merkava",
+    "name": "Merkava",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Israel",
+    "manufacturer": "Israeli Ordnance Corps (MANTAK)",
+    "year": 1979,
+    "milestone": "Entered service 1979",
+    "image": "merkava",
+    "summary": "An Israeli main battle tank designed around crew survivability.",
+    "significance": "The Merkava places its engine at the front, adding a mass of machinery between the crew and frontal fire, and has a rear door that allows crew exit — and limited troop or casualty carriage — from the back.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "4"
+      },
+      {
+        "label": "Layout",
+        "value": "Front-mounted engine"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Merkava",
+        "url": "https://en.wikipedia.org/wiki/Merkava"
+      }
+    ]
+  },
+  {
+    "slug": "m1-abrams",
+    "name": "M1 Abrams",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "United States",
+    "manufacturer": "Chrysler Defense / General Dynamics Land Systems",
+    "year": 1980,
+    "milestone": "Entered service 1980",
+    "image": "abrams",
+    "summary": "The US Army’s main battle tank, powered by a gas-turbine engine.",
+    "significance": "The Abrams introduced composite armour and a turbine power plant to US armour. Its performance in the 1991 Gulf War made it a symbol of the era’s combined-arms warfare.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "4"
+      },
+      {
+        "label": "Main gun",
+        "value": "120 mm smoothbore (M1A1 onwards)"
+      },
+      {
+        "label": "Engine",
+        "value": "AGT1500 gas turbine, 1,500 hp"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — M1 Abrams",
+        "url": "https://en.wikipedia.org/wiki/M1_Abrams"
+      }
+    ]
+  },
+  {
+    "slug": "m2-bradley",
+    "name": "M2 Bradley",
+    "domain": "land",
+    "category": "Infantry fighting vehicle",
+    "country": "United States",
+    "manufacturer": "FMC / BAE Systems",
+    "year": 1981,
+    "milestone": "Entered service 1981",
+    "image": "bradley",
+    "summary": "A tracked infantry fighting vehicle armed with a 25 mm cannon and anti-tank missiles.",
+    "significance": "The Bradley was designed to keep pace with the Abrams and carry an infantry squad into combat alongside it — the US answer to the Soviet BMP.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 + 6 infantry"
+      },
+      {
+        "label": "Main armament",
+        "value": "25 mm M242 chain gun"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — M2 Bradley",
+        "url": "https://en.wikipedia.org/wiki/M2_Bradley"
+      }
+    ]
+  },
+  {
+    "slug": "t-90",
+    "name": "T-90",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Russia",
+    "manufacturer": "Uralvagonzavod",
+    "year": 1992,
+    "milestone": "Entered service 1992",
+    "image": "t90",
+    "summary": "A Russian main battle tank developed from the T-72.",
+    "significance": "Like earlier Soviet designs, the T-90 uses a three-person crew and an autoloader, giving it a lower, lighter profile than most Western tanks.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Main gun",
+        "value": "125 mm smoothbore with autoloader"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — T-90",
+        "url": "https://en.wikipedia.org/wiki/T-90"
+      }
+    ]
+  },
+  {
+    "slug": "cv90",
+    "name": "CV90",
+    "domain": "land",
+    "category": "Infantry fighting vehicle",
+    "country": "Sweden",
+    "manufacturer": "BAE Systems Hägglunds",
+    "year": 1993,
+    "milestone": "Entered service 1993",
+    "image": "cv90",
+    "summary": "A Swedish family of tracked combat vehicles designed for Nordic terrain and climate.",
+    "significance": "The CV90 was developed with heavy input from soldiers’ trials, prioritising low ground pressure for snow and bog. It is in service with several European armies.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 + up to 8 infantry"
+      },
+      {
+        "label": "Designed for",
+        "value": "Sub-Arctic conditions"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — CV90",
+        "url": "https://en.wikipedia.org/wiki/CV90"
+      }
+    ]
+  },
+  {
+    "slug": "challenger-2",
+    "name": "Challenger 2",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "United Kingdom",
+    "manufacturer": "Vickers Defence Systems",
+    "year": 1998,
+    "milestone": "Entered service 1998",
+    "image": "challenger2",
+    "summary": "The British Army’s main battle tank, notable for its rifled main gun.",
+    "significance": "Challenger 2 was one of the last Western tanks with a rifled gun; its upgrade to Challenger 3 adopts the NATO-standard 120 mm smoothbore — a small example of the pull of alliance standardisation.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "4"
+      },
+      {
+        "label": "Main gun",
+        "value": "120 mm L30 rifled"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Challenger 2",
+        "url": "https://en.wikipedia.org/wiki/Challenger_2"
+      }
+    ]
+  },
+  {
+    "slug": "stryker",
+    "name": "Stryker",
+    "domain": "land",
+    "category": "Armoured personnel carrier",
+    "country": "United States",
+    "manufacturer": "General Dynamics Land Systems",
+    "year": 2002,
+    "milestone": "Entered service 2002",
+    "image": "stryker",
+    "summary": "An eight-wheeled armoured vehicle family derived from the Canadian LAV III.",
+    "significance": "Stryker brigades were built to deploy faster than heavy armour while offering more protection than light infantry — a deliberate middle path in army design.",
+    "specs": [
+      {
+        "label": "Configuration",
+        "value": "8×8 wheeled"
+      },
+      {
+        "label": "Crew",
+        "value": "2 + 9 infantry (ICV)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Stryker",
+        "url": "https://en.wikipedia.org/wiki/Stryker"
+      }
+    ]
+  },
+  {
+    "slug": "boxer",
+    "name": "Boxer",
+    "domain": "land",
+    "category": "Armoured personnel carrier",
+    "country": "Germany / Netherlands",
+    "manufacturer": "ARTEC (KNDS / Rheinmetall)",
+    "year": 2011,
+    "milestone": "Entered service 2011",
+    "image": "boxer",
+    "summary": "An eight-wheeled armoured vehicle built around interchangeable mission modules.",
+    "significance": "Boxer separates the drive platform from a swappable mission module, so the same chassis can become an ambulance, command post or infantry carrier — modularity as an engineering philosophy.",
+    "specs": [
+      {
+        "label": "Configuration",
+        "value": "8×8 wheeled, modular"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Boxer (armoured fighting vehicle)",
+        "url": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)"
+      }
+    ]
+  },
+  {
+    "slug": "k2-black-panther",
+    "name": "K2 Black Panther",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "South Korea",
+    "manufacturer": "Hyundai Rotem",
+    "year": 2014,
+    "milestone": "Entered service 2014",
+    "image": "k2",
+    "summary": "A South Korean main battle tank with an autoloader and three-person crew.",
+    "significance": "The K2 reflects South Korea’s growth into a major defence exporter; Poland signed a large K2 order in 2022.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Main gun",
+        "value": "120 mm 55-calibre smoothbore"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — K2 Black Panther",
+        "url": "https://en.wikipedia.org/wiki/K2_Black_Panther"
+      }
+    ]
+  },
+  {
+    "slug": "hemtt",
+    "name": "HEMTT",
+    "domain": "land",
+    "category": "Logistics",
+    "country": "United States",
+    "manufacturer": "Oshkosh Defense",
+    "year": 1982,
+    "milestone": "Entered service 1982",
+    "image": "hemtt",
+    "summary": "The Heavy Expanded Mobility Tactical Truck: an eight-wheel-drive family of heavy cargo, fuel and recovery trucks.",
+    "significance": "Armies move on fuel, ammunition and spare parts. Off-road heavy trucks like HEMTT are the unglamorous backbone that lets armoured formations operate far from railheads and ports.",
+    "specs": [
+      {
+        "label": "Drive",
+        "value": "8×8"
+      },
+      {
+        "label": "Roles",
+        "value": "Cargo, fuel tanker, recovery, load handling"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Heavy Expanded Mobility Tactical Truck",
+        "url": "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck"
+      }
+    ]
+  },
+  {
+    "slug": "jltv",
+    "name": "Joint Light Tactical Vehicle",
+    "domain": "land",
+    "category": "Logistics",
+    "country": "United States",
+    "manufacturer": "Oshkosh Defense",
+    "year": 2019,
+    "milestone": "Entered service 2019",
+    "image": "jltv",
+    "summary": "A protected light vehicle selected to partially replace the Humvee.",
+    "significance": "The JLTV was designed after experience with roadside bombs showed that light vehicles needed far better underbody protection without losing off-road mobility.",
+    "specs": [
+      {
+        "label": "Configuration",
+        "value": "4×4"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Joint Light Tactical Vehicle",
+        "url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle"
+      }
+    ]
+  },
+  {
+    "slug": "m104-wolverine",
+    "name": "M104 Wolverine",
+    "domain": "land",
+    "category": "Engineering",
+    "country": "United States",
+    "manufacturer": "General Dynamics Land Systems",
+    "year": 2003,
+    "milestone": "Fielded 2003",
+    "image": "wolverine",
+    "summary": "A heavy assault bridge launcher built on an Abrams tank chassis.",
+    "significance": "Rivers and ditches remain among the oldest obstacles in war. Vehicle-launched bridges let armoured units cross gaps without waiting for slower engineering work.",
+    "specs": [
+      {
+        "label": "Chassis",
+        "value": "M1 Abrams"
+      },
+      {
+        "label": "Role",
+        "value": "Gap crossing"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — M104 Wolverine",
+        "url": "https://en.wikipedia.org/wiki/M104_Wolverine"
+      }
+    ]
+  },
+  {
+    "slug": "assault-breacher-vehicle",
+    "name": "Assault Breacher Vehicle",
+    "domain": "land",
+    "category": "Engineering",
+    "country": "United States",
+    "manufacturer": "US Army / USMC programme",
+    "year": 2009,
+    "milestone": "Fielded late 2000s",
+    "image": "abv",
+    "summary": "A combat engineering vehicle on an Abrams chassis, fitted with a full-width plough.",
+    "significance": "Engineering vehicles clear obstacles so other forces can move. The ABV continues a lineage that began with specialised engineer tanks in the Second World War.",
+    "specs": [
+      {
+        "label": "Chassis",
+        "value": "M1 Abrams"
+      },
+      {
+        "label": "Role",
+        "value": "Obstacle clearing"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Assault Breacher Vehicle",
+        "url": "https://en.wikipedia.org/wiki/Assault_Breacher_Vehicle"
+      }
+    ]
+  },
+  {
+    "slug": "radar-fundamentals",
+    "name": "Radar fundamentals",
+    "domain": "systems",
+    "category": "Radar",
+    "country": "Multiple",
+    "year": 1935,
+    "milestone": "Daventry experiment 26 Feb 1935",
+    "image": "chainhome",
+    "summary": "Radar (\"radio detection and ranging\") sends out radio energy and listens for reflections; the delay of the echo gives distance.",
+    "significance": "Because radio waves travel at the speed of light, range is simply half the round-trip time multiplied by c. Several countries developed radar in parallel in the 1930s. Britain’s Chain Home network was the first to be organised into a national air-defence system.",
+    "specs": [
+      {
+        "label": "Principle",
+        "value": "Range = c × t ÷ 2"
+      },
+      {
+        "label": "Key 1940 advance",
+        "value": "Cavity magnetron (Randall & Boot)"
+      }
+    ],
+    "facts": [
+      "Longer wavelengths see further but in less detail; shorter wavelengths give finer resolution — a constant design trade-off.",
+      "Modern phased arrays steer beams electronically, with no moving antenna."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Radar",
+        "url": "https://en.wikipedia.org/wiki/Radar"
+      },
+      {
+        "label": "Wikipedia — Chain Home",
+        "url": "https://en.wikipedia.org/wiki/Chain_Home"
+      },
+      {
+        "label": "Wikipedia — Cavity magnetron",
+        "url": "https://en.wikipedia.org/wiki/Cavity_magnetron"
+      }
+    ]
+  },
+  {
+    "slug": "aegis-spy-1",
+    "name": "Aegis & SPY-1",
+    "domain": "systems",
+    "category": "Radar",
+    "country": "United States",
+    "manufacturer": "Lockheed Martin (RCA originally)",
+    "year": 1983,
+    "milestone": "First Aegis ship commissioned 1983",
+    "image": "spy1",
+    "summary": "An integrated naval combat system built around the SPY-1 passive electronically scanned array radar.",
+    "significance": "Aegis linked radar, computers and weapons into one automated system. The flat octagonal arrays on a ship’s superstructure replaced rotating antennas, allowing many targets to be tracked at once.",
+    "specs": [
+      {
+        "label": "Radar",
+        "value": "AN/SPY-1 phased array"
+      },
+      {
+        "label": "First ship",
+        "value": "USS Ticonderoga (CG-47)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Aegis Combat System",
+        "url": "https://en.wikipedia.org/wiki/Aegis_Combat_System"
+      },
+      {
+        "label": "Wikipedia — AN/SPY-1",
+        "url": "https://en.wikipedia.org/wiki/AN/SPY-1"
+      }
+    ]
+  },
+  {
+    "slug": "gps",
+    "name": "Global Positioning System",
+    "domain": "systems",
+    "category": "Satellites",
+    "country": "United States",
+    "manufacturer": "US Space Force (operator)",
+    "year": 1978,
+    "milestone": "First satellite launched 1978",
+    "image": "gps",
+    "summary": "A satellite navigation system originally developed by the US Department of Defense and now used worldwide.",
+    "significance": "GPS receivers compute position from precise timing signals broadcast by a constellation of satellites. Developed for military navigation, it became global civilian infrastructure; deliberate signal degradation for civilians (\"Selective Availability\") was switched off in May 2000.",
+    "specs": [
+      {
+        "label": "Orbit",
+        "value": "Medium Earth orbit"
+      },
+      {
+        "label": "Principle",
+        "value": "Trilateration from timing signals"
+      },
+      {
+        "label": "Current generation",
+        "value": "GPS III"
+      }
+    ],
+    "sources": [
+      {
+        "label": "GPS.gov — Space Segment",
+        "url": "https://www.gps.gov/systems/gps/space/"
+      },
+      {
+        "label": "Wikipedia — Global Positioning System",
+        "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+      }
+    ]
+  },
+  {
+    "slug": "sputnik-1",
+    "name": "Sputnik 1",
+    "domain": "systems",
+    "category": "Satellites",
+    "country": "Soviet Union",
+    "year": 1957,
+    "milestone": "Launched 4 Oct 1957",
+    "image": "sputnik",
+    "summary": "The first artificial Earth satellite.",
+    "significance": "Sputnik’s radio beeps demonstrated that a rocket could place an object in orbit — and therefore reach any point on Earth. It triggered the space race, the creation of NASA and ARPA in 1958, and decades of military investment in space.",
+    "specs": [
+      {
+        "label": "Diameter",
+        "value": "58 cm"
+      },
+      {
+        "label": "Launch vehicle",
+        "value": "R-7 derived"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sputnik 1",
+        "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+      }
+    ]
+  },
+  {
+    "slug": "wideband-global-satcom",
+    "name": "Military satellite communications",
+    "domain": "systems",
+    "category": "Communications",
+    "country": "United States",
+    "year": 2007,
+    "milestone": "First WGS satellite launched 2007",
+    "image": "wgs",
+    "summary": "Satellites that relay voice, data and video for armed forces beyond line-of-sight radio range. Wideband Global SATCOM (WGS) is one example.",
+    "significance": "Modern forces depend on satellite bandwidth for everything from logistics to remotely piloted aircraft. Military satellites typically add protection against jamming and interception that commercial services may lack.",
+    "specs": [
+      {
+        "label": "Orbit",
+        "value": "Geostationary"
+      },
+      {
+        "label": "Example system",
+        "value": "Wideband Global SATCOM"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Wideband Global SATCOM",
+        "url": "https://en.wikipedia.org/wiki/Wideband_Global_SATCOM"
+      },
+      {
+        "label": "Wikipedia — Military communications",
+        "url": "https://en.wikipedia.org/wiki/Military_communications"
+      }
+    ]
+  },
+  {
+    "slug": "electronic-warfare",
+    "name": "Electronic warfare",
+    "domain": "systems",
+    "category": "Electronic warfare",
+    "country": "Multiple",
+    "year": 1904,
+    "milestone": "Early radio jamming, Russo-Japanese War",
+    "image": "ew",
+    "summary": "The use of the electromagnetic spectrum to sense, protect and communicate — and to deny those abilities to an opponent.",
+    "significance": "Electronic warfare is commonly divided into electronic support (detecting emissions), electronic attack (jamming or deceiving) and electronic protection (resisting interference). Its history runs from radio jamming in the Russo-Japanese War through the \"Battle of the Beams\" over Britain in 1940–41 to today’s contest over satellite navigation signals.",
+    "specs": [
+      {
+        "label": "Branches",
+        "value": "Support · Attack · Protection"
+      }
+    ],
+    "facts": [
+      "In 1943 RAF bombers dropped strips of foil (\"Window\") to blind German radar with false echoes."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Electronic warfare",
+        "url": "https://en.wikipedia.org/wiki/Electronic_warfare"
+      },
+      {
+        "label": "Wikipedia — Battle of the Beams",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Beams"
+      },
+      {
+        "label": "Wikipedia — Chaff (countermeasure)",
+        "url": "https://en.wikipedia.org/wiki/Chaff_(countermeasure)"
+      }
+    ]
+  },
+  {
+    "slug": "codebreaking-colossus",
+    "name": "Codebreaking & Colossus",
+    "domain": "systems",
+    "category": "Communications",
+    "country": "United Kingdom",
+    "year": 1944,
+    "milestone": "Colossus operational Feb 1944",
+    "image": "colossus",
+    "summary": "Colossus, built at the Post Office Research Station for Bletchley Park, was among the first programmable electronic digital computers.",
+    "significance": "Colossus helped break the Lorenz cipher used by the German high command. Wartime codebreaking tied the history of communications security directly to the birth of electronic computing.",
+    "specs": [
+      {
+        "label": "Designer",
+        "value": "Tommy Flowers"
+      },
+      {
+        "label": "Target cipher",
+        "value": "Lorenz SZ40/42"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Colossus computer",
+        "url": "https://en.wikipedia.org/wiki/Colossus_computer"
+      },
+      {
+        "label": "Wikipedia — Bletchley Park",
+        "url": "https://en.wikipedia.org/wiki/Bletchley_Park"
+      }
+    ]
+  },
+  {
+    "slug": "arpanet",
+    "name": "ARPANET",
+    "domain": "systems",
+    "category": "Communications",
+    "country": "United States",
+    "year": 1969,
+    "milestone": "First message 29 Oct 1969",
+    "image": "arpanet",
+    "summary": "A packet-switched computer network funded by the US Defense Department’s Advanced Research Projects Agency.",
+    "significance": "ARPANET pioneered packet switching and, later, the TCP/IP protocols that became the foundation of the internet — a defence research project whose largest impact was civilian.",
+    "specs": [
+      {
+        "label": "Funding agency",
+        "value": "ARPA (now DARPA)"
+      },
+      {
+        "label": "Technique",
+        "value": "Packet switching"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — ARPANET",
+        "url": "https://en.wikipedia.org/wiki/ARPANET"
+      }
+    ]
+  },
+  {
+    "slug": "cyber-defence",
+    "name": "Cyber defence",
+    "domain": "systems",
+    "category": "Cyber defence",
+    "country": "Multiple",
+    "year": 2010,
+    "milestone": "US Cyber Command established 2010",
+    "image": "ew",
+    "summary": "Protecting military networks, weapons systems and supporting civilian infrastructure from digital intrusion and disruption.",
+    "significance": "The discovery of the Stuxnet malware in 2010 showed that code could cause physical damage to industrial equipment. Since then many states have created dedicated cyber commands, and NATO recognised cyberspace as an operational domain in 2016.",
+    "specs": [
+      {
+        "label": "Core practices",
+        "value": "Monitoring, hardening, incident response, resilience"
+      }
+    ],
+    "facts": [
+      "Much of cyber defence is unglamorous: patching, access control and backups protect more systems than any single technology."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Stuxnet",
+        "url": "https://en.wikipedia.org/wiki/Stuxnet"
+      },
+      {
+        "label": "Wikipedia — United States Cyber Command",
+        "url": "https://en.wikipedia.org/wiki/United_States_Cyber_Command"
+      },
+      {
+        "label": "Wikipedia — Cyberwarfare",
+        "url": "https://en.wikipedia.org/wiki/Cyberwarfare"
+      }
+    ]
+  },
+  {
+    "slug": "ai-in-defence",
+    "name": "Artificial intelligence in defence",
+    "domain": "systems",
+    "category": "Artificial intelligence",
+    "country": "Multiple",
+    "year": 2020,
+    "milestone": "US DoD AI ethical principles adopted Feb 2020",
+    "image": "arpanet",
+    "summary": "Machine learning applied to tasks such as logistics, maintenance prediction, imagery analysis and decision support.",
+    "significance": "Governments and alliances have published principles for military AI — for example the US Department of Defense’s five ethical principles (2020) and NATO’s AI strategy (2021) — emphasising lawfulness, accountability, explainability, reliability and human control. How these principles apply in practice remains an active area of international debate.",
+    "specs": [
+      {
+        "label": "Common uses",
+        "value": "Logistics, maintenance, imagery triage, decision support"
+      }
+    ],
+    "facts": [
+      "Many of the most widely deployed defence AI applications are back-office: predicting part failures and planning supply."
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Military applications of artificial intelligence",
+        "url": "https://en.wikipedia.org/wiki/Military_applications_of_artificial_intelligence"
+      },
+      {
+        "label": "Wikipedia — Lethal autonomous weapon",
+        "url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
+      }
+    ]
+  },
+  {
+    "slug": "missile-defence",
+    "name": "Missile defence (overview)",
+    "domain": "systems",
+    "category": "Missile defence",
+    "country": "Multiple",
+    "year": 1984,
+    "milestone": "Patriot operational mid-1980s",
+    "image": "patriot",
+    "summary": "An educational overview: systems intended to detect, track and intercept incoming missiles, usually arranged in overlapping layers.",
+    "significance": "Missile defence is often described by the phase of a missile’s flight in which interception is attempted — boost, midcourse or terminal — and by layering several systems so that each covers different threats and ranges. Interception is technically demanding, and no system is regarded as a perfect shield.",
+    "specs": [
+      {
+        "label": "Flight phases",
+        "value": "Boost · Midcourse · Terminal"
+      },
+      {
+        "label": "Examples",
+        "value": "Patriot, Aegis BMD, Iron Dome"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Missile defense",
+        "url": "https://en.wikipedia.org/wiki/Missile_defense"
+      },
+      {
+        "label": "Wikipedia — MIM-104 Patriot",
+        "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
+      }
+    ]
+  },
+  {
+    "slug": "iron-dome",
+    "name": "Iron Dome",
+    "domain": "systems",
+    "category": "Missile defence",
+    "country": "Israel",
+    "manufacturer": "Rafael Advanced Defense Systems",
+    "year": 2011,
+    "milestone": "Operational 2011",
+    "image": "irondome",
+    "summary": "A short-range air-defence system designed to intercept rockets and artillery shells aimed at populated areas.",
+    "significance": "Iron Dome’s defining feature is selectivity: it estimates where an incoming rocket will land and engages only those predicted to hit protected areas. It is one layer within a broader multi-tier air-defence architecture.",
+    "specs": [
+      {
+        "label": "Layer",
+        "value": "Short range"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Iron Dome",
+        "url": "https://en.wikipedia.org/wiki/Iron_Dome"
+      }
+    ]
+  },
+  {
+    "slug": "kai-kf-21-boramae",
+    "name": "KAI KF-21 Boramae",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "South Korea",
+    "manufacturer": "Korea Aerospace Industries",
+    "year": 2022,
+    "milestone": "First flight 19 Jul 2022",
+    "image": "kf21",
+    "summary": "A twin-engine multirole fighter developed in South Korea, with Indonesia as an original programme partner.",
+    "significance": "The KF-21 makes South Korea one of a small number of countries to design a supersonic combat aircraft of this class domestically, building on experience gained with the T-50 trainer.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 or 2"
+      },
+      {
+        "label": "Length",
+        "value": "16.9 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "11.2 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.81"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "25,600 kg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — KAI KF-21 Boramae",
+        "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae"
+      }
+    ]
+  },
+  {
+    "slug": "kai-t-50-golden-eagle",
+    "name": "KAI T-50 / FA-50",
+    "domain": "air",
+    "category": "Trainer / light combat",
+    "country": "South Korea",
+    "manufacturer": "Korea Aerospace Industries (with Lockheed Martin)",
+    "year": 2002,
+    "milestone": "First flight 20 Aug 2002",
+    "image": "t50",
+    "summary": "A supersonic advanced jet trainer whose FA-50 light-combat variant has been exported across Asia and Europe.",
+    "significance": "The T-50 family turned South Korea into an exporter of combat aircraft; customers for the trainer or the FA-50 include Indonesia, Iraq, the Philippines, Thailand, Poland and Malaysia.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Length",
+        "value": "13.14 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "9.45 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.5"
+      },
+      {
+        "label": "Entered service",
+        "value": "22 Feb 2005"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — KAI T-50 Golden Eagle",
+        "url": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle"
+      }
+    ]
+  },
+  {
+    "slug": "mitsubishi-f-2",
+    "name": "Mitsubishi F-2",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "Japan",
+    "manufacturer": "Mitsubishi Heavy Industries (with Lockheed Martin)",
+    "year": 1995,
+    "milestone": "First flight 7 Oct 1995",
+    "image": "f2",
+    "summary": "A Japanese multirole fighter derived from the F-16, with a larger composite wing and Japanese avionics.",
+    "significance": "The F-2 was among the first production fighters fitted with an active electronically scanned array (AESA) radar, developed in Japan.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 (F-2B: 2)"
+      },
+      {
+        "label": "Length",
+        "value": "15.52 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "11.13 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 2.0 at altitude"
+      },
+      {
+        "label": "Entered service",
+        "value": "2000"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Mitsubishi F-2",
+        "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2"
+      }
+    ]
+  },
+  {
+    "slug": "jf-17-thunder",
+    "name": "JF-17 Thunder",
+    "domain": "air",
+    "category": "Fighter",
+    "country": "Pakistan / China",
+    "manufacturer": "Pakistan Aeronautical Complex / Chengdu Aircraft Industry Group",
+    "year": 2003,
+    "milestone": "First flight 25 Aug 2003",
+    "image": "jf17",
+    "summary": "A lightweight single-engine multirole fighter developed jointly by Pakistan and China.",
+    "significance": "Assembled in Pakistan at Kamra, the JF-17 became the backbone of the Pakistan Air Force’s modernisation and has been exported to Myanmar, Nigeria and Azerbaijan.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "1 (JF-17B: 2)"
+      },
+      {
+        "label": "Length",
+        "value": "14.33 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "9.44 m"
+      },
+      {
+        "label": "Height",
+        "value": "4.57 m"
+      },
+      {
+        "label": "Wing area",
+        "value": "24.43 m²"
+      },
+      {
+        "label": "Empty weight",
+        "value": "7,965 kg (Block 3)"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "13,500 kg"
+      },
+      {
+        "label": "Engine",
+        "value": "1 × Klimov RD-93MA turbofan, 91.2 kN with afterburner"
+      },
+      {
+        "label": "Max speed",
+        "value": "Mach 1.8"
+      },
+      {
+        "label": "Service ceiling",
+        "value": "16,916 m"
+      },
+      {
+        "label": "g limits",
+        "value": "+8 / −3 (set by the flight-control system)"
+      },
+      {
+        "label": "Entered service",
+        "value": "12 Mar 2007"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — CAC/PAC JF-17 Thunder",
+        "url": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder"
+      }
+    ]
+  },
+  {
+    "slug": "embraer-c-390-millennium",
+    "name": "Embraer C-390 Millennium",
+    "domain": "air",
+    "category": "Transport",
+    "country": "Brazil",
+    "manufacturer": "Embraer",
+    "year": 2015,
+    "milestone": "First flight 3 Feb 2015",
+    "image": "c390",
+    "summary": "A twin-jet military transport and air-to-air refuelling aircraft — the largest aircraft Embraer has built.",
+    "significance": "Using jet engines rather than turboprops, the C-390 targets the market long held by the C-130. Portugal, Hungary, the Netherlands and others have ordered it alongside the Brazilian Air Force.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Length",
+        "value": "35.2 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "35.05 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "988 km/h"
+      },
+      {
+        "label": "Entered service",
+        "value": "2019"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Embraer C-390 Millennium",
+        "url": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium"
+      }
+    ]
+  },
+  {
+    "slug": "embraer-super-tucano",
+    "name": "Embraer EMB 314 Super Tucano",
+    "domain": "air",
+    "category": "Attack",
+    "country": "Brazil",
+    "manufacturer": "Embraer Defense and Security",
+    "year": 1999,
+    "milestone": "First flight 2 Jun 1999",
+    "image": "supertucano",
+    "summary": "A turboprop light-attack and training aircraft developed from Embraer’s Tucano trainer.",
+    "significance": "One of the most widely exported Latin American military aircraft, operated by more than a dozen air forces in South America, Africa and Asia.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Length",
+        "value": "11.38 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "11.14 m"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "5,400 kg"
+      },
+      {
+        "label": "Entered service",
+        "value": "2003"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Embraer EMB 314 Super Tucano",
+        "url": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano"
+      }
+    ]
+  },
+  {
+    "slug": "kawasaki-c-2",
+    "name": "Kawasaki C-2",
+    "domain": "air",
+    "category": "Transport",
+    "country": "Japan",
+    "manufacturer": "Kawasaki Aerospace Company",
+    "year": 2010,
+    "milestone": "First flight 26 Jan 2010",
+    "image": "c2",
+    "summary": "A twin-engine military transport developed for the Japan Air Self-Defense Force to replace the C-1.",
+    "significance": "Developed in parallel with the P-1 patrol aircraft, the C-2 can cruise at airliner speeds and fly much farther than the aircraft it replaced.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Length",
+        "value": "43.9 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "44.4 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "920 km/h"
+      },
+      {
+        "label": "Entered service",
+        "value": "30 Jun 2016"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Kawasaki C-2",
+        "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2"
+      }
+    ]
+  },
+  {
+    "slug": "kawasaki-p-1",
+    "name": "Kawasaki P-1",
+    "domain": "air",
+    "category": "Surveillance",
+    "country": "Japan",
+    "manufacturer": "Kawasaki Aerospace Company",
+    "year": 2007,
+    "milestone": "First flight 28 Sep 2007",
+    "image": "p1",
+    "summary": "A four-engine jet maritime patrol aircraft designed for the Japan Maritime Self-Defense Force.",
+    "significance": "The P-1 was among the first production aircraft to use fly-by-light (fibre-optic) flight controls, chosen for resistance to electromagnetic interference.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 flight + 8 mission"
+      },
+      {
+        "label": "Length",
+        "value": "38 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "35.4 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "996 km/h"
+      },
+      {
+        "label": "Entered service",
+        "value": "2013"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Kawasaki P-1",
+        "url": "https://en.wikipedia.org/wiki/Kawasaki_P-1"
+      }
+    ]
+  },
+  {
+    "slug": "shinmaywa-us-2",
+    "name": "ShinMaywa US-2",
+    "domain": "air",
+    "category": "Search & rescue",
+    "country": "Japan",
+    "manufacturer": "ShinMaywa",
+    "year": 2003,
+    "milestone": "First flight 18 Dec 2003",
+    "image": "us2",
+    "summary": "A large four-engine amphibious aircraft used for air–sea rescue far offshore.",
+    "significance": "With boundary-layer control for very slow flight, the US-2 can land on open sea in waves that would stop most flying boats — a rare modern example of a military amphibian.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "11"
+      },
+      {
+        "label": "Length",
+        "value": "33.46 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "33.15 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "560 km/h"
+      },
+      {
+        "label": "Entered service",
+        "value": "30 Mar 2007"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — ShinMaywa US-2",
+        "url": "https://en.wikipedia.org/wiki/ShinMaywa_US-2"
+      }
+    ]
+  },
+  {
+    "slug": "xian-y-20",
+    "name": "Xi’an Y-20",
+    "domain": "air",
+    "category": "Transport",
+    "country": "China",
+    "manufacturer": "Xi’an Aircraft Industrial Corporation",
+    "year": 2013,
+    "milestone": "First flight 26 Jan 2013",
+    "image": "y20",
+    "summary": "A four-engine heavy military transport aircraft developed in China.",
+    "significance": "The Y-20 gave the People’s Liberation Army Air Force a domestically built strategic airlifter, a capability previously met with imported Il-76s.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Length",
+        "value": "47 m"
+      },
+      {
+        "label": "Wingspan",
+        "value": "50 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "926 km/h"
+      },
+      {
+        "label": "Entered service",
+        "value": "6 Jul 2016"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Xi'an Y-20",
+        "url": "https://en.wikipedia.org/wiki/Xi'an_Y-20"
+      }
+    ]
+  },
+  {
+    "slug": "mil-mi-8",
+    "name": "Mil Mi-8",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "Soviet Union",
+    "manufacturer": "Kazan Helicopter Plant; Ulan-Ude Aviation Plant",
+    "year": 1961,
+    "milestone": "First flight 7 Jul 1961",
+    "image": "mi8",
+    "summary": "A twin-turbine medium transport helicopter, produced continuously since the 1960s.",
+    "significance": "With its Mi-17 export derivatives, the Mi-8 family is the most-produced helicopter in history and has served with air arms on every inhabited continent.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Length",
+        "value": "18.4 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "250 km/h"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "13,000 kg"
+      },
+      {
+        "label": "Entered service",
+        "value": "1967"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Mil Mi-8",
+        "url": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+      }
+    ]
+  },
+  {
+    "slug": "hal-prachand",
+    "name": "HAL Prachand",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "India",
+    "manufacturer": "Hindustan Aeronautics Limited",
+    "year": 2010,
+    "milestone": "First flight 29 Mar 2010",
+    "image": "prachand",
+    "summary": "A light combat helicopter designed in India, derived from the HAL Dhruv.",
+    "significance": "The Prachand was designed for operations at very high altitude, a requirement shaped by India’s Himalayan frontier.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Length",
+        "value": "15.8 m"
+      },
+      {
+        "label": "Max speed",
+        "value": "280 km/h"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "5,800 kg"
+      },
+      {
+        "label": "Entered service",
+        "value": "3 Oct 2022"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — HAL Prachand",
+        "url": "https://en.wikipedia.org/wiki/HAL_Prachand"
+      }
+    ]
+  },
+  {
+    "slug": "hal-dhruv",
+    "name": "HAL Dhruv",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "India",
+    "manufacturer": "Hindustan Aeronautics Limited",
+    "year": 1992,
+    "milestone": "First flight 20 Aug 1992",
+    "image": "dhruv",
+    "summary": "A twin-engine utility helicopter developed in India and used by all three Indian armed services and the Coast Guard.",
+    "significance": "The Dhruv provided the basis for later Indian rotorcraft, including the Prachand and the Rudra armed variant.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2 pilots"
+      },
+      {
+        "label": "Length",
+        "value": "15.87 m"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "5,800 kg"
+      },
+      {
+        "label": "Entered service",
+        "value": "Mar 2002"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — HAL Dhruv",
+        "url": "https://en.wikipedia.org/wiki/HAL_Dhruv"
+      }
+    ]
+  },
+  {
+    "slug": "denel-rooivalk",
+    "name": "Denel Rooivalk",
+    "domain": "air",
+    "category": "Helicopter",
+    "country": "South Africa",
+    "manufacturer": "Denel Aviation",
+    "year": 1990,
+    "milestone": "First flight 11 Feb 1990",
+    "image": "rooivalk",
+    "summary": "A dedicated attack helicopter developed in South Africa.",
+    "significance": "Built in small numbers, the Rooivalk is Africa’s only domestically designed attack helicopter; South African Air Force Rooivalks served with a UN peacekeeping mission in the Democratic Republic of the Congo.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2"
+      },
+      {
+        "label": "Length",
+        "value": "18.73 m"
+      },
+      {
+        "label": "Max take-off weight",
+        "value": "8,750 kg"
+      },
+      {
+        "label": "Entered service",
+        "value": "1 Apr 2011"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Denel Rooivalk",
+        "url": "https://en.wikipedia.org/wiki/Denel_Rooivalk"
+      }
+    ]
+  },
+  {
+    "slug": "type-055-destroyer",
+    "name": "Type 055 destroyer",
+    "domain": "naval",
+    "category": "Destroyer",
+    "country": "China",
+    "manufacturer": "Jiangnan Shipyard; Dalian Shipbuilding",
+    "year": 2020,
+    "milestone": "Lead ship Nanchang commissioned 12 Jan 2020",
+    "image": "type055",
+    "summary": "A large guided-missile destroyer of the People’s Liberation Army Navy, classed by some navies as a cruiser because of its size.",
+    "significance": "Among the largest surface combatants built since the Cold War, the Type 055 shows the scale of Chinese naval shipbuilding in the 2010s and 2020s.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "180 m"
+      },
+      {
+        "label": "Speed",
+        "value": "30 kn"
+      },
+      {
+        "label": "Displacement",
+        "value": "c. 13,000 t (full load)",
+        "estimate": true
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Type 055 destroyer",
+        "url": "https://en.wikipedia.org/wiki/Type_055_destroyer"
+      }
+    ]
+  },
+  {
+    "slug": "liaoning-carrier",
+    "name": "Liaoning",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "China",
+    "year": 2012,
+    "milestone": "Commissioned 25 Sep 2012",
+    "image": "liaoning",
+    "summary": "China’s first aircraft carrier, completed from the unfinished hull of the Soviet carrier Varyag.",
+    "significance": "Liaoning served as a training ship for the PLA Navy’s carrier aviation, preceding the domestically built Shandong and Fujian.",
+    "specs": [
+      {
+        "label": "Origin of hull",
+        "value": "Soviet Kuznetsov class"
+      },
+      {
+        "label": "Speed",
+        "value": "32 kn"
+      },
+      {
+        "label": "Launch method",
+        "value": "Ski-jump"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Chinese aircraft carrier Liaoning",
+        "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning"
+      }
+    ]
+  },
+  {
+    "slug": "admiral-kuznetsov",
+    "name": "Admiral Kuznetsov",
+    "domain": "naval",
+    "category": "Aircraft carrier",
+    "country": "Soviet Union",
+    "manufacturer": "Black Sea Shipyard, Mykolaiv",
+    "year": 1991,
+    "milestone": "Commissioned 20 Jan 1991",
+    "image": "kuznetsov",
+    "summary": "The only aircraft carrier of the Russian Navy — classed by Russia as a heavy aircraft-carrying cruiser.",
+    "significance": "Built in Mykolaiv in today’s Ukraine, the ship has spent long periods in repair. Its unfinished sister became China’s Liaoning.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "305 m"
+      },
+      {
+        "label": "Speed",
+        "value": "29 kn"
+      },
+      {
+        "label": "Launch method",
+        "value": "Ski-jump"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Admiral Kuznetsov-class aircraft carrier",
+        "url": "https://en.wikipedia.org/wiki/Admiral_Kuznetsov-class_aircraft_carrier"
+      },
+      {
+        "label": "Wikipedia — Russian aircraft carrier Admiral Kuznetsov",
+        "url": "https://en.wikipedia.org/wiki/Russian_aircraft_carrier_Admiral_Kuznetsov"
+      }
+    ]
+  },
+  {
+    "slug": "izumo-class",
+    "name": "Izumo class",
+    "domain": "naval",
+    "category": "Helicopter carrier",
+    "country": "Japan",
+    "manufacturer": "Japan Marine United",
+    "year": 2015,
+    "milestone": "Izumo commissioned 25 Mar 2015",
+    "image": "izumo",
+    "summary": "Flat-deck ships classed by Japan as helicopter destroyers (DDH), being modified to operate F-35B aircraft.",
+    "significance": "The largest Japanese warships since the Second World War; their modification for fixed-wing aircraft marks a significant shift in Japanese naval aviation.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "248 m"
+      },
+      {
+        "label": "Speed",
+        "value": "30 kn"
+      },
+      {
+        "label": "Ships",
+        "value": "Izumo, Kaga"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Izumo-class destroyer",
+        "url": "https://en.wikipedia.org/wiki/Izumo-class_destroyer"
+      }
+    ]
+  },
+  {
+    "slug": "sejong-the-great-class",
+    "name": "Sejong the Great class",
+    "domain": "naval",
+    "category": "Destroyer",
+    "country": "South Korea",
+    "manufacturer": "Hyundai Heavy Industries",
+    "year": 2008,
+    "milestone": "Lead ship commissioned Dec 2008",
+    "image": "sejong",
+    "summary": "Aegis-equipped guided-missile destroyers of the Republic of Korea Navy.",
+    "significance": "At their introduction these were among the most heavily armed destroyers afloat, and they established South Korea’s capacity to build large surface combatants.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "166 m (Batch I)"
+      },
+      {
+        "label": "Speed",
+        "value": "30+ kn"
+      },
+      {
+        "label": "Combat system",
+        "value": "Aegis"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Sejong the Great-class destroyer",
+        "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+      }
+    ]
+  },
+  {
+    "slug": "kolkata-class",
+    "name": "Kolkata class",
+    "domain": "naval",
+    "category": "Destroyer",
+    "country": "India",
+    "manufacturer": "Mazagon Dock Shipbuilders",
+    "year": 2014,
+    "milestone": "INS Kolkata commissioned 16 Aug 2014",
+    "image": "kolkata",
+    "summary": "Guided-missile destroyers designed and built in India.",
+    "significance": "The class marked a step-change in Indian warship design and was followed by the Visakhapatnam class.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "163 m"
+      },
+      {
+        "label": "Speed",
+        "value": "30 kn"
+      },
+      {
+        "label": "Ships",
+        "value": "3"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Kolkata-class destroyer",
+        "url": "https://en.wikipedia.org/wiki/Kolkata-class_destroyer"
+      }
+    ]
+  },
+  {
+    "slug": "hobart-class",
+    "name": "Hobart class",
+    "domain": "naval",
+    "category": "Destroyer",
+    "country": "Australia",
+    "manufacturer": "ASC (design: Navantia)",
+    "year": 2017,
+    "milestone": "HMAS Hobart commissioned 23 Sep 2017",
+    "image": "hobart",
+    "summary": "Air-warfare destroyers of the Royal Australian Navy, based on the Spanish F100 frigate design.",
+    "significance": "The Hobart class gave Australia an Aegis-equipped area air-defence capability and was assembled in Adelaide.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "147.2 m"
+      },
+      {
+        "label": "Speed",
+        "value": "28+ kn"
+      },
+      {
+        "label": "Ships",
+        "value": "3"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Hobart-class destroyer",
+        "url": "https://en.wikipedia.org/wiki/Hobart-class_destroyer"
+      }
+    ]
+  },
+  {
+    "slug": "valour-class",
+    "name": "Valour class",
+    "domain": "naval",
+    "category": "Frigate",
+    "country": "South Africa",
+    "manufacturer": "Blohm + Voss (MEKO A-200 design)",
+    "year": 2006,
+    "milestone": "Commissioned from 2006",
+    "image": "valour",
+    "summary": "Four MEKO A-200 frigates operated by the South African Navy.",
+    "significance": "The most capable surface combatants in sub-Saharan Africa; the modular MEKO design family is also used by navies from Algeria to New Zealand.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "107.3 m (waterline)"
+      },
+      {
+        "label": "Speed",
+        "value": "30 kn"
+      },
+      {
+        "label": "Ships",
+        "value": "4"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Valour-class frigate",
+        "url": "https://en.wikipedia.org/wiki/Valour-class_frigate"
+      }
+    ]
+  },
+  {
+    "slug": "kalvari-class",
+    "name": "Kalvari class",
+    "domain": "naval",
+    "category": "Submarine",
+    "country": "India",
+    "manufacturer": "Mazagon Dock Shipbuilders (design: Naval Group)",
+    "year": 2017,
+    "milestone": "INS Kalvari commissioned 14 Dec 2017",
+    "image": "kalvari",
+    "summary": "Diesel-electric attack submarines based on the French Scorpène design, built in Mumbai.",
+    "significance": "Built under technology transfer, the class rebuilt India’s conventional submarine construction capability.",
+    "specs": [
+      {
+        "label": "Design",
+        "value": "Scorpène"
+      },
+      {
+        "label": "Propulsion",
+        "value": "Diesel-electric"
+      },
+      {
+        "label": "Boats",
+        "value": "6"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Kalvari-class submarine",
+        "url": "https://en.wikipedia.org/wiki/Kalvari-class_submarine"
+      }
+    ]
+  },
+  {
+    "slug": "riachuelo-class",
+    "name": "Riachuelo class",
+    "domain": "naval",
+    "category": "Submarine",
+    "country": "Brazil",
+    "manufacturer": "Itaguaí Construções Navais (design: Naval Group)",
+    "year": 2022,
+    "milestone": "Riachuelo commissioned 1 Sep 2022",
+    "image": "riachuelo",
+    "summary": "Diesel-electric submarines built in Brazil under the PROSUB programme, lengthened from the Scorpène design.",
+    "significance": "PROSUB also aims to give Brazil a conventionally armed, nuclear-powered submarine — which would make Brazil one of the first non-nuclear-weapon states to operate one.",
+    "specs": [
+      {
+        "label": "Design",
+        "value": "Scorpène (lengthened)"
+      },
+      {
+        "label": "Propulsion",
+        "value": "Diesel-electric"
+      },
+      {
+        "label": "Programme",
+        "value": "PROSUB"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Riachuelo-class submarine",
+        "url": "https://en.wikipedia.org/wiki/Riachuelo-class_submarine"
+      }
+    ]
+  },
+  {
+    "slug": "type-212-submarine",
+    "name": "Type 212",
+    "domain": "naval",
+    "category": "Submarine",
+    "country": "Germany / Italy",
+    "manufacturer": "thyssenkrupp Marine Systems; Fincantieri",
+    "year": 2005,
+    "milestone": "U-31 commissioned 2005",
+    "image": "type212",
+    "summary": "Non-nuclear submarines with hydrogen fuel-cell air-independent propulsion, built for Germany and Italy.",
+    "significance": "Fuel cells let the Type 212 stay submerged for weeks without snorkelling — a major advance for conventional submarines.",
+    "specs": [
+      {
+        "label": "Length",
+        "value": "56 m"
+      },
+      {
+        "label": "Propulsion",
+        "value": "Diesel-electric + fuel-cell AIP"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Type 212 submarine",
+        "url": "https://en.wikipedia.org/wiki/Type_212_submarine"
+      }
+    ]
+  },
+  {
+    "slug": "arjun-tank",
+    "name": "Arjun",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "India",
+    "manufacturer": "Heavy Vehicles Factory, Avadi",
+    "year": 2004,
+    "milestone": "Production from 2004",
+    "image": "arjun",
+    "summary": "A main battle tank designed by India’s Combat Vehicles Research and Development Establishment.",
+    "significance": "A long-running indigenous programme (design began in the 1970s–80s) whose Mk 1A version is intended to improve on the original.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "4"
+      },
+      {
+        "label": "Weight",
+        "value": "58.5 t (Mk 1)"
+      },
+      {
+        "label": "Length",
+        "value": "10.19 m (gun forward)"
+      },
+      {
+        "label": "Road speed",
+        "value": "c. 70 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Arjun (tank)",
+        "url": "https://en.wikipedia.org/wiki/Arjun_(tank)"
+      }
+    ]
+  },
+  {
+    "slug": "type-99-tank",
+    "name": "Type 99",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "China",
+    "manufacturer": "Baotou Tank Plant",
+    "year": 2001,
+    "milestone": "Entered service 2001",
+    "image": "type99",
+    "summary": "The People’s Liberation Army’s most advanced main battle tank, upgraded as the Type 99A.",
+    "significance": "The Type 99 combined Soviet-derived layout with Chinese armour and electronics, and was first shown publicly in 1999.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Weight",
+        "value": "55 t (99A)"
+      },
+      {
+        "label": "Length",
+        "value": "11 m (gun forward)"
+      },
+      {
+        "label": "Road speed",
+        "value": "76 km/h (99A)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Type 99 tank",
+        "url": "https://en.wikipedia.org/wiki/Type_99_tank"
+      }
+    ]
+  },
+  {
+    "slug": "type-10-tank",
+    "name": "Type 10",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Japan",
+    "manufacturer": "Mitsubishi Heavy Industries",
+    "year": 2012,
+    "milestone": "Entered service 2012",
+    "image": "type10",
+    "summary": "A Japanese main battle tank designed to be lighter than its predecessor, the Type 90.",
+    "significance": "At 44 t in standard configuration, the Type 10 is light enough to move across Japan’s road and bridge network more easily than earlier tanks.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Weight",
+        "value": "44 t (standard)"
+      },
+      {
+        "label": "Length",
+        "value": "9.49 m"
+      },
+      {
+        "label": "Speed",
+        "value": "70 km/h (forward and reverse)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Type 10 (tank)",
+        "url": "https://en.wikipedia.org/wiki/Type_10_(tank)"
+      }
+    ]
+  },
+  {
+    "slug": "altay-tank",
+    "name": "Altay",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Türkiye",
+    "manufacturer": "BMC",
+    "year": 2025,
+    "milestone": "Entered service 2025",
+    "image": "altay",
+    "summary": "A main battle tank developed in Türkiye.",
+    "significance": "After a long development, including an engine supply problem, the Altay entered service in 2025.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "4"
+      },
+      {
+        "label": "Weight",
+        "value": "65 t"
+      },
+      {
+        "label": "Length",
+        "value": "10.3 m (gun forward)"
+      },
+      {
+        "label": "Road speed",
+        "value": "65 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Altay (tank)",
+        "url": "https://en.wikipedia.org/wiki/Altay_(tank)"
+      }
+    ]
+  },
+  {
+    "slug": "leclerc-tank",
+    "name": "Leclerc",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "France",
+    "manufacturer": "KNDS France (formerly GIAT / Nexter)",
+    "year": 1992,
+    "milestone": "Entered service 1992",
+    "image": "leclerc",
+    "summary": "France’s main battle tank, notable for its automatic loader and three-person crew.",
+    "significance": "The Leclerc was one of the first Western tanks built around an autoloader; the United Arab Emirates was its only export customer for new-built tanks.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Weight",
+        "value": "54.5–57.4 t"
+      },
+      {
+        "label": "Length",
+        "value": "9.87 m (gun forward)"
+      },
+      {
+        "label": "Road speed",
+        "value": "71 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Leclerc tank",
+        "url": "https://en.wikipedia.org/wiki/Leclerc_tank"
+      }
+    ]
+  },
+  {
+    "slug": "t-72",
+    "name": "T-72",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Soviet Union",
+    "manufacturer": "Uralvagonzavod",
+    "year": 1973,
+    "milestone": "Production from 1973",
+    "image": "t72",
+    "summary": "A Soviet main battle tank produced in very large numbers and licence-built in several countries.",
+    "significance": "With roughly 25,000 built, the T-72 is one of the most widespread tanks of the post-war era; India, Poland and the former Czechoslovakia were among its licence producers.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Number built",
+        "value": "c. 25,000",
+        "estimate": true
+      },
+      {
+        "label": "Road speed",
+        "value": "60 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — T-72",
+        "url": "https://en.wikipedia.org/wiki/T-72"
+      }
+    ]
+  },
+  {
+    "slug": "al-khalid-tank",
+    "name": "Al-Khalid",
+    "domain": "land",
+    "category": "Main battle tank",
+    "country": "Pakistan / China",
+    "manufacturer": "Heavy Industries Taxila; Norinco",
+    "year": 2001,
+    "milestone": "Production from 2001",
+    "image": "alkhalid",
+    "summary": "A main battle tank jointly developed by Pakistan and China.",
+    "significance": "Built at Heavy Industries Taxila, the Al-Khalid is central to Pakistan’s domestic armoured-vehicle industry.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3"
+      },
+      {
+        "label": "Length",
+        "value": "10.07 m"
+      },
+      {
+        "label": "Road speed",
+        "value": "72 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Al-Khalid tank",
+        "url": "https://en.wikipedia.org/wiki/Al-Khalid_tank"
+      }
+    ]
+  },
+  {
+    "slug": "ratel-ifv",
+    "name": "Ratel",
+    "domain": "land",
+    "category": "Infantry fighting vehicle",
+    "country": "South Africa",
+    "manufacturer": "Sandock Austral",
+    "year": 1976,
+    "milestone": "Entered service 1976",
+    "image": "ratel",
+    "summary": "A six-wheeled infantry fighting vehicle developed in South Africa.",
+    "significance": "The Ratel was one of the first wheeled infantry fighting vehicles to enter service anywhere, designed for long distances over open terrain.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 + up to 9"
+      },
+      {
+        "label": "Length",
+        "value": "7.21 m"
+      },
+      {
+        "label": "Road speed",
+        "value": "105 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Ratel IFV",
+        "url": "https://en.wikipedia.org/wiki/Ratel_IFV"
+      }
+    ]
+  },
+  {
+    "slug": "vbtp-mr-guarani",
+    "name": "VBTP-MR Guarani",
+    "domain": "land",
+    "category": "Armoured personnel carrier",
+    "country": "Brazil",
+    "manufacturer": "Iveco (Sete Lagoas, Brazil)",
+    "year": 2012,
+    "milestone": "Developed for the Brazilian Army, 2010s",
+    "image": "guarani",
+    "summary": "A six-wheeled amphibious armoured personnel carrier developed for the Brazilian Army with Iveco.",
+    "significance": "Built in Brazil, the Guarani is replacing the Army’s older EE-11 Urutu vehicles, which were themselves Brazilian designs.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "3 + 8"
+      },
+      {
+        "label": "Weight",
+        "value": "16.7 t"
+      },
+      {
+        "label": "Length",
+        "value": "6.9 m"
+      },
+      {
+        "label": "Road speed",
+        "value": "110 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — VBTP-MR Guarani",
+        "url": "https://en.wikipedia.org/wiki/VBTP-MR_Guarani"
+      }
+    ]
+  },
+  {
+    "slug": "patria-amv",
+    "name": "Patria AMV",
+    "domain": "land",
+    "category": "Armoured personnel carrier",
+    "country": "Finland",
+    "manufacturer": "Patria",
+    "year": 2004,
+    "milestone": "Entered service 2004",
+    "image": "amv",
+    "summary": "A modular eight-wheeled armoured vehicle from Finland.",
+    "significance": "One of Europe’s most widely adopted wheeled armoured vehicles, licence-built in Poland as the Rosomak.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "2–3 + 8–12"
+      },
+      {
+        "label": "Length",
+        "value": "7.7 m"
+      },
+      {
+        "label": "Road speed",
+        "value": "100+ km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Patria AMV",
+        "url": "https://en.wikipedia.org/wiki/Patria_AMV"
+      }
+    ]
+  },
+  {
+    "slug": "k9-thunder",
+    "name": "K9 Thunder",
+    "domain": "land",
+    "category": "Artillery",
+    "country": "South Korea",
+    "manufacturer": "Hanwha Aerospace",
+    "year": 1999,
+    "milestone": "Entered service 1999",
+    "image": "k9",
+    "summary": "A tracked self-propelled howitzer developed in South Korea.",
+    "significance": "Adopted by armies in Europe, Asia and Australia, the K9 is among the most widely exported self-propelled guns of its generation — an illustration of how artillery has moved onto armoured, tracked chassis.",
+    "specs": [
+      {
+        "label": "Crew",
+        "value": "5 (K9A2: 3)"
+      },
+      {
+        "label": "Length",
+        "value": "12 m overall"
+      },
+      {
+        "label": "Road speed",
+        "value": "67 km/h"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — K9 Thunder",
+        "url": "https://en.wikipedia.org/wiki/K9_Thunder"
+      }
+    ]
+  },
+  {
+    "slug": "glonass",
+    "name": "GLONASS",
+    "domain": "systems",
+    "category": "Satellites",
+    "country": "Soviet Union",
+    "year": 1982,
+    "milestone": "First launch 12 Oct 1982",
+    "image": "glonass",
+    "summary": "A satellite navigation system begun by the Soviet Union and operated by Russia.",
+    "significance": "GLONASS was the second global satellite navigation system after GPS; it reached full coverage in the 1990s, declined, and was restored to global coverage in 2011.",
+    "specs": [
+      {
+        "label": "Coverage",
+        "value": "Global"
+      },
+      {
+        "label": "Operator",
+        "value": "Roscosmos"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — GLONASS",
+        "url": "https://en.wikipedia.org/wiki/GLONASS"
+      }
+    ]
+  },
+  {
+    "slug": "galileo-gnss",
+    "name": "Galileo",
+    "domain": "systems",
+    "category": "Satellites",
+    "country": "Multinational (Europe)",
+    "year": 2005,
+    "milestone": "First test satellite launched 28 Dec 2005",
+    "image": "galileo",
+    "summary": "The European Union’s global satellite navigation system, under civilian control.",
+    "significance": "Galileo gives Europe navigation and timing independent of GPS and GLONASS, and includes a public regulated service for government users.",
+    "specs": [
+      {
+        "label": "Coverage",
+        "value": "Global"
+      },
+      {
+        "label": "Initial services",
+        "value": "Dec 2016"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia — Galileo (satellite navigation)",
+        "url": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)"
+      }
+    ]
+  }
+]
