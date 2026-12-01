@@ -135,6 +135,9 @@ const FILES = {
   'rafale-landing': 'Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg',
   'gripen-takeoff': 'Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_Čáslav.jpg',
   'gripen-canard': 'Saab_JAS_39_Gripen_Canard.jpg',
+  su30mki: 'Darwin_Pitch_Black_2022_5WAL8054_(52336923377).jpg',
+  f16: 'F-16_June_2008.jpg',
+  j10: 'J-10B_with_PL-10_and_PL-12.jpg',
 };
 
 const strip = (s) => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();

@@ -15,6 +15,8 @@ import { usdShort, num, cls } from '@/lib/format';
 import { conflictsFor, CONFLICTS_SOURCE } from '@/data/conflicts';
 import { nuclearFor, NUCLEAR_SOURCE } from '@/data/nuclear';
 import { ConflictRecord } from '@/components/country/ConflictRecord';
+import { ViolenceRecord } from '@/components/country/ViolenceRecord';
+import { violenceFor } from '@/data/violence';
 import { NuclearPanel } from '@/components/country/NuclearPanel';
 import type { Figure, Source, TechEntry } from '@/lib/types';
 
@@ -346,6 +348,7 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
       </section>
 
       <ConflictRecord name={c.name} record={conflictsFor(c.iso3)} />
+      <ViolenceRecord name={c.name} v={violenceFor(c.iso3)} />
       {nuclear && <NuclearPanel row={nuclear} />}
 
       {neighbours.length > 0 && (

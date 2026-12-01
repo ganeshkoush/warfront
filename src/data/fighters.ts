@@ -119,6 +119,88 @@ export const DOSSIERS: Record<string, Dossier> = {
   },
 };
 
+Object.assign(DOSSIERS, {
+  'sukhoi-su-30mki': {
+    status: 'In service · 272 built (as of March 2020)',
+    timeline: [
+      { date: '1995', text: 'Sukhoi begins designing the Su-30MKI, derived from the Su-27 and drawing on the Su-37 demonstrator and Su-30 programme.' },
+      { date: '30 Nov 1996', text: 'India signs a US$1.462 billion deal for 50 Russian-built aircraft in five batches.' },
+      { date: '1 Jul 1997', text: 'First flight of the Su-30MK.' },
+      { date: 'Oct 2000', text: 'A memorandum of understanding is signed for licence production by HAL in India.' },
+      { date: '27 Sep 2002', text: 'Introduced into Indian Air Force service.' },
+      { date: '2024', text: 'The “Super Sukhoi” upgrade programme for the fleet is announced.' },
+    ],
+    variants: [
+      { name: 'Su-30K (Su-30MKI-I)', note: 'The first 18 delivered aircraft; later returned to Russia and replaced by full Su-30MKIs.' },
+      { name: 'Su-30MKI', note: 'Canard foreplanes, thrust-vectoring AL-31FP engines and mixed Russian, Indian, Israeli and French avionics.' },
+      { name: 'Su-30MKM / MKA', note: 'Related export versions developed from the Su-30MKI.' },
+    ],
+    operators: [{ iso3: 'IND', note: 'Indian Air Force' }],
+    operatorsNote: 'The Su-30MKI itself is flown by India; related versions have been exported.',
+    gallery: [],
+    sources: [wp('Sukhoi Su-30MKI')],
+  },
+  'f-16-fighting-falcon': {
+    status: 'In service · 4,604 built',
+    timeline: [
+      { date: 'May 1971', text: 'A US Air Force prototype study group backs a Lightweight Fighter (LWF) — one of two of its proposals to be funded.' },
+      { date: '20 Jan 1974', text: 'The YF-16 makes an unplanned first flight during a high-speed taxi test.' },
+      { date: '2 Feb 1974', text: 'Official first flight.' },
+      { date: '17 Aug 1978', text: 'Enters US Air Force service.' },
+      { date: '1993–1995', text: 'General Dynamics sells its aircraft business to Lockheed, which merges into Lockheed Martin.' },
+      { date: '2019', text: 'Production restarts at Greenville, South Carolina, with the Block 70/72 “Viper”.' },
+    ],
+    variants: [
+      { name: 'F-16A / B', note: 'The original single-seat and two-seat production versions.' },
+      { name: 'F-16C / D', note: 'Upgraded single- and two-seat versions, built in successive production “blocks” (such as Block 50/52).' },
+      { name: 'F-16E / F (Block 60)', note: 'Developed from the Block 50/52 with an AESA radar.' },
+      { name: 'Block 70 / 72 “Viper”', note: 'The current production standard.' },
+    ],
+    operators: [{ iso3: 'USA', note: 'US Air Force — primary user' }],
+    operatorsNote: 'Wikipedia counts 25 other users besides the US Air Force; see its list of F-16 operators for each country.',
+    gallery: [],
+    sources: [wp('General Dynamics F-16 Fighting Falcon'), wp('List of General Dynamics F-16 Fighting Falcon operators')],
+  },
+  'chengdu-j-10': {
+    status: 'In service · 600+ built (as of 2024)',
+    timeline: [
+      { date: '23 Mar 1998', text: 'First flight.' },
+      { date: '2004', text: 'Enters service with the People’s Liberation Army Air Force.' },
+      { date: 'Mar 2020', text: 'State media show a J-10C with the Chinese WS-10B engine; such aircraft were in service by November 2021.' },
+      { date: 'Dec 2021', text: 'Pakistan announces the purchase of 25 J-10CEs, with an option for 11 more.' },
+    ],
+    variants: [
+      { name: 'J-10A', note: 'Initial production version, powered by the Russian AL-31FN.' },
+      { name: 'J-10S', note: 'Tandem-seat trainer version of the J-10A.' },
+      { name: 'J-10B', note: 'Redesigned air intake and new radar development (passive and active arrays).' },
+      { name: 'J-10C / J-10CE', note: 'Current version with an AESA radar; J-10CE is the export model.' },
+    ],
+    operators: [{ iso3: 'CHN' }, { iso3: 'PAK', note: 'J-10CE' }, { iso3: 'UZB' }],
+    operatorsNote: 'Operators listed by Wikipedia. Fleet sizes are external estimates and are not shown.',
+    gallery: [],
+    sources: [wp('Chengdu J-10')],
+  },
+  'jf-17-thunder': {
+    status: 'In service · more than 200 built',
+    timeline: [
+      { date: 'Jun 1999', text: 'Pakistan and China sign the contract to jointly develop and produce the FC-1 / Super 7, which becomes the JF-17.' },
+      { date: '25 Aug 2003', text: 'First flight.' },
+      { date: '12 Mar 2007', text: 'Enters Pakistan Air Force service.' },
+      { date: 'Jul 2015', text: 'Myanmar orders 16 Block 2 aircraft.' },
+      { date: '2017–2018', text: 'The two-seat JF-17B is developed and enters serial production in Pakistan.' },
+    ],
+    variants: [
+      { name: 'Block 1 / Block 2', note: 'Initial versions; Block 2 (production from Dec 2013) added composites, air-to-air refuelling, an improved radar and a data link.' },
+      { name: 'JF-17B', note: 'Two-seat version for conversion and lead-in fighter training.' },
+      { name: 'Block 3', note: 'Current version, with the RD-93MA engine (replacing the RD-93).' },
+    ],
+    operators: [{ iso3: 'PAK', note: 'Primary user' }, { iso3: 'MMR' }, { iso3: 'NGA' }, { iso3: 'AZE' }],
+    operatorsNote: 'Operators listed by Wikipedia. About 58% of each airframe is built in Pakistan and 42% in China.',
+    gallery: [],
+    sources: [wp('CAC/PAC JF-17 Thunder')],
+  },
+} satisfies Record<string, Dossier>);
+
 export const dossierFor = (slug: string): Dossier | undefined => DOSSIERS[slug];
 
 /** One row of the three-way comparison. `null` = no reliable published figure. */

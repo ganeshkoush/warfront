@@ -2367,5 +2367,62 @@
    "w": 1920,
    "h": 1285
   }
+ },
+ "su30mki": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Darwin_Pitch_Black_2022_5WAL8054_%2852336923377%29.jpg/1920px-Darwin_Pitch_Black_2022_5WAL8054_%2852336923377%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Darwin_Pitch_Black_2022_5WAL8054_%2852336923377%29.jpg/960px-Darwin_Pitch_Black_2022_5WAL8054_%2852336923377%29.jpg",
+  "w": 4820,
+  "h": 3255,
+  "credit": "wallycacsabre",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Darwin_Pitch_Black_2022_5WAL8054_(52336923377).jpg",
+  "local": {
+   "base": "su30mki.ce153c95",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1297
+  }
+ },
+ "f16": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/1920px-F-16_June_2008.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/960px-F-16_June_2008.jpg",
+  "w": 3842,
+  "h": 2655,
+  "credit": "Master Sgt. Andy Dunaway",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-16_June_2008.jpg",
+  "local": {
+   "base": "f16.44b5cc45",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1327
+  }
+ },
+ "j10": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/J-10B_with_PL-10_and_PL-12.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/J-10B_with_PL-10_and_PL-12.jpg/960px-J-10B_with_PL-10_and_PL-12.jpg",
+  "w": 1692,
+  "h": 1040,
+  "credit": "Alert5",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:J-10B_with_PL-10_and_PL-12.jpg",
+  "local": {
+   "base": "j10.711b61ff",
+   "widths": [
+    640,
+    1280,
+    1692
+   ],
+   "w": 1692,
+   "h": 1040
+  }
  }
 }

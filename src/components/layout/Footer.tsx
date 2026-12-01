@@ -15,6 +15,8 @@ export function Footer() {
         { href: '/explore', label: 'Search the archive' },
         { href: '/global-defence', label: 'Global defence data' },
         { href: '/history', label: 'History of warfare' },
+        { href: '/treaties', label: 'Arms-control treaties' },
+        { href: '/glossary', label: 'Glossary' },
         { href: '/articles', label: 'Explainers' },
         { href: '/explore?tab=saved', label: 'Your saved items' },
       ],

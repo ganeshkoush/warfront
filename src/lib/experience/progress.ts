@@ -70,9 +70,15 @@ export const BADGES: Badge[] = [
   {
     id: 'sim:all',
     title: 'Full simulator',
-    detail: 'Play all seven simulations.',
-    test: (p) => ['radar', 'silhouette2', 'physics', 'deck', 'order', 'place', 'britain'].every((g) => p.games[g] !== undefined),
+    detail: 'Play all thirteen simulations.',
+    test: (p) => ['radar', 'silhouette2', 'physics', 'deck', 'order', 'place', 'britain', 'airlift', 'refuel', 'landing', 'sonar', 'sar', 'cipher'].every((g) => p.games[g] !== undefined),
   },
+  { id: 'sim:airlift', title: 'Air bridge', detail: 'Keep Berlin supplied on all five days of the airlift.', test: (p) => (p.games['airlift'] ?? 0) >= 1 },
+  { id: 'sim:refuel', title: 'Plugged in', detail: 'Fill up on all four refuelling levels.', test: (p) => (p.games['refuel'] ?? 0) >= 1 },
+  { id: 'sim:landing', title: 'OK pass', detail: 'Score at least 16 of 20 landing points.', test: (p) => (p.games['landing'] ?? 0) >= 0.8 },
+  { id: 'sim:sonar', title: 'Golden ears', detail: 'Classify at least 7 of 8 sonar contacts.', test: (p) => (p.games['sonar'] ?? 0) >= 0.875 },
+  { id: 'sim:sar', title: 'Winchman', detail: 'Rescue every survivor across the three sorties.', test: (p) => (p.games['sar'] ?? 0) >= 1 },
+  { id: 'sim:cipher', title: 'Codebreaker', detail: 'Break all four rooms of the Code Room.', test: (p) => (p.games['cipher'] ?? 0) >= 1 },
   { id: 'daily:3', title: 'Regular', detail: 'Complete three daily challenges.', test: (p) => Object.keys(p.games).filter((k) => k.startsWith('daily:')).length >= 3 },
 ];
 

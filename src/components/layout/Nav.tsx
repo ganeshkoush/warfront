@@ -7,6 +7,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useBookmarks } from '@/lib/bookmarks';
 import { cls } from '@/lib/format';
 import { SettingsMenu } from '@/components/experience/SettingsMenu';
+import { CommandPalette } from './CommandPalette';
 
 export const NAV_LINKS = [
   { href: '/countries', label: 'World' },
@@ -94,9 +95,15 @@ export function Nav() {
           </ul>
 
           <div className="flex items-center gap-3 sm:gap-4">
-            <Link href="/explore" className="mono-sm hidden text-sand hover:text-paper xl:inline" aria-label="Search everything">
-              Search
-            </Link>
+            <button type="button" onClick={() => window.dispatchEvent(new Event('wf:search'))} className="mono-sm flex items-center gap-2 text-sand hover:text-paper" aria-label="Search everything (Ctrl K)" aria-keyshortcuts="Control+K /">
+              <svg width="13" height="13" viewBox="0 0 16 16" aria-hidden="true">
+                <circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                <path d="M11 11l3.5 3.5" stroke="currentColor" strokeWidth="1.5" />
+              </svg>
+              <span className="hidden xl:inline">Search</span>
+              <kbd className="hidden border border-[var(--line)] px-1 text-[10px] text-steel xl:inline">Ctrl K</kbd>
+            </button>
+            <CommandPalette />
             <Link href="/explore?tab=saved" className="mono-sm hidden items-center gap-2 text-sand hover:text-paper sm:inline-flex" aria-label={`Saved ${items.length} items`}>
               <svg width="10" height="13" viewBox="0 0 12 15" aria-hidden="true">
                 <path d="M1 1h10v13L6 10.5 1 14z" fill={items.length ? 'var(--signal)' : 'none'} stroke="currentColor" strokeWidth="1.2" />

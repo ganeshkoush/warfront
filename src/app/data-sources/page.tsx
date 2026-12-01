@@ -7,6 +7,7 @@ import { allImages } from '@/lib/images';
 import { Sources } from '@/components/ui/Sources';
 import { CONFLICTS_SOURCE, CONFLICTS_RANGE, CONFLICTS_GENERATED, CONFLICTS_HISTORICAL, conflictCountryCount } from '@/data/conflicts';
 import { NUCLEAR, NUCLEAR_SOURCE } from '@/data/nuclear';
+import { VIOLENCE_SOURCE, VIOLENCE_RANGE, VIOLENCE_GENERATED } from '@/data/violence';
 
 export const metadata: Metadata = {
   title: 'Data sources',
@@ -222,6 +223,34 @@ export default function DataSourcesPage() {
                 <code className="mono-sm text-paper">npm run data:conflicts</code> (public CSV download; the UCDP API needs a token)
               </Row>
               <Row label="Cite as">{CONFLICTS_SOURCE.citation}</Row>
+              <Row label="Used on">Country pages · Global defence</Row>
+            </dl>
+          </article>
+          <article className="border-t border-[var(--line)] pt-5">
+            <h3 className="text-[18px] text-paper">
+              {VIOLENCE_SOURCE.name} <span className="text-steel">v{VIOLENCE_SOURCE.version}</span>
+            </h3>
+            <dl className="mt-3">
+              <Row label="Published by">{VIOLENCE_SOURCE.publisher}</Row>
+              <Row label="Licence">
+                <a href={VIOLENCE_SOURCE.licence.url} target="_blank" rel="noopener noreferrer" className="link-u">
+                  {VIOLENCE_SOURCE.licence.name}
+                </a>
+              </Row>
+              <Row label="Last updated">{VIOLENCE_GENERATED} (snapshot)</Row>
+              <Row label="Coverage">
+                {VIOLENCE_RANGE[0]}–{VIOLENCE_RANGE[1]} · low, best and high fatality estimates
+              </Row>
+              <Row label="Definitions">
+                State-based: {VIOLENCE_SOURCE.definitions.state} Non-state: {VIOLENCE_SOURCE.definitions.nonstate} One-sided: {VIOLENCE_SOURCE.definitions.onesided}
+              </Row>
+              <Row label="How it is used">
+                Rows located in one country are attributed to it. Rows UCDP lists under several countries are counted separately and never split, because the data do not say how many deaths fell in each.
+              </Row>
+              <Row label="Pipeline">
+                <code className="mono-sm text-paper">npm run data:violence</code> (three public CSV downloads)
+              </Row>
+              <Row label="Cite as">{VIOLENCE_SOURCE.citation}</Row>
               <Row label="Used on">Country pages · Global defence</Row>
             </dl>
           </article>

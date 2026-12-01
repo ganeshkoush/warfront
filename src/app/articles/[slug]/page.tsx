@@ -6,6 +6,7 @@ import { Sources } from '@/components/ui/Sources';
 import { BookmarkButton } from '@/components/ui/BookmarkButton';
 import { ArticleCard, ArticleMeta } from '@/components/articles/ArticleCard';
 import { ReadingProgress } from '@/components/articles/ReadingProgress';
+import { Glossed } from '@/components/ui/Glossed';
 import { ARTICLES, articleBySlug } from '@/data/articles';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
@@ -77,13 +78,16 @@ export default async function ArticlePage({ params }: PageProps<'/articles/[slug
         <div className="prose-wf text-[18px] leading-[1.7] text-[#1e221d] lg:col-span-7">
           {(() => {
             let h = -1;
+            const seen = new Set<string>();
             return a.body.map((sec, si) => {
               if (sec.heading) h++;
               return (
                 <section key={si} id={sec.heading ? `s-${h}` : undefined} className="scroll-mt-28">
                   {sec.heading && <h2>{sec.heading}</h2>}
                   {sec.paragraphs.map((p, pi) => (
-                    <p key={pi} className={si === 0 && pi === 0 ? 'dropcap' : undefined}>{p}</p>
+                    <p key={pi} className={si === 0 && pi === 0 ? 'dropcap' : undefined}>
+                      <Glossed text={p} seen={seen} />
+                    </p>
                   ))}
                   {sec.list && (
                     <ul>

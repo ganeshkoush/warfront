@@ -11,6 +11,7 @@ import { dossierFor, TRIO, TRIO_SLUGS, DOSSIER_READ, type Dossier } from '@/data
 import { BY_ISO3 } from '@/data/world';
 import { DriftPlate } from '@/components/ui/DriftPlate';
 import { TrioCompare } from '@/components/showpieces/TrioCompare';
+import { Glossed } from '@/components/ui/Glossed';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -36,6 +37,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
   const next = siblings[i + 1];
   const related = siblings.filter((x) => x.category === t.category && x.slug !== t.slug).slice(0, 3);
   const dossier = dossierFor(t.slug);
+  const seen = new Set<string>(); // gloss each term once per page
 
   return (
     <article>
@@ -67,15 +69,15 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
       <div className="bg-ink-0 py-[clamp(56px,8vw,112px)]">
         <div className="wrap grid gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <p className="dropcap font-display text-[clamp(24px,2.2vw,36px)] leading-[1.2]">{t.summary}</p>
+            <p className="dropcap font-display text-[clamp(24px,2.2vw,36px)] leading-[1.2]"><Glossed text={t.summary} seen={seen} /></p>
             <h2 className="mono mt-14 text-steel">Historical significance</h2>
-            <p className="mt-4 max-w-[64ch] text-[17px] leading-relaxed text-sand">{t.significance}</p>
+            <p className="mt-4 max-w-[64ch] text-[17px] leading-relaxed text-sand"><Glossed text={t.significance} seen={seen} /></p>
             {t.facts && t.facts.length > 0 && (
               <>
                 <h2 className="mono mt-12 text-steel">Notes</h2>
                 <ul className="mt-4 space-y-4">
                   {t.facts.map((f) => (
-                    <li key={f} className="border-l-2 border-signal pl-4 text-[16px] leading-relaxed text-sand">{f}</li>
+                    <li key={f} className="border-l-2 border-signal pl-4 text-[16px] leading-relaxed text-sand"><Glossed text={f} seen={seen} /></li>
                   ))}
                 </ul>
               </>
@@ -104,7 +106,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
         </div>
       </div>
 
-      {dossier && <DossierSections name={t.name} d={dossier} />}
+      {dossier && <DossierSections name={t.name} d={dossier} seen={seen} />}
       {TRIO_SLUGS.has(t.slug) && <TrioCompare jets={TRIO} current={t.slug} />}
 
       {related.length > 0 && (
@@ -145,7 +147,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
 }
 
 /** Timeline, variants, operators and gallery for the flagship fighter pages (src/data/fighters.ts). */
-function DossierSections({ name, d }: { name: string; d: Dossier }) {
+function DossierSections({ name, d, seen }: { name: string; d: Dossier; seen: Set<string> }) {
   return (
     <>
       <section className="paper border-t border-[var(--line)] py-[clamp(56px,8vw,112px)]" aria-labelledby="dossier-h">
@@ -160,7 +162,7 @@ function DossierSections({ name, d }: { name: string; d: Dossier }) {
                 <li key={m.date + m.text} className="relative pb-7 pl-6 last:pb-0">
                   <span aria-hidden="true" className="absolute -left-[5px] top-[7px] h-[9px] w-[9px] rounded-full bg-[var(--alert)]" />
                   <p className="mono-sm opacity-60">{m.date}</p>
-                  <p className="mt-1 max-w-[52ch] text-[16px] leading-relaxed">{m.text}</p>
+                  <p className="mt-1 max-w-[52ch] text-[16px] leading-relaxed"><Glossed text={m.text} seen={seen} /></p>
                 </li>
               ))}
             </ol>
@@ -171,7 +173,7 @@ function DossierSections({ name, d }: { name: string; d: Dossier }) {
               {d.variants.map((v) => (
                 <div key={v.name} className="border-b border-current/15 py-4">
                   <dt className="font-display text-[26px] leading-none">{v.name}</dt>
-                  <dd className="mt-2 text-[15px] leading-relaxed opacity-80">{v.note}</dd>
+                  <dd className="mt-2 text-[15px] leading-relaxed opacity-80"><Glossed text={v.note} seen={seen} /></dd>
                 </div>
               ))}
             </dl>
@@ -201,19 +203,21 @@ function DossierSections({ name, d }: { name: string; d: Dossier }) {
         </div>
       </section>
 
-      <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(56px,8vw,112px)]" aria-label={`${name} photographs`}>
-        <div className="wrap grid gap-10 md:grid-cols-2">
-          {d.gallery.map((g, i) => (
-            <figure key={g.image} className={i % 2 ? 'md:mt-24' : ''}>
-              <Plate id={g.image} alt={g.caption} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[4/3]" imgClassName="transition-transform duration-[1.2s] hover:scale-[1.04]" />
-              <figcaption className="mt-3">
-                <p className="text-[15px] text-sand">{g.caption}</p>
-                <Credit id={g.image} className="mt-1" />
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-      </section>
+      {d.gallery.length > 0 && (
+        <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(56px,8vw,112px)]" aria-label={`${name} photographs`}>
+          <div className="wrap grid gap-10 md:grid-cols-2">
+            {d.gallery.map((g, i) => (
+              <figure key={g.image} className={i % 2 ? 'md:mt-24' : ''}>
+                <Plate id={g.image} alt={g.caption} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[4/3]" imgClassName="transition-transform duration-[1.2s] hover:scale-[1.04]" />
+                <figcaption className="mt-3">
+                  <p className="text-[15px] text-sand">{g.caption}</p>
+                  <Credit id={g.image} className="mt-1" />
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
     </>
   );
 }

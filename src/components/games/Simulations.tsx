@@ -6,10 +6,11 @@
  * date — same puzzle for everyone that day, no server needed.
  */
 import dynamic from 'next/dynamic';
-import { useState, useSyncExternalStore } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { useExperience } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
 import { seedOf, todayKey } from './rng';
+import { GAMES as LIST, type GameId as Id } from './catalog';
 import type { SilTech } from './SilhouetteSky';
 import type { TEvent, TTech } from './TimelineGames';
 
@@ -21,18 +22,13 @@ const CarrierDeck = dynamic(() => import('./CarrierDeck'), { loading });
 const OrderTimeline = dynamic(() => import('./TimelineGames').then((m) => m.OrderTimeline), { loading });
 const PlaceInTime = dynamic(() => import('./TimelineGames').then((m) => m.PlaceInTime), { loading });
 const BritainScenario = dynamic(() => import('./BritainScenario'), { loading });
+const BerlinAirlift = dynamic(() => import('./BerlinAirlift'), { loading });
+const AerialRefuel = dynamic(() => import('./AerialRefuel'), { loading });
+const CarrierLanding = dynamic(() => import('./CarrierLanding'), { loading });
+const SonarWatch = dynamic(() => import('./SonarWatch'), { loading });
+const SearchRescue = dynamic(() => import('./SearchRescue'), { loading });
+const CodeRoom = dynamic(() => import('./CodeRoom'), { loading });
 
-type Id = 'radar' | 'silhouette2' | 'physics' | 'deck' | 'order' | 'place' | 'britain';
-
-const LIST: { id: Id; n: string; title: string; brief: string; teaches: string }[] = [
-  { id: 'radar', n: '01', title: 'Radar Operator', brief: 'Read speed, altitude, echo and transponder replies on a sweeping scope, and classify each contact.', teaches: 'How radar and IFF work' },
-  { id: 'silhouette2', n: '02', title: 'Identify the Silhouette 2.0', brief: 'Real aircraft silhouettes bank and turn against skies from dawn to night. Three levels, timer and streaks.', teaches: 'Aircraft recognition' },
-  { id: 'physics', n: '03', title: 'Projectile Lab', brief: 'Gravity, air resistance and wind: land a ball in the zone across five levels — including one on the Moon.', teaches: 'Projectile physics' },
-  { id: 'deck', n: '04', title: 'Carrier Deck Control', brief: 'Sequence a catapult launch, keep the landing area clear and time the hook to catch the wire.', teaches: 'Launch and recovery at sea' },
-  { id: 'order', n: '05', title: 'Order the Timeline', brief: 'Drag five events from different eras into chronological order.', teaches: 'Military history' },
-  { id: 'place', n: '06', title: 'Place it in Time', brief: 'Drop aircraft, ships and vehicles into the period they first flew, sailed or entered service.', teaches: 'Technology through time' },
-  { id: 'britain', n: '07', title: 'Battle of Britain: the radar chain', brief: 'Four decisions from summer 1940, each followed by the historical record — and the debates.', teaches: 'The Dowding system' },
-];
 
 const noSub = () => () => {};
 
@@ -53,6 +49,16 @@ export function Simulations({ sil, events, tech }: { sil: SilTech[]; events: TEv
     window.scrollTo({ top: (document.getElementById('simulations')?.offsetTop ?? 0) - 80 });
   };
 
+  // Deep link from search: /challenges?play=airlift opens that simulation once.
+  const deepLinked = useRef(false);
+  useEffect(() => {
+    if (deepLinked.current) return;
+    deepLinked.current = true;
+    const id = new URLSearchParams(window.location.search).get('play');
+    if (id && LIST.some((g) => g.id === id)) queueMicrotask(() => start(id as Id));
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once on mount
+  }, []);
+
   if (run) {
     const common = { seed: run.seed, daily: run.daily, onExit: () => setRun(null), onAgain: () => setRun({ id: run.id, seed: Math.floor(Math.random() * 2 ** 31) }) };
     const key = `${run.id}-${run.seed}`;
@@ -65,6 +71,12 @@ export function Simulations({ sil, events, tech }: { sil: SilTech[]; events: TEv
         {run.id === 'order' && <OrderTimeline key={key} {...common} events={events} />}
         {run.id === 'place' && <PlaceInTime key={key} {...common} tech={tech} />}
         {run.id === 'britain' && <BritainScenario key={key} {...common} />}
+        {run.id === 'airlift' && <BerlinAirlift key={key} {...common} />}
+        {run.id === 'refuel' && <AerialRefuel key={key} {...common} />}
+        {run.id === 'landing' && <CarrierLanding key={key} {...common} />}
+        {run.id === 'sonar' && <SonarWatch key={key} {...common} />}
+        {run.id === 'sar' && <SearchRescue key={key} {...common} />}
+        {run.id === 'cipher' && <CodeRoom key={key} {...common} />}
       </div>
     );
   }

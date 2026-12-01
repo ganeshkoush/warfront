@@ -4,7 +4,32 @@
  * Synthesised UI audio (Web Audio API) — no audio files, nothing autoplays.
  * The AudioContext is only created after the visitor turns sound on, which is itself a user gesture.
  */
-export type Cue = 'tick' | 'open' | 'launch' | 'flyby' | 'wave' | 'rumble' | 'orbit' | 'reel' | 'map' | 'achievement' | 'correct' | 'wrong';
+export type Cue =
+  | 'tick'
+  | 'open'
+  | 'launch'
+  | 'flyby'
+  | 'wave'
+  | 'rumble'
+  | 'orbit'
+  | 'reel'
+  | 'map'
+  | 'achievement'
+  | 'correct'
+  | 'wrong'
+  // arcade simulations
+  | 'thud'
+  | 'blip'
+  | 'alarm'
+  | 'whoosh'
+  | 'ping'
+  | 'latch'
+  // sonar contacts (short synthesised impressions, not recordings)
+  | 'snd-whale'
+  | 'snd-merchant'
+  | 'snd-trawler'
+  | 'snd-rain'
+  | 'snd-quiet';
 
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
@@ -97,6 +122,38 @@ export function play(cue: Cue) {
         return;
       case 'map':
         return tone(330, 0.8, 0.04, 'sine', 0, 990);
+      case 'thud':
+        tone(70, 0.35, 0.12, 'sine', 0, 40);
+        return sweep(0.4, 0.08, 400, 120, 'lowpass', 0.7, true);
+      case 'blip':
+        return tone(1320, 0.06, 0.025, 'square');
+      case 'alarm':
+        tone(880, 0.14, 0.03, 'square');
+        return tone(660, 0.14, 0.03, 'square', 0.16);
+      case 'whoosh':
+        return sweep(0.7, 0.1, 2000, 300, 'bandpass', 1.4);
+      case 'ping':
+        return tone(1500, 1.6, 0.05, 'sine', 0, 1460);
+      case 'latch':
+        tone(2200, 0.04, 0.03, 'square');
+        return tone(1400, 0.08, 0.03, 'triangle', 0.05);
+      case 'snd-whale':
+        tone(220, 1.2, 0.05, 'sine', 0, 480);
+        return tone(480, 0.9, 0.04, 'sine', 1.1, 180);
+      case 'snd-merchant':
+        // slow propeller beat: low thumps with a steady machinery hum
+        tone(48, 2.2, 0.06, 'sawtooth');
+        for (let i = 0; i < 6; i++) tone(90, 0.12, 0.06, 'sine', i * 0.36, 60);
+        return;
+      case 'snd-trawler':
+        tone(120, 2.0, 0.035, 'square');
+        for (let i = 0; i < 10; i++) tone(160, 0.07, 0.05, 'sine', i * 0.2, 110);
+        return;
+      case 'snd-rain':
+        return sweep(2.2, 0.12, 6000, 3000, 'highpass', 0.6);
+      case 'snd-quiet':
+        // a very faint, steady tonal line — the clue is how little there is
+        return tone(300, 2.2, 0.012, 'sine');
       case 'achievement':
         tone(660, 0.22, 0.04, 'triangle');
         return tone(990, 0.4, 0.04, 'triangle', 0.12);

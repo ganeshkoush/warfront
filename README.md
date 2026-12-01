@@ -23,6 +23,8 @@ npm run data:indicators  # World Bank WDI 1988–latest: SIPRI spending (US$, % 
                          #   → src/data/generated/indicators.json, with licence + last-updated metadata per indicator
 npm run data:conflicts   # UCDP/PRIO Armed Conflict Dataset (CC BY 4.0), public CSV → src/data/generated/conflicts.json
                          #   (conflicts per year by type; each country's record). Unmatched location names fail the build.
+npm run data:violence   # UCDP Battle-Related Deaths, Non-State Conflict, One-Sided Violence (CC BY 4.0) → src/data/generated/violence.json
+                         #   (low/best/high deaths per year and per country; multi-country rows kept separate, never split)
 npm run data:countries   # latest-year World Bank figures → src/data/countries.generated.json
 npm run data:world       # 197 countries (mledoze/world-countries, ODbL) + flag SVGs (flag-icons, MIT)
 npm run data:images      # Commons metadata + credits → WebP plates in public/plates/ → aircraft silhouettes in public/silhouettes/
@@ -38,12 +40,16 @@ Pure transform helpers live in `scripts/lib/` (`wb.mjs`, `ucdp.mjs`, `unzip.mjs`
 
 ```
 src/app/              routes: /, /countries, /countries/[slug], /compare, /challenges, /field-log, /technology/…, /global-defence,
-                      /history, /articles/…, /explore, /data-sources (/sources redirects here), /about, /privacy
+                      /history, /articles/…, /explore, /glossary, /treaties, /data-sources (/sources redirects here), /about, /privacy;
+                      /search-index.json (prerendered index for the Ctrl+K palette); opengraph-image routes (share cards)
 src/components/
   home/               Hero (+ HeroHaze WebGL layer), Manifesto (prologue icons), EraFilmstrip (pinned timeline), Figures + SpendTrend chart
   globe3d/            3D globe (React Three Fiber, lazy): GlobeTour (pinned tour), GlobeScene, texture painter, ProfileCard
   showpieces/         AirShowpiece + JetScene (exploded jet), NavalScale (ships to scale), TankCutaway, SpecPanel (real figures)
-  games/              Simulations hub + 7 lazy-loaded games, GameShell/Result, seeded RNG, projectile physics
+  games/              Simulations hub + 13 lazy-loaded games (catalog.ts), GameShell/Result, seeded RNG, projectile physics;
+                      engine/ (fixed-step canvas loop, input, juice, Stage) for the real-time games: Berlin Airlift,
+                      Aerial Refuelling, Carrier Landing, Sonar Watch, Search and Rescue; Code Room is DOM-based.
+                      Each real-time game keeps its rules in a pure module (airlift.ts, refuel.ts, …) with tests
   compare/            CompareClient, CompareCharts (radar + bars), metrics (definitions + percentiles)
   experience/         Motion layer (Lenis, progress bar, micro-interactions), cursor, launch transitions, toasts, settings, rail
 src/data/             tech, history, articles, profiles…; indicators.ts / atlas.ts / showpieces.ts (server-only loaders); generated/*.json

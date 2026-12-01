@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import type { Metadata } from 'next';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { WorldMap } from '@/components/map/WorldMap';
@@ -10,6 +11,8 @@ import { NUCLEAR, NUCLEAR_SOURCE } from '@/data/nuclear';
 import { conflictWorld, CONFLICTS_SOURCE, CONFLICTS_RANGE } from '@/data/conflicts';
 import { NuclearTable } from '@/components/country/NuclearPanel';
 import { ConflictTrend } from '@/components/map/ConflictTrend';
+import { ViolenceTrend } from '@/components/map/ViolenceTrend';
+import { violenceWorld, VIOLENCE_SOURCE, VIOLENCE_RANGE } from '@/data/violence';
 
 export const metadata: Metadata = {
   title: 'Global Defence',
@@ -64,7 +67,28 @@ export default function GlobalDefencePage() {
             <a href={CONFLICTS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="link-u">
               UCDP / PRIO
             </a>{' '}
-            · {CONFLICTS_SOURCE.licence.name} · counts conflicts, not deaths · non-state conflict and one-sided violence are separate datasets
+            · {CONFLICTS_SOURCE.licence.name} · counts conflicts, not deaths · deaths in all three kinds of organised violence are below
+          </p>
+        </div>
+      </section>
+
+      <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(64px,9vw,120px)]" aria-labelledby="violence-trend-h">
+        <div className="wrap">
+          <div className="mb-10 grid gap-6 md:grid-cols-12 md:items-end">
+            <h2 id="violence-trend-h" className="display text-[clamp(40px,4.6vw,80px)] md:col-span-6">
+              Deaths in organised violence, {VIOLENCE_RANGE[0]}–{VIOLENCE_RANGE[1]}
+            </h2>
+            <p className="text-[15px] leading-relaxed text-sand md:col-span-5 md:col-start-8">
+              UCDP records three separate kinds: state-based conflict (at least one side a government), non-state conflict (between organised groups) and one-sided violence (deliberate killing of civilians). Each panel has its own scale. Bars are best estimates; thin lines show UCDP’s low–high range.
+            </p>
+          </div>
+          <ViolenceTrend years={violenceWorld()} />
+          <p className="mono-sm mt-4 text-steel">
+            {VIOLENCE_SOURCE.name} v{VIOLENCE_SOURCE.version} ·{' '}
+            <a href={VIOLENCE_SOURCE.url} target="_blank" rel="noopener noreferrer" className="link-u">
+              UCDP
+            </a>{' '}
+            · {VIOLENCE_SOURCE.licence.name} · state-based figures are battle-related deaths, including civilians killed in the fighting
           </p>
         </div>
       </section>
@@ -78,6 +102,9 @@ export default function GlobalDefencePage() {
             <p className="text-[15px] leading-relaxed text-sand md:col-span-5 md:col-start-8">{NUCLEAR_SOURCE.caveat}</p>
           </div>
           <NuclearTable rows={NUCLEAR} />
+          <Link href="/treaties" className="mono-sm link-u mt-6 inline-block text-sand hover:text-paper">
+            Arms-control treaties: test bans, the NPT, START and more →
+          </Link>
         </div>
       </section>
 
