@@ -830,15 +830,15 @@
   }
  },
  "k2": {
-  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg/1920px-U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg",
-  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg/960px-U.S.%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg/1920px-U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg/960px-U_S_%2C_ROK_forces_forge_interoperability_with_combined_arms_exercise_%288875690%29.jpg",
   "w": 6430,
   "h": 4292,
-  "credit": "Staff Sgt. Jason Cochran",
+  "credit": "U.S. Air Force photo by Staff Sgt. Jason Cochran",
   "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:U.S.,_ROK_forces_forge_interoperability_with_combined_arms_exercise_-_8_of_8.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:U_S_,_ROK_forces_forge_interoperability_with_combined_arms_exercise_(8875690).jpg",
   "local": {
-   "base": "k2.a433f843",
+   "base": "k2.1e7099f8",
    "widths": [
     640,
     1280,
@@ -2254,6 +2254,118 @@
    ],
    "w": 1920,
    "h": 1082
+  }
+ },
+ "tejas-mk1a": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Tejas_MK1A_flying_at_Aero_India_2025.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tejas_MK1A_flying_at_Aero_India_2025.jpg/960px-Tejas_MK1A_flying_at_Aero_India_2025.jpg",
+  "w": 1837,
+  "h": 1225,
+  "credit": "Ministry of Defence",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:Tejas_MK1A_flying_at_Aero_India_2025.jpg",
+  "local": {
+   "base": "tejas-mk1a.cf5e2a4f",
+   "widths": [
+    640,
+    1280,
+    1837
+   ],
+   "w": 1837,
+   "h": 1225
+  }
+ },
+ "tejas-trainer": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tejas_Trainer_62_New_Delhi_Parade.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tejas_Trainer_62_New_Delhi_Parade.jpg/960px-Tejas_Trainer_62_New_Delhi_Parade.jpg",
+  "w": 1025,
+  "h": 593,
+  "credit": "KuwarOnline",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tejas_Trainer_62_New_Delhi_Parade.jpg",
+  "local": {
+   "base": "tejas-trainer.7598b040",
+   "widths": [
+    640,
+    1025
+   ],
+   "w": 1025,
+   "h": 593
+  }
+ },
+ "rafale-takeoff": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/RB005_-_Dassault_Rafale_take_off_-_Indian_Air_Force.jpg/1920px-RB005_-_Dassault_Rafale_take_off_-_Indian_Air_Force.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/RB005_-_Dassault_Rafale_take_off_-_Indian_Air_Force.jpg/960px-RB005_-_Dassault_Rafale_take_off_-_Indian_Air_Force.jpg",
+  "w": 3000,
+  "h": 2000,
+  "credit": "Dylan Agbagni (CC0)",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:RB005_-_Dassault_Rafale_take_off_-_Indian_Air_Force.jpg",
+  "local": {
+   "base": "rafale-takeoff.e55cd64b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "rafale-landing": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg/960px-Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg",
+  "w": 1280,
+  "h": 853,
+  "credit": "Ministry of Defence",
+  "license": "GODL-India",
+  "page": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg",
+  "local": {
+   "base": "rafale-landing.124bc537",
+   "widths": [
+    640,
+    1280
+   ],
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "gripen-takeoff": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_%C4%8C%C3%A1slav.jpg/1920px-Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_%C4%8C%C3%A1slav.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_%C4%8C%C3%A1slav.jpg/960px-Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_%C4%8C%C3%A1slav.jpg",
+  "w": 2091,
+  "h": 1427,
+  "credit": "Milan Nykodym from Kutna Hora, Czech Republic",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_%C4%8C%C3%A1slav.jpg",
+  "local": {
+   "base": "gripen-takeoff.0d7012f6",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1310
+  }
+ },
+ "gripen-canard": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Saab_JAS_39_Gripen_Canard.jpg/1920px-Saab_JAS_39_Gripen_Canard.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Saab_JAS_39_Gripen_Canard.jpg/960px-Saab_JAS_39_Gripen_Canard.jpg",
+  "w": 3872,
+  "h": 2592,
+  "credit": "Stee",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saab_JAS_39_Gripen_Canard.jpg",
+  "local": {
+   "base": "gripen-canard.e357a79c",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1285
   }
  }
 }

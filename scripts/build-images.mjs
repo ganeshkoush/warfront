@@ -128,6 +128,13 @@ const FILES = {
   k9: '2011.2.17_육군6포병여단_k-9,k-55_자주포사격_(7633864346).jpg',
   glonass: 'Glonass-M_-_MAKS2015part8-13.jpg',
   galileo: 'GalileoSatModel.jpg',
+  // --- flagship fighter galleries (Tejas, Rafale, Gripen) ---
+  'tejas-mk1a': 'Tejas_MK1A_flying_at_Aero_India_2025.jpg',
+  'tejas-trainer': 'Tejas_Trainer_62_New_Delhi_Parade.jpg',
+  'rafale-takeoff': 'RB005_-_Dassault_Rafale_take_off_-_Indian_Air_Force.jpg',
+  'rafale-landing': 'Dassault_Rafale_of_Indian_Air_Force_squadron_101_landing_in_Hasimara.jpg',
+  'gripen-takeoff': 'Saab_JAS-39_Gripen_of_the_Czech_Air_Force_taking_off_from_AFB_Čáslav.jpg',
+  'gripen-canard': 'Saab_JAS_39_Gripen_Canard.jpg',
 };
 
 const strip = (s) => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
