@@ -1,0 +1,28 @@
+{
+  "slug": "bmp-1",
+  "name": "BMP-1",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "Soviet Union",
+  "year": 1966,
+  "milestone": "Entered service 1966",
+  "image": "bmp1",
+  "summary": "A tracked, amphibious Soviet vehicle widely regarded as the first mass-produced infantry fighting vehicle.",
+  "significance": "Unlike earlier \"battle taxis\", the BMP-1 let infantry fight from inside through firing ports and carried its own gun and anti-tank missile. It prompted Western armies to develop their own IFVs, including the Bradley and Marder.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 + 8 infantry"
+    },
+    {
+      "label": "Amphibious",
+      "value": "Yes"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — BMP-1",
+      "url": "https://en.wikipedia.org/wiki/BMP-1"
+    }
+  ]
+}

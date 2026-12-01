@@ -1,0 +1,37 @@
+{
+  "slug": "al-khalid-tank",
+  "name": "Al-Khalid",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Pakistan / China",
+  "manufacturer": "Heavy Industries Taxila; Norinco",
+  "year": 2001,
+  "milestone": "Production from 2001",
+  "image": "alkhalid",
+  "summary": "A main battle tank jointly developed by Pakistan and China.",
+  "significance": "Built at Heavy Industries Taxila, the Al-Khalid is central to Pakistan’s domestic armoured-vehicle industry.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Length",
+      "value": "10.07 m"
+    },
+    {
+      "label": "Road speed",
+      "value": "72 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Al-Khalid tank",
+      "url": "https://en.wikipedia.org/wiki/Al-Khalid_tank"
+    }
+  ],
+  "origin": [
+    "PAK",
+    "CHN"
+  ]
+}

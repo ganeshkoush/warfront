@@ -1,0 +1,36 @@
+{
+  "slug": "boeing-ch-47-chinook",
+  "name": "CH-47 Chinook",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "United States",
+  "manufacturer": "Boeing (originally Boeing Vertol)",
+  "year": 1961,
+  "milestone": "First flight 21 Sep 1961",
+  "image": "ch47",
+  "summary": "A tandem-rotor heavy-lift helicopter.",
+  "significance": "Two counter-rotating rotors remove the need for a tail rotor, so all engine power goes into lift. More than six decades after its first flight, upgraded Chinooks remain in production and front-line service.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Rotor diameter",
+      "value": "18.29 m (each)"
+    },
+    {
+      "label": "Entered service",
+      "value": "1962"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Boeing CH-47 Chinook",
+      "url": "https://en.wikipedia.org/wiki/Boeing_CH-47_Chinook"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "riachuelo-class",
+  "name": "Riachuelo class",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "Brazil",
+  "manufacturer": "Itaguaí Construções Navais (design: Naval Group)",
+  "year": 2022,
+  "milestone": "Riachuelo commissioned 1 Sep 2022",
+  "image": "riachuelo",
+  "summary": "Diesel-electric submarines built in Brazil under the PROSUB programme, lengthened from the Scorpène design.",
+  "significance": "PROSUB also aims to give Brazil a conventionally armed, nuclear-powered submarine — which would make Brazil one of the first non-nuclear-weapon states to operate one.",
+  "specs": [
+    {
+      "label": "Design",
+      "value": "Scorpène (lengthened)"
+    },
+    {
+      "label": "Propulsion",
+      "value": "Diesel-electric"
+    },
+    {
+      "label": "Programme",
+      "value": "PROSUB"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Riachuelo-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Riachuelo-class_submarine"
+    }
+  ],
+  "origin": [
+    "BRA"
+  ]
+}

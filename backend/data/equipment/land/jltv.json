@@ -1,0 +1,28 @@
+{
+  "slug": "jltv",
+  "name": "Joint Light Tactical Vehicle",
+  "domain": "land",
+  "category": "Logistics",
+  "country": "United States",
+  "manufacturer": "Oshkosh Defense",
+  "year": 2019,
+  "milestone": "Entered service 2019",
+  "image": "jltv",
+  "summary": "A protected light vehicle selected to partially replace the Humvee.",
+  "significance": "The JLTV was designed after experience with roadside bombs showed that light vehicles needed far better underbody protection without losing off-road mobility.",
+  "specs": [
+    {
+      "label": "Configuration",
+      "value": "4×4"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Joint Light Tactical Vehicle",
+      "url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

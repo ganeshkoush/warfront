@@ -1,0 +1,18 @@
+{
+  "iso3": "POL",
+  "overview": "Poland has rapidly increased defence spending since 2022, with large orders for armoured vehicles, artillery and aircraft.",
+  "air": "Ordered the F-35 in 2020 and operates F-16s.",
+  "naval": "A Baltic-focused navy.",
+  "inventory": [
+    "K2 and Abrams tanks",
+    "Artillery",
+    "Combat aircraft"
+  ],
+  "history": "NATO member since 1999.",
+  "sources": [
+    {
+      "label": "Wikipedia — Polish Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Polish_Armed_Forces"
+    }
+  ]
+}

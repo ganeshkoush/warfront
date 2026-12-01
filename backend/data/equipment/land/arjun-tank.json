@@ -1,0 +1,40 @@
+{
+  "slug": "arjun-tank",
+  "name": "Arjun",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "India",
+  "manufacturer": "Heavy Vehicles Factory, Avadi",
+  "year": 2004,
+  "milestone": "Production from 2004",
+  "image": "arjun",
+  "summary": "A main battle tank designed by India’s Combat Vehicles Research and Development Establishment.",
+  "significance": "A long-running indigenous programme (design began in the 1970s–80s) whose Mk 1A version is intended to improve on the original.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4"
+    },
+    {
+      "label": "Weight",
+      "value": "58.5 t (Mk 1)"
+    },
+    {
+      "label": "Length",
+      "value": "10.19 m (gun forward)"
+    },
+    {
+      "label": "Road speed",
+      "value": "c. 70 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Arjun (tank)",
+      "url": "https://en.wikipedia.org/wiki/Arjun_(tank)"
+    }
+  ],
+  "origin": [
+    "IND"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "cv90",
+  "name": "CV90",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "Sweden",
+  "manufacturer": "BAE Systems Hägglunds",
+  "year": 1993,
+  "milestone": "Entered service 1993",
+  "image": "cv90",
+  "summary": "A Swedish family of tracked combat vehicles designed for Nordic terrain and climate.",
+  "significance": "The CV90 was developed with heavy input from soldiers’ trials, prioritising low ground pressure for snow and bog. It is in service with several European armies.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 + up to 8 infantry"
+    },
+    {
+      "label": "Designed for",
+      "value": "Sub-Arctic conditions"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — CV90",
+      "url": "https://en.wikipedia.org/wiki/CV90"
+    }
+  ],
+  "origin": [
+    "SWE"
+  ]
+}

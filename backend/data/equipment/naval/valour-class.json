@@ -1,0 +1,36 @@
+{
+  "slug": "valour-class",
+  "name": "Valour class",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "South Africa",
+  "manufacturer": "Blohm + Voss (MEKO A-200 design)",
+  "year": 2006,
+  "milestone": "Commissioned from 2006",
+  "image": "valour",
+  "summary": "Four MEKO A-200 frigates operated by the South African Navy.",
+  "significance": "The most capable surface combatants in sub-Saharan Africa; the modular MEKO design family is also used by navies from Algeria to New Zealand.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "107.3 m (waterline)"
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn"
+    },
+    {
+      "label": "Ships",
+      "value": "4"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Valour-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Valour-class_frigate"
+    }
+  ],
+  "origin": [
+    "ZAF"
+  ]
+}

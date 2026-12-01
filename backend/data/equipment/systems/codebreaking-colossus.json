@@ -1,0 +1,35 @@
+{
+  "slug": "codebreaking-colossus",
+  "name": "Codebreaking & Colossus",
+  "domain": "systems",
+  "category": "Communications",
+  "country": "United Kingdom",
+  "year": 1944,
+  "milestone": "Colossus operational Feb 1944",
+  "image": "colossus",
+  "summary": "Colossus, built at the Post Office Research Station for Bletchley Park, was among the first programmable electronic digital computers.",
+  "significance": "Colossus helped break the Lorenz cipher used by the German high command. Wartime codebreaking tied the history of communications security directly to the birth of electronic computing.",
+  "specs": [
+    {
+      "label": "Designer",
+      "value": "Tommy Flowers"
+    },
+    {
+      "label": "Target cipher",
+      "value": "Lorenz SZ40/42"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Colossus computer",
+      "url": "https://en.wikipedia.org/wiki/Colossus_computer"
+    },
+    {
+      "label": "Wikipedia — Bletchley Park",
+      "url": "https://en.wikipedia.org/wiki/Bletchley_Park"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

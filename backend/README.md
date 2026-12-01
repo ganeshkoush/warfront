@@ -4,7 +4,8 @@ A small FastAPI service that stores the WARFRONT equipment library (aircraft, sh
 in a real database instead of hard-coded files.
 
 ```
-Next.js site  ──fetch()──▶  FastAPI (this folder)  ──SQL──▶  PostgreSQL (Neon)
+backend/data/**/*.json  ──seed.py──▶  database (SQLite locally, PostgreSQL/Neon in production)  ◀──  FastAPI  ◀──  Next.js (build time)
+ (source of truth, in git)                (runtime copy, rebuildable)
 ```
 
 ## 1. Run it on your PC (no database setup needed)
@@ -14,24 +15,48 @@ cd backend
 python -m venv .venv
 .venv\Scripts\activate            # Windows   (Mac/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-python seed.py                    # loads the 108 entries into a local SQLite file
+python seed.py                    # migrates the schema, then loads every JSON data file (safe to repeat)
 uvicorn app.main:app --reload     # http://127.0.0.1:8000/docs
 ```
 
 Open **http://127.0.0.1:8000/docs** - you can try every endpoint there with one click.
-Run the tests any time with `pytest`.
 
-## 2. Endpoints
+| Command | What it does |
+|---|---|
+| `python seed.py` | Alembic `upgrade head`, then upsert countries, equipment, profiles, history, glossary, treaties (matched by slug / ISO3) |
+| `python validate_data.py` | Checks the JSON data against the editorial rules (errors must be 0; warnings are the to-do list) |
+| `python export.py` | Writes the database back to `src/data/generated/library.json` (the API's exact shape) |
+| `python -m app.migrate` | Only applies database migrations |
+| `pytest` | API tests, migration-drift test, validator tests |
+| `npm run data:to-backend` (project root) | Re-exports the TypeScript data into `backend/data/` (keeps fields already added in JSON) |
+| `npm run data:images` (project root) | Downloads, converts and records images, including any `imageCommons` / `images[].commons` named in the JSON |
+
+## 2. Data files (source of truth)
+
+```
+data/countries.json                      197 countries (ISO3, slug, name, region)
+data/equipment/<domain>/<slug>.json      one file per library entry
+data/profiles/<ISO3>.json                country force profiles
+data/history/eras.json                   eras and their events
+data/glossary.json, data/treaties.json
+```
+Every field beyond the original ones is optional; see `../data/schema-proposal.md` for the content model.
+
+## 3. Endpoints
 
 | Method | URL | What it does |
 |---|---|---|
-| GET | `/api/equipment` | List/search. Filters: `domain`, `country`, `category`, `manufacturer`, `q`, `year_from`, `year_to`; `sort` (year/name/country), `order`, `limit`, `offset` |
-| GET | `/api/equipment/{slug}` | One entry with specs, facts and sources |
-| GET | `/api/countries` | Every country and how many entries it has |
+| GET | `/api/equipment` | List/search. Filters: `domain`, `country`, `category`, `subcategory`, `status`, `operator` (ISO3), `origin` (ISO3), `manufacturer`, `q`, `year_from`, `year_to`; `sort`, `order`, `limit` (≤ 500), `offset` |
+| GET | `/api/equipment/{slug}` | One entry with specs, sources, operators, variants, milestones, ships, images (primary + gallery), links |
+| GET | `/api/equipment/{slug}/related` | Linked entries, or the same domain and category |
+| GET | `/api/countries` | Entries per country-of-origin text (as in v1) |
+| GET | `/api/countries/{iso3}` | Country with its editorial profile and counts |
+| GET | `/api/countries/{iso3}/operates` | What the country operates — computed from operators, never typed twice |
 | GET | `/api/domains` | air / naval / land / systems with category counts |
+| GET | `/api/history/eras`, `/api/glossary`, `/api/treaties` | Reference data |
 | POST / PUT / DELETE | `/api/equipment[/{slug}]` | Add / replace / remove an entry. Needs header `X-Admin-Token` |
 
-Example: `/api/equipment?domain=naval&country=India`
+JSON uses camelCase (like the TypeScript types). Example: `/api/equipment?operator=IND&domain=air`
 
 ## 3. Free hosting (about 20 minutes)
 
@@ -58,34 +83,23 @@ Deploy the Next.js site, and set an environment variable `NEXT_PUBLIC_API_URL` (
 
 ## 4. Using the API from Next.js
 
-```ts
-// src/lib/api.ts
-const API = process.env.API_URL ?? 'http://127.0.0.1:8000';
+`src/lib/api.ts` → `getLibrary()`. This Next.js version uses **Cache Components**, so the old `fetch(…, { next: { revalidate } })`
+pattern is replaced by `'use cache'` + `cacheLife('hours')`: the result is baked into the static page during `next build`, and the
+site never calls the API at run time. If the API is unreachable the page falls back to the built-in TypeScript data, and says so
+under the library ("Library data: built-in copy …"). `/technology` is the first page switched; set `API_URL` when building.
 
-export async function getEquipment(params: Record<string, string> = {}) {
-  const res = await fetch(`${API}/api/equipment?${new URLSearchParams({ limit: '200', ...params })}`, {
-    next: { revalidate: 3600 },          // cache for an hour so the sleeping API is rarely hit
-  });
-  if (!res.ok) throw new Error('API error');
-  return (await res.json()).items;       // same shape as TechEntry in src/lib/types.ts
-}
-```
+## 5. Adding new data
 
-Because the JSON has the same shape as `TechEntry`, you can replace `TECH` imports one page at a time.
-Your project's data policy says "the site never calls an API at runtime" - fetching at build time / with `revalidate`
-keeps that spirit, because pages are generated ahead of time. Check the Next.js docs in `node_modules/next/dist/docs/`
-for the exact caching rules of your Next.js version before wiring this in.
+Edit or add a file in `data/equipment/<domain>/<slug>.json`, run `python validate_data.py`, then `python seed.py`
+(existing entries are updated by slug, new ones added). `/docs` → POST/PUT also works for one-off edits, but copy the change
+into the JSON files — they are the source of truth.
 
-## 5. Adding new data (e.g. more countries)
+## 6. Migrations (Alembic)
 
-Either use `/docs` → **POST /api/equipment** (click *Authorize*-style: add header `X-Admin-Token`), or edit
-`data/equipment.json` and run `python seed.py` again (existing entries are updated by `slug`, new ones are added).
-Every entry must have at least one source, which matches your content policy.
-
-## 6. Next steps (from your `data/schema-proposal.md`)
-- Add optional columns/tables: `status`, `operators`, `variants`, `milestones`, `combat_history`.
-- Add **Alembic** migrations so schema changes are safe in production.
-- Move countries, history eras, articles, glossary and treaties into tables the same way.
+`migrations/versions/0001_baseline.py` (the original three tables) and `0002_content_model.py` (everything else). To change the
+schema: edit `app/models.py`, then `alembic revision --autogenerate -m "what changed"`, review the file, and run `python seed.py`.
+`tests/test_migrations.py` fails if models and migrations ever disagree. A database created before Alembic is stamped at
+0001 automatically. Never run destructive commands against production without the owner's say-so.
 
 ## Security notes
 - Never commit `.env` or paste your Neon string / admin token in public places.

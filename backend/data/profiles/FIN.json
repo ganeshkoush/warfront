@@ -1,0 +1,26 @@
+{
+  "iso3": "FIN",
+  "overview": "The Finnish Defence Forces rely on conscription and a large trained reserve. Finland joined NATO on 4 April 2023.",
+  "air": "Selected the F-35A in 2021 to replace its F/A-18 Hornets.",
+  "naval": "A coastal navy built for the Baltic Sea.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft",
+    "Coastal forces",
+    "Artillery"
+  ],
+  "history": "Fought the Soviet Union in the Winter War (1939–1940) and the Continuation War (1941–1944).",
+  "industry": [
+    "Patria"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Finnish Defence Forces",
+      "url": "https://en.wikipedia.org/wiki/Finnish_Defence_Forces"
+    },
+    {
+      "label": "Wikipedia — Winter War",
+      "url": "https://en.wikipedia.org/wiki/Winter_War"
+    }
+  ]
+}

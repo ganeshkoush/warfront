@@ -1,0 +1,32 @@
+{
+  "slug": "t-90",
+  "name": "T-90",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Russia",
+  "manufacturer": "Uralvagonzavod",
+  "year": 1992,
+  "milestone": "Entered service 1992",
+  "image": "t90",
+  "summary": "A Russian main battle tank developed from the T-72.",
+  "significance": "Like earlier Soviet designs, the T-90 uses a three-person crew and an autoloader, giving it a lower, lighter profile than most Western tanks.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Main gun",
+      "value": "125 mm smoothbore with autoloader"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — T-90",
+      "url": "https://en.wikipedia.org/wiki/T-90"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ]
+}

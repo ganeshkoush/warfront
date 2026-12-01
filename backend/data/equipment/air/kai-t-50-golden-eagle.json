@@ -1,0 +1,44 @@
+{
+  "slug": "kai-t-50-golden-eagle",
+  "name": "KAI T-50 / FA-50",
+  "domain": "air",
+  "category": "Trainer / light combat",
+  "country": "South Korea",
+  "manufacturer": "Korea Aerospace Industries (with Lockheed Martin)",
+  "year": 2002,
+  "milestone": "First flight 20 Aug 2002",
+  "image": "t50",
+  "summary": "A supersonic advanced jet trainer whose FA-50 light-combat variant has been exported across Asia and Europe.",
+  "significance": "The T-50 family turned South Korea into an exporter of combat aircraft; customers for the trainer or the FA-50 include Indonesia, Iraq, the Philippines, Thailand, Poland and Malaysia.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Length",
+      "value": "13.14 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "9.45 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.5"
+    },
+    {
+      "label": "Entered service",
+      "value": "22 Feb 2005"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — KAI T-50 Golden Eagle",
+      "url": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle"
+    }
+  ],
+  "origin": [
+    "KOR"
+  ]
+}

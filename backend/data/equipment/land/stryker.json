@@ -1,0 +1,32 @@
+{
+  "slug": "stryker",
+  "name": "Stryker",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "United States",
+  "manufacturer": "General Dynamics Land Systems",
+  "year": 2002,
+  "milestone": "Entered service 2002",
+  "image": "stryker",
+  "summary": "An eight-wheeled armoured vehicle family derived from the Canadian LAV III.",
+  "significance": "Stryker brigades were built to deploy faster than heavy armour while offering more protection than light infantry — a deliberate middle path in army design.",
+  "specs": [
+    {
+      "label": "Configuration",
+      "value": "8×8 wheeled"
+    },
+    {
+      "label": "Crew",
+      "value": "2 + 9 infantry (ICV)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Stryker",
+      "url": "https://en.wikipedia.org/wiki/Stryker"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

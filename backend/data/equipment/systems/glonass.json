@@ -1,0 +1,28 @@
+{
+  "slug": "glonass",
+  "name": "GLONASS",
+  "domain": "systems",
+  "category": "Satellites",
+  "country": "Soviet Union",
+  "year": 1982,
+  "milestone": "First launch 12 Oct 1982",
+  "image": "glonass",
+  "summary": "A satellite navigation system begun by the Soviet Union and operated by Russia.",
+  "significance": "GLONASS was the second global satellite navigation system after GPS; it reached full coverage in the 1990s, declined, and was restored to global coverage in 2011.",
+  "specs": [
+    {
+      "label": "Coverage",
+      "value": "Global"
+    },
+    {
+      "label": "Operator",
+      "value": "Roscosmos"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — GLONASS",
+      "url": "https://en.wikipedia.org/wiki/GLONASS"
+    }
+  ]
+}

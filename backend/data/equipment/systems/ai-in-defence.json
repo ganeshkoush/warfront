@@ -1,0 +1,31 @@
+{
+  "slug": "ai-in-defence",
+  "name": "Artificial intelligence in defence",
+  "domain": "systems",
+  "category": "Artificial intelligence",
+  "country": "Multiple",
+  "year": 2020,
+  "milestone": "US DoD AI ethical principles adopted Feb 2020",
+  "image": "arpanet",
+  "summary": "Machine learning applied to tasks such as logistics, maintenance prediction, imagery analysis and decision support.",
+  "significance": "Governments and alliances have published principles for military AI — for example the US Department of Defense’s five ethical principles (2020) and NATO’s AI strategy (2021) — emphasising lawfulness, accountability, explainability, reliability and human control. How these principles apply in practice remains an active area of international debate.",
+  "specs": [
+    {
+      "label": "Common uses",
+      "value": "Logistics, maintenance, imagery triage, decision support"
+    }
+  ],
+  "facts": [
+    "Many of the most widely deployed defence AI applications are back-office: predicting part failures and planning supply."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Military applications of artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Military_applications_of_artificial_intelligence"
+    },
+    {
+      "label": "Wikipedia — Lethal autonomous weapon",
+      "url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
+    }
+  ]
+}

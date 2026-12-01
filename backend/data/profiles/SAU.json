@@ -1,0 +1,18 @@
+{
+  "iso3": "SAU",
+  "overview": "One of the world’s largest military spenders; SIPRI expenditure figures for Saudi Arabia are estimates.",
+  "air": "The Royal Saudi Air Force operates F-15 and Eurofighter Typhoon aircraft.",
+  "naval": "Royal Saudi Naval Forces operate fleets on both the Red Sea and Gulf coasts.",
+  "inventory": [
+    "Combat aircraft",
+    "Air defence",
+    "Armoured forces"
+  ],
+  "history": "Expenditure relative to GDP is among the highest in the world.",
+  "sources": [
+    {
+      "label": "Wikipedia — Saudi Arabian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabian_Armed_Forces"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "sukhoi-su-57",
+  "name": "Sukhoi Su-57",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Russia",
+  "manufacturer": "Sukhoi (United Aircraft Corporation)",
+  "year": 2010,
+  "milestone": "First flight 29 Jan 2010",
+  "image": "su57",
+  "summary": "Russia’s twin-engine fifth-generation multirole fighter, developed from the T-50 prototype programme.",
+  "significance": "The Su-57 is Russia’s first stealth-oriented fighter. Its development and production have been slower than originally announced, and published figures are largely manufacturer claims.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 2.0",
+      "estimate": true
+    },
+    {
+      "label": "Length",
+      "value": "20.1 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "14.1 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "2020"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sukhoi Su-57",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ]
+}

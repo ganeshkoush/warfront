@@ -1,0 +1,22 @@
+{
+  "iso3": "ARG",
+  "overview": "The Argentine Armed Forces comprise the Army, Navy and Air Force.",
+  "air": "Agreed in 2024 to acquire F-16s from Denmark.",
+  "naval": "The submarine ARA San Juan was lost with all 44 crew in November 2017.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft",
+    "Surface vessels"
+  ],
+  "history": "Fought the United Kingdom in the 1982 Falklands/Malvinas War.",
+  "sources": [
+    {
+      "label": "Wikipedia — Armed Forces of the Argentine Republic",
+      "url": "https://en.wikipedia.org/wiki/Armed_Forces_of_the_Argentine_Republic"
+    },
+    {
+      "label": "Wikipedia — ARA San Juan (S-42)",
+      "url": "https://en.wikipedia.org/wiki/ARA_San_Juan_(S-42)"
+    }
+  ]
+}

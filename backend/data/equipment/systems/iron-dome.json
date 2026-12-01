@@ -1,0 +1,28 @@
+{
+  "slug": "iron-dome",
+  "name": "Iron Dome",
+  "domain": "systems",
+  "category": "Missile defence",
+  "country": "Israel",
+  "manufacturer": "Rafael Advanced Defense Systems",
+  "year": 2011,
+  "milestone": "Operational 2011",
+  "image": "irondome",
+  "summary": "A short-range air-defence system designed to intercept rockets and artillery shells aimed at populated areas.",
+  "significance": "Iron Dome’s defining feature is selectivity: it estimates where an incoming rocket will land and engages only those predicted to hit protected areas. It is one layer within a broader multi-tier air-defence architecture.",
+  "specs": [
+    {
+      "label": "Layer",
+      "value": "Short range"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Iron Dome",
+      "url": "https://en.wikipedia.org/wiki/Iron_Dome"
+    }
+  ],
+  "origin": [
+    "ISR"
+  ]
+}

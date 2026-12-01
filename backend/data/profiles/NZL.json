@@ -1,0 +1,22 @@
+{
+  "iso3": "NZL",
+  "overview": "The New Zealand Defence Force comprises the Royal New Zealand Navy, New Zealand Army and Royal New Zealand Air Force.",
+  "air": "The Air Force retired its combat jets in 2001 and operates P-8A Poseidon maritime patrol aircraft.",
+  "naval": "Operates two Anzac-class frigates, a design shared with Australia.",
+  "inventory": [
+    "Maritime patrol aircraft",
+    "Frigates",
+    "Ground forces"
+  ],
+  "history": "A long contributor to Commonwealth and UN operations.",
+  "sources": [
+    {
+      "label": "Wikipedia — New Zealand Defence Force",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Defence_Force"
+    },
+    {
+      "label": "Wikipedia — Anzac-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Anzac-class_frigate"
+    }
+  ]
+}

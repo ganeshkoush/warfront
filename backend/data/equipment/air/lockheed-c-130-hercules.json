@@ -1,0 +1,44 @@
+{
+  "slug": "lockheed-c-130-hercules",
+  "name": "C-130 Hercules",
+  "domain": "air",
+  "category": "Transport",
+  "country": "United States",
+  "manufacturer": "Lockheed / Lockheed Martin",
+  "year": 1954,
+  "milestone": "First flight 23 Aug 1954",
+  "image": "c130",
+  "summary": "A four-engine turboprop tactical transport able to operate from short, unprepared airstrips.",
+  "significance": "In continuous production since the 1950s, the Hercules is one of the longest-serving military aircraft designs in history and has been operated by dozens of air forces for cargo, paratroop, medical evacuation, firefighting and humanitarian relief.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "5 (typical)"
+    },
+    {
+      "label": "Length (C-130H)",
+      "value": "29.8 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "40.4 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "Dec 1956"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed C-130 Hercules",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

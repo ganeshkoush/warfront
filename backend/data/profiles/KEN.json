@@ -1,0 +1,18 @@
+{
+  "iso3": "KEN",
+  "overview": "The Kenya Defence Forces comprise the Kenya Army, Kenya Air Force and Kenya Navy.",
+  "air": "The Air Force operates light combat aircraft and helicopters.",
+  "naval": "A coastal navy for the Indian Ocean coast.",
+  "inventory": [
+    "Ground forces",
+    "Helicopters",
+    "Patrol vessels"
+  ],
+  "history": "Formed at independence in 1963; has contributed troops to African Union missions in Somalia since 2011.",
+  "sources": [
+    {
+      "label": "Wikipedia — Kenya Defence Forces",
+      "url": "https://en.wikipedia.org/wiki/Kenya_Defence_Forces"
+    }
+  ]
+}

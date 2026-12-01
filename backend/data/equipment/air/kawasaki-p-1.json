@@ -1,0 +1,44 @@
+{
+  "slug": "kawasaki-p-1",
+  "name": "Kawasaki P-1",
+  "domain": "air",
+  "category": "Surveillance",
+  "country": "Japan",
+  "manufacturer": "Kawasaki Aerospace Company",
+  "year": 2007,
+  "milestone": "First flight 28 Sep 2007",
+  "image": "p1",
+  "summary": "A four-engine jet maritime patrol aircraft designed for the Japan Maritime Self-Defense Force.",
+  "significance": "The P-1 was among the first production aircraft to use fly-by-light (fibre-optic) flight controls, chosen for resistance to electromagnetic interference.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 flight + 8 mission"
+    },
+    {
+      "label": "Length",
+      "value": "38 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "35.4 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "996 km/h"
+    },
+    {
+      "label": "Entered service",
+      "value": "2013"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Kawasaki P-1",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_P-1"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ]
+}

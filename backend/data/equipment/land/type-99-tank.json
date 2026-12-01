@@ -1,0 +1,40 @@
+{
+  "slug": "type-99-tank",
+  "name": "Type 99",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "China",
+  "manufacturer": "Baotou Tank Plant",
+  "year": 2001,
+  "milestone": "Entered service 2001",
+  "image": "type99",
+  "summary": "The People’s Liberation Army’s most advanced main battle tank, upgraded as the Type 99A.",
+  "significance": "The Type 99 combined Soviet-derived layout with Chinese armour and electronics, and was first shown publicly in 1999.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Weight",
+      "value": "55 t (99A)"
+    },
+    {
+      "label": "Length",
+      "value": "11 m (gun forward)"
+    },
+    {
+      "label": "Road speed",
+      "value": "76 km/h (99A)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 99 tank",
+      "url": "https://en.wikipedia.org/wiki/Type_99_tank"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ]
+}

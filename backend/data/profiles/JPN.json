@@ -1,0 +1,18 @@
+{
+  "iso3": "JPN",
+  "overview": "The Japan Self-Defense Forces were established in 1954 and consist of Ground, Maritime and Air Self-Defense Forces.",
+  "air": "Operates the F-35 alongside F-15J fighters.",
+  "naval": "Izumo-class helicopter destroyers are being modified to operate F-35B aircraft.",
+  "inventory": [
+    "Combat aircraft",
+    "Destroyers & submarines",
+    "Missile defence"
+  ],
+  "history": "Constitutionally framed as a self-defence force.",
+  "sources": [
+    {
+      "label": "Wikipedia — Japan Self-Defense Forces",
+      "url": "https://en.wikipedia.org/wiki/Japan_Self-Defense_Forces"
+    }
+  ]
+}

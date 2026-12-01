@@ -1,0 +1,21 @@
+{
+  "iso3": "ETH",
+  "overview": "The Ethiopian National Defense Force comprises ground and air forces; Ethiopia, landlocked since 1993, re-established a navy in 2019.",
+  "air": "The Ethiopian Air Force operates Russian-built aircraft.",
+  "naval": "A navy was re-established in 2019, although the country has no coastline.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft"
+  ],
+  "history": "Ethiopian forces defeated an Italian army at the Battle of Adwa in 1896.",
+  "sources": [
+    {
+      "label": "Wikipedia — Ethiopian National Defense Force",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_National_Defense_Force"
+    },
+    {
+      "label": "Wikipedia — Battle of Adwa",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa"
+    }
+  ]
+}

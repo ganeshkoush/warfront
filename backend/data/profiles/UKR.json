@@ -1,0 +1,19 @@
+{
+  "iso3": "UKR",
+  "overview": "The Armed Forces of Ukraine were established in 1991. Since Russia’s full-scale invasion in February 2022, Ukraine’s military spending has risen to a very large share of GDP.",
+  "air": "Wide use of uncrewed aerial systems, including adapted commercial drones, has been extensively reported.",
+  "naval": "Has made reported use of uncrewed surface vessels in the Black Sea.",
+  "inventory": [
+    "Uncrewed systems",
+    "Air defence",
+    "Artillery",
+    "Armoured vehicles"
+  ],
+  "history": "Expenditure data for wartime years carry additional uncertainty.",
+  "sources": [
+    {
+      "label": "Wikipedia — Armed Forces of Ukraine",
+      "url": "https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine"
+    }
+  ]
+}

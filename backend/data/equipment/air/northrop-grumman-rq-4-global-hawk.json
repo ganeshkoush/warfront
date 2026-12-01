@@ -1,0 +1,40 @@
+{
+  "slug": "northrop-grumman-rq-4-global-hawk",
+  "name": "RQ-4 Global Hawk",
+  "domain": "air",
+  "category": "Unmanned",
+  "country": "United States",
+  "manufacturer": "Northrop Grumman",
+  "year": 1998,
+  "milestone": "First flight 28 Feb 1998",
+  "image": "rq4",
+  "summary": "A high-altitude, long-endurance uncrewed surveillance aircraft.",
+  "significance": "With a wingspan wider than many airliners, the Global Hawk was designed to stay aloft for more than a day, taking on a share of the high-altitude reconnaissance mission long associated with the U-2.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "None onboard"
+    },
+    {
+      "label": "Length (RQ-4B)",
+      "value": "14.5 m"
+    },
+    {
+      "label": "Wingspan (RQ-4B)",
+      "value": "39.9 m"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Northrop Grumman RQ-4 Global Hawk",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

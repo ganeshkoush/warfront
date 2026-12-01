@@ -1,0 +1,23 @@
+{
+  "iso3": "CAN",
+  "overview": "The Canadian Armed Forces were unified in 1968 and comprise the Royal Canadian Navy, Canadian Army and Royal Canadian Air Force.",
+  "air": "Ordered 88 F-35A aircraft in 2023 to replace its CF-18 Hornets.",
+  "naval": "Operates Halifax-class frigates and Victoria-class submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "Frigates",
+    "Submarines",
+    "Ground forces"
+  ],
+  "history": "A founding member of NATO and, with the United States, of NORAD.",
+  "sources": [
+    {
+      "label": "Wikipedia — Canadian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Canadian_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Halifax-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Halifax-class_frigate"
+    }
+  ]
+}

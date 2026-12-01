@@ -1,0 +1,36 @@
+{
+  "slug": "mark-i-tank",
+  "name": "Mark I tank",
+  "domain": "land",
+  "category": "Historic",
+  "country": "United Kingdom",
+  "manufacturer": "William Foster & Co. / Metropolitan",
+  "year": 1916,
+  "milestone": "First used in combat 15 Sep 1916",
+  "image": "marki",
+  "summary": "The world’s first tank used in combat, at Flers–Courcelette during the Battle of the Somme.",
+  "significance": "Conceived to cross trenches and barbed wire, the Mark I’s rhomboid shape let its tracks run around the whole hull. It was slow and unreliable, but it introduced the idea of protected, tracked firepower that defined land warfare for the century that followed.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "8"
+    },
+    {
+      "label": "Speed",
+      "value": "c. 6 km/h"
+    },
+    {
+      "label": "Variants",
+      "value": "\"Male\" (guns) / \"Female\" (machine guns)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mark I tank",
+      "url": "https://en.wikipedia.org/wiki/Mark_I_tank"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

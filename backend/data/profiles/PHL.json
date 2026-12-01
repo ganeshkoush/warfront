@@ -1,0 +1,22 @@
+{
+  "iso3": "PHL",
+  "overview": "The Armed Forces of the Philippines comprise the Army, Navy and Air Force.",
+  "air": "The Air Force reintroduced jet fighters with the Korean-built FA-50PH.",
+  "naval": "The Jose Rizal-class frigates were built by Hyundai Heavy Industries in South Korea.",
+  "inventory": [
+    "Light combat aircraft",
+    "Frigates & patrol vessels",
+    "Ground forces"
+  ],
+  "history": "The armed forces trace their origins to the Philippine Revolution of 1896.",
+  "sources": [
+    {
+      "label": "Wikipedia — Armed Forces of the Philippines",
+      "url": "https://en.wikipedia.org/wiki/Armed_Forces_of_the_Philippines"
+    },
+    {
+      "label": "Wikipedia — Jose Rizal-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Jose_Rizal-class_frigate"
+    }
+  ]
+}

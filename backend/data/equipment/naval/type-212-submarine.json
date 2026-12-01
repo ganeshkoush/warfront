@@ -1,0 +1,33 @@
+{
+  "slug": "type-212-submarine",
+  "name": "Type 212",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "Germany / Italy",
+  "manufacturer": "thyssenkrupp Marine Systems; Fincantieri",
+  "year": 2005,
+  "milestone": "U-31 commissioned 2005",
+  "image": "type212",
+  "summary": "Non-nuclear submarines with hydrogen fuel-cell air-independent propulsion, built for Germany and Italy.",
+  "significance": "Fuel cells let the Type 212 stay submerged for weeks without snorkelling — a major advance for conventional submarines.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "56 m"
+    },
+    {
+      "label": "Propulsion",
+      "value": "Diesel-electric + fuel-cell AIP"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 212 submarine",
+      "url": "https://en.wikipedia.org/wiki/Type_212_submarine"
+    }
+  ],
+  "origin": [
+    "DEU",
+    "ITA"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "iso3": "BRA",
+  "overview": "Brazil has the largest armed forces in Latin America.",
+  "air": "Selected the Saab Gripen E/F (designated F-39) in 2013–14, with local production.",
+  "naval": "Building Riachuelo-class submarines based on the French Scorpène design.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Ground forces"
+  ],
+  "history": "A large domestic aerospace industry led by Embraer.",
+  "sources": [
+    {
+      "label": "Wikipedia — Brazilian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Brazilian_Armed_Forces"
+    }
+  ]
+}

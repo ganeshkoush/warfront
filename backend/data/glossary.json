@@ -1,0 +1,490 @@
+[
+  {
+    "slug": "aesa-radar",
+    "term": "AESA radar",
+    "aliases": [
+      "AESA"
+    ],
+    "group": "Sensors",
+    "short": "Active electronically scanned array: a radar whose beam is steered electronically by hundreds of small transmit/receive modules instead of by moving the antenna, so it can switch direction almost instantly.",
+    "source": {
+      "label": "Wikipedia — Active electronically scanned array",
+      "url": "https://en.wikipedia.org/wiki/Active_electronically_scanned_array"
+    }
+  },
+  {
+    "slug": "afterburner",
+    "term": "Afterburner",
+    "aliases": [
+      "afterburning",
+      "reheat"
+    ],
+    "group": "Aircraft",
+    "short": "Extra fuel burned in a jet engine’s exhaust to give a large, short-lived boost in thrust at the cost of very high fuel consumption. Engines are often rated “dry” (without) and “wet” (with).",
+    "source": {
+      "label": "Wikipedia — Afterburner",
+      "url": "https://en.wikipedia.org/wiki/Afterburner"
+    }
+  },
+  {
+    "slug": "air-corridor",
+    "term": "Air corridor",
+    "aliases": [
+      "air corridors"
+    ],
+    "group": "Operations",
+    "short": "An agreed lane of airspace aircraft must stay inside. During the Berlin Blockade, three 20-mile-wide corridors were the only permitted air routes into West Berlin.",
+    "source": {
+      "label": "Wikipedia — West Berlin Air Corridor",
+      "url": "https://en.wikipedia.org/wiki/West_Berlin_Air_Corridor"
+    }
+  },
+  {
+    "slug": "aerial-refuelling",
+    "term": "Aerial refuelling",
+    "aliases": [
+      "air-to-air refuelling",
+      "in-flight refuelling",
+      "refuelled in flight"
+    ],
+    "group": "Operations",
+    "short": "Passing fuel from a tanker to another aircraft in flight, using either a flexible hose and basket (probe-and-drogue) or a rigid “flying boom”.",
+    "source": {
+      "label": "Wikipedia — Aerial refueling",
+      "url": "https://en.wikipedia.org/wiki/Aerial_refueling"
+    }
+  },
+  {
+    "slug": "arrested-landing",
+    "term": "Arrested landing",
+    "aliases": [
+      "arrester hook",
+      "arresting wire",
+      "arrested landings"
+    ],
+    "group": "Naval",
+    "short": "A landing in which a hook on the aircraft catches a steel cable across the deck, stopping it in a short distance — how jets land on most aircraft carriers.",
+    "source": {
+      "label": "Wikipedia — Arresting gear",
+      "url": "https://en.wikipedia.org/wiki/Arresting_gear"
+    }
+  },
+  {
+    "slug": "battle-related-deaths",
+    "term": "Battle-related deaths",
+    "group": "Data",
+    "short": "UCDP’s count of deaths caused by the fighting between the warring parties, including civilians killed in that fighting. Published as low, best and high estimates.",
+    "source": {
+      "label": "UCDP definitions",
+      "url": "https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp/ucdp-definitions"
+    }
+  },
+  {
+    "slug": "blade-rate",
+    "term": "Blade rate",
+    "group": "Sensors",
+    "short": "The tone a ship’s propeller makes: shaft speed × number of blades. Sonar operators read it as steady lines on a frequency display.",
+    "source": {
+      "label": "Wikipedia — Sonar",
+      "url": "https://en.wikipedia.org/wiki/Sonar"
+    }
+  },
+  {
+    "slug": "bolter",
+    "term": "Bolter",
+    "group": "Naval",
+    "short": "A carrier landing in which the hook misses every wire. Pilots go to full power at touchdown, so a bolter simply flies off the deck and comes round again.",
+    "source": {
+      "label": "Wikipedia — Bolter (aviation)",
+      "url": "https://en.wikipedia.org/wiki/Bolter_(aviation)"
+    }
+  },
+  {
+    "slug": "canard",
+    "term": "Canard",
+    "aliases": [
+      "canards"
+    ],
+    "group": "Aircraft",
+    "short": "A small wing ahead of the main wing. On delta-wing fighters such as the Rafale and Gripen, canards add control and lift at high angles of attack.",
+    "source": {
+      "label": "Wikipedia — Canard (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Canard_(aeronautics)"
+    }
+  },
+  {
+    "slug": "crib",
+    "term": "Crib",
+    "aliases": [
+      "cribs"
+    ],
+    "group": "Codes",
+    "short": "A word or phrase a codebreaker expects to find in a message. Against Enigma, cribs could be placed because no letter was ever enciphered as itself.",
+    "source": {
+      "label": "Wikipedia — Known-plaintext attack",
+      "url": "https://en.wikipedia.org/wiki/Known-plaintext_attack"
+    }
+  },
+  {
+    "slug": "datum",
+    "term": "Datum",
+    "group": "Operations",
+    "short": "In search and rescue, the best estimate of where the people being sought are now — the last known position corrected for wind and current.",
+    "source": {
+      "label": "Wikipedia — Search and rescue",
+      "url": "https://en.wikipedia.org/wiki/Search_and_rescue"
+    }
+  },
+  {
+    "slug": "delta-wing",
+    "term": "Delta wing",
+    "aliases": [
+      "delta"
+    ],
+    "group": "Aircraft",
+    "short": "A triangular wing. It is strong, roomy for fuel and good at high speed, and is used by the Tejas, Rafale, Gripen, Typhoon and Mirage family.",
+    "source": {
+      "label": "Wikipedia — Delta wing",
+      "url": "https://en.wikipedia.org/wiki/Delta_wing"
+    }
+  },
+  {
+    "slug": "drogue",
+    "term": "Drogue",
+    "aliases": [
+      "basket"
+    ],
+    "group": "Operations",
+    "short": "The shuttlecock-shaped basket on the end of a refuelling hose. The receiving pilot flies the probe into it.",
+    "source": {
+      "label": "Wikipedia — Aerial refueling",
+      "url": "https://en.wikipedia.org/wiki/Aerial_refueling"
+    }
+  },
+  {
+    "slug": "fly-by-wire",
+    "term": "Fly-by-wire",
+    "aliases": [
+      "quadruplex fly-by-wire"
+    ],
+    "group": "Aircraft",
+    "short": "Flight controls in which the pilot’s inputs go to computers that move the control surfaces. It lets designers build agile, naturally unstable aircraft that a human could not fly unaided.",
+    "source": {
+      "label": "Wikipedia — Fly-by-wire",
+      "url": "https://en.wikipedia.org/wiki/Fly-by-wire"
+    }
+  },
+  {
+    "slug": "frequency-analysis",
+    "term": "Frequency analysis",
+    "group": "Codes",
+    "short": "Breaking a substitution cipher by counting how often each symbol appears and matching the counts to the known letter frequencies of the language. First described by Al-Kindi in the 9th century.",
+    "source": {
+      "label": "Wikipedia — Frequency analysis",
+      "url": "https://en.wikipedia.org/wiki/Frequency_analysis"
+    }
+  },
+  {
+    "slug": "g-limit",
+    "term": "g limits",
+    "aliases": [
+      "g limit",
+      "g-limit"
+    ],
+    "group": "Aircraft",
+    "short": "The largest loads, in multiples of gravity, an airframe is cleared for. “+9 / −3” means nine times the aircraft’s weight pulling up and three pushing down.",
+    "source": {
+      "label": "Wikipedia — Load factor (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Load_factor_(aeronautics)"
+    }
+  },
+  {
+    "slug": "glide-slope",
+    "term": "Glide slope",
+    "aliases": [
+      "glideslope",
+      "glide path"
+    ],
+    "group": "Operations",
+    "short": "The steady descent angle an aircraft flies on approach. On carriers it is shown by the optical landing system; ashore by lights or an instrument landing system.",
+    "source": {
+      "label": "Wikipedia — Instrument landing system",
+      "url": "https://en.wikipedia.org/wiki/Instrument_landing_system"
+    }
+  },
+  {
+    "slug": "iff",
+    "term": "IFF",
+    "aliases": [
+      "identification friend or foe"
+    ],
+    "group": "Sensors",
+    "short": "Identification Friend or Foe: a radio interrogation that friendly aircraft answer automatically with a coded reply. No reply does not prove hostility — equipment can be off or faulty.",
+    "source": {
+      "label": "Wikipedia — Identification friend or foe",
+      "url": "https://en.wikipedia.org/wiki/Identification_friend_or_foe"
+    }
+  },
+  {
+    "slug": "intrastate-conflict",
+    "term": "Intrastate conflict",
+    "group": "Data",
+    "short": "UCDP’s term for an armed conflict between a government and one or more armed groups inside its own country. If other states send troops to either side, UCDP calls it internationalized intrastate.",
+    "source": {
+      "label": "UCDP definitions",
+      "url": "https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp/ucdp-definitions"
+    }
+  },
+  {
+    "slug": "lso",
+    "term": "Landing signal officer",
+    "aliases": [
+      "LSO"
+    ],
+    "group": "Naval",
+    "short": "An experienced pilot standing at the stern of a carrier who watches every approach, talks to pilots by radio, can order a wave-off, and grades each landing.",
+    "source": {
+      "label": "Wikipedia — Landing signal officer",
+      "url": "https://en.wikipedia.org/wiki/Landing_signal_officer"
+    }
+  },
+  {
+    "slug": "mach",
+    "term": "Mach number",
+    "aliases": [
+      "Mach"
+    ],
+    "group": "Aircraft",
+    "short": "Speed as a multiple of the speed of sound in the surrounding air. Because sound is slower in cold, high air, Mach 2 is fewer km/h at altitude than at sea level.",
+    "source": {
+      "label": "Wikipedia — Mach number",
+      "url": "https://en.wikipedia.org/wiki/Mach_number"
+    }
+  },
+  {
+    "slug": "meatball",
+    "term": "Meatball",
+    "aliases": [
+      "the ball",
+      "optical landing system"
+    ],
+    "group": "Naval",
+    "short": "The optical landing system on a carrier: a lit “ball” that sits level with a row of green datum lights when the pilot is on the glide slope, rises when high, sinks and turns red when dangerously low.",
+    "source": {
+      "label": "Wikipedia — Optical landing system",
+      "url": "https://en.wikipedia.org/wiki/Optical_landing_system"
+    }
+  },
+  {
+    "slug": "military-expenditure",
+    "term": "Military expenditure",
+    "aliases": [
+      "military spending",
+      "defence spending"
+    ],
+    "group": "Data",
+    "short": "SIPRI’s measure of government spending on the armed forces, including personnel, operations, procurement, research and military aid — published in a consistent way so countries can be compared.",
+    "source": {
+      "label": "SIPRI — Sources and methods",
+      "url": "https://www.sipri.org/databases/milex/sources-and-methods"
+    }
+  },
+  {
+    "slug": "mtow",
+    "term": "Maximum take-off weight",
+    "aliases": [
+      "max take-off weight",
+      "MTOW"
+    ],
+    "group": "Aircraft",
+    "short": "The heaviest an aircraft is allowed to be at take-off, including fuel and everything it carries.",
+    "source": {
+      "label": "Wikipedia — Maximum takeoff weight",
+      "url": "https://en.wikipedia.org/wiki/Maximum_takeoff_weight"
+    }
+  },
+  {
+    "slug": "multirole",
+    "term": "Multirole fighter",
+    "aliases": [
+      "multirole",
+      "omnirole",
+      "swingrole"
+    ],
+    "group": "Aircraft",
+    "short": "A combat aircraft designed to switch between air-to-air and air-to-ground missions, sometimes within one flight.",
+    "source": {
+      "label": "Wikipedia — Multirole combat aircraft",
+      "url": "https://en.wikipedia.org/wiki/Multirole_combat_aircraft"
+    }
+  },
+  {
+    "slug": "npt",
+    "term": "NPT",
+    "aliases": [
+      "Non-Proliferation Treaty",
+      "Treaty on the Non-Proliferation of Nuclear Weapons"
+    ],
+    "group": "Arms control",
+    "short": "The Treaty on the Non-Proliferation of Nuclear Weapons (signed 1968, in force 1970): states without nuclear weapons agree not to acquire them; the five recognised nuclear-weapon states agree to pursue disarmament.",
+    "source": {
+      "label": "Wikipedia — Treaty on the Non-Proliferation of Nuclear Weapons",
+      "url": "https://en.wikipedia.org/wiki/Treaty_on_the_Non-Proliferation_of_Nuclear_Weapons"
+    }
+  },
+  {
+    "slug": "passive-sonar",
+    "term": "Passive sonar",
+    "group": "Sensors",
+    "short": "Sonar that only listens. It gives direction but not range directly, and never reveals the listener — unlike active sonar, which sends out a “ping”.",
+    "source": {
+      "label": "Wikipedia — Sonar",
+      "url": "https://en.wikipedia.org/wiki/Sonar"
+    }
+  },
+  {
+    "slug": "ppi",
+    "term": "PPI scope",
+    "aliases": [
+      "plan position indicator"
+    ],
+    "group": "Sensors",
+    "short": "The classic round radar display with a rotating sweep line; echoes appear at their bearing and range, as on a map.",
+    "source": {
+      "label": "Wikipedia — Plan position indicator",
+      "url": "https://en.wikipedia.org/wiki/Plan_position_indicator"
+    }
+  },
+  {
+    "slug": "probe-and-drogue",
+    "term": "Probe and drogue",
+    "aliases": [
+      "probe-and-drogue"
+    ],
+    "group": "Operations",
+    "short": "The refuelling method in which the receiver flies a fixed probe into a basket trailed on a hose — needing a closure of about two knots to couple properly.",
+    "source": {
+      "label": "Wikipedia — Aerial refueling",
+      "url": "https://en.wikipedia.org/wiki/Aerial_refueling"
+    }
+  },
+  {
+    "slug": "service-ceiling",
+    "term": "Service ceiling",
+    "group": "Aircraft",
+    "short": "The highest altitude at which an aircraft can still climb at a small, specified rate — a practical maximum height.",
+    "source": {
+      "label": "Wikipedia — Ceiling (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Ceiling_(aeronautics)"
+    }
+  },
+  {
+    "slug": "stealth",
+    "term": "Stealth",
+    "aliases": [
+      "low observable"
+    ],
+    "group": "Aircraft",
+    "short": "Reducing how easily an aircraft or ship can be detected — by radar, infrared, sound or sight — mainly through shape and radar-absorbent materials. It delays detection rather than preventing it.",
+    "source": {
+      "label": "Wikipedia — Stealth technology",
+      "url": "https://en.wikipedia.org/wiki/Stealth_technology"
+    }
+  },
+  {
+    "slug": "supercruise",
+    "term": "Supercruise",
+    "group": "Aircraft",
+    "short": "Sustained supersonic flight without using afterburner, which saves fuel.",
+    "source": {
+      "label": "Wikipedia — Supercruise",
+      "url": "https://en.wikipedia.org/wiki/Supercruise"
+    }
+  },
+  {
+    "slug": "thrust-to-weight",
+    "term": "Thrust-to-weight ratio",
+    "aliases": [
+      "thrust/weight"
+    ],
+    "group": "Aircraft",
+    "short": "Engine thrust divided by aircraft weight. Above 1, an aircraft could in principle accelerate going straight up.",
+    "source": {
+      "label": "Wikipedia — Thrust-to-weight ratio",
+      "url": "https://en.wikipedia.org/wiki/Thrust-to-weight_ratio"
+    }
+  },
+  {
+    "slug": "transponder",
+    "term": "Transponder",
+    "group": "Sensors",
+    "short": "A radio that automatically replies when interrogated by radar, sending an identity code and often altitude. Civil airliners carry them; their replies are what air traffic control sees.",
+    "source": {
+      "label": "Wikipedia — Transponder (aeronautics)",
+      "url": "https://en.wikipedia.org/wiki/Transponder_(aeronautics)"
+    }
+  },
+  {
+    "slug": "turbofan",
+    "term": "Turbofan",
+    "aliases": [
+      "turbofans"
+    ],
+    "group": "Aircraft",
+    "short": "A jet engine with a large fan at the front, some of whose air bypasses the core. Military turbofans have low bypass ratios for speed; airliners’ are high for economy.",
+    "source": {
+      "label": "Wikipedia — Turbofan",
+      "url": "https://en.wikipedia.org/wiki/Turbofan"
+    }
+  },
+  {
+    "slug": "warhead-inventory",
+    "term": "Warhead inventory",
+    "aliases": [
+      "stockpile",
+      "retired warheads"
+    ],
+    "group": "Arms control",
+    "short": "FAS distinguishes deployed warheads, those held in reserve (together the military stockpile), and retired warheads awaiting dismantlement. All figures are estimates.",
+    "source": {
+      "label": "FAS — Status of World Nuclear Forces",
+      "url": "https://fas.org/initiative/status-world-nuclear-forces/"
+    }
+  },
+  {
+    "slug": "waterfall",
+    "term": "Waterfall display",
+    "aliases": [
+      "bearing-time display"
+    ],
+    "group": "Sensors",
+    "short": "A sonar display in which each new line of sound intensity by bearing appears at the top and older lines scroll down, so contacts leave traces over time.",
+    "source": {
+      "label": "Wikipedia — Sonar",
+      "url": "https://en.wikipedia.org/wiki/Sonar"
+    }
+  },
+  {
+    "slug": "wave-off",
+    "term": "Wave-off",
+    "aliases": [
+      "waveoff"
+    ],
+    "group": "Naval",
+    "short": "A mandatory order from the landing signal officer to abandon a carrier approach and go around, shown by flashing red lights.",
+    "source": {
+      "label": "Wikipedia — Landing signal officer",
+      "url": "https://en.wikipedia.org/wiki/Landing_signal_officer"
+    }
+  },
+  {
+    "slug": "wing-loading",
+    "term": "Wing loading",
+    "group": "Aircraft",
+    "short": "Aircraft weight divided by wing area. Lower wing loading generally means tighter turns and shorter take-offs.",
+    "source": {
+      "label": "Wikipedia — Wing loading",
+      "url": "https://en.wikipedia.org/wiki/Wing_loading"
+    }
+  }
+]

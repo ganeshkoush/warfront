@@ -1,0 +1,44 @@
+{
+  "slug": "hal-prachand",
+  "name": "HAL Prachand",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "India",
+  "manufacturer": "Hindustan Aeronautics Limited",
+  "year": 2010,
+  "milestone": "First flight 29 Mar 2010",
+  "image": "prachand",
+  "summary": "A light combat helicopter designed in India, derived from the HAL Dhruv.",
+  "significance": "The Prachand was designed for operations at very high altitude, a requirement shaped by India’s Himalayan frontier.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Length",
+      "value": "15.8 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "280 km/h"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "5,800 kg"
+    },
+    {
+      "label": "Entered service",
+      "value": "3 Oct 2022"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — HAL Prachand",
+      "url": "https://en.wikipedia.org/wiki/HAL_Prachand"
+    }
+  ],
+  "origin": [
+    "IND"
+  ]
+}

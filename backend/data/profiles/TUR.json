@@ -1,0 +1,23 @@
+{
+  "iso3": "TUR",
+  "overview": "Türkiye has been a NATO member since 1952 and maintains one of the alliance’s largest armies.",
+  "air": "Operates F-16 fighters; Baykar’s Bayraktar TB2 drone has been widely exported.",
+  "naval": "TCG Anadolu, an amphibious assault ship, was commissioned in 2023.",
+  "inventory": [
+    "Combat aircraft",
+    "Uncrewed aircraft",
+    "Amphibious ships",
+    "Armoured forces"
+  ],
+  "history": "A growing domestic defence industry.",
+  "sources": [
+    {
+      "label": "Wikipedia — Turkish Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — TCG Anadolu",
+      "url": "https://en.wikipedia.org/wiki/TCG_Anadolu"
+    }
+  ]
+}

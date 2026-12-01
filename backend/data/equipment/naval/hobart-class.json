@@ -1,0 +1,36 @@
+{
+  "slug": "hobart-class",
+  "name": "Hobart class",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "Australia",
+  "manufacturer": "ASC (design: Navantia)",
+  "year": 2017,
+  "milestone": "HMAS Hobart commissioned 23 Sep 2017",
+  "image": "hobart",
+  "summary": "Air-warfare destroyers of the Royal Australian Navy, based on the Spanish F100 frigate design.",
+  "significance": "The Hobart class gave Australia an Aegis-equipped area air-defence capability and was assembled in Adelaide.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "147.2 m"
+    },
+    {
+      "label": "Speed",
+      "value": "28+ kn"
+    },
+    {
+      "label": "Ships",
+      "value": "3"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Hobart-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Hobart-class_destroyer"
+    }
+  ],
+  "origin": [
+    "AUS"
+  ]
+}

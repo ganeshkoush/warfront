@@ -1,0 +1,18 @@
+{
+  "iso3": "ITA",
+  "overview": "The Italian Armed Forces comprise the Army, Navy, Air Force and Carabinieri.",
+  "air": "Operates Typhoon and F-35 aircraft.",
+  "naval": "The carrier Cavour operates F-35B aircraft; Italy co-developed the FREMM frigate.",
+  "inventory": [
+    "Combat aircraft",
+    "Aircraft carrier",
+    "Frigates"
+  ],
+  "history": "A founding NATO member.",
+  "sources": [
+    {
+      "label": "Wikipedia — Italian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Italian_Armed_Forces"
+    }
+  ]
+}

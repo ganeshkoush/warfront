@@ -1,0 +1,28 @@
+{
+  "slug": "galileo-gnss",
+  "name": "Galileo",
+  "domain": "systems",
+  "category": "Satellites",
+  "country": "Multinational (Europe)",
+  "year": 2005,
+  "milestone": "First test satellite launched 28 Dec 2005",
+  "image": "galileo",
+  "summary": "The European Union’s global satellite navigation system, under civilian control.",
+  "significance": "Galileo gives Europe navigation and timing independent of GPS and GLONASS, and includes a public regulated service for government users.",
+  "specs": [
+    {
+      "label": "Coverage",
+      "value": "Global"
+    },
+    {
+      "label": "Initial services",
+      "value": "Dec 2016"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Galileo (satellite navigation)",
+      "url": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "iso3": "ZAF",
+  "overview": "The South African National Defence Force (SANDF) was formed in 1994 by integrating the former statutory and liberation armies.",
+  "air": "The South African Air Force, founded in 1920, operates the Saab Gripen and the domestically developed Rooivalk attack helicopter.",
+  "naval": "Operates Valour-class (MEKO A-200) frigates and Heroine-class (Type 209) submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "Frigates",
+    "Submarines",
+    "Wheeled armour"
+  ],
+  "history": "A contributor to UN and African Union peace operations.",
+  "land": "South Africa pioneered mine-resistant vehicles and wheeled infantry vehicles such as the Ratel.",
+  "industry": [
+    "Denel",
+    "Paramount Group"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — South African National Defence Force",
+      "url": "https://en.wikipedia.org/wiki/South_African_National_Defence_Force"
+    },
+    {
+      "label": "Wikipedia — South African Air Force",
+      "url": "https://en.wikipedia.org/wiki/South_African_Air_Force"
+    }
+  ]
+}

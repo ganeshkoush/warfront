@@ -1,0 +1,36 @@
+{
+  "slug": "ratel-ifv",
+  "name": "Ratel",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "South Africa",
+  "manufacturer": "Sandock Austral",
+  "year": 1976,
+  "milestone": "Entered service 1976",
+  "image": "ratel",
+  "summary": "A six-wheeled infantry fighting vehicle developed in South Africa.",
+  "significance": "The Ratel was one of the first wheeled infantry fighting vehicles to enter service anywhere, designed for long distances over open terrain.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 + up to 9"
+    },
+    {
+      "label": "Length",
+      "value": "7.21 m"
+    },
+    {
+      "label": "Road speed",
+      "value": "105 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Ratel IFV",
+      "url": "https://en.wikipedia.org/wiki/Ratel_IFV"
+    }
+  ],
+  "origin": [
+    "ZAF"
+  ]
+}

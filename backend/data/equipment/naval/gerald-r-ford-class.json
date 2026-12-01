@@ -1,0 +1,44 @@
+{
+  "slug": "gerald-r-ford-class",
+  "name": "Gerald R. Ford class",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "United States",
+  "manufacturer": "Newport News Shipbuilding (HII)",
+  "year": 2017,
+  "milestone": "Lead ship commissioned 22 Jul 2017",
+  "image": "ford",
+  "summary": "The US Navy’s newest class of nuclear-powered aircraft carrier, succeeding the Nimitz class.",
+  "significance": "The Ford class replaced steam catapults with the Electromagnetic Aircraft Launch System (EMALS) and introduced Advanced Arresting Gear, redesigned flight-deck layouts and a new reactor plant generating far more electrical power than its predecessors.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "c. 100,000 t (full load)"
+    },
+    {
+      "label": "Length",
+      "value": "337 m"
+    },
+    {
+      "label": "Propulsion",
+      "value": "2 × A1B nuclear reactors"
+    },
+    {
+      "label": "Launch system",
+      "value": "EMALS (electromagnetic)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Gerald R. Ford-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

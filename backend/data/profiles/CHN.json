@@ -1,0 +1,23 @@
+{
+  "iso3": "CHN",
+  "overview": "The People’s Liberation Army (PLA) is the armed wing of the Chinese Communist Party, with Ground Force, Navy, Air Force and Rocket Force branches.",
+  "air": "The PLA Air Force operates the J-20 stealth fighter alongside large numbers of fourth-generation aircraft.",
+  "naval": "By number of ships, the PLA Navy is one of the world’s largest. It commissioned its first carrier, Liaoning, in 2012, the domestically built Shandong in 2019, and Fujian — fitted with electromagnetic catapults — in 2025.",
+  "inventory": [
+    "Fighter aircraft",
+    "Aircraft carriers & surface combatants",
+    "Missile forces",
+    "Ground forces"
+  ],
+  "history": "Founded in 1927; expenditure figures for China are SIPRI estimates.",
+  "sources": [
+    {
+      "label": "Wikipedia — People's Liberation Army",
+      "url": "https://en.wikipedia.org/wiki/People's_Liberation_Army"
+    },
+    {
+      "label": "Wikipedia — People's Liberation Army Navy",
+      "url": "https://en.wikipedia.org/wiki/People's_Liberation_Army_Navy"
+    }
+  ]
+}

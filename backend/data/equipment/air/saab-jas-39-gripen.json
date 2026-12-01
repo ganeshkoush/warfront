@@ -1,0 +1,161 @@
+{
+  "slug": "saab-jas-39-gripen",
+  "name": "Saab JAS 39 Gripen",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Sweden",
+  "manufacturer": "Saab AB",
+  "year": 1988,
+  "milestone": "First flight 9 Dec 1988",
+  "image": "gripen",
+  "summary": "A light single-engine multirole fighter designed to operate from dispersed road bases with small ground crews.",
+  "significance": "The Gripen reflects Sweden’s Cold War doctrine of dispersal: aircraft that could be refuelled and rearmed on public roads by conscript teams in minutes. The JAS designation stands for the Swedish words for fighter, attack and reconnaissance.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 (C) / 2 (D)"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 2"
+    },
+    {
+      "label": "Length",
+      "value": "14.9 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "8.4 m"
+    },
+    {
+      "label": "Height",
+      "value": "4.5 m"
+    },
+    {
+      "label": "Wing area",
+      "value": "30 m²"
+    },
+    {
+      "label": "Empty weight",
+      "value": "6,800 kg (C)"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "14,000 kg (C) · 16,500 kg (E)"
+    },
+    {
+      "label": "Engine",
+      "value": "1 × Volvo RM12 turbofan, 54 kN dry / 80.5 kN with afterburner (C/D)"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,240 m"
+    },
+    {
+      "label": "g limits",
+      "value": "+9 / −3"
+    },
+    {
+      "label": "Entered service",
+      "value": "9 Jun 1996"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Saab JAS 39 Gripen",
+      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "SWE",
+      "role": "primary"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator",
+      "notes": "F-39E/F"
+    },
+    {
+      "iso3": "CZE",
+      "role": "operator",
+      "notes": "Leased"
+    },
+    {
+      "iso3": "HUN",
+      "role": "operator",
+      "notes": "Lease-and-buy"
+    },
+    {
+      "iso3": "ZAF",
+      "role": "operator"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator",
+      "notes": "Empire Test Pilots’ School, training only"
+    }
+  ],
+  "variants": [
+    {
+      "name": "JAS 39A / B",
+      "note": "Original single-seat fighter and two-seat trainer."
+    },
+    {
+      "name": "JAS 39C / D",
+      "note": "NATO-compatible version that can be refuelled in flight; first delivered 6 Sep 2002 and the most widely exported."
+    },
+    {
+      "name": "JAS 39E / F",
+      "note": "Larger redesign with a GE F414 engine, more internal fuel and an AESA radar; Brazil designates it F-39."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1979",
+      "text": "Sweden begins studies for one aircraft able to fight (Jakt), attack (Attack) and reconnoitre (Spaning) — hence “JAS”."
+    },
+    {
+      "date": "1980",
+      "text": "Industrigruppen JAS is formed by Saab, Ericsson, Volvo Flygmotor and others."
+    },
+    {
+      "date": "9 Dec 1988",
+      "text": "First prototype, 39-1, makes a 51-minute maiden flight."
+    },
+    {
+      "date": "9 Jun 1996",
+      "text": "Enters service with the Swedish Air Force."
+    },
+    {
+      "date": "2003",
+      "text": "Upgraded C/D models begin entering service."
+    },
+    {
+      "date": "27 May 2008",
+      "text": "The Gripen Demo, forerunner of the E/F, flies for the first time."
+    },
+    {
+      "date": "1 Apr 2022",
+      "text": "Brazil receives its first two series-produced F-39E Gripens."
+    }
+  ],
+  "origin": [
+    "SWE"
+  ],
+  "images": [
+    {
+      "key": "gripen-takeoff",
+      "alt": "Czech Air Force JAS 39 Gripen taking off."
+    },
+    {
+      "key": "gripen-canard",
+      "alt": "The close-coupled canard foreplanes ahead of the delta wing."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "iso3": "NGA",
+  "overview": "The Armed Forces of Nigeria comprise the Army, Navy and Air Force.",
+  "air": "The Nigerian Air Force received A-29 Super Tucano light attack aircraft in 2021.",
+  "naval": "One of the largest navies in West Africa, focused on patrol of the Gulf of Guinea.",
+  "inventory": [
+    "Ground forces",
+    "Light attack aircraft",
+    "Patrol vessels"
+  ],
+  "history": "Fought the Nigerian Civil War (1967–1970); led the ECOWAS monitoring group ECOMOG in the 1990s.",
+  "sources": [
+    {
+      "label": "Wikipedia — Nigerian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Nigerian_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — ECOMOG",
+      "url": "https://en.wikipedia.org/wiki/ECOMOG"
+    }
+  ]
+}

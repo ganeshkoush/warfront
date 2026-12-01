@@ -1,0 +1,122 @@
+{
+  "slug": "sukhoi-su-30mki",
+  "name": "Sukhoi Su-30MKI",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Russia / India",
+  "manufacturer": "Hindustan Aeronautics Limited (licence-built; Sukhoi design)",
+  "year": 1997,
+  "milestone": "Su-30MK first flight 1 Jul 1997",
+  "image": "su30mki",
+  "summary": "A two-seat, twin-engine heavy multirole fighter developed by Sukhoi for India and built under licence by HAL.",
+  "significance": "Derived from the Su-27, the Su-30MKI added canard foreplanes and thrust-vectoring engine nozzles, with avionics from Russia, India, Israel and France. With nearly 260 in service by 2020, it is considered the backbone of the Indian Air Force’s fighter fleet.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 2.0 (high altitude)"
+    },
+    {
+      "label": "Length",
+      "value": "21.94 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "14.7 m"
+    },
+    {
+      "label": "Height",
+      "value": "6.36 m"
+    },
+    {
+      "label": "Wing area",
+      "value": "62 m²"
+    },
+    {
+      "label": "Empty weight",
+      "value": "18,400 kg"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "38,800 kg"
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Lyulka AL-31FP turbofan with thrust vectoring, 123 kN with afterburner each"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "17,300 m"
+    },
+    {
+      "label": "g limits",
+      "value": "+9"
+    },
+    {
+      "label": "Entered service",
+      "value": "27 Sep 2002"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sukhoi Su-30MKI",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary",
+      "notes": "Indian Air Force"
+    }
+  ],
+  "variants": [
+    {
+      "name": "Su-30K (Su-30MKI-I)",
+      "note": "The first 18 delivered aircraft; later returned to Russia and replaced by full Su-30MKIs."
+    },
+    {
+      "name": "Su-30MKI",
+      "note": "Canard foreplanes, thrust-vectoring AL-31FP engines and mixed Russian, Indian, Israeli and French avionics."
+    },
+    {
+      "name": "Su-30MKM / MKA",
+      "note": "Related export versions developed from the Su-30MKI."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1995",
+      "text": "Sukhoi begins designing the Su-30MKI, derived from the Su-27 and drawing on the Su-37 demonstrator and Su-30 programme."
+    },
+    {
+      "date": "30 Nov 1996",
+      "text": "India signs a US$1.462 billion deal for 50 Russian-built aircraft in five batches."
+    },
+    {
+      "date": "1 Jul 1997",
+      "text": "First flight of the Su-30MK."
+    },
+    {
+      "date": "Oct 2000",
+      "text": "A memorandum of understanding is signed for licence production by HAL in India."
+    },
+    {
+      "date": "27 Sep 2002",
+      "text": "Introduced into Indian Air Force service."
+    },
+    {
+      "date": "2024",
+      "text": "The “Super Sukhoi” upgrade programme for the fleet is announced."
+    }
+  ],
+  "origin": [
+    "RUS",
+    "IND"
+  ],
+  "images": []
+}

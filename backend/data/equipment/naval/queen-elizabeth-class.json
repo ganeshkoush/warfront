@@ -1,0 +1,40 @@
+{
+  "slug": "queen-elizabeth-class",
+  "name": "Queen Elizabeth class",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "United Kingdom",
+  "manufacturer": "Aircraft Carrier Alliance",
+  "year": 2017,
+  "milestone": "HMS Queen Elizabeth commissioned 7 Dec 2017",
+  "image": "qe",
+  "summary": "Two conventionally powered aircraft carriers — HMS Queen Elizabeth and HMS Prince of Wales — operating F-35B jets from a ski-jump bow.",
+  "significance": "The largest warships ever built for the Royal Navy. Their twin-island design separates ship navigation (forward island) from flight-deck control (aft island), an unusual arrangement among modern carriers.",
+  "specs": [
+    {
+      "label": "Ships",
+      "value": "2"
+    },
+    {
+      "label": "Displacement",
+      "value": "c. 65,000 t (design)"
+    },
+    {
+      "label": "Length",
+      "value": "284 m"
+    },
+    {
+      "label": "Air wing",
+      "value": "F-35B, helicopters (STOVL)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Queen Elizabeth-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth-class_aircraft_carrier"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "iso3": "DZA",
+  "overview": "The People’s National Army of Algeria traces its origins to the National Liberation Army of the War of Independence (1954–1962).",
+  "air": "Operates Russian-built fighters, including the Su-30MKA.",
+  "naval": "Operates Kilo-class submarines.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft",
+    "Submarines",
+    "Air defence"
+  ],
+  "history": "Among the largest defence spenders in Africa in SIPRI data.",
+  "sources": [
+    {
+      "label": "Wikipedia — People's National Army (Algeria)",
+      "url": "https://en.wikipedia.org/wiki/People's_National_Army_(Algeria)"
+    },
+    {
+      "label": "Wikipedia — Algerian Navy",
+      "url": "https://en.wikipedia.org/wiki/Algerian_Navy"
+    }
+  ]
+}

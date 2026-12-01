@@ -1,0 +1,36 @@
+{
+  "slug": "kalvari-class",
+  "name": "Kalvari class",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "India",
+  "manufacturer": "Mazagon Dock Shipbuilders (design: Naval Group)",
+  "year": 2017,
+  "milestone": "INS Kalvari commissioned 14 Dec 2017",
+  "image": "kalvari",
+  "summary": "Diesel-electric attack submarines based on the French Scorpène design, built in Mumbai.",
+  "significance": "Built under technology transfer, the class rebuilt India’s conventional submarine construction capability.",
+  "specs": [
+    {
+      "label": "Design",
+      "value": "Scorpène"
+    },
+    {
+      "label": "Propulsion",
+      "value": "Diesel-electric"
+    },
+    {
+      "label": "Boats",
+      "value": "6"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Kalvari-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Kalvari-class_submarine"
+    }
+  ],
+  "origin": [
+    "IND"
+  ]
+}

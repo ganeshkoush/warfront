@@ -1,0 +1,32 @@
+{
+  "slug": "assault-breacher-vehicle",
+  "name": "Assault Breacher Vehicle",
+  "domain": "land",
+  "category": "Engineering",
+  "country": "United States",
+  "manufacturer": "US Army / USMC programme",
+  "year": 2009,
+  "milestone": "Fielded late 2000s",
+  "image": "abv",
+  "summary": "A combat engineering vehicle on an Abrams chassis, fitted with a full-width plough.",
+  "significance": "Engineering vehicles clear obstacles so other forces can move. The ABV continues a lineage that began with specialised engineer tanks in the Second World War.",
+  "specs": [
+    {
+      "label": "Chassis",
+      "value": "M1 Abrams"
+    },
+    {
+      "label": "Role",
+      "value": "Obstacle clearing"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Assault Breacher Vehicle",
+      "url": "https://en.wikipedia.org/wiki/Assault_Breacher_Vehicle"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

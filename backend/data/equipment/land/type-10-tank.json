@@ -1,0 +1,40 @@
+{
+  "slug": "type-10-tank",
+  "name": "Type 10",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Japan",
+  "manufacturer": "Mitsubishi Heavy Industries",
+  "year": 2012,
+  "milestone": "Entered service 2012",
+  "image": "type10",
+  "summary": "A Japanese main battle tank designed to be lighter than its predecessor, the Type 90.",
+  "significance": "At 44 t in standard configuration, the Type 10 is light enough to move across Japan’s road and bridge network more easily than earlier tanks.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Weight",
+      "value": "44 t (standard)"
+    },
+    {
+      "label": "Length",
+      "value": "9.49 m"
+    },
+    {
+      "label": "Speed",
+      "value": "70 km/h (forward and reverse)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 10 (tank)",
+      "url": "https://en.wikipedia.org/wiki/Type_10_(tank)"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ]
+}

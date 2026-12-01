@@ -1,0 +1,22 @@
+{
+  "iso3": "THA",
+  "overview": "The Royal Thai Armed Forces comprise the Army, Navy and Air Force.",
+  "air": "The Royal Thai Air Force operates the Saab Gripen alongside F-16s.",
+  "naval": "HTMS Chakri Naruebet, commissioned in 1997, was built in Spain and is the only aircraft carrier operated by a Southeast Asian navy.",
+  "inventory": [
+    "Combat aircraft",
+    "Aircraft carrier",
+    "Ground forces"
+  ],
+  "history": "Thailand was never colonised by a European power.",
+  "sources": [
+    {
+      "label": "Wikipedia — Royal Thai Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Royal_Thai_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — HTMS Chakri Naruebet",
+      "url": "https://en.wikipedia.org/wiki/HTMS_Chakri_Naruebet"
+    }
+  ]
+}

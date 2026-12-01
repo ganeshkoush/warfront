@@ -1,0 +1,32 @@
+{
+  "slug": "challenger-2",
+  "name": "Challenger 2",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "United Kingdom",
+  "manufacturer": "Vickers Defence Systems",
+  "year": 1998,
+  "milestone": "Entered service 1998",
+  "image": "challenger2",
+  "summary": "The British Army’s main battle tank, notable for its rifled main gun.",
+  "significance": "Challenger 2 was one of the last Western tanks with a rifled gun; its upgrade to Challenger 3 adopts the NATO-standard 120 mm smoothbore — a small example of the pull of alliance standardisation.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4"
+    },
+    {
+      "label": "Main gun",
+      "value": "120 mm L30 rifled"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Challenger 2",
+      "url": "https://en.wikipedia.org/wiki/Challenger_2"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

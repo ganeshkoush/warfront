@@ -1,0 +1,40 @@
+{
+  "slug": "denel-rooivalk",
+  "name": "Denel Rooivalk",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "South Africa",
+  "manufacturer": "Denel Aviation",
+  "year": 1990,
+  "milestone": "First flight 11 Feb 1990",
+  "image": "rooivalk",
+  "summary": "A dedicated attack helicopter developed in South Africa.",
+  "significance": "Built in small numbers, the Rooivalk is Africa’s only domestically designed attack helicopter; South African Air Force Rooivalks served with a UN peacekeeping mission in the Democratic Republic of the Congo.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Length",
+      "value": "18.73 m"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "8,750 kg"
+    },
+    {
+      "label": "Entered service",
+      "value": "1 Apr 2011"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Denel Rooivalk",
+      "url": "https://en.wikipedia.org/wiki/Denel_Rooivalk"
+    }
+  ],
+  "origin": [
+    "ZAF"
+  ]
+}

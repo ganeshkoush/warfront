@@ -1,0 +1,44 @@
+{
+  "slug": "shinmaywa-us-2",
+  "name": "ShinMaywa US-2",
+  "domain": "air",
+  "category": "Search & rescue",
+  "country": "Japan",
+  "manufacturer": "ShinMaywa",
+  "year": 2003,
+  "milestone": "First flight 18 Dec 2003",
+  "image": "us2",
+  "summary": "A large four-engine amphibious aircraft used for air–sea rescue far offshore.",
+  "significance": "With boundary-layer control for very slow flight, the US-2 can land on open sea in waves that would stop most flying boats — a rare modern example of a military amphibian.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "11"
+    },
+    {
+      "label": "Length",
+      "value": "33.46 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "33.15 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "560 km/h"
+    },
+    {
+      "label": "Entered service",
+      "value": "30 Mar 2007"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — ShinMaywa US-2",
+      "url": "https://en.wikipedia.org/wiki/ShinMaywa_US-2"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ]
+}

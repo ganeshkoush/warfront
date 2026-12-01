@@ -1,0 +1,22 @@
+{
+  "iso3": "COL",
+  "overview": "The Military Forces of Colombia comprise the National Army, Navy and Aerospace Force.",
+  "air": "Has operated the IAI Kfir and in 2025 agreed to acquire the Saab Gripen.",
+  "naval": "Operates on the Caribbean, the Pacific and extensive river networks.",
+  "inventory": [
+    "Ground forces",
+    "Riverine forces",
+    "Combat aircraft"
+  ],
+  "history": "Shaped by decades of internal armed conflict; a peace agreement with the FARC was signed in 2016.",
+  "sources": [
+    {
+      "label": "Wikipedia — Military Forces of Colombia",
+      "url": "https://en.wikipedia.org/wiki/Military_Forces_of_Colombia"
+    },
+    {
+      "label": "Wikipedia — Colombian peace process",
+      "url": "https://en.wikipedia.org/wiki/Colombian_peace_process"
+    }
+  ]
+}

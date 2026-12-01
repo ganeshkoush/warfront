@@ -1,0 +1,40 @@
+{
+  "slug": "sikorsky-uh-60-black-hawk",
+  "name": "UH-60 Black Hawk",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "United States",
+  "manufacturer": "Sikorsky Aircraft",
+  "year": 1974,
+  "milestone": "First flight 17 Oct 1974",
+  "image": "uh60",
+  "summary": "A four-blade, twin-engine medium-lift utility helicopter.",
+  "significance": "The Black Hawk replaced the Vietnam-era UH-1 \"Huey\" as the US Army’s tactical transport helicopter and has been adapted for medical evacuation, search and rescue and special operations worldwide.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 pilots + 2 crew"
+    },
+    {
+      "label": "Length",
+      "value": "19.76 m"
+    },
+    {
+      "label": "Main rotor diameter",
+      "value": "16.36 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "1979"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sikorsky UH-60 Black Hawk",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

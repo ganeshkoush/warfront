@@ -1,0 +1,27 @@
+{
+  "iso3": "NOR",
+  "overview": "The Norwegian Armed Forces comprise the Army, Navy, Air Force, Cyber Defence Force and Home Guard. Norway was a founding member of NATO in 1949.",
+  "air": "Replaced its F-16s with the F-35A, and operates P-8A Poseidon maritime patrol aircraft.",
+  "naval": "Operates Fridtjof Nansen-class frigates, built in Spain by Navantia.",
+  "inventory": [
+    "Combat aircraft",
+    "Frigates",
+    "Submarines",
+    "Maritime patrol aircraft"
+  ],
+  "history": "Occupied by Germany in 1940–1945.",
+  "industry": [
+    "Kongsberg",
+    "Nammo"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Norwegian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Fridtjof Nansen-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen-class_frigate"
+    }
+  ]
+}

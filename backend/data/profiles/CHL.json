@@ -1,0 +1,22 @@
+{
+  "iso3": "CHL",
+  "overview": "The Armed Forces of Chile comprise the Army, Navy and Air Force.",
+  "air": "The Chilean Air Force operates the F-16.",
+  "naval": "Was the first export customer for the Franco-Spanish Scorpène submarine, commissioning two boats in 2005–2006.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Frigates"
+  ],
+  "history": "A long Pacific coastline makes the navy central to its defence.",
+  "sources": [
+    {
+      "label": "Wikipedia — Chilean Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Chilean_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Scorpène-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Scorp%C3%A8ne-class_submarine"
+    }
+  ]
+}

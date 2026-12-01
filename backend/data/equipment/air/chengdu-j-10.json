@@ -1,0 +1,114 @@
+{
+  "slug": "chengdu-j-10",
+  "name": "Chengdu J-10",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "China",
+  "manufacturer": "Chengdu Aircraft Corporation",
+  "year": 1998,
+  "milestone": "First flight 23 Mar 1998",
+  "image": "j10",
+  "summary": "A single-engine, delta-wing multirole fighter with canards, flown by China’s air force and exported to Pakistan and Uzbekistan.",
+  "significance": "An unusually high share of the J-10’s technology and parts was new when it was developed. The J-10A entered production with the Russian AL-31FN engine; later J-10Cs use the Chinese WS-10B. Official specifications are not published; the figures below are external estimates for the J-10C.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 (J-10S: 2)"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.8",
+      "estimate": true
+    },
+    {
+      "label": "Length",
+      "value": "16.9 m",
+      "estimate": true
+    },
+    {
+      "label": "Wingspan",
+      "value": "9.8 m",
+      "estimate": true
+    },
+    {
+      "label": "Height",
+      "value": "5.7 m",
+      "estimate": true
+    },
+    {
+      "label": "Wing area",
+      "value": "37 m²",
+      "estimate": true
+    },
+    {
+      "label": "Engine",
+      "value": "1 × WS-10B turbofan (J-10C)"
+    },
+    {
+      "label": "Entered service",
+      "value": "2004"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Chengdu J-10",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "CHN",
+      "role": "primary"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "J-10CE"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    }
+  ],
+  "variants": [
+    {
+      "name": "J-10A",
+      "note": "Initial production version, powered by the Russian AL-31FN."
+    },
+    {
+      "name": "J-10S",
+      "note": "Tandem-seat trainer version of the J-10A."
+    },
+    {
+      "name": "J-10B",
+      "note": "Redesigned air intake and new radar development (passive and active arrays)."
+    },
+    {
+      "name": "J-10C / J-10CE",
+      "note": "Current version with an AESA radar; J-10CE is the export model."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "23 Mar 1998",
+      "text": "First flight."
+    },
+    {
+      "date": "2004",
+      "text": "Enters service with the People’s Liberation Army Air Force."
+    },
+    {
+      "date": "Mar 2020",
+      "text": "State media show a J-10C with the Chinese WS-10B engine; such aircraft were in service by November 2021."
+    },
+    {
+      "date": "Dec 2021",
+      "text": "Pakistan announces the purchase of 25 J-10CEs, with an option for 11 more."
+    }
+  ],
+  "origin": [
+    "CHN"
+  ],
+  "images": []
+}

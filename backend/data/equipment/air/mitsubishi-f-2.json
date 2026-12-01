@@ -1,0 +1,44 @@
+{
+  "slug": "mitsubishi-f-2",
+  "name": "Mitsubishi F-2",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Japan",
+  "manufacturer": "Mitsubishi Heavy Industries (with Lockheed Martin)",
+  "year": 1995,
+  "milestone": "First flight 7 Oct 1995",
+  "image": "f2",
+  "summary": "A Japanese multirole fighter derived from the F-16, with a larger composite wing and Japanese avionics.",
+  "significance": "The F-2 was among the first production fighters fitted with an active electronically scanned array (AESA) radar, developed in Japan.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 (F-2B: 2)"
+    },
+    {
+      "label": "Length",
+      "value": "15.52 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "11.13 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 2.0 at altitude"
+    },
+    {
+      "label": "Entered service",
+      "value": "2000"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mitsubishi F-2",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ]
+}

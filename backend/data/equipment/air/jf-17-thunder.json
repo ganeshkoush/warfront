@@ -1,0 +1,130 @@
+{
+  "slug": "jf-17-thunder",
+  "name": "JF-17 Thunder",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Pakistan / China",
+  "manufacturer": "Pakistan Aeronautical Complex / Chengdu Aircraft Industry Group",
+  "year": 2003,
+  "milestone": "First flight 25 Aug 2003",
+  "image": "jf17",
+  "summary": "A lightweight single-engine multirole fighter developed jointly by Pakistan and China.",
+  "significance": "Assembled in Pakistan at Kamra, the JF-17 became the backbone of the Pakistan Air Force’s modernisation and has been exported to Myanmar, Nigeria and Azerbaijan.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 (JF-17B: 2)"
+    },
+    {
+      "label": "Length",
+      "value": "14.33 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "9.44 m"
+    },
+    {
+      "label": "Height",
+      "value": "4.57 m"
+    },
+    {
+      "label": "Wing area",
+      "value": "24.43 m²"
+    },
+    {
+      "label": "Empty weight",
+      "value": "7,965 kg (Block 3)"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "13,500 kg"
+    },
+    {
+      "label": "Engine",
+      "value": "1 × Klimov RD-93MA turbofan, 91.2 kN with afterburner"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.8"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "16,916 m"
+    },
+    {
+      "label": "g limits",
+      "value": "+8 / −3 (set by the flight-control system)"
+    },
+    {
+      "label": "Entered service",
+      "value": "12 Mar 2007"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — CAC/PAC JF-17 Thunder",
+      "url": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "PAK",
+      "role": "primary",
+      "notes": "Primary user"
+    },
+    {
+      "iso3": "MMR",
+      "role": "operator"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator"
+    }
+  ],
+  "variants": [
+    {
+      "name": "Block 1 / Block 2",
+      "note": "Initial versions; Block 2 (production from Dec 2013) added composites, air-to-air refuelling, an improved radar and a data link."
+    },
+    {
+      "name": "JF-17B",
+      "note": "Two-seat version for conversion and lead-in fighter training."
+    },
+    {
+      "name": "Block 3",
+      "note": "Current version, with the RD-93MA engine (replacing the RD-93)."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "Jun 1999",
+      "text": "Pakistan and China sign the contract to jointly develop and produce the FC-1 / Super 7, which becomes the JF-17."
+    },
+    {
+      "date": "25 Aug 2003",
+      "text": "First flight."
+    },
+    {
+      "date": "12 Mar 2007",
+      "text": "Enters Pakistan Air Force service."
+    },
+    {
+      "date": "Jul 2015",
+      "text": "Myanmar orders 16 Block 2 aircraft."
+    },
+    {
+      "date": "2017–2018",
+      "text": "The two-seat JF-17B is developed and enters serial production in Pakistan."
+    }
+  ],
+  "origin": [
+    "PAK",
+    "CHN"
+  ],
+  "images": []
+}

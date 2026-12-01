@@ -1,0 +1,28 @@
+{
+  "iso3": "IDN",
+  "overview": "The Indonesian National Armed Forces (TNI) comprise the Army, Navy and Air Force. They trace their founding to 5 October 1945, during the struggle for independence.",
+  "air": "The Indonesian Air Force signed for Dassault Rafale fighters in 2022, adding to a fleet that has included both Western and Russian-built aircraft.",
+  "naval": "An archipelagic navy. Its Nagapasa-class submarines were built with South Korea, with the later boats assembled in Indonesia by PT PAL.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Patrol & surface vessels",
+    "Ground forces"
+  ],
+  "history": "Formed during the Indonesian National Revolution (1945–1949) against the Netherlands.",
+  "industry": [
+    "PT PAL (shipbuilding)",
+    "PT Dirgantara Indonesia (aerospace)",
+    "PT Pindad (land systems)"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Indonesian National Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Nagapasa-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Nagapasa-class_submarine"
+    }
+  ]
+}

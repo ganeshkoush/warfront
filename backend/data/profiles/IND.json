@@ -1,0 +1,23 @@
+{
+  "iso3": "IND",
+  "overview": "India’s armed forces consist of the Army, Navy and Air Force, among the largest in the world by personnel.",
+  "air": "The Indian Air Force, formed on 8 October 1932, operates indigenous HAL Tejas fighters alongside imported types including the Rafale.",
+  "naval": "Operates two aircraft carriers: INS Vikramaditya and the domestically built INS Vikrant, commissioned in 2022.",
+  "inventory": [
+    "Fighter aircraft",
+    "Aircraft carriers",
+    "Armoured forces",
+    "Indigenous defence industry"
+  ],
+  "history": "Independent armed forces since 1947.",
+  "sources": [
+    {
+      "label": "Wikipedia — Indian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Indian_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Indian Air Force",
+      "url": "https://en.wikipedia.org/wiki/Indian_Air_Force"
+    }
+  ]
+}

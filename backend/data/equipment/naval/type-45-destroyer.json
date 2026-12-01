@@ -1,0 +1,36 @@
+{
+  "slug": "type-45-destroyer",
+  "name": "Type 45 destroyer",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "United Kingdom",
+  "manufacturer": "BAE Systems",
+  "year": 2009,
+  "milestone": "HMS Daring commissioned 23 Jul 2009",
+  "image": "type45",
+  "summary": "Six air-defence destroyers of the Royal Navy, known as the Daring class.",
+  "significance": "Designed primarily to defend a task group against air attack, the Type 45 carries the SAMPSON radar high on its foremast and uses an integrated electric propulsion system.",
+  "specs": [
+    {
+      "label": "Ships",
+      "value": "6"
+    },
+    {
+      "label": "Length",
+      "value": "152.4 m"
+    },
+    {
+      "label": "Primary role",
+      "value": "Area air defence"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 45 destroyer",
+      "url": "https://en.wikipedia.org/wiki/Type_45_destroyer"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

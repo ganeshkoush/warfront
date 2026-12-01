@@ -1,0 +1,23 @@
+{
+  "iso3": "BGD",
+  "overview": "The Bangladesh Armed Forces — Army, Navy and Air Force — were formed during the 1971 Liberation War.",
+  "air": "The Air Force operates a mix of Chinese, Russian and Western aircraft.",
+  "naval": "Commissioned its first submarines, two Ming-class boats from China, in 2017.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft",
+    "Submarines",
+    "Patrol vessels"
+  ],
+  "history": "One of the largest contributors of personnel to United Nations peacekeeping missions.",
+  "sources": [
+    {
+      "label": "Wikipedia — Bangladesh Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Bangladesh_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Bangladesh and the United Nations",
+      "url": "https://en.wikipedia.org/wiki/Bangladesh_and_the_United_Nations"
+    }
+  ]
+}

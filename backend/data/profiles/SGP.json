@@ -1,0 +1,26 @@
+{
+  "iso3": "SGP",
+  "overview": "The Singapore Armed Forces are built around national service, with Army, Navy and Air Force services and a Digital and Intelligence Service formed in 2022.",
+  "air": "The Republic of Singapore Air Force has ordered F-35B aircraft to succeed older F-16s.",
+  "naval": "The Invincible-class (Type 218SG) submarines were built in Germany by thyssenkrupp Marine Systems.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Littoral vessels",
+    "Armoured forces"
+  ],
+  "history": "Founded after independence in 1965; national service began in 1967.",
+  "industry": [
+    "ST Engineering"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Singapore Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Singapore_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Invincible-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Invincible-class_submarine"
+    }
+  ]
+}

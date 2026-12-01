@@ -1,0 +1,44 @@
+{
+  "slug": "general-atomics-mq-9-reaper",
+  "name": "MQ-9 Reaper",
+  "domain": "air",
+  "category": "Unmanned",
+  "country": "United States",
+  "manufacturer": "General Atomics Aeronautical Systems",
+  "year": 2001,
+  "milestone": "First flight 2 Feb 2001",
+  "image": "mq9",
+  "summary": "A medium-altitude, long-endurance remotely piloted aircraft, flown by a pilot and sensor operator from a ground station.",
+  "significance": "Developed from the MQ-1 Predator, the Reaper normalised persistent remotely piloted operations. Its use has also driven sustained public, legal and ethical debate about remote warfare.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "0 onboard / 2 in ground station"
+    },
+    {
+      "label": "Length",
+      "value": "11 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "20 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "1 May 2007"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — General Atomics MQ-9 Reaper",
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

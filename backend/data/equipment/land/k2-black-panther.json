@@ -1,0 +1,32 @@
+{
+  "slug": "k2-black-panther",
+  "name": "K2 Black Panther",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "South Korea",
+  "manufacturer": "Hyundai Rotem",
+  "year": 2014,
+  "milestone": "Entered service 2014",
+  "image": "k2",
+  "summary": "A South Korean main battle tank with an autoloader and three-person crew.",
+  "significance": "The K2 reflects South Korea’s growth into a major defence exporter; Poland signed a large K2 order in 2022.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Main gun",
+      "value": "120 mm 55-calibre smoothbore"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — K2 Black Panther",
+      "url": "https://en.wikipedia.org/wiki/K2_Black_Panther"
+    }
+  ],
+  "origin": [
+    "KOR"
+  ]
+}

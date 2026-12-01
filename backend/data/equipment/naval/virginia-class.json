@@ -1,0 +1,36 @@
+{
+  "slug": "virginia-class",
+  "name": "Virginia class",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "United States",
+  "manufacturer": "General Dynamics Electric Boat / HII",
+  "year": 2004,
+  "milestone": "Lead boat commissioned 23 Oct 2004",
+  "image": "virginia",
+  "summary": "Nuclear-powered fast-attack submarines designed for both open-ocean and coastal operations.",
+  "significance": "Virginia-class boats replaced traditional periscopes with non-penetrating photonics masts and were designed for modular construction. The class is central to the AUKUS arrangement announced in 2021.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "115 m (early blocks)"
+    },
+    {
+      "label": "Propulsion",
+      "value": "S9G nuclear reactor, pump-jet"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Virginia-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Virginia-class_submarine"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

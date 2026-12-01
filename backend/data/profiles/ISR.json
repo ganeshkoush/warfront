@@ -1,0 +1,18 @@
+{
+  "iso3": "ISR",
+  "overview": "The Israel Defense Forces were founded in 1948 and rely heavily on conscription and reserves.",
+  "air": "The Israeli Air Force operates the F-35 alongside F-15 and F-16 aircraft.",
+  "naval": "A compact navy of corvettes, missile boats and submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "Merkava tanks",
+    "Multi-layer air defence"
+  ],
+  "history": "Domestic industry produces the Merkava tank and Iron Dome system.",
+  "sources": [
+    {
+      "label": "Wikipedia — Israel Defense Forces",
+      "url": "https://en.wikipedia.org/wiki/Israel_Defense_Forces"
+    }
+  ]
+}

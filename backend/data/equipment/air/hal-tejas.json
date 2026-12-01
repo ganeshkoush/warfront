@@ -1,0 +1,150 @@
+{
+  "slug": "hal-tejas",
+  "name": "HAL Tejas",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "India",
+  "manufacturer": "Hindustan Aeronautics Limited",
+  "year": 2001,
+  "milestone": "First flight 4 Jan 2001",
+  "image": "tejas",
+  "summary": "A light, single-engine, tailless delta multirole fighter developed in India.",
+  "significance": "Tejas is the centrepiece of India’s effort to build an indigenous combat-aircraft industry, with composite structures and a quadruplex fly-by-wire system developed domestically.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 or 2"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.8"
+    },
+    {
+      "label": "Length",
+      "value": "13.2 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "8.2 m"
+    },
+    {
+      "label": "Height",
+      "value": "4.4 m"
+    },
+    {
+      "label": "Wing area",
+      "value": "38.4 m²"
+    },
+    {
+      "label": "Empty weight",
+      "value": "6,560 kg"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "13,500 kg"
+    },
+    {
+      "label": "Engine",
+      "value": "1 × GE F404-GE-IN20 turbofan, 85 kN with afterburner"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "16,000 m"
+    },
+    {
+      "label": "g limits",
+      "value": "+9 / −3.5"
+    },
+    {
+      "label": "Entered service",
+      "value": "17 Jan 2015"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — HAL Tejas",
+      "url": "https://en.wikipedia.org/wiki/HAL_Tejas"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary",
+      "notes": "Indian Air Force"
+    }
+  ],
+  "variants": [
+    {
+      "name": "Mk 1",
+      "note": "Initial production fighter, built to IOC and FOC standards."
+    },
+    {
+      "name": "Mk 1 trainer",
+      "note": "Two-seat conversion trainer."
+    },
+    {
+      "name": "Mk 1A",
+      "note": "Improved Mk 1 with more than 40 changes, including an AESA radar and a self-protection jammer; 141 on order."
+    },
+    {
+      "name": "Naval prototypes",
+      "note": "Test aircraft that proved ski-jump take-offs and arrested landings, first ashore and in 2020 on a carrier."
+    },
+    {
+      "name": "Mk 2 (in development)",
+      "note": "Larger medium-weight development with canards and the GE F414 engine; first flight was expected in late 2025 or early 2026."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1983",
+      "text": "India sets up the Light Combat Aircraft programme to replace the Indian Air Force’s ageing fighter fleet."
+    },
+    {
+      "date": "4 Jan 2001",
+      "text": "First flight of technology demonstrator TD-1."
+    },
+    {
+      "date": "2003",
+      "text": "The aircraft is named Tejas — Sanskrit for “radiance”."
+    },
+    {
+      "date": "Dec 2013",
+      "text": "Initial Operational Clearance."
+    },
+    {
+      "date": "17 Jan 2015",
+      "text": "First series aircraft handed to the Indian Air Force."
+    },
+    {
+      "date": "2016",
+      "text": "First Tejas squadron becomes operational."
+    },
+    {
+      "date": "Jan 2020",
+      "text": "Naval prototype NP-2 makes its first arrested landing and ski-jump take-off from the carrier INS Vikramaditya."
+    },
+    {
+      "date": "20 May 2022",
+      "text": "Tejas Mk 1A prototype completes its first flight."
+    },
+    {
+      "date": "28 Mar 2024",
+      "text": "First production Mk 1A (LA 5033) flies."
+    }
+  ],
+  "origin": [
+    "IND"
+  ],
+  "images": [
+    {
+      "key": "tejas-mk1a",
+      "alt": "Tejas Mk 1A in flight at Aero India 2025."
+    },
+    {
+      "key": "tejas-trainer",
+      "alt": "Two-seat Tejas trainer at the 62nd Republic Day parade, New Delhi."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "admiral-kuznetsov",
+  "name": "Admiral Kuznetsov",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "Soviet Union",
+  "manufacturer": "Black Sea Shipyard, Mykolaiv",
+  "year": 1991,
+  "milestone": "Commissioned 20 Jan 1991",
+  "image": "kuznetsov",
+  "summary": "The only aircraft carrier of the Russian Navy — classed by Russia as a heavy aircraft-carrying cruiser.",
+  "significance": "Built in Mykolaiv in today’s Ukraine, the ship has spent long periods in repair. Its unfinished sister became China’s Liaoning.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "305 m"
+    },
+    {
+      "label": "Speed",
+      "value": "29 kn"
+    },
+    {
+      "label": "Launch method",
+      "value": "Ski-jump"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Admiral Kuznetsov-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Admiral_Kuznetsov-class_aircraft_carrier"
+    },
+    {
+      "label": "Wikipedia — Russian aircraft carrier Admiral Kuznetsov",
+      "url": "https://en.wikipedia.org/wiki/Russian_aircraft_carrier_Admiral_Kuznetsov"
+    }
+  ]
+}

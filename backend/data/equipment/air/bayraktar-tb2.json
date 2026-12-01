@@ -1,0 +1,32 @@
+{
+  "slug": "bayraktar-tb2",
+  "name": "Bayraktar TB2",
+  "domain": "air",
+  "category": "Unmanned",
+  "country": "Türkiye",
+  "manufacturer": "Baykar",
+  "year": 2014,
+  "milestone": "First flight Aug 2014",
+  "image": "tb2",
+  "summary": "A medium-altitude, long-endurance uncrewed aircraft developed by the Turkish company Baykar.",
+  "significance": "The TB2 has been exported to many countries and drew wide attention in conflicts from 2020 onwards as a comparatively low-cost armed drone — a marker of how uncrewed aviation has spread beyond a handful of major powers.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "None onboard"
+    },
+    {
+      "label": "Manufacturer",
+      "value": "Baykar"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Baykar Bayraktar TB2",
+      "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2"
+    }
+  ],
+  "origin": [
+    "TUR"
+  ]
+}

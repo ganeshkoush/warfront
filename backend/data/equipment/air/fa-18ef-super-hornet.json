@@ -1,0 +1,44 @@
+{
+  "slug": "fa-18ef-super-hornet",
+  "name": "F/A-18E/F Super Hornet",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "United States",
+  "manufacturer": "Boeing",
+  "year": 1995,
+  "milestone": "First flight 29 Nov 1995",
+  "image": "superhornet",
+  "summary": "A twin-engine carrier-based multirole fighter, larger and longer-ranged than the original F/A-18 Hornet.",
+  "significance": "The Super Hornet became the backbone of US Navy carrier air wings in the 2000s. Its \"F/A\" designation signals the dual fighter/attack role that carrier decks, short of space, have always demanded.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 (E) / 2 (F)"
+    },
+    {
+      "label": "Length",
+      "value": "18.31 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "13.62 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "1999"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Boeing F/A-18E/F Super Hornet",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

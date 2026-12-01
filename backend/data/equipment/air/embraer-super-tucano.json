@@ -1,0 +1,44 @@
+{
+  "slug": "embraer-super-tucano",
+  "name": "Embraer EMB 314 Super Tucano",
+  "domain": "air",
+  "category": "Attack",
+  "country": "Brazil",
+  "manufacturer": "Embraer Defense and Security",
+  "year": 1999,
+  "milestone": "First flight 2 Jun 1999",
+  "image": "supertucano",
+  "summary": "A turboprop light-attack and training aircraft developed from Embraer’s Tucano trainer.",
+  "significance": "One of the most widely exported Latin American military aircraft, operated by more than a dozen air forces in South America, Africa and Asia.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Length",
+      "value": "11.38 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "11.14 m"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "5,400 kg"
+    },
+    {
+      "label": "Entered service",
+      "value": "2003"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Embraer EMB 314 Super Tucano",
+      "url": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano"
+    }
+  ],
+  "origin": [
+    "BRA"
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "dassault-rafale",
+  "name": "Dassault Rafale",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "France",
+  "manufacturer": "Dassault Aviation",
+  "year": 1986,
+  "milestone": "Demonstrator first flight 4 Jul 1986",
+  "image": "rafale",
+  "summary": "A twin-engine \"omnirole\" fighter flown by both the French Air and Space Force and the French Navy from the carrier Charles de Gaulle.",
+  "significance": "France chose to develop the Rafale nationally after leaving the multinational programme that became the Typhoon. A single type was designed to replace several specialised aircraft, covering air defence, strike, reconnaissance and the airborne nuclear deterrent role.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 or 2"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.8 (high altitude)"
+    },
+    {
+      "label": "Length",
+      "value": "15.27 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "10.90 m"
+    },
+    {
+      "label": "Height",
+      "value": "5.34 m"
+    },
+    {
+      "label": "Wing area",
+      "value": "45.7 m²"
+    },
+    {
+      "label": "Empty weight",
+      "value": "9,850 kg (C) · 10,300 kg (B) · 10,600 kg (M)"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "24,500 kg"
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Snecma M88-4e turbofan, 50 kN dry / 75 kN with afterburner each"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,835 m"
+    },
+    {
+      "label": "g limits",
+      "value": "+9 / −3.6"
+    },
+    {
+      "label": "Entered service",
+      "value": "18 May 2001 (navy)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Dassault Rafale",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary",
+      "notes": "Air and Space Force, Navy"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Air Force; Navy on order"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator",
+      "notes": "Ex-French aircraft"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "On order"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "SRB",
+      "role": "operator",
+      "notes": "On order"
+    }
+  ],
+  "variants": [
+    {
+      "name": "Rafale C",
+      "note": "Single-seat land-based fighter."
+    },
+    {
+      "name": "Rafale B",
+      "note": "Two-seat land-based version, fully combat capable."
+    },
+    {
+      "name": "Rafale M",
+      "note": "Single-seat carrier version: strengthened undercarriage, arrester hook, catapult attachment; 10,600 kg empty against the C’s 9,850 kg."
+    },
+    {
+      "name": "Standards F1 → F4",
+      "note": "Capability standards added in stages: F3R (validated 2018) added the Meteor missile; F4 work began in 2019."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "Jul 1985",
+      "text": "France leaves the multinational fighter talks that later produce the Eurofighter Typhoon, to keep its fighter industry independent."
+    },
+    {
+      "date": "4 Jul 1986",
+      "text": "The Rafale A technology demonstrator flies."
+    },
+    {
+      "date": "19 May 1991",
+      "text": "First flight of the Rafale C prototype."
+    },
+    {
+      "date": "18 May 2001",
+      "text": "Navy squadron Flottille 12F becomes the first Rafale unit."
+    },
+    {
+      "date": "Jun 2004",
+      "text": "The carrier-capable Rafale M is declared operational with the French Navy."
+    },
+    {
+      "date": "16 Feb 2015",
+      "text": "Egypt becomes the first export customer, ordering 24."
+    },
+    {
+      "date": "23 Sep 2016",
+      "text": "India signs for 36 Rafales; the first five are delivered in July 2020."
+    },
+    {
+      "date": "28 Apr 2025",
+      "text": "India signs for 26 Rafale M for the Indian Navy (22 single-seat, 4 two-seat)."
+    }
+  ],
+  "origin": [
+    "FRA"
+  ],
+  "images": [
+    {
+      "key": "rafale-takeoff",
+      "alt": "Indian Air Force Rafale RB005 on a training flight from Bordeaux-Mérignac before delivery."
+    },
+    {
+      "key": "rafale-landing",
+      "alt": "An Indian Air Force Rafale landing."
+    }
+  ]
+}

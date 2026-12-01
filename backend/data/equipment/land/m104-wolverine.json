@@ -1,0 +1,32 @@
+{
+  "slug": "m104-wolverine",
+  "name": "M104 Wolverine",
+  "domain": "land",
+  "category": "Engineering",
+  "country": "United States",
+  "manufacturer": "General Dynamics Land Systems",
+  "year": 2003,
+  "milestone": "Fielded 2003",
+  "image": "wolverine",
+  "summary": "A heavy assault bridge launcher built on an Abrams tank chassis.",
+  "significance": "Rivers and ditches remain among the oldest obstacles in war. Vehicle-launched bridges let armoured units cross gaps without waiting for slower engineering work.",
+  "specs": [
+    {
+      "label": "Chassis",
+      "value": "M1 Abrams"
+    },
+    {
+      "label": "Role",
+      "value": "Gap crossing"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — M104 Wolverine",
+      "url": "https://en.wikipedia.org/wiki/M104_Wolverine"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

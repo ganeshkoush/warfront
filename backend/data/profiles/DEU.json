@@ -1,0 +1,22 @@
+{
+  "iso3": "DEU",
+  "overview": "The Bundeswehr was established in 1955. In February 2022 the German government announced a €100 billion special fund for the armed forces.",
+  "air": "The Luftwaffe operates the Eurofighter Typhoon and has ordered the F-35.",
+  "naval": "A navy focused on the Baltic and North Sea, with frigates, corvettes and conventional submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "Leopard 2 tanks",
+    "Frigates & submarines"
+  ],
+  "history": "Re-established within NATO after the Second World War.",
+  "sources": [
+    {
+      "label": "Wikipedia — Bundeswehr",
+      "url": "https://en.wikipedia.org/wiki/Bundeswehr"
+    },
+    {
+      "label": "Wikipedia — Zeitenwende speech",
+      "url": "https://en.wikipedia.org/wiki/Zeitenwende_speech"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "embraer-c-390-millennium",
+  "name": "Embraer C-390 Millennium",
+  "domain": "air",
+  "category": "Transport",
+  "country": "Brazil",
+  "manufacturer": "Embraer",
+  "year": 2015,
+  "milestone": "First flight 3 Feb 2015",
+  "image": "c390",
+  "summary": "A twin-jet military transport and air-to-air refuelling aircraft — the largest aircraft Embraer has built.",
+  "significance": "Using jet engines rather than turboprops, the C-390 targets the market long held by the C-130. Portugal, Hungary, the Netherlands and others have ordered it alongside the Brazilian Air Force.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Length",
+      "value": "35.2 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "35.05 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "988 km/h"
+    },
+    {
+      "label": "Entered service",
+      "value": "2019"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Embraer C-390 Millennium",
+      "url": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium"
+    }
+  ],
+  "origin": [
+    "BRA"
+  ]
+}

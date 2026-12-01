@@ -1,0 +1,35 @@
+{
+  "slug": "liaoning-carrier",
+  "name": "Liaoning",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "China",
+  "year": 2012,
+  "milestone": "Commissioned 25 Sep 2012",
+  "image": "liaoning",
+  "summary": "China’s first aircraft carrier, completed from the unfinished hull of the Soviet carrier Varyag.",
+  "significance": "Liaoning served as a training ship for the PLA Navy’s carrier aviation, preceding the domestically built Shandong and Fujian.",
+  "specs": [
+    {
+      "label": "Origin of hull",
+      "value": "Soviet Kuznetsov class"
+    },
+    {
+      "label": "Speed",
+      "value": "32 kn"
+    },
+    {
+      "label": "Launch method",
+      "value": "Ski-jump"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Chinese aircraft carrier Liaoning",
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ]
+}

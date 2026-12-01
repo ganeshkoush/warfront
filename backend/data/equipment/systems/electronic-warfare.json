@@ -1,0 +1,35 @@
+{
+  "slug": "electronic-warfare",
+  "name": "Electronic warfare",
+  "domain": "systems",
+  "category": "Electronic warfare",
+  "country": "Multiple",
+  "year": 1904,
+  "milestone": "Early radio jamming, Russo-Japanese War",
+  "image": "ew",
+  "summary": "The use of the electromagnetic spectrum to sense, protect and communicate — and to deny those abilities to an opponent.",
+  "significance": "Electronic warfare is commonly divided into electronic support (detecting emissions), electronic attack (jamming or deceiving) and electronic protection (resisting interference). Its history runs from radio jamming in the Russo-Japanese War through the \"Battle of the Beams\" over Britain in 1940–41 to today’s contest over satellite navigation signals.",
+  "specs": [
+    {
+      "label": "Branches",
+      "value": "Support · Attack · Protection"
+    }
+  ],
+  "facts": [
+    "In 1943 RAF bombers dropped strips of foil (\"Window\") to blind German radar with false echoes."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Electronic warfare",
+      "url": "https://en.wikipedia.org/wiki/Electronic_warfare"
+    },
+    {
+      "label": "Wikipedia — Battle of the Beams",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Beams"
+    },
+    {
+      "label": "Wikipedia — Chaff (countermeasure)",
+      "url": "https://en.wikipedia.org/wiki/Chaff_(countermeasure)"
+    }
+  ]
+}

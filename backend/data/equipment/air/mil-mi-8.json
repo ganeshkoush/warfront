@@ -1,0 +1,41 @@
+{
+  "slug": "mil-mi-8",
+  "name": "Mil Mi-8",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "Soviet Union",
+  "manufacturer": "Kazan Helicopter Plant; Ulan-Ude Aviation Plant",
+  "year": 1961,
+  "milestone": "First flight 7 Jul 1961",
+  "image": "mi8",
+  "summary": "A twin-turbine medium transport helicopter, produced continuously since the 1960s.",
+  "significance": "With its Mi-17 export derivatives, the Mi-8 family is the most-produced helicopter in history and has served with air arms on every inhabited continent.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Length",
+      "value": "18.4 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "250 km/h"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "13,000 kg"
+    },
+    {
+      "label": "Entered service",
+      "value": "1967"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mil Mi-8",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "patria-amv",
+  "name": "Patria AMV",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "Finland",
+  "manufacturer": "Patria",
+  "year": 2004,
+  "milestone": "Entered service 2004",
+  "image": "amv",
+  "summary": "A modular eight-wheeled armoured vehicle from Finland.",
+  "significance": "One of Europe’s most widely adopted wheeled armoured vehicles, licence-built in Poland as the Rosomak.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2–3 + 8–12"
+    },
+    {
+      "label": "Length",
+      "value": "7.7 m"
+    },
+    {
+      "label": "Road speed",
+      "value": "100+ km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Patria AMV",
+      "url": "https://en.wikipedia.org/wiki/Patria_AMV"
+    }
+  ],
+  "origin": [
+    "FIN"
+  ]
+}

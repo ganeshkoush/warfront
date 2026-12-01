@@ -14,7 +14,8 @@
     "data:indicators": "node scripts/build-indicators.mjs",
     "data:conflicts": "node scripts/build-conflicts.mjs",
     "data:violence": "node scripts/build-violence.mjs",
-    "data:validate": "vitest run src/data/validate.test.ts"
+    "data:validate": "vitest run src/data/validate.test.ts",
+    "data:to-backend": "node backend/tools/export-from-ts.mjs"
   },
   "dependencies": {
     "@react-three/fiber": "9.8.2",

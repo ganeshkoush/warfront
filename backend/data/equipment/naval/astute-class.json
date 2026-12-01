@@ -1,0 +1,32 @@
+{
+  "slug": "astute-class",
+  "name": "Astute class",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "United Kingdom",
+  "manufacturer": "BAE Systems",
+  "year": 2010,
+  "milestone": "HMS Astute commissioned 27 Aug 2010",
+  "image": "astute",
+  "summary": "The Royal Navy’s nuclear-powered attack submarines.",
+  "significance": "The Astute class reactor is designed to last the boat’s entire service life without refuelling — a design choice that removes one of the longest and costliest maintenance periods in a submarine’s life.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "97 m"
+    },
+    {
+      "label": "Propulsion",
+      "value": "PWR2 nuclear reactor"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Astute-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Astute-class_submarine"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "northrop-grumman-e-2-hawkeye",
+  "name": "E-2 Hawkeye",
+  "domain": "air",
+  "category": "Surveillance",
+  "country": "United States",
+  "manufacturer": "Grumman / Northrop Grumman",
+  "year": 1960,
+  "milestone": "First flight 21 Oct 1960",
+  "image": "e2d",
+  "summary": "A twin-turboprop carrier-based airborne early warning aircraft with a rotating radar dome.",
+  "significance": "The Hawkeye gives a carrier group its long-range \"eyes\". It is one of the few fixed-wing radar aircraft designed to launch by catapult and land by arrested recovery on a carrier deck. The E-2D is the current variant.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "5"
+    },
+    {
+      "label": "Current variant",
+      "value": "E-2D Advanced Hawkeye"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Northrop Grumman E-2 Hawkeye",
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

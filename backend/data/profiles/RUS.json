@@ -1,0 +1,19 @@
+{
+  "iso3": "RUS",
+  "overview": "The Armed Forces of the Russian Federation were formed in 1992 as a successor to the Soviet Armed Forces.",
+  "air": "The Aerospace Forces (VKS), formed in 2015 by merging the air force and aerospace defence, operate the Su-57 among other types.",
+  "naval": "Russia’s sole aircraft carrier, Admiral Kuznetsov, has spent long periods in repair; the submarine force remains a central capability.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Armoured forces",
+    "Strategic missile forces"
+  ],
+  "history": "Successor to the Soviet military; expenditure figures are SIPRI estimates.",
+  "sources": [
+    {
+      "label": "Wikipedia — Russian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Russian_Armed_Forces"
+    }
+  ]
+}

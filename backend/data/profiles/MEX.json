@@ -1,0 +1,22 @@
+{
+  "iso3": "MEX",
+  "overview": "Mexico’s military is organised under two ministries: National Defence (Army and Air Force) and the Navy (including naval infantry). The National Guard was created in 2019.",
+  "air": "The Mexican Air Force operates mainly transport, training and light aircraft.",
+  "naval": "Builds many of its own patrol vessels in national naval shipyards.",
+  "inventory": [
+    "Ground forces",
+    "Patrol vessels",
+    "Transport aircraft"
+  ],
+  "history": "Its armed forces are heavily engaged in domestic public-security roles.",
+  "sources": [
+    {
+      "label": "Wikipedia — Mexican Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Mexican_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — National Guard (Mexico)",
+      "url": "https://en.wikipedia.org/wiki/National_Guard_(Mexico)"
+    }
+  ]
+}

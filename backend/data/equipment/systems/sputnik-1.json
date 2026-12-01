@@ -1,0 +1,28 @@
+{
+  "slug": "sputnik-1",
+  "name": "Sputnik 1",
+  "domain": "systems",
+  "category": "Satellites",
+  "country": "Soviet Union",
+  "year": 1957,
+  "milestone": "Launched 4 Oct 1957",
+  "image": "sputnik",
+  "summary": "The first artificial Earth satellite.",
+  "significance": "Sputnik’s radio beeps demonstrated that a rocket could place an object in orbit — and therefore reach any point on Earth. It triggered the space race, the creation of NASA and ARPA in 1958, and decades of military investment in space.",
+  "specs": [
+    {
+      "label": "Diameter",
+      "value": "58 cm"
+    },
+    {
+      "label": "Launch vehicle",
+      "value": "R-7 derived"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sputnik 1",
+      "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "iso3": "GBR",
+  "overview": "The British Armed Forces comprise the Royal Navy (with the Royal Marines), the British Army and the Royal Air Force.",
+  "air": "The Royal Air Force, founded on 1 April 1918, was the first air force independent of an army or navy. It operates the Typhoon and F-35B.",
+  "naval": "Two Queen Elizabeth-class carriers, Astute-class nuclear attack submarines and Type 45 air-defence destroyers.",
+  "inventory": [
+    "Combat aircraft",
+    "Aircraft carriers",
+    "Nuclear submarines",
+    "Armoured forces"
+  ],
+  "history": "A founding member of NATO; one of five nuclear-weapon states recognised by the NPT.",
+  "sources": [
+    {
+      "label": "Wikipedia — British Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/British_Armed_Forces"
+    }
+  ]
+}

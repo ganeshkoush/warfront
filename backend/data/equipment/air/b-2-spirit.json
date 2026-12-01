@@ -1,0 +1,44 @@
+{
+  "slug": "b-2-spirit",
+  "name": "B-2 Spirit",
+  "domain": "air",
+  "category": "Bomber",
+  "country": "United States",
+  "manufacturer": "Northrop (Northrop Grumman)",
+  "year": 1989,
+  "milestone": "First flight 17 Jul 1989",
+  "image": "b2",
+  "summary": "A flying-wing strategic bomber designed for low observability. Only 21 were built.",
+  "significance": "The B-2 revived the flying-wing concept Northrop had explored in the 1940s, now made controllable by computer flight controls. The end of the Cold War cut planned production drastically, making it one of the costliest aircraft per unit ever built.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Length",
+      "value": "21.0 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "52.4 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "1 Jan 1997"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Northrop B-2 Spirit",
+      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

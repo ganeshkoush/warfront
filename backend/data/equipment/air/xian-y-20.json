@@ -1,0 +1,44 @@
+{
+  "slug": "xian-y-20",
+  "name": "Xi’an Y-20",
+  "domain": "air",
+  "category": "Transport",
+  "country": "China",
+  "manufacturer": "Xi’an Aircraft Industrial Corporation",
+  "year": 2013,
+  "milestone": "First flight 26 Jan 2013",
+  "image": "y20",
+  "summary": "A four-engine heavy military transport aircraft developed in China.",
+  "significance": "The Y-20 gave the People’s Liberation Army Air Force a domestically built strategic airlifter, a capability previously met with imported Il-76s.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Length",
+      "value": "47 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "50 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "926 km/h"
+    },
+    {
+      "label": "Entered service",
+      "value": "6 Jul 2016"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Xi'an Y-20",
+      "url": "https://en.wikipedia.org/wiki/Xi'an_Y-20"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ]
+}

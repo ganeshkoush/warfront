@@ -1,0 +1,44 @@
+{
+  "slug": "boeing-c-17-globemaster-iii",
+  "name": "C-17 Globemaster III",
+  "domain": "air",
+  "category": "Transport",
+  "country": "United States",
+  "manufacturer": "McDonnell Douglas / Boeing",
+  "year": 1991,
+  "milestone": "First flight 15 Sep 1991",
+  "image": "c17",
+  "summary": "A large four-engine jet transport designed to deliver outsized cargo directly to short, austere airfields.",
+  "significance": "The C-17 blurred the line between strategic (intercontinental) and tactical (theatre) airlift. Its ability to land heavy loads on short runways changed how armed forces plan rapid deployments and disaster relief.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 (2 pilots, loadmaster)"
+    },
+    {
+      "label": "Length",
+      "value": "53.0 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "51.75 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "17 Jan 1995"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Boeing C-17 Globemaster III",
+      "url": "https://en.wikipedia.org/wiki/Boeing_C-17_Globemaster_III"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

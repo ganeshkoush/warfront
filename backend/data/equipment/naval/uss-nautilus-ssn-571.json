@@ -1,0 +1,32 @@
+{
+  "slug": "uss-nautilus-ssn-571",
+  "name": "USS Nautilus (SSN-571)",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "United States",
+  "manufacturer": "Electric Boat",
+  "year": 1954,
+  "milestone": "Commissioned 30 Sep 1954",
+  "image": "nautilus",
+  "summary": "The world’s first operational nuclear-powered submarine.",
+  "significance": "On 17 January 1955 Nautilus signalled \"underway on nuclear power\". In August 1958 she became the first vessel to reach the North Pole submerged — proving that a true submarine, independent of the surface, was now possible.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "97 m"
+    },
+    {
+      "label": "Decommissioned",
+      "value": "1980 (now a museum ship)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — USS Nautilus (SSN-571)",
+      "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "iso3": "MYS",
+  "overview": "The Malaysian Armed Forces comprise the Army, Royal Malaysian Navy and Royal Malaysian Air Force.",
+  "air": "Operates the Su-30MKM and F/A-18D, and has ordered the Korean-built FA-50.",
+  "naval": "Operates two Scorpène-class submarines, delivered in 2009.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Ground forces"
+  ],
+  "history": "Formed from forces established before independence in 1957.",
+  "sources": [
+    {
+      "label": "Wikipedia — Malaysian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Malaysian_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Scorpène-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Scorp%C3%A8ne-class_submarine"
+    }
+  ]
+}

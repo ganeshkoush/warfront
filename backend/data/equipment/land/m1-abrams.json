@@ -1,0 +1,36 @@
+{
+  "slug": "m1-abrams",
+  "name": "M1 Abrams",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "United States",
+  "manufacturer": "Chrysler Defense / General Dynamics Land Systems",
+  "year": 1980,
+  "milestone": "Entered service 1980",
+  "image": "abrams",
+  "summary": "The US Army’s main battle tank, powered by a gas-turbine engine.",
+  "significance": "The Abrams introduced composite armour and a turbine power plant to US armour. Its performance in the 1991 Gulf War made it a symbol of the era’s combined-arms warfare.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4"
+    },
+    {
+      "label": "Main gun",
+      "value": "120 mm smoothbore (M1A1 onwards)"
+    },
+    {
+      "label": "Engine",
+      "value": "AGT1500 gas turbine, 1,500 hp"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — M1 Abrams",
+      "url": "https://en.wikipedia.org/wiki/M1_Abrams"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

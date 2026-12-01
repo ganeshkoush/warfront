@@ -1,0 +1,35 @@
+{
+  "slug": "cyber-defence",
+  "name": "Cyber defence",
+  "domain": "systems",
+  "category": "Cyber defence",
+  "country": "Multiple",
+  "year": 2010,
+  "milestone": "US Cyber Command established 2010",
+  "image": "ew",
+  "summary": "Protecting military networks, weapons systems and supporting civilian infrastructure from digital intrusion and disruption.",
+  "significance": "The discovery of the Stuxnet malware in 2010 showed that code could cause physical damage to industrial equipment. Since then many states have created dedicated cyber commands, and NATO recognised cyberspace as an operational domain in 2016.",
+  "specs": [
+    {
+      "label": "Core practices",
+      "value": "Monitoring, hardening, incident response, resilience"
+    }
+  ],
+  "facts": [
+    "Much of cyber defence is unglamorous: patching, access control and backups protect more systems than any single technology."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Stuxnet",
+      "url": "https://en.wikipedia.org/wiki/Stuxnet"
+    },
+    {
+      "label": "Wikipedia — United States Cyber Command",
+      "url": "https://en.wikipedia.org/wiki/United_States_Cyber_Command"
+    },
+    {
+      "label": "Wikipedia — Cyberwarfare",
+      "url": "https://en.wikipedia.org/wiki/Cyberwarfare"
+    }
+  ]
+}

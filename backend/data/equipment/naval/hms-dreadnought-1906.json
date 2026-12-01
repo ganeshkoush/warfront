@@ -1,0 +1,40 @@
+{
+  "slug": "hms-dreadnought-1906",
+  "name": "HMS Dreadnought (1906)",
+  "domain": "naval",
+  "category": "Historic",
+  "country": "United Kingdom",
+  "manufacturer": "HM Dockyard Portsmouth",
+  "year": 1906,
+  "milestone": "Commissioned 2 Dec 1906",
+  "image": "dreadnought",
+  "summary": "The battleship whose name became a category: an \"all-big-gun\" design driven by steam turbines.",
+  "significance": "Dreadnought combined a uniform main battery of ten 12-inch guns with turbine propulsion, making earlier battleships obsolete almost overnight and intensifying the Anglo-German naval race before the First World War.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "160.6 m"
+    },
+    {
+      "label": "Main armament",
+      "value": "10 × 12-inch guns"
+    },
+    {
+      "label": "Speed",
+      "value": "21 knots"
+    },
+    {
+      "label": "Propulsion",
+      "value": "Parsons steam turbines"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — HMS Dreadnought (1906)",
+      "url": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "iso3": "PAK",
+  "overview": "The Pakistan Armed Forces consist of the Army, Navy and Air Force.",
+  "air": "The JF-17 Thunder fighter was co-developed with China.",
+  "naval": "Operates frigates and conventional submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "Ground forces",
+    "Naval forces"
+  ],
+  "history": "Independent armed forces since 1947.",
+  "sources": [
+    {
+      "label": "Wikipedia — Pakistan Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Pakistan_Armed_Forces"
+    }
+  ]
+}

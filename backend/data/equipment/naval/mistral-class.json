@@ -1,0 +1,32 @@
+{
+  "slug": "mistral-class",
+  "name": "Mistral class",
+  "domain": "naval",
+  "category": "Amphibious",
+  "country": "France",
+  "manufacturer": "DCNS / STX France",
+  "year": 2006,
+  "milestone": "Lead ship commissioned 2006",
+  "image": "mistral",
+  "summary": "Helicopter landing docks of the French Navy, combining a flight deck, well deck and hospital facilities.",
+  "significance": "Built partly to commercial standards to reduce cost, the Mistrals are as useful for evacuation and disaster relief as for amphibious operations — an example of how navies design for a wide spectrum of tasks.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "199 m"
+    },
+    {
+      "label": "Displacement",
+      "value": "c. 21,000 t (full load)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mistral-class landing helicopter dock",
+      "url": "https://en.wikipedia.org/wiki/Mistral-class_landing_helicopter_dock"
+    }
+  ],
+  "origin": [
+    "FRA"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "iso3": "EGY",
+  "overview": "The Egyptian Armed Forces include the Army, Navy, Air Force and Air Defence Forces.",
+  "air": "Operates the Dassault Rafale alongside F-16s and Russian-built aircraft.",
+  "naval": "In 2016 it acquired two Mistral-class amphibious assault ships built in France, along with FREMM frigates.",
+  "inventory": [
+    "Combat aircraft",
+    "Amphibious ships",
+    "Frigates",
+    "Armoured forces"
+  ],
+  "history": "The October War of 1973 began with an Egyptian crossing of the Suez Canal.",
+  "sources": [
+    {
+      "label": "Wikipedia — Egyptian Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Egyptian_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Mistral-class amphibious assault ship",
+      "url": "https://en.wikipedia.org/wiki/Mistral-class_amphibious_assault_ship"
+    }
+  ]
+}

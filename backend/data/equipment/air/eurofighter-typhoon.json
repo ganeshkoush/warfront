@@ -1,0 +1,41 @@
+{
+  "slug": "eurofighter-typhoon",
+  "name": "Eurofighter Typhoon",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Multinational (Europe)",
+  "manufacturer": "Eurofighter GmbH",
+  "year": 1994,
+  "milestone": "First flight 27 Mar 1994",
+  "image": "typhoon",
+  "summary": "A twin-engine, canard-delta multirole fighter developed jointly by the United Kingdom, Germany, Italy and Spain.",
+  "significance": "The Typhoon is one of Europe’s largest collaborative defence programmes, with work shared across national industries. Its aerodynamically unstable canard-delta layout relies on fly-by-wire flight control for agility.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 or 2"
+    },
+    {
+      "label": "Max speed",
+      "value": "2,495 km/h"
+    },
+    {
+      "label": "Length",
+      "value": "15.96 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "10.95 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "4 Aug 2003"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Eurofighter Typhoon",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon"
+    }
+  ]
+}

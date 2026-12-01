@@ -1,0 +1,40 @@
+{
+  "slug": "lockheed-u-2",
+  "name": "Lockheed U-2",
+  "domain": "air",
+  "category": "Reconnaissance",
+  "country": "United States",
+  "manufacturer": "Lockheed Skunk Works",
+  "year": 1955,
+  "milestone": "First flight 1 Aug 1955",
+  "image": "u2",
+  "summary": "A single-seat, very-high-altitude reconnaissance aircraft with a glider-like wing.",
+  "significance": "The U-2 was a central instrument of Cold War intelligence; the 1960 shoot-down of a U-2 over the Soviet Union and U-2 photographs of missile sites in Cuba in 1962 are landmark moments of the period. It remains in service decades later.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "Above 70,000 ft (21 km)"
+    },
+    {
+      "label": "Entered service",
+      "value": "1956"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed U-2",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_U-2"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

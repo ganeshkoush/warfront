@@ -1,0 +1,51 @@
+{
+  "slug": "f-22-raptor",
+  "name": "F-22 Raptor",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "United States",
+  "manufacturer": "Lockheed Martin / Boeing",
+  "year": 1997,
+  "milestone": "First flight 7 Sep 1997",
+  "image": "f22",
+  "summary": "A twin-engine stealth air-superiority fighter and the first operational aircraft of the so-called fifth generation.",
+  "significance": "The F-22 combined low observability, thrust-vectoring engines and supercruise — sustained supersonic flight without afterburner. Production ended in 2011, making it a rare case of a front-line fighter whose fleet was capped well below original plans.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 2.25 (at altitude)"
+    },
+    {
+      "label": "Length",
+      "value": "18.92 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "13.56 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "15 Dec 2005"
+    }
+  ],
+  "facts": [
+    "Pitch-axis thrust vectoring nozzles improve manoeuvrability at low speed and high angles of attack."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed Martin F-22 Raptor",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "kolkata-class",
+  "name": "Kolkata class",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "India",
+  "manufacturer": "Mazagon Dock Shipbuilders",
+  "year": 2014,
+  "milestone": "INS Kolkata commissioned 16 Aug 2014",
+  "image": "kolkata",
+  "summary": "Guided-missile destroyers designed and built in India.",
+  "significance": "The class marked a step-change in Indian warship design and was followed by the Visakhapatnam class.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "163 m"
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn"
+    },
+    {
+      "label": "Ships",
+      "value": "3"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Kolkata-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Kolkata-class_destroyer"
+    }
+  ],
+  "origin": [
+    "IND"
+  ]
+}

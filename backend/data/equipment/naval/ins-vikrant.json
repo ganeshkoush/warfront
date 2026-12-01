@@ -1,0 +1,36 @@
+{
+  "slug": "ins-vikrant",
+  "name": "INS Vikrant",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "India",
+  "manufacturer": "Cochin Shipyard",
+  "year": 2022,
+  "milestone": "Commissioned 2 Sep 2022",
+  "image": "vikrant",
+  "summary": "The first aircraft carrier designed and built in India, operating aircraft using a ski-jump and arrested recovery (STOBAR).",
+  "significance": "Vikrant made India one of a small group of nations able to design and build a carrier domestically. It shares its name with India’s first carrier, acquired from Britain and commissioned in 1961.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "c. 45,000 t"
+    },
+    {
+      "label": "Length",
+      "value": "262.5 m"
+    },
+    {
+      "label": "Configuration",
+      "value": "STOBAR"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — INS Vikrant (2013)",
+      "url": "https://en.wikipedia.org/wiki/INS_Vikrant_(2013)"
+    }
+  ],
+  "origin": [
+    "IND"
+  ]
+}

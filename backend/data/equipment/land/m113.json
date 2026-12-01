@@ -1,0 +1,32 @@
+{
+  "slug": "m113",
+  "name": "M113",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "United States",
+  "manufacturer": "FMC Corporation",
+  "year": 1960,
+  "milestone": "Entered service 1960",
+  "image": "m113",
+  "summary": "A tracked armoured personnel carrier with an aluminium hull.",
+  "significance": "Light enough to be air-transported and simple to adapt, the M113 family became one of the most widely used armoured vehicles of all time, with tens of thousands built in many variants.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 + 11 passengers"
+    },
+    {
+      "label": "Hull",
+      "value": "Aluminium armour"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — M113 armored personnel carrier",
+      "url": "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

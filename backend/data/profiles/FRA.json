@@ -1,0 +1,23 @@
+{
+  "iso3": "FRA",
+  "overview": "The French Armed Forces include the Army, Navy, Air and Space Force and National Gendarmerie.",
+  "air": "The Rafale is flown by both the Air and Space Force and the Navy.",
+  "naval": "Charles de Gaulle, commissioned in 2001, is the only nuclear-powered aircraft carrier operated outside the United States.",
+  "inventory": [
+    "Combat aircraft",
+    "Nuclear-powered carrier",
+    "Submarines",
+    "Expeditionary forces"
+  ],
+  "history": "Maintains an independent nuclear deterrent; a NATO member.",
+  "sources": [
+    {
+      "label": "Wikipedia — French Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/French_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — French aircraft carrier Charles de Gaulle",
+      "url": "https://en.wikipedia.org/wiki/French_aircraft_carrier_Charles_de_Gaulle"
+    }
+  ]
+}

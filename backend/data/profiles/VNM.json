@@ -1,0 +1,22 @@
+{
+  "iso3": "VNM",
+  "overview": "The Vietnam People’s Army was founded on 22 December 1944 and includes ground, naval, air and air-defence forces.",
+  "air": "The Air Force operates Russian-built Sukhoi fighters, including the Su-30MK2.",
+  "naval": "Operates six Kilo-class conventional submarines acquired from Russia.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft",
+    "Submarines"
+  ],
+  "history": "Fought the First Indochina War against France (1946–1954), the war that ended with reunification in 1975, and a border war with China in 1979.",
+  "sources": [
+    {
+      "label": "Wikipedia — Vietnam People's Army",
+      "url": "https://en.wikipedia.org/wiki/Vietnam_People's_Army"
+    },
+    {
+      "label": "Wikipedia — Vietnam People's Navy",
+      "url": "https://en.wikipedia.org/wiki/Vietnam_People's_Navy"
+    }
+  ]
+}

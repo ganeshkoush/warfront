@@ -1,0 +1,36 @@
+{
+  "slug": "leopard-2",
+  "name": "Leopard 2",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Germany",
+  "manufacturer": "Krauss-Maffei (KNDS Deutschland)",
+  "year": 1979,
+  "milestone": "Entered service 1979",
+  "image": "leopard2",
+  "summary": "A German main battle tank in service with many European and other armies.",
+  "significance": "The Leopard 2 has been continuously upgraded since 1979 and became a de facto common tank across much of Europe, simplifying training and logistics between allied armies.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4"
+    },
+    {
+      "label": "Main gun",
+      "value": "120 mm smoothbore"
+    },
+    {
+      "label": "Engine",
+      "value": "MTU diesel, 1,500 PS"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Leopard 2",
+      "url": "https://en.wikipedia.org/wiki/Leopard_2"
+    }
+  ],
+  "origin": [
+    "DEU"
+  ]
+}

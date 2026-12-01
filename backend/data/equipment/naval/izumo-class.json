@@ -1,0 +1,36 @@
+{
+  "slug": "izumo-class",
+  "name": "Izumo class",
+  "domain": "naval",
+  "category": "Helicopter carrier",
+  "country": "Japan",
+  "manufacturer": "Japan Marine United",
+  "year": 2015,
+  "milestone": "Izumo commissioned 25 Mar 2015",
+  "image": "izumo",
+  "summary": "Flat-deck ships classed by Japan as helicopter destroyers (DDH), being modified to operate F-35B aircraft.",
+  "significance": "The largest Japanese warships since the Second World War; their modification for fixed-wing aircraft marks a significant shift in Japanese naval aviation.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "248 m"
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn"
+    },
+    {
+      "label": "Ships",
+      "value": "Izumo, Kaga"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Izumo-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Izumo-class_destroyer"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ]
+}

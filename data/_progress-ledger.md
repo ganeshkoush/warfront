@@ -3,7 +3,20 @@
 Status per item: `not started` → `drafted` → `verified` (every number re-checked against ≥ 2 sources) → `published` (validated, built, viewed).
 Update this file at the end of every batch. Open questions go in the last column.
 
-Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profile in profiles.ts (+ world profiles). Validator: 0 errors, 129 warnings.
+Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profile. TS validator: 0 errors, 129 warnings. Python validator (2 Dec 2026): 0 errors, 370 warnings (image-alt 108, operators 87, spec-label 83, two-sources 77, origin 14, units 1).
+
+## Phase 0 — database foundation (2 Dec 2026)
+
+| item | status | notes |
+|---|---|---|
+| Alembic migrations 0001 baseline + 0002 content model | published | tests/test_migrations.py guards drift |
+| JSON source of truth: backend/data/equipment/<domain>/<slug>.json (108), countries (197), profiles (46), eras (8), glossary (39), treaties (14) | published | npm run data:to-backend re-exports TS data, keeping JSON-only fields |
+| seed.py idempotent (migrate + upsert by slug/ISO3) | published | --reset refuses non-SQLite databases |
+| API: operator/origin/subcategory/status filters, /countries/{iso3}, /countries/{iso3}/operates, /related, /history/eras, /glossary, /treaties | published | camelCase JSON matching TS types |
+| Python validator (validate_data.py) | published | 0 errors, 370 warnings — the Phase A to-do list |
+| images table + pipeline metadata (licence URL, file URL, title, date read); JSON can name new Commons files | published | alt text missing for all 108 primary images (warning) |
+| export.py → src/data/generated/library.json | published | |
+| /technology reads the API at build time, falls back to built-in data | published | footer line says which source was used |
 
 ## Phase A — upgrade existing naval and land entries (United States first)
 

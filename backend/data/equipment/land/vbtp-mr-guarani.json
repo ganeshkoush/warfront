@@ -1,0 +1,40 @@
+{
+  "slug": "vbtp-mr-guarani",
+  "name": "VBTP-MR Guarani",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "Brazil",
+  "manufacturer": "Iveco (Sete Lagoas, Brazil)",
+  "year": 2012,
+  "milestone": "Developed for the Brazilian Army, 2010s",
+  "image": "guarani",
+  "summary": "A six-wheeled amphibious armoured personnel carrier developed for the Brazilian Army with Iveco.",
+  "significance": "Built in Brazil, the Guarani is replacing the Army’s older EE-11 Urutu vehicles, which were themselves Brazilian designs.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 + 8"
+    },
+    {
+      "label": "Weight",
+      "value": "16.7 t"
+    },
+    {
+      "label": "Length",
+      "value": "6.9 m"
+    },
+    {
+      "label": "Road speed",
+      "value": "110 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — VBTP-MR Guarani",
+      "url": "https://en.wikipedia.org/wiki/VBTP-MR_Guarani"
+    }
+  ],
+  "origin": [
+    "BRA"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "iso3": "SWE",
+  "overview": "The Swedish Armed Forces comprise the Army, Navy, Air Force and the Home Guard. Sweden joined NATO on 7 March 2024.",
+  "air": "Flies the domestically designed Saab JAS 39 Gripen.",
+  "naval": "The Gotland-class submarines, commissioned from 1996, were the first in service with Stirling air-independent propulsion.",
+  "inventory": [
+    "Combat aircraft",
+    "Submarines",
+    "Corvettes",
+    "Armoured forces"
+  ],
+  "history": "Remained militarily non-aligned for two centuries before joining NATO.",
+  "land": "Uses the domestically developed CV90 infantry fighting vehicle, which has been exported widely in Europe.",
+  "industry": [
+    "Saab",
+    "BAE Systems Hägglunds",
+    "Kockums (Saab)"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Swedish Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Swedish_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Gotland-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Gotland-class_submarine"
+    }
+  ]
+}

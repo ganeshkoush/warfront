@@ -1,0 +1,36 @@
+{
+  "slug": "lockheed-sr-71-blackbird",
+  "name": "SR-71 Blackbird",
+  "domain": "air",
+  "category": "Reconnaissance",
+  "country": "United States",
+  "manufacturer": "Lockheed",
+  "year": 1964,
+  "milestone": "First flight 22 Dec 1964",
+  "image": "sr71",
+  "summary": "A strategic reconnaissance aircraft that cruised above Mach 3, built largely from titanium to withstand aerodynamic heating.",
+  "significance": "The SR-71 remains the fastest air-breathing crewed aircraft to have entered operational service. Its retirement in the 1990s marked the shift of strategic reconnaissance towards satellites and uncrewed aircraft.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 (pilot, RSO)"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 3.2 (operational limit)"
+    },
+    {
+      "label": "Entered service",
+      "value": "Jan 1966"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed SR-71 Blackbird",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "iso3": "ARE",
+  "overview": "The UAE Armed Forces were unified in 1976 and comprise land, naval and air forces, plus the Presidential Guard.",
+  "air": "Operates Mirage 2000 and F-16E/F Block 60 aircraft, and in December 2021 ordered 80 Dassault Rafale fighters.",
+  "naval": "A coastal navy of corvettes and patrol vessels.",
+  "inventory": [
+    "Combat aircraft",
+    "Air defence",
+    "Corvettes & patrol vessels"
+  ],
+  "history": "EDGE Group, formed in 2019, consolidated much of the domestic defence industry.",
+  "industry": [
+    "EDGE Group"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — United Arab Emirates Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — EDGE Group",
+      "url": "https://en.wikipedia.org/wiki/EDGE_Group"
+    }
+  ]
+}

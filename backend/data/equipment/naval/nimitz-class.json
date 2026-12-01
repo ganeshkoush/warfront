@@ -1,0 +1,44 @@
+{
+  "slug": "nimitz-class",
+  "name": "Nimitz class",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "United States",
+  "manufacturer": "Newport News Shipbuilding",
+  "year": 1975,
+  "milestone": "Lead ship commissioned 3 May 1975",
+  "image": "nimitz",
+  "summary": "A class of ten nuclear-powered aircraft carriers that formed the core of US naval aviation from the late Cold War onwards.",
+  "significance": "For decades the Nimitz-class ships were the largest warships in the world. Nuclear propulsion gives them effectively unlimited range between refuellings, which take place roughly once in their service life.",
+  "specs": [
+    {
+      "label": "Ships",
+      "value": "10"
+    },
+    {
+      "label": "Displacement",
+      "value": "c. 100,000 t (full load)"
+    },
+    {
+      "label": "Length",
+      "value": "332.8 m"
+    },
+    {
+      "label": "Propulsion",
+      "value": "2 × A4W nuclear reactors"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Nimitz-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

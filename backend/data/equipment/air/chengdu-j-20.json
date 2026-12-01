@@ -1,0 +1,42 @@
+{
+  "slug": "chengdu-j-20",
+  "name": "Chengdu J-20",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "China",
+  "manufacturer": "Chengdu Aircraft Corporation",
+  "year": 2011,
+  "milestone": "First flight 11 Jan 2011",
+  "image": "j20",
+  "summary": "A twin-engine stealth fighter operated by the People’s Liberation Army Air Force.",
+  "significance": "The J-20 made China the third country to field an operational stealth fighter. Official specifications are not published; dimensions below are external estimates.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1"
+    },
+    {
+      "label": "Length",
+      "value": "c. 21.2 m",
+      "estimate": true
+    },
+    {
+      "label": "Wingspan",
+      "value": "c. 13.0 m",
+      "estimate": true
+    },
+    {
+      "label": "Entered service",
+      "value": "2017"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Chengdu J-20",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ]
+}

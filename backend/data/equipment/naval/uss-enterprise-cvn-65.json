@@ -1,0 +1,36 @@
+{
+  "slug": "uss-enterprise-cvn-65",
+  "name": "USS Enterprise (CVN-65)",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "United States",
+  "manufacturer": "Newport News Shipbuilding",
+  "year": 1961,
+  "milestone": "Commissioned 25 Nov 1961",
+  "image": "enterprise",
+  "summary": "The world’s first nuclear-powered aircraft carrier.",
+  "significance": "Enterprise proved nuclear propulsion at carrier scale, using eight reactors — more than any other warship. She served for 51 years before inactivation in 2012.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "342 m"
+    },
+    {
+      "label": "Propulsion",
+      "value": "8 × A2W nuclear reactors"
+    },
+    {
+      "label": "Inactivated",
+      "value": "1 Dec 2012"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — USS Enterprise (CVN-65)",
+      "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

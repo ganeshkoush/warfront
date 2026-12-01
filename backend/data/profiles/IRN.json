@@ -1,0 +1,23 @@
+{
+  "iso3": "IRN",
+  "overview": "Iran maintains two parallel military organisations: the regular armed forces (Artesh) and the Islamic Revolutionary Guard Corps (IRGC), each with ground, naval and air elements.",
+  "air": "The Air Force is the only operator of the F-14 Tomcat, acquired before the 1979 revolution.",
+  "naval": "The regular navy operates Kilo-class submarines acquired from Russia in the 1990s.",
+  "inventory": [
+    "Ground forces",
+    "Combat aircraft",
+    "Submarines",
+    "Missile forces"
+  ],
+  "history": "The Iran–Iraq War of 1980–1988 shaped its doctrine and domestic arms industry.",
+  "sources": [
+    {
+      "label": "Wikipedia — Islamic Republic of Iran Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Islamic_Republic_of_Iran_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Grumman F-14 Tomcat",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat"
+    }
+  ]
+}

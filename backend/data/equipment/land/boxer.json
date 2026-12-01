@@ -1,0 +1,29 @@
+{
+  "slug": "boxer",
+  "name": "Boxer",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "Germany / Netherlands",
+  "manufacturer": "ARTEC (KNDS / Rheinmetall)",
+  "year": 2011,
+  "milestone": "Entered service 2011",
+  "image": "boxer",
+  "summary": "An eight-wheeled armoured vehicle built around interchangeable mission modules.",
+  "significance": "Boxer separates the drive platform from a swappable mission module, so the same chassis can become an ambulance, command post or infantry carrier — modularity as an engineering philosophy.",
+  "specs": [
+    {
+      "label": "Configuration",
+      "value": "8×8 wheeled, modular"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Boxer (armoured fighting vehicle)",
+      "url": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)"
+    }
+  ],
+  "origin": [
+    "DEU",
+    "NLD"
+  ]
+}

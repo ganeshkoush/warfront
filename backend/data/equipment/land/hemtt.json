@@ -1,0 +1,32 @@
+{
+  "slug": "hemtt",
+  "name": "HEMTT",
+  "domain": "land",
+  "category": "Logistics",
+  "country": "United States",
+  "manufacturer": "Oshkosh Defense",
+  "year": 1982,
+  "milestone": "Entered service 1982",
+  "image": "hemtt",
+  "summary": "The Heavy Expanded Mobility Tactical Truck: an eight-wheel-drive family of heavy cargo, fuel and recovery trucks.",
+  "significance": "Armies move on fuel, ammunition and spare parts. Off-road heavy trucks like HEMTT are the unglamorous backbone that lets armoured formations operate far from railheads and ports.",
+  "specs": [
+    {
+      "label": "Drive",
+      "value": "8×8"
+    },
+    {
+      "label": "Roles",
+      "value": "Cargo, fuel tanker, recovery, load handling"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Heavy Expanded Mobility Tactical Truck",
+      "url": "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

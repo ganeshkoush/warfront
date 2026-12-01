@@ -1,0 +1,40 @@
+{
+  "slug": "arleigh-burke-class",
+  "name": "Arleigh Burke class",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "United States",
+  "manufacturer": "Bath Iron Works / Ingalls Shipbuilding",
+  "year": 1991,
+  "milestone": "Lead ship commissioned 4 Jul 1991",
+  "image": "burke",
+  "summary": "A large class of guided-missile destroyers built around the Aegis combat system and SPY-1 phased-array radar.",
+  "significance": "Built in successive \"flights\" over more than three decades, the class became the most numerous large surface combatant of the post-Cold War US Navy, providing air defence, anti-submarine and land-attack capabilities.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "c. 155 m"
+    },
+    {
+      "label": "Combat system",
+      "value": "Aegis / AN/SPY-1D"
+    },
+    {
+      "label": "Propulsion",
+      "value": "4 × gas turbines"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Arleigh Burke-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

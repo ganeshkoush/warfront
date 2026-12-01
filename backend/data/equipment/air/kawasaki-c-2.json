@@ -1,0 +1,44 @@
+{
+  "slug": "kawasaki-c-2",
+  "name": "Kawasaki C-2",
+  "domain": "air",
+  "category": "Transport",
+  "country": "Japan",
+  "manufacturer": "Kawasaki Aerospace Company",
+  "year": 2010,
+  "milestone": "First flight 26 Jan 2010",
+  "image": "c2",
+  "summary": "A twin-engine military transport developed for the Japan Air Self-Defense Force to replace the C-1.",
+  "significance": "Developed in parallel with the P-1 patrol aircraft, the C-2 can cruise at airliner speeds and fly much farther than the aircraft it replaced.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Length",
+      "value": "43.9 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "44.4 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "920 km/h"
+    },
+    {
+      "label": "Entered service",
+      "value": "30 Jun 2016"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Kawasaki C-2",
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ]
+}

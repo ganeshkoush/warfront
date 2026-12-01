@@ -140,6 +140,23 @@ const FILES = {
   j10: 'J-10B_with_PL-10_and_PL-12.jpg',
 };
 
+// Photos named in the backend data files (the source of truth for the library): an entry can set
+//   "imageCommons": "File_name.jpg"                       → its primary photo (key = the entry's "image")
+//   "images": [{ "key": "f16-b", "commons": "File.jpg", "alt": "…" }]   → gallery photos
+// so adding a new entry's pictures only means writing those fields and running `npm run data:images`.
+// Example: { "slug": "a-10-thunderbolt-ii", "image": "a10", "imageCommons": "A-10_Thunderbolt_II_In-flight-2.jpg" }
+{
+  const dir = new URL('../backend/data/equipment/', import.meta.url);
+  if (fs.existsSync(dir))
+    for (const domain of fs.readdirSync(dir))
+      for (const f of fs.readdirSync(new URL(`${domain}/`, dir))) {
+        const e = JSON.parse(fs.readFileSync(new URL(`${domain}/${f}`, dir), 'utf8'));
+        if (e.imageCommons && !FILES[e.image]) FILES[e.image] = e.imageCommons;
+        for (const g of e.images ?? []) if (g.commons && !FILES[g.key]) FILES[g.key] = g.commons;
+      }
+}
+const READ = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); // "2 Dec 2026"
+
 const strip = (s) => (s || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const clean = (u) => u && u.replace(/\?utm_.*$/, '');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -183,7 +200,12 @@ for (const [id, f] of Object.entries(FILES)) {
     credit:
       strip(m.Artist?.value).replace(/^Unknown authorUnknown author$/, 'Unknown author').slice(0, 120) || 'See source page',
     license: strip(m.LicenseShortName?.value) || 'See source page',
+    licenseUrl: clean(strip(m.LicenseUrl?.value)) || undefined,
     page: b.descriptionurl,
+    file: clean(b.url), // the original upload, for the record (pages use the self-hosted WebP plates)
+    title: norm(f).replace(/\.[a-z]+$/i, ''),
+    date: strip(m.DateTimeOriginal?.value).slice(0, 40) || undefined,
+    read: READ,
   };
 }
 for (const [id, im] of Object.entries(images)) {

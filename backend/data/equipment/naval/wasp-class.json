@@ -1,0 +1,40 @@
+{
+  "slug": "wasp-class",
+  "name": "Wasp class",
+  "domain": "naval",
+  "category": "Amphibious",
+  "country": "United States",
+  "manufacturer": "Ingalls Shipbuilding",
+  "year": 1989,
+  "milestone": "Lead ship commissioned 29 Jul 1989",
+  "image": "wasp",
+  "summary": "Amphibious assault ships combining a full-length flight deck with a floodable well deck for landing craft.",
+  "significance": "Ships like the Wasp class resemble small aircraft carriers but are built around moving people and equipment ashore by air and sea — tiltrotors and helicopters above, landing craft below.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "257 m"
+    },
+    {
+      "label": "Displacement",
+      "value": "c. 41,000 t"
+    },
+    {
+      "label": "Aviation",
+      "value": "MV-22, helicopters, AV-8B / F-35B"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Wasp-class amphibious assault ship",
+      "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship"
+    },
+    {
+      "label": "U.S. Navy — Fact Files",
+      "url": "https://www.navy.mil/Resources/Fact-Files/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

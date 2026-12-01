@@ -1,0 +1,38 @@
+{
+  "slug": "fremm-frigate",
+  "name": "FREMM frigate",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "France / Italy",
+  "manufacturer": "Naval Group / Fincantieri",
+  "year": 2012,
+  "milestone": "First ship commissioned 2012",
+  "image": "fremm",
+  "summary": "A Franco-Italian family of multipurpose frigates built in national variants.",
+  "significance": "FREMM (\"frégate européenne multi-mission\") shows how allied navies share hull design and development costs while fitting national weapons and sensors. The design also formed the basis of the US Navy’s Constellation-class frigate.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "142–144 m (by national variant)"
+    },
+    {
+      "label": "Displacement",
+      "value": "c. 6,000 t",
+      "estimate": true
+    },
+    {
+      "label": "Roles",
+      "value": "Anti-submarine, air defence, general purpose"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — FREMM multipurpose frigate",
+      "url": "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate"
+    }
+  ],
+  "origin": [
+    "FRA",
+    "ITA"
+  ]
+}

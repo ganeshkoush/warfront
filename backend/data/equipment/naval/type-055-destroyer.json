@@ -1,0 +1,37 @@
+{
+  "slug": "type-055-destroyer",
+  "name": "Type 055 destroyer",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "China",
+  "manufacturer": "Jiangnan Shipyard; Dalian Shipbuilding",
+  "year": 2020,
+  "milestone": "Lead ship Nanchang commissioned 12 Jan 2020",
+  "image": "type055",
+  "summary": "A large guided-missile destroyer of the People’s Liberation Army Navy, classed by some navies as a cruiser because of its size.",
+  "significance": "Among the largest surface combatants built since the Cold War, the Type 055 shows the scale of Chinese naval shipbuilding in the 2010s and 2020s.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "180 m"
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn"
+    },
+    {
+      "label": "Displacement",
+      "value": "c. 13,000 t (full load)",
+      "estimate": true
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 055 destroyer",
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ]
+}

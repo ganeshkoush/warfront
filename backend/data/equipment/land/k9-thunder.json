@@ -1,0 +1,36 @@
+{
+  "slug": "k9-thunder",
+  "name": "K9 Thunder",
+  "domain": "land",
+  "category": "Artillery",
+  "country": "South Korea",
+  "manufacturer": "Hanwha Aerospace",
+  "year": 1999,
+  "milestone": "Entered service 1999",
+  "image": "k9",
+  "summary": "A tracked self-propelled howitzer developed in South Korea.",
+  "significance": "Adopted by armies in Europe, Asia and Australia, the K9 is among the most widely exported self-propelled guns of its generation — an illustration of how artillery has moved onto armoured, tracked chassis.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "5 (K9A2: 3)"
+    },
+    {
+      "label": "Length",
+      "value": "12 m overall"
+    },
+    {
+      "label": "Road speed",
+      "value": "67 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — K9 Thunder",
+      "url": "https://en.wikipedia.org/wiki/K9_Thunder"
+    }
+  ],
+  "origin": [
+    "KOR"
+  ]
+}

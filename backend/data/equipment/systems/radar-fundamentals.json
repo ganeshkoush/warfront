@@ -1,0 +1,40 @@
+{
+  "slug": "radar-fundamentals",
+  "name": "Radar fundamentals",
+  "domain": "systems",
+  "category": "Radar",
+  "country": "Multiple",
+  "year": 1935,
+  "milestone": "Daventry experiment 26 Feb 1935",
+  "image": "chainhome",
+  "summary": "Radar (\"radio detection and ranging\") sends out radio energy and listens for reflections; the delay of the echo gives distance.",
+  "significance": "Because radio waves travel at the speed of light, range is simply half the round-trip time multiplied by c. Several countries developed radar in parallel in the 1930s. Britain’s Chain Home network was the first to be organised into a national air-defence system.",
+  "specs": [
+    {
+      "label": "Principle",
+      "value": "Range = c × t ÷ 2"
+    },
+    {
+      "label": "Key 1940 advance",
+      "value": "Cavity magnetron (Randall & Boot)"
+    }
+  ],
+  "facts": [
+    "Longer wavelengths see further but in less detail; shorter wavelengths give finer resolution — a constant design trade-off.",
+    "Modern phased arrays steer beams electronically, with no moving antenna."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Radar",
+      "url": "https://en.wikipedia.org/wiki/Radar"
+    },
+    {
+      "label": "Wikipedia — Chain Home",
+      "url": "https://en.wikipedia.org/wiki/Chain_Home"
+    },
+    {
+      "label": "Wikipedia — Cavity magnetron",
+      "url": "https://en.wikipedia.org/wiki/Cavity_magnetron"
+    }
+  ]
+}

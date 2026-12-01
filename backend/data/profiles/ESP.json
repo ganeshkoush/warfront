@@ -1,0 +1,28 @@
+{
+  "iso3": "ESP",
+  "overview": "The Spanish Armed Forces comprise the Army, Navy and the Air and Space Force (renamed in 2022).",
+  "air": "Operates the Eurofighter Typhoon and the F/A-18 Hornet; Spain is a partner in the A400M programme.",
+  "naval": "The amphibious assault ship Juan Carlos I operates AV-8B Harrier II jets; the design was exported to Australia and Türkiye.",
+  "inventory": [
+    "Combat aircraft",
+    "Amphibious assault ship",
+    "Frigates",
+    "Submarines"
+  ],
+  "history": "Joined NATO in 1982.",
+  "industry": [
+    "Navantia (shipbuilding)",
+    "Indra (electronics)",
+    "Airbus (Spanish sites)"
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Spanish Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Spanish ship Juan Carlos I",
+      "url": "https://en.wikipedia.org/wiki/Spanish_ship_Juan_Carlos_I"
+    }
+  ]
+}

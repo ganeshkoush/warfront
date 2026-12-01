@@ -1,0 +1,31 @@
+{
+  "slug": "arpanet",
+  "name": "ARPANET",
+  "domain": "systems",
+  "category": "Communications",
+  "country": "United States",
+  "year": 1969,
+  "milestone": "First message 29 Oct 1969",
+  "image": "arpanet",
+  "summary": "A packet-switched computer network funded by the US Defense Department’s Advanced Research Projects Agency.",
+  "significance": "ARPANET pioneered packet switching and, later, the TCP/IP protocols that became the foundation of the internet — a defence research project whose largest impact was civilian.",
+  "specs": [
+    {
+      "label": "Funding agency",
+      "value": "ARPA (now DARPA)"
+    },
+    {
+      "label": "Technique",
+      "value": "Packet switching"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — ARPANET",
+      "url": "https://en.wikipedia.org/wiki/ARPANET"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

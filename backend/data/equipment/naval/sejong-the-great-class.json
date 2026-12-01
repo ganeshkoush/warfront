@@ -1,0 +1,36 @@
+{
+  "slug": "sejong-the-great-class",
+  "name": "Sejong the Great class",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "South Korea",
+  "manufacturer": "Hyundai Heavy Industries",
+  "year": 2008,
+  "milestone": "Lead ship commissioned Dec 2008",
+  "image": "sejong",
+  "summary": "Aegis-equipped guided-missile destroyers of the Republic of Korea Navy.",
+  "significance": "At their introduction these were among the most heavily armed destroyers afloat, and they established South Korea’s capacity to build large surface combatants.",
+  "specs": [
+    {
+      "label": "Length",
+      "value": "166 m (Batch I)"
+    },
+    {
+      "label": "Speed",
+      "value": "30+ kn"
+    },
+    {
+      "label": "Combat system",
+      "value": "Aegis"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sejong the Great-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+    }
+  ],
+  "origin": [
+    "KOR"
+  ]
+}

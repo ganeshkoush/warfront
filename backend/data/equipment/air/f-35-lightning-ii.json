@@ -1,0 +1,52 @@
+{
+  "slug": "f-35-lightning-ii",
+  "name": "F-35 Lightning II",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "United States",
+  "manufacturer": "Lockheed Martin",
+  "year": 2006,
+  "milestone": "First flight 15 Dec 2006",
+  "image": "f35",
+  "summary": "A single-seat, single-engine stealth multirole fighter built in three variants: conventional take-off (F-35A), short take-off/vertical landing (F-35B) and carrier-based (F-35C).",
+  "significance": "The F-35 is the largest fighter programme of its era, developed with international partner nations and exported widely. Its defining idea is sensor fusion — combining radar, infrared and electronic-support data into a single picture for the pilot — rather than raw speed or agility.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.6"
+    },
+    {
+      "label": "Length (F-35A)",
+      "value": "15.7 m"
+    },
+    {
+      "label": "Wingspan (F-35A)",
+      "value": "10.7 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "2015 (F-35B, USMC)"
+    }
+  ],
+  "facts": [
+    "The F-35B combines a lift fan behind the cockpit with a swivelling rear nozzle to land vertically.",
+    "Three variants share one airframe family but differ in wings, landing gear and fuel capacity."
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed Martin F-35 Lightning II",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

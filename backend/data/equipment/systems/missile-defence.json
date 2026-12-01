@@ -1,0 +1,32 @@
+{
+  "slug": "missile-defence",
+  "name": "Missile defence (overview)",
+  "domain": "systems",
+  "category": "Missile defence",
+  "country": "Multiple",
+  "year": 1984,
+  "milestone": "Patriot operational mid-1980s",
+  "image": "patriot",
+  "summary": "An educational overview: systems intended to detect, track and intercept incoming missiles, usually arranged in overlapping layers.",
+  "significance": "Missile defence is often described by the phase of a missile’s flight in which interception is attempted — boost, midcourse or terminal — and by layering several systems so that each covers different threats and ranges. Interception is technically demanding, and no system is regarded as a perfect shield.",
+  "specs": [
+    {
+      "label": "Flight phases",
+      "value": "Boost · Midcourse · Terminal"
+    },
+    {
+      "label": "Examples",
+      "value": "Patriot, Aegis BMD, Iron Dome"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Missile defense",
+      "url": "https://en.wikipedia.org/wiki/Missile_defense"
+    },
+    {
+      "label": "Wikipedia — MIM-104 Patriot",
+      "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
+    }
+  ]
+}

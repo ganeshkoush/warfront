@@ -1,0 +1,22 @@
+{
+  "iso3": "QAT",
+  "overview": "The Qatar Armed Forces include land, naval and air forces.",
+  "air": "Ordered three types of fighter in the 2010s: the Dassault Rafale, the Boeing F-15QA and the Eurofighter Typhoon.",
+  "naval": "Has acquired corvettes and amphibious vessels from Italy’s Fincantieri.",
+  "inventory": [
+    "Combat aircraft",
+    "Corvettes",
+    "Air defence"
+  ],
+  "history": "Expanded rapidly after 2010 from a small base.",
+  "sources": [
+    {
+      "label": "Wikipedia — Qatar Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Qatar_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Qatar Emiri Air Force",
+      "url": "https://en.wikipedia.org/wiki/Qatar_Emiri_Air_Force"
+    }
+  ]
+}

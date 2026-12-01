@@ -1,0 +1,36 @@
+{
+  "slug": "aegis-spy-1",
+  "name": "Aegis & SPY-1",
+  "domain": "systems",
+  "category": "Radar",
+  "country": "United States",
+  "manufacturer": "Lockheed Martin (RCA originally)",
+  "year": 1983,
+  "milestone": "First Aegis ship commissioned 1983",
+  "image": "spy1",
+  "summary": "An integrated naval combat system built around the SPY-1 passive electronically scanned array radar.",
+  "significance": "Aegis linked radar, computers and weapons into one automated system. The flat octagonal arrays on a ship’s superstructure replaced rotating antennas, allowing many targets to be tracked at once.",
+  "specs": [
+    {
+      "label": "Radar",
+      "value": "AN/SPY-1 phased array"
+    },
+    {
+      "label": "First ship",
+      "value": "USS Ticonderoga (CG-47)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Aegis Combat System",
+      "url": "https://en.wikipedia.org/wiki/Aegis_Combat_System"
+    },
+    {
+      "label": "Wikipedia — AN/SPY-1",
+      "url": "https://en.wikipedia.org/wiki/AN/SPY-1"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

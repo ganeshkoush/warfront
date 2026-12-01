@@ -1,0 +1,40 @@
+{
+  "slug": "hal-dhruv",
+  "name": "HAL Dhruv",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "India",
+  "manufacturer": "Hindustan Aeronautics Limited",
+  "year": 1992,
+  "milestone": "First flight 20 Aug 1992",
+  "image": "dhruv",
+  "summary": "A twin-engine utility helicopter developed in India and used by all three Indian armed services and the Coast Guard.",
+  "significance": "The Dhruv provided the basis for later Indian rotorcraft, including the Prachand and the Rudra armed variant.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 pilots"
+    },
+    {
+      "label": "Length",
+      "value": "15.87 m"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "5,800 kg"
+    },
+    {
+      "label": "Entered service",
+      "value": "Mar 2002"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — HAL Dhruv",
+      "url": "https://en.wikipedia.org/wiki/HAL_Dhruv"
+    }
+  ],
+  "origin": [
+    "IND"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "wideband-global-satcom",
+  "name": "Military satellite communications",
+  "domain": "systems",
+  "category": "Communications",
+  "country": "United States",
+  "year": 2007,
+  "milestone": "First WGS satellite launched 2007",
+  "image": "wgs",
+  "summary": "Satellites that relay voice, data and video for armed forces beyond line-of-sight radio range. Wideband Global SATCOM (WGS) is one example.",
+  "significance": "Modern forces depend on satellite bandwidth for everything from logistics to remotely piloted aircraft. Military satellites typically add protection against jamming and interception that commercial services may lack.",
+  "specs": [
+    {
+      "label": "Orbit",
+      "value": "Geostationary"
+    },
+    {
+      "label": "Example system",
+      "value": "Wideband Global SATCOM"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Wideband Global SATCOM",
+      "url": "https://en.wikipedia.org/wiki/Wideband_Global_SATCOM"
+    },
+    {
+      "label": "Wikipedia — Military communications",
+      "url": "https://en.wikipedia.org/wiki/Military_communications"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

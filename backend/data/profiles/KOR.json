@@ -1,0 +1,23 @@
+{
+  "iso3": "KOR",
+  "overview": "The Republic of Korea Armed Forces maintain large standing forces and a growing defence-export industry.",
+  "air": "The domestically developed KF-21 Boramae fighter first flew in July 2022.",
+  "naval": "Builds its own destroyers and submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "K2 tanks",
+    "Artillery systems",
+    "Submarines"
+  ],
+  "history": "Formed in 1948; the 1953 armistice ended active fighting in the Korean War.",
+  "sources": [
+    {
+      "label": "Wikipedia — Republic of Korea Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Korea_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — KAI KF-21 Boramae",
+      "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae"
+    }
+  ]
+}

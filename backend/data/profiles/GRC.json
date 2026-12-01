@@ -1,0 +1,23 @@
+{
+  "iso3": "GRC",
+  "overview": "The Hellenic Armed Forces comprise the Army, Navy and Air Force.",
+  "air": "Operates the Dassault Rafale and F-16, and has signed for the F-35.",
+  "naval": "Operates German-designed Type 214 submarines and has ordered French FDI frigates.",
+  "inventory": [
+    "Combat aircraft",
+    "Frigates",
+    "Submarines",
+    "Armoured forces"
+  ],
+  "history": "A NATO member since 1952; among the alliance’s higher spenders as a share of GDP.",
+  "sources": [
+    {
+      "label": "Wikipedia — Hellenic Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Hellenic_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Hellenic Navy",
+      "url": "https://en.wikipedia.org/wiki/Hellenic_Navy"
+    }
+  ]
+}

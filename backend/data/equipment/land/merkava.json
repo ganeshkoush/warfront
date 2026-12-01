@@ -1,0 +1,32 @@
+{
+  "slug": "merkava",
+  "name": "Merkava",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Israel",
+  "manufacturer": "Israeli Ordnance Corps (MANTAK)",
+  "year": 1979,
+  "milestone": "Entered service 1979",
+  "image": "merkava",
+  "summary": "An Israeli main battle tank designed around crew survivability.",
+  "significance": "The Merkava places its engine at the front, adding a mass of machinery between the crew and frontal fire, and has a rear door that allows crew exit — and limited troop or casualty carriage — from the back.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4"
+    },
+    {
+      "label": "Layout",
+      "value": "Front-mounted engine"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Merkava",
+      "url": "https://en.wikipedia.org/wiki/Merkava"
+    }
+  ],
+  "origin": [
+    "ISR"
+  ]
+}

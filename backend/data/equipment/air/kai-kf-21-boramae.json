@@ -1,0 +1,44 @@
+{
+  "slug": "kai-kf-21-boramae",
+  "name": "KAI KF-21 Boramae",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "South Korea",
+  "manufacturer": "Korea Aerospace Industries",
+  "year": 2022,
+  "milestone": "First flight 19 Jul 2022",
+  "image": "kf21",
+  "summary": "A twin-engine multirole fighter developed in South Korea, with Indonesia as an original programme partner.",
+  "significance": "The KF-21 makes South Korea one of a small number of countries to design a supersonic combat aircraft of this class domestically, building on experience gained with the T-50 trainer.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 or 2"
+    },
+    {
+      "label": "Length",
+      "value": "16.9 m"
+    },
+    {
+      "label": "Wingspan",
+      "value": "11.2 m"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 1.81"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "25,600 kg"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — KAI KF-21 Boramae",
+      "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae"
+    }
+  ],
+  "origin": [
+    "KOR"
+  ]
+}

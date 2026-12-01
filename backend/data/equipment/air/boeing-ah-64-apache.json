@@ -1,0 +1,40 @@
+{
+  "slug": "boeing-ah-64-apache",
+  "name": "AH-64 Apache",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "United States",
+  "manufacturer": "Hughes / McDonnell Douglas / Boeing",
+  "year": 1975,
+  "milestone": "First flight 30 Sep 1975",
+  "image": "ah64",
+  "summary": "A twin-engine attack helicopter with a tandem cockpit for pilot and co-pilot/gunner.",
+  "significance": "Designed in the Cold War as an anti-armour helicopter, the Apache became the standard attack helicopter of the US Army and many allies. The AH-64D introduced the distinctive mast-mounted Longbow radar.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2"
+    },
+    {
+      "label": "Length",
+      "value": "17.73 m"
+    },
+    {
+      "label": "Main rotor diameter",
+      "value": "14.63 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "Apr 1986"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Boeing AH-64 Apache",
+      "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

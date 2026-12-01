@@ -1,0 +1,34 @@
+{
+  "slug": "t-72",
+  "name": "T-72",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Soviet Union",
+  "manufacturer": "Uralvagonzavod",
+  "year": 1973,
+  "milestone": "Production from 1973",
+  "image": "t72",
+  "summary": "A Soviet main battle tank produced in very large numbers and licence-built in several countries.",
+  "significance": "With roughly 25,000 built, the T-72 is one of the most widespread tanks of the post-war era; India, Poland and the former Czechoslovakia were among its licence producers.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Number built",
+      "value": "c. 25,000",
+      "estimate": true
+    },
+    {
+      "label": "Road speed",
+      "value": "60 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — T-72",
+      "url": "https://en.wikipedia.org/wiki/T-72"
+    }
+  ]
+}

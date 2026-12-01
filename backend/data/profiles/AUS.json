@@ -1,0 +1,22 @@
+{
+  "iso3": "AUS",
+  "overview": "The Australian Defence Force comprises the Navy, Army and Air Force.",
+  "air": "Operates the F-35A and E-7A Wedgetail airborne early warning aircraft.",
+  "naval": "Under the AUKUS arrangement announced in September 2021, Australia plans to acquire nuclear-powered (conventionally armed) submarines.",
+  "inventory": [
+    "Combat aircraft",
+    "Surface combatants",
+    "Submarines"
+  ],
+  "history": "A long-standing ally of the United Kingdom and United States.",
+  "sources": [
+    {
+      "label": "Wikipedia — Australian Defence Force",
+      "url": "https://en.wikipedia.org/wiki/Australian_Defence_Force"
+    },
+    {
+      "label": "Wikipedia — AUKUS",
+      "url": "https://en.wikipedia.org/wiki/AUKUS"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "f-117-nighthawk",
+  "name": "F-117 Nighthawk",
+  "domain": "air",
+  "category": "Attack",
+  "country": "United States",
+  "manufacturer": "Lockheed",
+  "year": 1981,
+  "milestone": "First flight 18 Jun 1981",
+  "image": "f117",
+  "summary": "The first operational aircraft designed around low radar observability, using flat faceted surfaces to deflect radar energy.",
+  "significance": "Kept secret until 1988, the F-117 was shaped by the computing limits of the 1970s: designers could only calculate radar reflections for flat panels, which produced its unmistakable faceted form. It flew prominently in the 1991 Gulf War and was retired from front-line service in 2008.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1"
+    },
+    {
+      "label": "Entered service",
+      "value": "1983"
+    },
+    {
+      "label": "Retired",
+      "value": "2008"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed F-117 Nighthawk",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

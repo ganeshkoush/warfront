@@ -1,0 +1,40 @@
+{
+  "slug": "leclerc-tank",
+  "name": "Leclerc",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "France",
+  "manufacturer": "KNDS France (formerly GIAT / Nexter)",
+  "year": 1992,
+  "milestone": "Entered service 1992",
+  "image": "leclerc",
+  "summary": "France’s main battle tank, notable for its automatic loader and three-person crew.",
+  "significance": "The Leclerc was one of the first Western tanks built around an autoloader; the United Arab Emirates was its only export customer for new-built tanks.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3"
+    },
+    {
+      "label": "Weight",
+      "value": "54.5–57.4 t"
+    },
+    {
+      "label": "Length",
+      "value": "9.87 m (gun forward)"
+    },
+    {
+      "label": "Road speed",
+      "value": "71 km/h"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Leclerc tank",
+      "url": "https://en.wikipedia.org/wiki/Leclerc_tank"
+    }
+  ],
+  "origin": [
+    "FRA"
+  ]
+}

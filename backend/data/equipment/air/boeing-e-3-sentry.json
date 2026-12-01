@@ -1,0 +1,40 @@
+{
+  "slug": "boeing-e-3-sentry",
+  "name": "E-3 Sentry (AWACS)",
+  "domain": "air",
+  "category": "Surveillance",
+  "country": "United States",
+  "manufacturer": "Boeing",
+  "year": 1976,
+  "milestone": "E-3 first flight 25 May 1976",
+  "image": "e3",
+  "summary": "An airborne warning and control aircraft based on the Boeing 707, carrying a rotating radar dome above the fuselage.",
+  "significance": "Raising a radar to cruising altitude extends its horizon far beyond ground-based sets. AWACS aircraft turned air surveillance and battle management into a mobile, airborne function; NATO operates its own E-3 fleet.",
+  "specs": [
+    {
+      "label": "Base airframe",
+      "value": "Boeing 707-320"
+    },
+    {
+      "label": "Rotodome diameter",
+      "value": "9.1 m"
+    },
+    {
+      "label": "Entered service",
+      "value": "Mar 1977"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Boeing E-3 Sentry",
+      "url": "https://en.wikipedia.org/wiki/Boeing_E-3_Sentry"
+    },
+    {
+      "label": "U.S. Air Force — Fact Sheets",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

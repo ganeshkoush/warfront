@@ -1,0 +1,121 @@
+{
+  "slug": "f-16-fighting-falcon",
+  "name": "F-16 Fighting Falcon",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "United States",
+  "manufacturer": "General Dynamics, later Lockheed Martin",
+  "year": 1974,
+  "milestone": "Official first flight 2 Feb 1974",
+  "image": "f16",
+  "summary": "A single-engine multirole fighter that grew out of the US Air Force’s Lightweight Fighter programme. About 2,100 remain in service — roughly 15% of all active combat aircraft.",
+  "significance": "With 4,604 built and production restarted in 2019, the F-16 has been flown by the US Air Force and 25 other users. Its key features include a frameless bubble canopy for visibility, a side-stick controller and an ejection seat reclined 30 degrees to help the pilot tolerate high g.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1 (D, F: 2)"
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 2.05 (high altitude, clean)"
+    },
+    {
+      "label": "Length",
+      "value": "15.06 m (49 ft 5 in)"
+    },
+    {
+      "label": "Wingspan",
+      "value": "9.96 m (32 ft 8 in)"
+    },
+    {
+      "label": "Wing area",
+      "value": "27.9 m² (300 sq ft)"
+    },
+    {
+      "label": "Empty weight",
+      "value": "8,573 kg (18,900 lb)"
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "19,187 kg (42,300 lb)"
+    },
+    {
+      "label": "Engine",
+      "value": "1 × GE F110-GE-129 turbofan (Block 50), 131 kN (29,500 lbf) with afterburner"
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,240 m (50,000 ft)"
+    },
+    {
+      "label": "g limits",
+      "value": "+9"
+    },
+    {
+      "label": "Entered service",
+      "value": "17 Aug 1978"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — General Dynamics F-16 Fighting Falcon",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+    }
+  ],
+  "status": "in-service",
+  "operators": [
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "US Air Force — primary user"
+    }
+  ],
+  "variants": [
+    {
+      "name": "F-16A / B",
+      "note": "The original single-seat and two-seat production versions."
+    },
+    {
+      "name": "F-16C / D",
+      "note": "Upgraded single- and two-seat versions, built in successive production “blocks” (such as Block 50/52)."
+    },
+    {
+      "name": "F-16E / F (Block 60)",
+      "note": "Developed from the Block 50/52 with an AESA radar."
+    },
+    {
+      "name": "Block 70 / 72 “Viper”",
+      "note": "The current production standard."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "May 1971",
+      "text": "A US Air Force prototype study group backs a Lightweight Fighter (LWF) — one of two of its proposals to be funded."
+    },
+    {
+      "date": "20 Jan 1974",
+      "text": "The YF-16 makes an unplanned first flight during a high-speed taxi test."
+    },
+    {
+      "date": "2 Feb 1974",
+      "text": "Official first flight."
+    },
+    {
+      "date": "17 Aug 1978",
+      "text": "Enters US Air Force service."
+    },
+    {
+      "date": "1993–1995",
+      "text": "General Dynamics sells its aircraft business to Lockheed, which merges into Lockheed Martin."
+    },
+    {
+      "date": "2019",
+      "text": "Production restarts at Greenville, South Carolina, with the Block 70/72 “Viper”."
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "images": []
+}

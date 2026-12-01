@@ -1,0 +1,40 @@
+{
+  "slug": "gps",
+  "name": "Global Positioning System",
+  "domain": "systems",
+  "category": "Satellites",
+  "country": "United States",
+  "manufacturer": "US Space Force (operator)",
+  "year": 1978,
+  "milestone": "First satellite launched 1978",
+  "image": "gps",
+  "summary": "A satellite navigation system originally developed by the US Department of Defense and now used worldwide.",
+  "significance": "GPS receivers compute position from precise timing signals broadcast by a constellation of satellites. Developed for military navigation, it became global civilian infrastructure; deliberate signal degradation for civilians (\"Selective Availability\") was switched off in May 2000.",
+  "specs": [
+    {
+      "label": "Orbit",
+      "value": "Medium Earth orbit"
+    },
+    {
+      "label": "Principle",
+      "value": "Trilateration from timing signals"
+    },
+    {
+      "label": "Current generation",
+      "value": "GPS III"
+    }
+  ],
+  "sources": [
+    {
+      "label": "GPS.gov — Space Segment",
+      "url": "https://www.gps.gov/systems/gps/space/"
+    },
+    {
+      "label": "Wikipedia — Global Positioning System",
+      "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

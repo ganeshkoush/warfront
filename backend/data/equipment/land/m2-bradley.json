@@ -1,0 +1,32 @@
+{
+  "slug": "m2-bradley",
+  "name": "M2 Bradley",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "United States",
+  "manufacturer": "FMC / BAE Systems",
+  "year": 1981,
+  "milestone": "Entered service 1981",
+  "image": "bradley",
+  "summary": "A tracked infantry fighting vehicle armed with a 25 mm cannon and anti-tank missiles.",
+  "significance": "The Bradley was designed to keep pace with the Abrams and carry an infantry squad into combat alongside it — the US answer to the Soviet BMP.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 + 6 infantry"
+    },
+    {
+      "label": "Main armament",
+      "value": "25 mm M242 chain gun"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — M2 Bradley",
+      "url": "https://en.wikipedia.org/wiki/M2_Bradley"
+    }
+  ],
+  "origin": [
+    "USA"
+  ]
+}

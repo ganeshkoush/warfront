@@ -1,0 +1,22 @@
+{
+  "iso3": "MAR",
+  "overview": "The Royal Moroccan Armed Forces were established in 1956, the year of independence.",
+  "air": "The Royal Moroccan Air Force operates the F-16.",
+  "naval": "The frigate Mohammed VI is a variant of the FREMM design.",
+  "inventory": [
+    "Combat aircraft",
+    "Frigates",
+    "Ground forces"
+  ],
+  "history": "Formed at independence from France and Spain.",
+  "sources": [
+    {
+      "label": "Wikipedia — Royal Moroccan Armed Forces",
+      "url": "https://en.wikipedia.org/wiki/Royal_Moroccan_Armed_Forces"
+    },
+    {
+      "label": "Wikipedia — Moroccan frigate Mohammed VI",
+      "url": "https://en.wikipedia.org/wiki/Moroccan_frigate_Mohammed_VI"
+    }
+  ]
+}
