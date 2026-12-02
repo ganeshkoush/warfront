@@ -7,15 +7,19 @@ import path from 'node:path';
 import sharp from 'sharp';
 
 const manifest = JSON.parse(fs.readFileSync('src/data/images.generated.json', 'utf8'));
-const techSrc = fs.readFileSync('src/data/tech.ts', 'utf8') + fs.readFileSync('src/data/tech-world.ts', 'utf8');
-// Air entries: domain: 'air' ... image: 'id'
-const ids = [...techSrc.matchAll(/domain: 'air'[^}]*?image: '([^']+)'/gs)].map((m) => m[1]);
+// Air entries of the library (backend/data → export.py → library-index.json)
+const index = JSON.parse(fs.readFileSync('src/data/generated/library-index.json', 'utf8'));
+const ids = index.items.filter((t) => t.domain === 'air').map((t) => t.image);
 const outDir = path.join('public', 'silhouettes');
 fs.mkdirSync(outDir, { recursive: true });
 
 const W = 640;
 // Excluded after visual review of the contact sheet: busy backgrounds fragment the outline.
-const REVIEWED_UNCLEAR = new Set(['j20', 'tejas', 'tb2', 'jf17', 'c2', 'mq9', 'gripen']);
+const REVIEWED_UNCLEAR = new Set([
+  'j20', 'tejas', 'tb2', 'jf17', 'c2', 'mq9', 'gripen',
+  // reviewed 2 Dec 2026 (Phase B entries): outlines broken up by background or camouflage
+  'ilyushin-il-76', 'f-15-eagle', 'a-10-thunderbolt-ii', 'mikoyan-mig-29', 'sukhoi-su-35', 'shenyang-j-16', 'boeing-p-8-poseidon', 'tai-anka',
+]);
 const ok = [];
 for (const id of [...new Set(ids)]) {
   const im = manifest[id];

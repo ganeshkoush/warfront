@@ -471,5 +471,12 @@
     "The Lockheed C-130 Hercules is an American, four-engined, turboprop, military transport aircraft designed and built by Lockheed (now Lockheed Martin). Capable of using unprepared runways for takeoffs and landings, the C-130 was designed as a troop, medical evacuation, and cargo transport aircraft. Its versatile airframe has found other uses, including as a gunship (AC-130), for airborne assault, search and rescue, scientific research support, weather reconnaissance, aerial refueling, maritime patrol, and aerial firefighting.",
     "The C-130 entered service with the U.S. in 1956, followed by Australia and many other nations. During its years of service, the Hercules has participated in numerous military, civilian, and humanitarian aid operations. In 2007, the transport became the fifth aircraft to mark 50 years of continuous service with its original primary customer, which for the C-130 is the United States Air Force (USAF)."
   ],
-  "imageAlt": "Straight-wing, four-engine turboprop-driven aircraft overflying water"
+  "imageAlt": "Straight-wing, four-engine turboprop-driven aircraft overflying water",
+  "images": [
+    {
+      "key": "lockheed-c-130-hercules-g1",
+      "commons": "Greek Air Force C-130H Hercules Lofting.jpg",
+      "alt": "A C-130 Hercules of the Hellenic Air Force, with a livery depicting the mythological hero Hercules in the style of Ancient Greek vase painting"
+    }
+  ]
 }

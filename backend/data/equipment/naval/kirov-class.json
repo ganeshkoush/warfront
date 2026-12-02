@@ -1,0 +1,122 @@
+{
+  "slug": "kirov-class",
+  "name": "Kirov-class battlecruiser",
+  "domain": "naval",
+  "category": "Cruiser",
+  "country": "Soviet Union",
+  "manufacturer": "Baltic Shipyard, Leningrad",
+  "year": 1974,
+  "milestone": "Construction began 1974",
+  "image": "kirov-class",
+  "summary": "A class of large Soviet nuclear-powered guided-missile cruisers.",
+  "significance": "The Kirov class were the largest surface combatants other than aircraft carriers built since the Second World War.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "24,300 tons standard; 28,000 tons full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "252 m (827 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "28.5 m (93.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "9.1 m (29.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "2-shaft CONAS, 2 × KN-3 nuclear marine propulsion with 2 × GT3A-688 steam turbines; 104,398 kW (140,000 shp)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "32 kn (59.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "1,000 nmi (1,852 km) at 30 kn (55.6 km/h) (combined propulsion); unlimited at 20 kn (37 km/h) on nuclear power",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "710",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Radars: (NATO reporting name); Voskhod MR-800 (Top Pair) search 3D radar, foremast; Fregat MR-710 (Top Plate) 3D search radar, main mast; 2 × Palm Frond navigation radar, foremast; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "3 helicopters",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "5 planned, 4 completed, 1 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Kirov-class battlecruiser",
+      "url": "https://en.wikipedia.org/wiki/Kirov-class_battlecruiser",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Kirov-class_battlecruiser.jpg",
+  "milestones": [
+    {
+      "date": "1974–1998",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Kirov class, Soviet designation Project 1144 Orlan, is a class of nuclear-powered guided-missile heavy cruisers of the Soviet Navy and Russian Navy, the largest and heaviest surface combatant warships (i.e. not an aircraft carrier or amphibious assault ship) in operation in the world. Among modern warships, they are second in size only to large aircraft carriers; they are similar in size to a World War I-era battleship. Defence commentators in the West often refer to these ships as battlecruisers – due to their size and general appearance.",
+    "The appearance of the Kirov class (first exemplar commissioned in 1979) played a key role in the recommissioning of the s by the United States Navy in the 1980s."
+  ],
+  "imageAlt": "Kirov-class battlecruiser — Kirov-class battlecruiser"
+}

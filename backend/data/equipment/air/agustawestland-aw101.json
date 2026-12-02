@@ -1,0 +1,186 @@
+{
+  "slug": "agustawestland-aw101",
+  "name": "AgustaWestland AW101",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "Multinational (Europe)",
+  "manufacturer": "Agusta",
+  "year": 1999,
+  "milestone": "Entered service 1999",
+  "image": "agustawestland-aw101",
+  "summary": "A three-engine medium-lift helicopter developed by British and Italian industry.",
+  "significance": "Known in British service as the Merlin, the AW101 is used for anti-submarine warfare, troop transport and search and rescue.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3–4",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "19.5 m (64.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "6.62 m (21.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "10,500 kg (23,149 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "15,600 kg (34,392 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "278 km/h (173 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "4,575 m (15,010 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "5 hours",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "3 × Rolls-Royce Turbomeca RTM322-01 turboshaft engines, 1,566 kW (2,100 hp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1999",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — AgustaWestland AW101",
+      "url": "https://en.wikipedia.org/wiki/AgustaWestland_AW101",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "GBR",
+    "ITA"
+  ],
+  "imageCommons": "AgustaWestland_HH-101A_Caesar_(cropped).jpg",
+  "milestones": [
+    {
+      "date": "9 Oct 1987",
+      "text": "First flight."
+    },
+    {
+      "date": "1999",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator",
+      "notes": "Algerian Air Force; Algerian Navy"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Royal Canadian Air Force"
+    },
+    {
+      "iso3": "DNK",
+      "role": "operator",
+      "notes": "Royal Danish Air Force"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator",
+      "notes": "Indonesian Air Force"
+    },
+    {
+      "iso3": "ITA",
+      "role": "primary",
+      "notes": "Italian Air Force; Italian Navy"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Maritime Self-Defense Force; Tokyo Metropolitan Police Department"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator",
+      "notes": "Nigerian Air Force"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator",
+      "notes": "Royal Norwegian Air Force"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator",
+      "notes": "Polish Navy"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator",
+      "notes": "Portuguese Air Force"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Royal Saudi Air Force"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator",
+      "notes": "Turkmen Air Force"
+    },
+    {
+      "iso3": "GBR",
+      "role": "primary",
+      "notes": "Royal Navy; Royal Air Force"
+    },
+    {
+      "iso3": "IND",
+      "role": "former",
+      "notes": "Indian Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The AgustaWestland AW101 is a medium-lift helicopter in military and civil use. First flown in 1987, it was developed by a joint venture between Westland Helicopters in the United Kingdom and Agusta in Italy in response to national requirements for a modern naval utility helicopter. Several operators, including the armed forces of Britain, Denmark, and Portugal, use the name Merlin for their AW101 aircraft.",
+    "Prior to 2007, the aircraft had been marketed under the designation EH101. The original designation was EHI 01, from the name given to the Anglo-Italian joint venture—European Helicopter Industries—but a transcription error changed this to EH101. In 2000, Westland Helicopters and Agusta merged to form AgustaWestland, leading to the type's current designation."
+  ],
+  "imageAlt": "AgustaWestland AW101 — AgustaWestland HH-101A Caesar (cropped)"
+}

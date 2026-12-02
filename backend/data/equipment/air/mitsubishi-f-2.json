@@ -140,5 +140,12 @@
     "The Mitsubishi F-2 is a multirole fighter that was derived from the General Dynamics F-16 Fighting Falcon, and manufactured by Mitsubishi Heavy Industries and Lockheed Martin for the Japan Air Self-Defense Force, with a 60/40 split in manufacturing between Japan and the United States. The basis of the F-2's design is the F-16C Block 40. Production started in 1996 and the first aircraft entered service in 2000.",
     "The first 76 aircraft entered service by 2008, with a total of 98 airframes produced. The first active electronically scanned array (AESA) radar on a combat aircraft was the J/APG-1 introduced on the Mitsubishi F-2 in 1995."
   ],
-  "imageAlt": "Mitsubishi F-2 — Mitsubishi F-2"
+  "imageAlt": "Mitsubishi F-2 — Mitsubishi F-2",
+  "images": [
+    {
+      "key": "mitsubishi-f-2-g1",
+      "commons": "F-2A (526) of 6 Sqn taxis at Andersen Air Force Base, -5 Feb. 2009 a.jpg",
+      "alt": "F-2 taxiing during the 2009 Cope North exercise"
+    }
+  ]
 }

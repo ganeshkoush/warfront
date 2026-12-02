@@ -116,5 +116,12 @@
     "INS Vikrant is an aircraft carrier in service with the Indian Navy. The carrier is India's fourth carrier and the first to be built domestically. It was constructed by the Cochin Shipyard Limited (CSL).",
     "Work on the ship's design began in 1999. The keel was laid in 2009. The carrier was floated out of dry dock in December 2011 and launched in August 2013."
   ],
-  "imageAlt": "INS Vikrant — IAC1 Vikrant at Cochin"
+  "imageAlt": "INS Vikrant — IAC1 Vikrant at Cochin",
+  "images": [
+    {
+      "key": "ins-vikrant-g1",
+      "commons": "ഐ.എൻ.എസ്. വിക്രാന്ത് കൊച്ചി കപ്പൽ ശാലയിൽ ഓഗസ്റ്റ് 2013.jpg",
+      "alt": "INS Vikrant during its launch in August 2013"
+    }
+  ]
 }

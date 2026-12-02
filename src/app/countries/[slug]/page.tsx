@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { DATA_META, LATEST_YEAR, SIPRI_ESTIMATE, rankOf } from '@/data/countries';
 import { BY_SLUG, BY_ISO3, WORLD_COUNTRIES, WORLD_META, availability, AVAILABILITY_LABEL, byRegion, countryPath, flagSrc, statsFor, profileFor, VERIFIED } from '@/data/world';
 import { techFor, eventsFor } from '@/data/country-links';
+import { operatedBy } from '@/data/library';
+import { domainById } from '@/data/domains';
 import { SRC } from '@/data/sources';
 import { CountryLocator } from '@/components/country/CountryLocator';
 import { TrendChart } from '@/components/country/TrendChart';
@@ -120,6 +122,7 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
   const est = SIPRI_ESTIMATE.has(c.iso3);
   const tech = techFor(c.iso3);
   const events = eventsFor(c.iso3);
+  const operates = operatedBy(c.iso3);
   const byDomain = (d: TechEntry['domain']) => tech.filter((t) => t.domain === d);
 
   const tagsFor = (fig: Figure, extra: string[] = []) => [...extra, ...(fig.year < LATEST_YEAR ? [`Older figure · ${fig.year}`] : [])];
@@ -319,6 +322,47 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
           )}
         </div>
       </section>
+
+      {operates.length > 0 && (
+        <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(56px,8vw,112px)]" aria-labelledby="ops-h">
+          <div className="wrap grid gap-10 md:grid-cols-12">
+            <div className="md:col-span-4">
+              <p className="mono text-steel">From the library</p>
+              <h2 id="ops-h" className="display mt-3 text-[clamp(40px,4.4vw,76px)]">What it operates</h2>
+              <p className="mono-sm mt-5 max-w-sm leading-relaxed text-steel">
+                Library entries that list {c.name} as an operator, at country level only — no numbers, units or locations. Most operator lists come from
+                Wikipedia and have not been cross-checked; “former” means no longer in service.
+              </p>
+            </div>
+            <div className="grid gap-10 sm:grid-cols-2 md:col-span-8">
+              {(['air', 'naval', 'land', 'systems'] as const).map((d) => {
+                const rows = operates.filter((o) => o.domain === d);
+                if (!rows.length) return null;
+                return (
+                  <div key={d}>
+                    <h3 className="mono text-steel">
+                      {domainById(d)?.title ?? d} <span className="opacity-60">· {rows.length}</span>
+                    </h3>
+                    <ul className="mt-3 border-t border-[var(--line)]">
+                      {rows.map((o) => (
+                        <li key={o.slug} className="border-b border-[var(--line)]">
+                          <Link href={`/technology/${o.domain}/${o.slug}`} className="group flex items-baseline justify-between gap-3 py-2.5">
+                            <span className="text-[16px] text-paper group-hover:text-signal">{o.name}</span>
+                            <span className="mono-sm shrink-0 text-steel">
+                              {o.category}
+                              {o.role === 'former' ? ' · former' : o.role === 'primary' ? ' · origin' : ''}
+                            </span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* History */}
       <section className="bg-ink-1 py-[clamp(56px,8vw,112px)]" aria-labelledby="hist-h">

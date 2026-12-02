@@ -1,0 +1,180 @@
+{
+  "slug": "mowag-piranha",
+  "name": "MOWAG Piranha",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "Switzerland",
+  "manufacturer": "MOWAG",
+  "year": 1972,
+  "milestone": "Production from 1972",
+  "image": "mowag-piranha",
+  "summary": "A Swiss family of wheeled armoured vehicles built in many versions and under licence abroad.",
+  "significance": "Piranha designs were the basis of several other vehicles, including the Canadian LAV and the US Stryker.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3+5; driver, commander, gunner + 5 passengers",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "From 9,300 kg (20,503 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.25–7.45 m (20.5–24.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.5–2.66 m (8.2–8.73 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "1.8–1.98 m (5.91–6.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "100 km/h (62.1 mph) road; 10 km/h (6.21 mph) water",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "12,000+ (incl. LAV and Stryker)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "diesel engine",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — MOWAG Piranha",
+      "url": "https://en.wikipedia.org/wiki/MOWAG_Piranha",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "CHE"
+  ],
+  "imageCommons": "MOWAG_(4120180412).jpg",
+  "variants": [
+    {
+      "name": "Piranha 4×4 IB",
+      "note": "The MOWAG Piranha 4×4 IB was an armored personnel carrier."
+    },
+    {
+      "name": "Piranha IB 6×6",
+      "note": "The first Piranha prototype ever built was the 6×6 IB in 1972."
+    },
+    {
+      "name": "MOWAG Piranha IIIC 10×10",
+      "note": "With the continuous evolution of the Piranha family due to increasing demands, and the projected development of the Mowag Shark as a heavy weapons carrier, the Piranha design reached the limit of its payload capacity."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1972",
+      "text": "Production begins."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "CHL",
+      "role": "operator"
+    },
+    {
+      "iso3": "GHA",
+      "role": "operator",
+      "notes": "Ghana Army"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator",
+      "notes": "Nigerian Army"
+    },
+    {
+      "iso3": "CHE",
+      "role": "primary",
+      "notes": "Swiss Army"
+    },
+    {
+      "iso3": "OMN",
+      "role": "operator",
+      "notes": "Royal Army of Oman"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator"
+    },
+    {
+      "iso3": "SWE",
+      "role": "operator",
+      "notes": "Swedish Army; Swedish Amphibious Corps"
+    },
+    {
+      "iso3": "BWA",
+      "role": "operator",
+      "notes": "Botswana Defence Force"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator",
+      "notes": "Brazilian Marine Corps"
+    },
+    {
+      "iso3": "DNK",
+      "role": "operator",
+      "notes": "Danish Army"
+    },
+    {
+      "iso3": "MDA",
+      "role": "operator"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator"
+    },
+    {
+      "iso3": "MCO",
+      "role": "operator"
+    },
+    {
+      "iso3": "LBR",
+      "role": "former"
+    },
+    {
+      "iso3": "SLE",
+      "role": "former",
+      "notes": "Sierra Leone Army"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Mowag Piranha is a family of armoured fighting vehicles designed by the Swiss company Mowag (since 2010 General Dynamics European Land Systems – Mowag GmbH).",
+    "Five generations of vehicles have been produced, manufactured by Mowag or under licence by other companies such as the LAV, and variants are in service with military forces throughout the world."
+  ],
+  "imageAlt": "MOWAG Piranha — MOWAG (4120180412)"
+}

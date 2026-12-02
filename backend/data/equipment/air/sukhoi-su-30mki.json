@@ -141,7 +141,13 @@
     "RUS",
     "IND"
   ],
-  "images": [],
+  "images": [
+    {
+      "key": "sukhoi-su-30mki-g1",
+      "commons": "SU-30 MKI Lajes.JPG",
+      "alt": "Sukhoi Su-30MKI — SU-30 MKI Lajes"
+    }
+  ],
   "quantities": [
     {
       "kind": "number_built",

@@ -136,7 +136,13 @@
     "PAK",
     "CHN"
   ],
-  "images": [],
+  "images": [
+    {
+      "key": "jf-17-thunder-g1",
+      "commons": "Pakistan JF-17 Thunder, Pakistan - Air Force JP7136023.jpg",
+      "alt": "Pakistan Air Force JF-17 armed with PL-5 infrared homing air-to-air missile"
+    }
+  ],
   "quantities": [
     {
       "kind": "number_built",

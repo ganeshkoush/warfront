@@ -1,0 +1,109 @@
+{
+  "slug": "visby-class",
+  "name": "Visby-class corvette",
+  "domain": "naval",
+  "category": "Corvette",
+  "country": "Sweden",
+  "manufacturer": "Kockums",
+  "year": 2009,
+  "milestone": "Entered service 2009",
+  "image": "visby-class",
+  "summary": "A class of Swedish corvettes built largely from carbon-fibre composites.",
+  "significance": "Visby was one of the first warship designs to be shaped throughout for low radar signature.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "640 tonnes",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "72.7 m (239 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "10.4 m (34.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "2.4 m (7.87 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODOG; 4 × Vericor TF50A gas turbines, total rating 16 MW; 2 × MTU Friedrichshafen 16V 2000 N90 diesel engines, total rating 2.6 MW; 3 × generators of 270 kW (362 hp) each; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "35 kn (64.8 km/h)+",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "2,500 nmi (4,630 km) at 15 kn (27.8 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "43",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Systems; Saab 9LV combat management system; Sea Ceptor; Surface and air sensors; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "6 planned, 5 completed, 5 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Visby-class corvette",
+      "url": "https://en.wikipedia.org/wiki/Visby-class_corvette",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "SWE"
+  ],
+  "imageCommons": "Fo182640-14AF.jpg",
+  "operators": [
+    {
+      "iso3": "SWE",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Visby class is a class of five stealth corvettes in service with the Swedish Navy. It is the latest class of corvette adopted by the navy after the and corvettes. Its design emphasizes low visibility radar cross-section and infrared signature, and the class has received widespread international attention because of its capabilities as a stealth ship.",
+    "The Visby ships were designed by Swedish Defence Materiel Administration (FMV) and built by Saab Kockums AB in Karlskrona. The first ship of the class was launched in 2000, but production then suffered repeated delays. The fifth and final ship was delivered in 2015."
+  ],
+  "imageAlt": "Visby-class corvette — Fo182640-14AF"
+}

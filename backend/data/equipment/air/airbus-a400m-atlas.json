@@ -142,5 +142,12 @@
     "The Airbus A400M Atlas is a European four-engine turboprop military transport aircraft. It was designed by Airbus Military, now Airbus Defence and Space, as a tactical airlifter with strategic capabilities to replace older transport aircraft such as the Transall C-160 and the Lockheed C-130 Hercules.",
     "The A400M is sized between the C-130 and the Boeing C-17 Globemaster III. It can carry heavier loads than the C-130 and can use rough landing strips. In addition to its transport capabilities, the A400M can perform aerial refueling and medical evacuation when fitted with appropriate equipment."
   ],
-  "imageAlt": "Airbus A400M Atlas — German Air Force Airbus A400M (out cropped)"
+  "imageAlt": "Airbus A400M Atlas — German Air Force Airbus A400M (out cropped)",
+  "images": [
+    {
+      "key": "airbus-a400m-atlas-g1",
+      "commons": "Airbus A-400M Atlas (19751904980).jpg",
+      "alt": "An A400M viewed from below"
+    }
+  ]
 }

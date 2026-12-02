@@ -1,0 +1,64 @@
+{
+  "slug": "type-15-tank",
+  "name": "Type 15 tank",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "China",
+  "manufacturer": "Baotou Tank Plant",
+  "year": 2019,
+  "milestone": "Shown publicly 1 Oct 2019",
+  "image": "type-15-tank",
+  "summary": "A Chinese light tank designed for high-altitude and rough terrain.",
+  "significance": "The Type 15 is lighter than a main battle tank so that it can operate in mountainous regions and be moved more easily.",
+  "specs": [
+    {
+      "label": "Speed (road)",
+      "value": "70 kph",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "1000+",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Electronically controlled diesel engine 8V132 with fully-automatic transmission",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 15 tank",
+      "url": "https://en.wikipedia.org/wiki/Type_15_tank",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ],
+  "imageCommons": "Type_15_tank_20221020.jpg",
+  "operators": [
+    {
+      "iso3": "CHN",
+      "role": "primary",
+      "notes": "People's Liberation Army Air Force Airborne Corps"
+    },
+    {
+      "iso3": "BGD",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Type 15 (also designated ZTQ15), codenamed the Black Panther, is a Chinese third generation light tank family operated by the People's Liberation Army Ground Force, People's Liberation Army Navy Marine Corps, and People's Liberation Army Air Force Airborne Corps. The tank has also been exported to the Bangladesh Army. The export version of the tank is known as VT5."
+  ],
+  "imageAlt": "Type 15 tank — Type 15 tank 20221020"
+}

@@ -181,6 +181,8 @@ def clean(v):
     v = re.sub(r"\s+", " ", v)
     v = re.sub(r"(;\s*)+", "; ", v).strip(" ;,")
     items = [i.strip(" *#:") for i in v.split("; ") if i.strip(" *#:")]
+    # safety boundary: never copy reactor-fuel enrichment details
+    items = [re.sub(r",?\s*\(?\b(LEU|HEU|enrich\w*|U-?235|weapons-grade)\b[^,;)]*\)?", "", x, flags=re.I).strip(" ,") for x in items]
     if len(items) > 4:
         items = items[:4] + ["…"]
     v = "; ".join(items)

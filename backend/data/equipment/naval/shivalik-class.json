@@ -1,0 +1,116 @@
+{
+  "slug": "shivalik-class",
+  "name": "Shivalik-class frigate",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "India",
+  "manufacturer": "Mazagon Dock Limited",
+  "year": 2010,
+  "milestone": "Lead ship commissioned Apr 2010",
+  "image": "shivalik-class",
+  "summary": "A class of Indian multirole stealth frigates.",
+  "significance": "Shivalik was the first class of stealth frigates designed and built in India.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "6,200 t (6,834 short tons) full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "144 m (472 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "16.9 m (55.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "4.5 m (14.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODOG",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "32 kn (59.3 km/h); 22 kn (40.7 km/h) (diesel engines)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "In excess of 5,000 nmi (9,260 km) at 18 kn (33.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "257 (35 officers + 222 sailors)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Radar :-; 1 x Fregat M2EM 3-D radar (Surface & Air); 4 × MR-90 Orekh radar; 1 × Elta EL/M-2238 STAR; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "2 × HAL Dhruv or Sea King Mk. 42B helicopters.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "3 planned, 3 completed, 3 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Shivalik-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Shivalik-class_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "IND"
+  ],
+  "imageCommons": "120416-N-ZF681-220_(8092630181).jpg",
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Shivalik class or Project 17 class is a class of multi-role frigates in service with the Indian Navy. They are the first warships designed with low observability features built in India. They were designed to have better stealth features and land-attack capabilities than the preceding s.",
+    "The Shivalik class, along with the seven Project 17A frigates currently being developed from them, are projected be the principal frigates of the Indian Navy in the first half of the 21st century. The class and the lead vessel have been named for the Shivalik hills. Subsequent vessels in the class are also named for hill ranges in India."
+  ],
+  "imageAlt": "Shivalik-class frigate — 120416-N-ZF681-220 (8092630181)"
+}

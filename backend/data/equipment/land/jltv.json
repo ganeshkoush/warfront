@@ -149,5 +149,12 @@
   "related": [
     "hemtt"
   ],
-  "lastVerified": "2 Dec 2026"
+  "lastVerified": "2 Dec 2026",
+  "images": [
+    {
+      "key": "jltv-g1",
+      "commons": "Oshkosh L-ATV in 2024.jpg",
+      "alt": "Oshkosh entry undergoing testing as part of the JLTV assessment at Fort Stewart, Georgia, in October 2014"
+    }
+  ]
 }

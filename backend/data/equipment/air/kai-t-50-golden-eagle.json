@@ -164,5 +164,12 @@
     "The KAI T-50 Golden Eagle is a family of advanced, supersonic, South Korean jet trainers, light combat aircraft, light strike fighters and multirole light fighters developed by Korea Aerospace Industries (KAI) with Lockheed Martin. It is South Korea's first indigenous supersonic aircraft and one of the world's few supersonic trainers.",
     "Development of the T-50 began in the late 1990s, and its maiden flight occurred in 2002. It entered service with the Republic of Korea Air Force (ROKAF) in 2005. The T-50 has been further developed into aerobatic and combat variants, namely T-50B, TA-50, and FA-50."
   ],
-  "imageAlt": "KAI T-50 / FA-50 — Philippine Air Force FA-50PH"
+  "imageAlt": "KAI T-50 / FA-50 — Philippine Air Force FA-50PH",
+  "images": [
+    {
+      "key": "kai-t-50-golden-eagle-g1",
+      "commons": "FA-50 Fighting Eagle Test Flight.jpg",
+      "alt": "FA-50 prototype 001 on test flight"
+    }
+  ]
 }

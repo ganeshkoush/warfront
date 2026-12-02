@@ -1,0 +1,121 @@
+{
+  "slug": "k21",
+  "name": "K21",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "South Korea",
+  "manufacturer": "Hanwha Defense (originally Daewoo Heavy Industries, later renamed as Doosan DST, follow by Hanwha Defense Systems)",
+  "year": 2009,
+  "milestone": "Entered service 2009",
+  "image": "k21",
+  "summary": "A South Korean tracked infantry fighting vehicle with amphibious capability.",
+  "significance": "The K21 uses composite materials to save weight and replaced older carriers in the South Korean army.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 crew + 9 passengers",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "25.6 tonnes (28.2 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.9 m (22.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.4 m (11.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.6 m (8.53 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "70 km/h (43.5 mph) (road); 40 km/h (24.9 mph) (cross-country); 7 km/h (4.35 mph) (water)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "466",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Doosan- D2840LXE diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2009",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — K21",
+      "url": "https://en.wikipedia.org/wiki/K21",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "KOR"
+  ],
+  "imageCommons": "2014.5.20_육군_수도기계화보병사단_K-21_장갑차_전투사격훈련_K-21_combat_firing_practice,_Republic_of_Korea_Army_Capital_Mechanized_Infantry_Division_(14299828042).jpg",
+  "variants": [
+    {
+      "name": "K21-105 Medium tank",
+      "note": "Doosan DST and Belgian firm Cockerill joined in early 2013 to develop the Cockerill XC-8 turret for the K21 to provide a medium weight direct fire capability."
+    },
+    {
+      "name": "Redback with LMUK turret",
+      "note": "At the Defence Vehicle Dynamics event, held at UTAC Millbrook Proving Ground in Bedfordshire on 16/17 September 2026, a Redback IFV was displayed featuring a Lockheed Martin UK (LMUK) turret evolved from the one the company originally…"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2009",
+      "text": "Production begins."
+    },
+    {
+      "date": "2009",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "KOR",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The K21 is a South Korean infantry fighting vehicle. A replacement for the K200-series, it was formerly designated as K300 or XK21 KNIFV (Korea Next-generation Infantry Fighting Vehicle). The initial production began in 2009, with the Republic of Korea Army planning to field approximately 466 units."
+  ],
+  "imageAlt": "K21 — 2014.5.20 육군 수도기계화보병사단 K-21 장갑차 전투사격훈련 K-21 combat firing practice, Republic of Korea Army Capital Mechanized Infantry Division (14299828042)"
+}

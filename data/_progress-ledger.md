@@ -198,3 +198,14 @@ Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profi
 
 At the user's request, the 93 entries not yet verified were filled from their Wikipedia infoboxes without cross-checking (`backend/batches/wiki_fetch.py` + `wiki_fill.py`): 576 spec figures added, existing figures kept, each new figure cites the entry's Wikipedia source (read 2 Dec 2026). Entries are not stamped `lastVerified`; pages say the figures have not been cross-checked. Armour/protection fields and missile ranges are never copied. Systems entries (concept pages) and TB2, F-16, JF-17, Kalvari class gained nothing (no usable infobox or already complete).
 Second pass (`backend/batches/wiki_history.py`): 173 variants (name + first sentence of the Wikipedia "Variants" section), 136 milestones (infobox first flight, service entry, production, laid down/launched/commissioned) and 22 combat-history rows (land infobox "wars" list) added, all citing the Wikipedia source and unchecked.
+
+## Phases B–E (2 Dec 2026, Wikipedia-based, not cross-checked — at the user's request)
+
+| Phase | What | Status |
+|---|---|---|
+| Clean-up | 685 operator rows (Wikipedia operator lists; captured / non-state / on-order users skipped), 92 descriptions (Wikipedia lead), 93 alt texts, standard spec labels, origin ISO3 for Soviet and multinational designs, lint ignores vendored film libraries | published |
+| Gallery | 75 Commons gallery photos, each checked on a contact sheet (no prominent people, no weapons firing, no models or mismatches) | published |
+| B — new entries | 55 entries (`backend/batches/b01_new_entries.py`): 17 air, 17 land, 16 naval, 5 systems across 20 countries; editorial summary and significance written for WARFRONT, everything else from Wikipedia; primary photos checked on contact sheets | published |
+| C — history | 37 dated events added across the 8 eras (each with a Wikipedia source), events sorted by date | published |
+| D — connect | country pages "What it operates" (from operators), photo viewer (full-screen, keyboard), long operator lists collapse, sitemap.xml + robots.txt; search index picks up new entries/events automatically | published |
+| E — go live | `DEPLOY.md` written (Neon, Render, Vercel steps); nothing deployed — needs the user's accounts | ready, not run |

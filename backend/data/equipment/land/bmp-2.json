@@ -1,0 +1,198 @@
+{
+  "slug": "bmp-2",
+  "name": "BMP-2",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "Soviet Union",
+  "manufacturer": "Kurganmashzavod, Ordnance Factory Medak, ZTS Detva",
+  "year": 1980,
+  "milestone": "Entered service 1980",
+  "image": "bmp-2",
+  "summary": "A Soviet amphibious infantry fighting vehicle armed with a 30 mm automatic cannon.",
+  "significance": "The BMP-2 replaced the BMP-1's low-pressure gun with an automatic cannon better suited to engaging infantry and helicopters, and it was widely exported.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 (+7 passengers)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "14.3 t (15.8 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.74 m (22.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.15 m (10.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.45 m (8.04 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "65 km/h (40.4 mph) (road); 45 km/h (28 mph) (off-road); 7 km/h (4.35 mph) (water)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "20,000+ (USSR), 26,000–35,000 (licence-built variants included)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "diesel UTD-20/3",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1980",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — BMP-2",
+      "url": "https://en.wikipedia.org/wiki/BMP-2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Soviet_BMP-1_IFV.JPEG",
+  "variants": [
+    {
+      "name": "Soviet Union and Russian Federation",
+      "note": "BMP-2 obr. 1980 – Initial production model."
+    },
+    {
+      "name": "Former Czechoslovakia",
+      "note": "BVP-2 (bojové vozidlo pěchoty) – Czechoslovak-produced version of BMP-2."
+    },
+    {
+      "name": "India",
+      "note": "BMP-2 \"Sarath\" (\"Chariot of Victory\"), also known as BMP-II – Indian licence-produced variant of the BMP-2, built by Ordnance Factory Medak since 1987."
+    },
+    {
+      "name": "Israel",
+      "note": "BMP-2 upgrade designed by Nimda fitting it with new power unit and automatic transmission which improves both mobility and reliability."
+    },
+    {
+      "name": "Poland",
+      "note": "BWP-2 – The Polish designation for the BMP-2 and BMP-2D, which stands for \"Bojowy Wóz Piechoty\"."
+    },
+    {
+      "name": "Finland",
+      "note": "BMP-2MD – Finnish modernisation of the BMP-2, which includes thermal camouflage, thermal sights, anti-aircraft sight and new day/night optics for the gunner and commander, heated cabin and seats, new external storage boxes functioning…"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1979",
+      "text": "Production begins."
+    },
+    {
+      "date": "1980",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ARM",
+      "role": "operator"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator",
+      "notes": "State Border Service"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator"
+    },
+    {
+      "iso3": "CZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "KGZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator"
+    },
+    {
+      "iso3": "MDV",
+      "role": "operator"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "TJK",
+      "role": "operator"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    },
+    {
+      "iso3": "DEU",
+      "role": "former"
+    },
+    {
+      "iso3": "MMR",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The BMP-2 is an amphibious infantry fighting vehicle introduced in the 1980s in the Soviet Union, following on from the BMP-1 of the 1960s."
+  ],
+  "imageAlt": "BMP-2 — Soviet BMP-1 IFV"
+}

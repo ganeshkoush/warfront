@@ -279,5 +279,12 @@
     "The Boeing CH-47 Chinook is a tandem-rotor helicopter originally developed by American rotorcraft company Vertol and now manufactured by Boeing Defense, Space & Security. The Chinook is the second-heaviest-lifting Western heavy-lift helicopter, behind the Sikorsky CH-53. Its name comes from the Chinook people, who are indigenous to the Pacific Northwest of the United States.",
     "The Chinook was designed by Vertol, which had begun work in 1957 on a new tandem-rotor helicopter, designated as the Vertol Model 107 or V-107. Around the same time, the United States Department of the Army announced its intention to replace the piston-engine–powered Sikorsky CH-37 Mojave with a new, gas turbine–powered helicopter. During June 1958, the U.S. Army ordered a small number of V-107s from Vertol under the YHC-1A designation; following testing, some Army officials considered it to be too heavy for the assault missions and too light for transport purposes."
   ],
-  "imageAlt": "CH-47 Chinook — CH-47 assigned to 3rd General Support Aviation Battalion, 82nd Combat Aviation Brigade"
+  "imageAlt": "CH-47 Chinook — CH-47 assigned to 3rd General Support Aviation Battalion, 82nd Combat Aviation Brigade",
+  "images": [
+    {
+      "key": "boeing-ch-47-chinook-g1",
+      "commons": "HC-1B in flight being tested and evaluated.jpg",
+      "alt": "HC-1B during in-flight evaluation"
+    }
+  ]
 }

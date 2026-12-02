@@ -1,0 +1,132 @@
+{
+  "slug": "vbci",
+  "name": "VBCI",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "France",
+  "manufacturer": "GIAT Industries",
+  "year": 2008,
+  "milestone": "Entered service 2008",
+  "image": "vbci",
+  "summary": "A French eight-wheeled infantry fighting vehicle.",
+  "significance": "The VBCI replaced tracked AMX-10P vehicles in French service, reflecting a broader move to wheeled armour.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 + 9-man combat group",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "VCI: 28.5 t–32 t (normal combat load); VPC: 28.5 t–32 t (normal combat load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "7.6 m",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.98 m",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3 m",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "100 km/h (62.1 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "630 (510 VCI and 120 VPC)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Renault Diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2008",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — VBCI",
+      "url": "https://en.wikipedia.org/wiki/VBCI",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "FRA"
+  ],
+  "imageCommons": "VBCI_(Véhicule_blindé_de_combat_d'infanterie)_(1).JPG",
+  "variants": [
+    {
+      "name": "French variants",
+      "note": "VCI (infantry fighting vehicle): Combat group of nine men (+ crew of two), medium calibre Dragar type turret (25 mm), 7.62 mm machine gun."
+    },
+    {
+      "name": "Export variants",
+      "note": "VTT (troop transport vehicle): It is designed to transport troops."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2008",
+      "text": "Enters service."
+    },
+    {
+      "date": "2008–2018",
+      "text": "Production period."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The véhicule blindé de combat d'infanterie (English: armoured infantry fighting vehicle) or VBCI is a French wheeled Infantry fighting vehicle designed and manufactured by GIAT Industries (now KNDS France) and Renault Trucks Defense (now Arquus) to replace the AMX-10P. The first units entered active service with the French Army in 2008. A total of 630 units were ordered, and full delivery was completed in 2018. They are available in two core variants, the VCI infantry fighting vehicle and the VPC command post vehicle.",
+    "The VBCI is built on an aluminium hull which carries a modular THD steel and titanium armour that can be replaced in the field. The 8×8 wheeled design was chosen to make the VBCI more comfortable as well as easier and less costly to maintain on war theaters than a tracked vehicle would be, while giving it sufficient mobility to complement the Leclerc tank. The VBCI is also designed to be transportable by the Airbus A400M."
+  ],
+  "imageAlt": "VBCI — VBCI (Véhicule blindé de combat d'infanterie) (1)"
+}

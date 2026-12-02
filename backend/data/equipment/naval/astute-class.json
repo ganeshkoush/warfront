@@ -117,5 +117,12 @@
   "description": [
     "The Astute class is the latest class of nuclear-powered fleet submarines (SSNs) in service with the Royal Navy. The boats are constructed by BAE Systems Submarines at Barrow-in-Furness. Seven boats will be constructed: the first of class,, was launched by Camilla, Duchess of Cornwall, in 2007, commissioned in 2010, and declared fully operational in May 2014."
   ],
-  "imageAlt": "Astute class — HMS Ambush long"
+  "imageAlt": "Astute class — HMS Ambush long",
+  "images": [
+    {
+      "key": "astute-class-g1",
+      "commons": "Astute1.JPG",
+      "alt": "The Astute class are built at the Devonshire Dock Hall, Barrow-in-Furness"
+    }
+  ]
 }

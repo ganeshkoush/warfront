@@ -1,0 +1,240 @@
+{
+  "slug": "leopard-1",
+  "name": "Leopard 1",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "West Germany",
+  "manufacturer": "KraussMaffei",
+  "year": 1965,
+  "milestone": "Entered service 1965",
+  "image": "leopard-1",
+  "summary": "The first main battle tank developed in West Germany after the Second World War.",
+  "significance": "The Leopard 1 favoured mobility and firepower over heavy armour and was adopted by many NATO and other armies before the Leopard 2 followed.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4 (commander, driver, gunner, radio operator/loader)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "42.2 tonnes (increased on later models from original 40 tonnes)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "9.54/8.29 m (gun forward/rearward)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.37 m (11.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.39/2.7 m (turret roof/absolute)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "65 kph",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "6,565 ----4,744 main battle tanks; 1,741 utility and anti-aircraft vehicles; 80 prototypes and pre-series vehicles",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "MTU MB 838 CaM 500, 10-cylinder, 37.4 litres, multi-fuel engine",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1965",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Leopard 1",
+      "url": "https://en.wikipedia.org/wiki/Leopard_1",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "DEU"
+  ],
+  "imageCommons": "Leopard_1A5.jpg",
+  "variants": [
+    {
+      "name": "Leopard 1A1",
+      "note": "After the last vehicle from the first four production series was delivered, the Bundeswehr initiated an upgrade programme in 1970 to increase the combat effectiveness of its tanks."
+    },
+    {
+      "name": "Leopard 1A2",
+      "note": "The first 232 tanks of the fifth production batch were delivered as the Leopard 1A2 between 1972 and 1974."
+    },
+    {
+      "name": "Leopard 1A3",
+      "note": "The next 110 vehicles in the fifth production batch were fitted with a new type of welded turret designed by Blohm & Voss, which was equipped with spaced armour, and a wedge-shaped gun mantlet, resulting in the Leopard 1A3."
+    },
+    {
+      "name": "Leopard 1A4",
+      "note": "The Leopard 1A4 formed the sixth batch of 250 vehicles (215 manufactured by Krauss-Maffei and 35 from MaK), starting delivery in 1974."
+    },
+    {
+      "name": "Leopard 1A5",
+      "note": "In 1980, a research program was undertaken to investigate further improvements to the Leopard 1, stipulating the need for a new fire control system/ballistic computer and thermal camera for effective night and all-weather capabilities…"
+    },
+    {
+      "name": "Leopard 1A5BE with Cockerill 3105 turret",
+      "note": "On 18 May 2025, Belgium announced a military aid package for Ukraine which included a prototype Leopard 1A5BE for testing."
+    },
+    {
+      "name": "Leopard 1A6",
+      "note": "The Leopard 1A6 prototype was a single Leopard 1 A1A1 testbed, modified with additional armour on the turret and equipped with a 120 mm L/44 gun."
+    },
+    {
+      "name": "Modified and derivative vehicles",
+      "note": "Simultaneous to the production of the battle tanks, a number of engineering, bridging and recovery vehicles were developed, as well as a number of versions used in the anti-aircraft role."
+    },
+    {
+      "name": "Gilded Leopard, Eber and Keiler",
+      "note": "Almost as soon as the Leopard was introduced into service in 1965, Porsche was awarded a contract to study further improvements to the existing design, while awaiting deliveries of the MBT-70 in the mid-1970s."
+    },
+    {
+      "name": "Jumbo Track Multi Fire Fighting and Rescue Vehicle",
+      "note": "One ex-German Leopard 1 has been converted into a firefighting and rescue vehicle, called the Jumbo Track Multi Fire Fighting and Rescue Vehicle, by Ram Europe."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1965",
+      "text": "Enters service."
+    },
+    {
+      "date": "1965–1984",
+      "text": "Production period."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "BRA",
+      "role": "operator"
+    },
+    {
+      "iso3": "DEU",
+      "role": "primary"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator"
+    },
+    {
+      "iso3": "DNK",
+      "role": "operator"
+    },
+    {
+      "iso3": "EST",
+      "role": "operator"
+    },
+    {
+      "iso3": "FIN",
+      "role": "operator"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "ITA",
+      "role": "operator"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "AUS",
+      "role": "former"
+    },
+    {
+      "iso3": "BEL",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Kampfpanzer Leopard, subsequently Leopard 1 following the introduction of the successive Leopard 2, is a main battle tank designed by Porsche, and manufactured by Krauss-Maffei in West Germany, that entered service in 1965. Developed in an era when HEAT warheads were thought to make conventional heavy armour of limited value, the Leopard design focused on effective firepower and mobility instead of heavy protection. It featured moderate armour, only effective against low caliber autocannons and heavy machine guns, giving it a high power-to-weight ratio.",
+    "The main armament of the Leopard consists of a German license-built version of the British Royal Ordnance L7 105 mm rifled gun, one of the most effective and widespread tank guns of the era."
+  ],
+  "imageAlt": "Leopard 1 — Leopard 1A5"
+}

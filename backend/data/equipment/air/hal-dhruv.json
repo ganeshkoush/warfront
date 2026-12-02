@@ -147,5 +147,12 @@
     "The HAL Dhruv is a utility helicopter designed and developed by Hindustan Aeronautics Limited (HAL) in November 1984. The helicopter first flew in 1992; though its development was prolonged due to multiple factors including the Indian Army's requirement for design changes, budget restrictions, and sanctions placed on India following the 1998 Pokhran-II nuclear tests.",
     "The HAL Dhruv entered operational service in 2002. It is designed to meet the requirement of both military and civil operators, with military variants of the helicopter being developed for the Indian Armed Forces, while a variant for civilian/commercial use has also been developed. Military versions in production include transport, utility, reconnaissance and medical evacuation variants."
   ],
-  "imageAlt": "HAL Dhruv — Indian air force dhruv helicopter j4042 arp"
+  "imageAlt": "HAL Dhruv — Indian air force dhruv helicopter j4042 arp",
+  "images": [
+    {
+      "key": "hal-dhruv-g1",
+      "commons": "Advanced Light Helicopter (ALH Dhruv).jpg",
+      "alt": "An ALH Dhruv in the Indian Air Force service."
+    }
+  ]
 }

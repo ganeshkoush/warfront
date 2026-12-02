@@ -78,5 +78,12 @@
     "m1-abrams",
     "assault-breacher-vehicle"
   ],
-  "lastVerified": "2 Dec 2026"
+  "lastVerified": "2 Dec 2026",
+  "images": [
+    {
+      "key": "m104-wolverine-g1",
+      "commons": "M104 Wolverine AVLB.jpg",
+      "alt": "The 2nd Engineer Battalion, 40th Mobility Augmentation Company, makes a bridge for the 3rd Battalion, 41st Infantry Regiment near Oro Grande Range, N.M., during Iron Focus."
+    }
+  ]
 }

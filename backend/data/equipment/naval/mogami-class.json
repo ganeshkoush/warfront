@@ -1,0 +1,107 @@
+{
+  "slug": "mogami-class",
+  "name": "Mogami-class frigate",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "Japan",
+  "manufacturer": "Mitsubishi Heavy Industries (MHI)",
+  "year": 2019,
+  "milestone": "Construction began 2019",
+  "image": "mogami-class",
+  "summary": "A class of compact Japanese multirole frigates with a small crew.",
+  "significance": "The Mogami class uses a high degree of automation so that a smaller crew can operate the ship.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "3,900 tons standard; 5,500 tons full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "132 m (435 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "16.3 m (53.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "~4.5 m (14.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODAG; 1 × Rolls-Royce MT30 gas turbine; 2 × MAN Diesel V28/33DD STC engine; Total 70,000 HP",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "over 30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "OPY-2 (X-band multi-purpose AESA radar); OAX-3(EO/IR); OQQ-25 (VDS + TASS) – ASW; OQQ-11 (Mine-hunting sonar); …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 × SH-60L helicopter",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "12 planned, 10 completed, 10 active, 2 building",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mogami-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Mogami-class_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ],
+  "imageCommons": "海上自衛隊_護衛艦もがみ_FFM-1.3.jpg",
+  "milestones": [
+    {
+      "date": "2019",
+      "text": "Construction of the class begins."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "JPN",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Mogami-class frigate, also known as 30FFM, 30FF, 30DX, or 30DEX, is a Japanese, multi-mission stealth frigate for the Japan Maritime Self-Defense Force (JMSDF)."
+  ],
+  "imageAlt": "Mogami-class frigate — 海上自衛隊 護衛艦もがみ FFM-1.3"
+}

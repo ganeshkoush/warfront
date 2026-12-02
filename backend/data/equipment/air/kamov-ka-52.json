@@ -1,0 +1,146 @@
+{
+  "slug": "kamov-ka-52",
+  "name": "Kamov Ka-50 / Ka-52",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "Russia",
+  "manufacturer": "Kamov",
+  "year": 1995,
+  "milestone": "Entered service 28 Aug 1995",
+  "image": "kamov-ka-52",
+  "summary": "Russian attack helicopters with coaxial rotors: the single-seat Ka-50 and its two-seat development, the Ka-52.",
+  "significance": "Kamov's contra-rotating rotors remove the need for a tail rotor; the side-by-side two-seat Ka-52 became the version built in numbers.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "16 m (52.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "4.93 m (16.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "7,700 kg (16,976 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "10,800 kg (23,810 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "270 km/h (168 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "470 km (292 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "1,160 km (721 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "5,500 m (18,045 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "12 m/s (2,362 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "315 km/h (196 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Klimov VK-2500 turboshaft engines, 1,790 kW (2,400 shp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1995",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Kamov Ka-52 Alligator",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-52_Alligator",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Ka-52_at_MAKS-2009.jpg",
+  "milestones": [
+    {
+      "date": "17 Jun 1982",
+      "text": "First flight."
+    },
+    {
+      "date": "28 Aug 1995",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary",
+      "notes": "Russian Naval Aviation"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Kamov Ka-50 \"Black Shark\" (English: kitefin shark, literally: black shark), NATO reporting name Hokum A, is a Soviet/Russian single-seat attack helicopter with the distinctive coaxial rotor system of the Kamov design bureau. It was designed in the 1980s and adopted for service in the Russian army in 1995. The Ka-50 is manufactured by the Progress company in Arsenyev.",
+    "During the late 1990s, Kamov and Israel Aerospace Industries developed a tandem-seat cockpit version, the Kamov Ka-50-2 \"Erdogan\", to compete in Turkey's attack helicopter competition. Kamov also designed another two-seat variant, the Kamov Ka-52 \"Alligator\" (NATO reporting name: Hokum B)."
+  ],
+  "imageAlt": "Kamov Ka-50 / Ka-52 — Ka-52 at MAKS-2009"
+}

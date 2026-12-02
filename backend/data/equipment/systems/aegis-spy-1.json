@@ -39,5 +39,12 @@
     "The Aegis Combat System is an American integrated naval weapons system, which uses computers and radars to track and guide weapons to destroy enemy targets. It was developed by the Missile and Surface Radar Division of RCA, and it is now produced by Lockheed Martin.",
     "Initially used by the United States Navy, Aegis is now used also by the Japan Maritime Self-Defense Force, Spanish Navy, Royal Norwegian Navy, Republic of Korea Navy, and Royal Australian Navy, and is planned for use by the Royal Canadian Navy. As of 2022, a total of 110 Aegis-equipped ships have been deployed, and 71 more are planned (see operators)."
   ],
-  "imageAlt": "Aegis & SPY-1 — USS Antietam-AN-SPY-1 Antenna"
+  "imageAlt": "Aegis & SPY-1 — USS Antietam-AN-SPY-1 Antenna",
+  "images": [
+    {
+      "key": "aegis-spy-1-g1",
+      "commons": "USS Lake Champlain (CG-57).JPG",
+      "alt": "Aegis & SPY-1 — USS Lake Champlain (CG-57)"
+    }
+  ]
 }

@@ -1,0 +1,123 @@
+{
+  "slug": "pzh-2000",
+  "name": "Panzerhaubitze 2000",
+  "domain": "land",
+  "category": "Artillery",
+  "country": "Germany",
+  "manufacturer": "Krauss-Maffei Wegmann",
+  "year": 1998,
+  "milestone": "Entered service 1998",
+  "image": "pzh-2000",
+  "summary": "A German tracked self-propelled 155 mm howitzer with a highly automated loading system.",
+  "significance": "The PzH 2000 is known for its high rate of fire and automation and has been adopted by several European armies.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "5 (commander, driver, gunner, and two loaders)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "Combat: 55.8 t (61.5 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "11.7 m (38.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.6 m (11.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.1 m (10.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "Road: 67 km/h (41 mph); Off-road: 45 km/h (28 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "MTU MT881 Ka-500",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1998",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Panzerhaubitze 2000",
+      "url": "https://en.wikipedia.org/wiki/Panzerhaubitze_2000",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "DEU"
+  ],
+  "imageCommons": "Panzerhaubitze_2000_-_Bundeswehr_Military_History_Museum,_Dresden.jpg",
+  "milestones": [
+    {
+      "date": "1995",
+      "text": "Production begins."
+    },
+    {
+      "date": "1998",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DEU",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Panzerhaubitze 2000, meaning \"armoured howitzer 2000\" and abbreviated PzH 2000, is a German 155 mm self-propelled howitzer developed by KNDS Deutschland (formerly Krauss-Maffei Wegmann (KMW)) and Rheinmetall in the 1980s and 1990s for the German Army. The PzH 2000 has automatic support for up to five rounds of multiple round simultaneous impact. Replenishment of shells is automated.",
+    "In November 2019, a PzH 2000 L52 gun fired a shell a distance of almost 67 km (41.6 mi). Rheinmetall started testing a prototype L52 gun barrel with a new charge for a range of at least 75 km (46.6 mi) since 2020. In May 2024, Rheinmetall announced that it would supply \"a three-digit number\" of L52 gun barrel systems for the Panzerhaubitze 2000 for \"a European customer country\"."
+  ],
+  "imageAlt": "Panzerhaubitze 2000 — Panzerhaubitze 2000 - Bundeswehr Military History Museum, Dresden"
+}

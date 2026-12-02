@@ -93,3 +93,23 @@ const BY_SLUG = new Map(ITEMS.map((e) => [e.slug, e]));
 
 export const LIBRARY_GENERATED = full.generated;
 export const libraryEntry = (slug: string) => BY_SLUG.get(slug);
+
+export interface OperatedItem {
+  slug: string;
+  name: string;
+  domain: TechEntry['domain'];
+  category: string;
+  year: number;
+  role: LibOperator['role'];
+  notes?: string;
+}
+
+/** Library entries that list this country as an operator (country page "What it operates"), newest first. */
+export function operatedBy(iso3: string): OperatedItem[] {
+  return ITEMS.flatMap((e) =>
+    e.operators
+      .filter((o) => o.iso3 === iso3)
+      .slice(0, 1)
+      .map((o) => ({ slug: e.slug, name: e.name, domain: e.domain, category: e.category, year: e.year, role: o.role, notes: o.notes })),
+  ).sort((a, b) => b.year - a.year);
+}

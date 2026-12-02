@@ -1,0 +1,127 @@
+{
+  "slug": "horizon-class",
+  "name": "Horizon-class frigate",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "France / Italy",
+  "manufacturer": "Horizon Sas (DCNS, Thales, Fincantieri, Finmeccanica – Leonardo-Finmeccanica since 2016), Leonardo since 2017",
+  "year": 2002,
+  "milestone": "Construction began 2002",
+  "image": "horizon-class",
+  "summary": "A class of French and Italian air-defence frigates.",
+  "significance": "Horizon began as a three-nation project with the UK, which left to build the Type 45 destroyer.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "7,050 t (7,771 short tons), full load; 5,290 t (5,831 short tons), light displacement",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "153 m (502 ft) LOA; 142 m (465 ft) LPP",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "20.3 m (66.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "5.4 m (17.7 ft); depth 11.8 m (38.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODOG scheme; 2 × GE/Avio General Electric LM2500Plus TAG, 20.5 kW (27.5 hp) each; 2 × diesel engines SEMT Pielstick 12PA6 STC 4.32 kW (5.79 hp) each; 4 × diesel engine generators Isotta Fraschini…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "In excess of 29 kn (53.7 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "6,100 nmi (11,297 km) at 18 kn (33.3 km/h); 3,500 nmi (6,482 km) at 25 kn (46.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "Italy: 255 in 1, 2 or 4 berth cabins",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Selex ES EMPAR Phased array G band multi-purpose radar; BAE/Thales Group S1850M long range radar; Thales Group UMS 4110 CL sonar; (Only Italian units:) surface search radar in E/F band Selex RAN…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 × AW101 or SH90A",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "8 planned, 4 completed, 4 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Horizon-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Horizon-class_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "FRA",
+    "ITA"
+  ],
+  "imageCommons": "French_destroyer_Forbin_(D620)_underway_in_the_Arabian_Sea_on_31_May_2009_(090531-N-9988F-406).jpg",
+  "milestones": [
+    {
+      "date": "2002–2009",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary"
+    },
+    {
+      "iso3": "ITA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Horizon class (French: Classe Horizon; Italian: Classe Orizzonte) is a class of air-defence destroyers in service with the French and Italian navies. They are designated as destroyers by the Italians and are referred to as \"frigates\" by the French but nonetheless also use the NATO classification \"D\" intended for destroyers. The programme started as the Common New Generation Frigate (CNGF), a three-nation collaboration between France, the United Kingdom, and Italy to develop a new generation of air-defence warships.",
+    "The FREMM multipurpose frigate were built using the same company structure as the Horizon project."
+  ],
+  "imageAlt": "Horizon-class frigate — French destroyer Forbin (D620) underway in the Arabian Sea on 31 May 2009 (090531-N-9988F-406)"
+}

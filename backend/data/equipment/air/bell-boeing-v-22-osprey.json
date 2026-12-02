@@ -1,0 +1,145 @@
+{
+  "slug": "bell-boeing-v-22-osprey",
+  "name": "Bell Boeing V-22 Osprey",
+  "domain": "air",
+  "category": "Transport",
+  "country": "United States",
+  "manufacturer": "Bell Helicopter",
+  "year": 2007,
+  "milestone": "Entered service 13 Jun 2007",
+  "image": "bell-boeing-v-22-osprey",
+  "summary": "A tiltrotor aircraft that takes off and lands like a helicopter and cruises like a turboprop aeroplane.",
+  "significance": "The V-22 was the first tiltrotor to enter large-scale military service; accidents during its long development led to design and training changes.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3–4 (pilot, copilot and 1 or 2 flight engineers/crew chiefs/loadmasters/gunners)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "17.4 m (57 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "13.7 m (45 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "6.71 m (22 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "28 m² (301 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "14,432 kg (31,818 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "390 nmi (722 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "2,230 nmi (4,130 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "7,620 m (25,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "Ferry maximum: 16,849 L (4,451 US gal) of JP-4 / JP-5 / JP-8 to MIL-T-5624",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+4 max / −1 min",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Rolls-Royce T406-AD-400 turboprop/turboshaft engines, 4,586 kW (6,150 hp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2007",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Bell Boeing V-22 Osprey",
+      "url": "https://en.wikipedia.org/wiki/Bell_Boeing_V-22_Osprey",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "MV-22_mcas_Miramar_2014.JPG",
+  "milestones": [
+    {
+      "date": "19 Mar 1989",
+      "text": "First flight."
+    },
+    {
+      "date": "13 Jun 2007",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "JPN",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; Florida Air National Guard; United States Marine Corps"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Bell Boeing V-22 Osprey is an American multi-use, tiltrotor military transport and cargo aircraft with both vertical takeoff and landing (VTOL) and short takeoff and landing (STOL) capabilities. As the first production aircraft of its type, it is designed to combine the functionality of a conventional helicopter with the long-range, high-speed cruise performance of a turboprop aircraft, and is operated by the United States and Japan. It first flew in 1989, and after a long development was fielded in 2007.",
+    "The failure of Operation Eagle Claw in 1980 during the Iran hostage crisis underscored that there were military roles for which neither conventional helicopters nor fixed-wing transport aircraft were well-suited. The United States Department of Defense (DoD) initiated a program to develop an innovative transport aircraft with long-range, high-speed, and vertical-takeoff capabilities, and the Joint-service Vertical take-off/landing Experimental (JVX) program officially began in 1981. A partnership between Bell Helicopter and Boeing Helicopters was awarded a development contract in 1983 for the V-22 tiltrotor aircraft."
+  ],
+  "imageAlt": "Bell Boeing V-22 Osprey — MV-22 mcas Miramar 2014"
+}

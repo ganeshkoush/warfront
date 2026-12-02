@@ -253,5 +253,12 @@
   "description": [
     "The T-72 is a family of Soviet main battle tanks that entered production in 1973. The T-72, made by Uralvagonzavod, was a development based on the T-64 using thought and design of the previous Object 167M. About 25,000 T-72 tanks have been built, and refurbishment has enabled many to remain in service for decades. It has been widely exported and has seen service in 40 countries and in numerous conflicts."
   ],
-  "imageAlt": "T-72 — Alabino05042017-40"
+  "imageAlt": "T-72 — Alabino05042017-40",
+  "images": [
+    {
+      "key": "t-72-g1",
+      "commons": "Object 172 (T-72 prototype on the basis of T-64).jpg",
+      "alt": "Object 172 at the Kubinka Tank Museum"
+    }
+  ]
 }

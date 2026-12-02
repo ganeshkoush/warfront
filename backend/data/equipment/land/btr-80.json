@@ -1,0 +1,171 @@
+{
+  "slug": "btr-80",
+  "name": "BTR-80",
+  "domain": "land",
+  "category": "Armoured personnel carrier",
+  "country": "Soviet Union",
+  "manufacturer": "Arzamas Machine-Building Plant, Nizhniy Novgorod",
+  "year": 1986,
+  "milestone": "Entered service 1986",
+  "image": "btr-80",
+  "summary": "An eight-wheeled Soviet amphibious armoured personnel carrier.",
+  "significance": "The BTR-80 continued the BTR family of wheeled carriers and remains in service with many armies.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 (+7 passengers)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "13.6 tonne (15 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "7.7 m (25.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.9 m (9.51 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.41 m (7.91 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "80–90 km/h (49.7–55.9 m/h); swim 10 km/h (6.2 m/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "5,000",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "diesel KamAZ-7403",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1986",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — BTR-80",
+      "url": "https://en.wikipedia.org/wiki/BTR-80",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Zastava_2024_-_BTR-80A_-_01.jpg",
+  "variants": [
+    {
+      "name": "Russia",
+      "note": "BTR-80 (GAZ-5903) – armored personnel carrier."
+    },
+    {
+      "name": "Colombia",
+      "note": "version for Colombian marines with .50cal machine gun instead of 14.5 mm KPVT. 100 ordered."
+    },
+    {
+      "name": "Estonia",
+      "note": "BTR-80 UNSh (EST) – Estonian version of the BTR-80."
+    },
+    {
+      "name": "Hungary",
+      "note": "BTR-80M – Upgraded version with passive day/night sight KM-1M on top of the roof, stowage box for water bottles on the left hull side, improved NBC protection system and Kronsberg radio set."
+    },
+    {
+      "name": "North Korea",
+      "note": "M2010 8×8 – Following the acquisition of 32 BTR-80As, North Korea appears to have produced and put into service a domestic clone of the vehicle of an unknown designation."
+    },
+    {
+      "name": "Peru",
+      "note": "Lince/Lynx - allegedly a Peruvian upgrade for BTR-80-type APCs by Desarrollos Industriales Casanave, which consist of a better suspension system, engine and gearbox."
+    },
+    {
+      "name": "Romania",
+      "note": "TAB Zimbru (B33) (transportorul amfibiu blindat) – A modified version of the BTR-80 with Model 1240 V8-DTS engine of 268 hp (197 kW), R-1231B radio set and 500 additional rounds 7.62 mm."
+    },
+    {
+      "name": "Ukraine",
+      "note": "BTR-80UP – An improved version, produced in Ukraine in cooperation with Poland for Iraq (98 planned)."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1984",
+      "text": "Production begins."
+    },
+    {
+      "date": "1986",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Soviet–Afghan War",
+      "years": "1979–1989",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "First Nagorno-Karabakh War",
+      "years": "1988–1994",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Kurdish–Turkish conflict",
+      "years": "1978–2025",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The BTR-80 is an 8×8 wheeled amphibious armoured personnel carrier (APC) designed in the Soviet Union. It was adopted in 1985 and replaced the previous vehicles, the BTR-60 and BTR-70, in the Soviet Army. It was first deployed during the Soviet–Afghan War."
+  ],
+  "imageAlt": "BTR-80 — Zastava 2024 - BTR-80A - 01"
+}

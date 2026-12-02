@@ -1,0 +1,123 @@
+{
+  "slug": "alvaro-de-bazan-class",
+  "name": "Álvaro de Bazán-class frigate",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "Spain",
+  "manufacturer": "Navantia",
+  "year": 2002,
+  "milestone": "Lead ship commissioned 2002",
+  "image": "alvaro-de-bazan-class",
+  "summary": "A class of Spanish air-defence frigates fitted with the Aegis combat system.",
+  "significance": "The class was one of the first European designs built around the US Aegis system, and its design was adapted for Australia's Hobart class.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "5,893 t (5,800 long tons) (standard load); 6,494 t (6,391 long tons) (full load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "147 m (481 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "18.6 m (61 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "4.75 m (15.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODOG; 2 × General Electric LM2500 gas turbines; 2 × Caterpillar 3600 diesel engines; 2 × Propellers",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "28 kn (51.9 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "4,500 nmi (8,334 km) at 18 kn (33.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "201",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Lockheed Martin AN/SPY-1D 3D multifunction radar; Raytheon SPS-67(V)4 surface search radar; Raytheon DE1160 LF active and passive sonar; 2 × ARIES navigation/surface radar; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 × SH-60 Seahawk",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "6 planned, 5 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Álvaro de Bazán-class frigate",
+      "url": "https://en.wikipedia.org/wiki/Álvaro_de_Bazán-class_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "ESP"
+  ],
+  "imageCommons": "Fragata_F-101_\"Álvaro_de_Bazán\"_fondeada_en_la_Ría_de_Pontevedra_(14694192716).jpg",
+  "operators": [
+    {
+      "iso3": "ESP",
+      "role": "primary"
+    },
+    {
+      "iso3": "AUS",
+      "role": "operator"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Álvaro de Bazán class, also known as the F100 class, is a class of Aegis combat system-equipped air defence frigates in service with the Spanish Navy. The vessels were built by Spanish shipbuilder Navantia in Ferrol, with the lead ship of the class named for Admiral Álvaro de Bazán."
+  ],
+  "imageAlt": "Álvaro de Bazán-class frigate — Fragata F-101 \"Álvaro de Bazán\" fondeada en la Ría de Pontevedra (14694192716)"
+}

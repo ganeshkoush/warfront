@@ -34,5 +34,12 @@
     "The Advanced Research Projects Agency Network (ARPANET) was the first wide-area packet-switched network with distributed control and one of the first computer networks to implement the TCP/IP protocol suite. Both technologies became the technical foundation of the Internet. The ARPANET was established by the Advanced Research Projects Agency (now DARPA) of the United States Department of Defense.",
     "Building on the ideas of J. C. R. Licklider, Bob Taylor initiated the ARPANET project in 1966 to enable resource sharing between remote computers. Taylor appointed Larry Roberts as program manager. Roberts made the key decisions about the request for proposal to build the network."
   ],
-  "imageAlt": "ARPANET — Arpanet logical map, march 1977"
+  "imageAlt": "ARPANET — Arpanet logical map, march 1977",
+  "images": [
+    {
+      "key": "arpanet-g1",
+      "commons": "First Internet Demonstration, 1977.jpg",
+      "alt": "Internetworking demonstration, linking the ARPANET, PRNET, and SATNET in 1977"
+    }
+  ]
 }

@@ -1,0 +1,102 @@
+{
+  "slug": "tai-anka",
+  "name": "TAI Anka",
+  "domain": "air",
+  "category": "Unmanned",
+  "country": "Türkiye",
+  "manufacturer": "Turkish Aerospace Industries",
+  "year": 2010,
+  "milestone": "Entered service 16 Jul 2010",
+  "image": "tai-anka",
+  "summary": "A Turkish medium-altitude, long-endurance unmanned aircraft.",
+  "significance": "Anka was one of the first large unmanned aircraft developed by the Turkish aerospace industry and led to further armed and jet-powered designs.",
+  "specs": [
+    {
+      "label": "Entered service",
+      "value": "2010",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — TAI Anka",
+      "url": "https://en.wikipedia.org/wiki/TAI_Anka",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "TUR"
+  ],
+  "imageCommons": "TAI_Anka.jpg",
+  "variants": [
+    {
+      "name": "Anka +A",
+      "note": "On 19 July 2012, the Turkish Defense Industry Executive Committee (SSIK) announced that Turkish Aerospace Industries had commenced research and development for the design and development of a \"hunter killer\" High-Altitude Long-Endurance…"
+    },
+    {
+      "name": "Anka-B",
+      "note": "On 30 January 2015, the Anka-B completed its maiden flight successfully."
+    },
+    {
+      "name": "Anka-S",
+      "note": "Anka-S is a serial production configuration of Anka."
+    },
+    {
+      "name": "Anka-I",
+      "note": "Anka-I is an electronic warfare and intelligence UAV developed for the National Intelligence Organization."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "16 Jul 2010",
+      "text": "Enters service."
+    },
+    {
+      "date": "30 Dec 2010",
+      "text": "First flight."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "MYS",
+      "role": "operator",
+      "notes": "Royal Malaysian Air Force"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "Pakistan Air Force"
+    },
+    {
+      "iso3": "TUN",
+      "role": "operator",
+      "notes": "Tunisian Air Force"
+    },
+    {
+      "iso3": "TUR",
+      "role": "primary",
+      "notes": "Turkish Air Force; Turkish Naval Forces; Gendarmerie General Command"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The TAI Anka is a family of medium-altitude long-endurance (MALE), single-engine, propeller-driven unmanned aerial vehicles developed by Turkish Aerospace Industries for the Turkish Air Force and export. The drone is named after Phoenix, a mythological creature called Zümrüd-ü Anka in Turkish. Envisioned in the early 2000s for aerial surveillance and reconnaissance missions, Anka has evolved into a modular platform with synthetic-aperture radar, precision-guided munitions and satellite communication.",
+    "The basic version, Anka-A is an unmanned surveillance and reconnaissance aerial vehicle used only for intelligence, surveillance, target acquisition, and reconnaissance missions. Introduced in 2010, Anka granted its first contract in 2013 from Turkish Air Force. The air force requested further studies in advanced uninterrupted intelligence, reconnaissance and communication technologies."
+  ],
+  "imageAlt": "TAI Anka — TAI Anka"
+}

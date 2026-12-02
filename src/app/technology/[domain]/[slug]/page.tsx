@@ -14,6 +14,8 @@ import { DriftPlate } from '@/components/ui/DriftPlate';
 import { TrioCompare } from '@/components/showpieces/TrioCompare';
 import { Glossed } from '@/components/ui/Glossed';
 import { cls } from '@/lib/format';
+import { GalleryViewer, type GalleryItem } from '@/components/ui/GalleryViewer';
+import { getImage, srcSet, defaultSrc } from '@/lib/images';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -55,6 +57,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
   const e = libraryEntry(slug);
   if (!e || e.domain !== domain) notFound();
   const d = domainById(e.domain)!;
+  const wikiSource = e.sources.find((s) => s.url.includes('wikipedia.org'));
   const siblings = TECH.filter((x) => x.domain === e.domain).sort((a, b) => a.year - b.year);
   const i = siblings.findIndex((x) => x.slug === e.slug);
   const prev = siblings[i - 1];
@@ -117,6 +120,19 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
                 {e.description.map((p) => (
                   <p key={p.slice(0, 40)}><Glossed text={p} seen={seen} /></p>
                 ))}
+                {!e.lastVerified && wikiSource && (
+                  <p className="mono-sm text-steel">
+                    Text from{' '}
+                    <a href={wikiSource.url} target="_blank" rel="noopener noreferrer" className="link-u hover:text-paper">
+                      Wikipedia
+                    </a>
+                    , available under{' '}
+                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="link-u hover:text-paper">
+                      CC BY-SA 4.0
+                    </a>
+                    .
+                  </p>
+                )}
               </div>
             )}
             <h2 className="mono mt-14 text-steel">Historical significance</h2>
@@ -235,6 +251,38 @@ function TypeList({ title, items }: { title: string; items: string[] }) {
 
 const FATE_LABEL: Record<string, string> = { building: 'Building', active: 'Active', reserve: 'Reserve', decommissioned: 'Decommissioned', lost: 'Lost', museum: 'Museum ship' };
 
+/** Plain data for the client-side photo viewer (the manifest itself stays on the server). */
+function galleryItem(key: string, alt: string): GalleryItem {
+  const im = getImage(key);
+  return { key, src: defaultSrc(key), srcSet: srcSet(key), w: im.local.w, h: im.local.h, alt, caption: alt, credit: im.credit, license: im.license, page: im.page };
+}
+
+/** Operators beyond this many are tucked behind a "show all" disclosure so long lists stay readable. */
+const OPERATORS_SHOWN = 12;
+
+function OperatorRow({ o }: { o: LibraryEntry['operators'][number] }) {
+  const c = BY_ISO3[o.iso3];
+  if (!c) return null;
+  return (
+    <li>
+      <Link href={`/countries/${c.slug}`} className="flex flex-wrap items-center gap-x-2 gap-y-1 border border-current/20 px-3 py-2 text-[14px] hover:border-current/60">
+        {/* eslint-disable-next-line @next/next/no-img-element -- static flag SVG */}
+        <img src={`/flags/${c.iso2}.svg`} alt="" width={20} height={15} className="h-[13px] w-[18px] object-cover shadow-[0_0_0_1px_rgba(0,0,0,.15)]" />
+        <span>{c.name}</span>
+        {o.service && <span className="opacity-70">· {o.service}</span>}
+        <span className="mono-sm opacity-60">· {o.role === 'primary' ? 'primary operator' : o.role === 'former' ? 'former operator' : 'operator'}{o.years ? `, ${o.years}` : ''}</span>
+        {o.ordered && <span className="mono-sm opacity-60">· ordered {o.ordered.value} (as of {o.ordered.asOf})</span>}
+        {o.inService && (
+          <span className="mono-sm opacity-60">
+            · in service {o.inService.value} (as of {o.inService.asOf}){o.inService.estimate ? ' — estimate' : ''}
+          </span>
+        )}
+        {o.notes && <span className="mono-sm opacity-60">· {o.notes}</span>}
+      </Link>
+    </li>
+  );
+}
+
 /** Milestones, variants, operators, ships and gallery — shown only when the entry has them (backend/data/equipment). */
 function DossierSections({ e, seen }: { e: LibraryEntry; seen: Set<string> }) {
   const gallery = e.images.filter((im) => !im.isPrimary);
@@ -284,29 +332,22 @@ function DossierSections({ e, seen }: { e: LibraryEntry; seen: Set<string> }) {
                 <>
                   <h2 className={cls('mono opacity-60', e.variants.length > 0 && 'mt-12')}>Operators</h2>
                   <ul className="mt-4 space-y-2">
-                    {e.operators.map((o) => {
-                      const c = BY_ISO3[o.iso3];
-                      if (!c) return null;
-                      return (
-                        <li key={o.iso3 + (o.service ?? '')}>
-                          <Link href={`/countries/${c.slug}`} className="flex flex-wrap items-center gap-x-2 gap-y-1 border border-current/20 px-3 py-2 text-[14px] hover:border-current/60">
-                            {/* eslint-disable-next-line @next/next/no-img-element -- static flag SVG */}
-                            <img src={`/flags/${c.iso2}.svg`} alt="" width={20} height={15} className="h-[13px] w-[18px] object-cover shadow-[0_0_0_1px_rgba(0,0,0,.15)]" />
-                            <span>{c.name}</span>
-                            {o.service && <span className="opacity-70">· {o.service}</span>}
-                            <span className="mono-sm opacity-60">· {o.role === 'primary' ? 'primary operator' : o.role === 'former' ? 'former operator' : 'operator'}{o.years ? `, ${o.years}` : ''}</span>
-                            {o.ordered && <span className="mono-sm opacity-60">· ordered {o.ordered.value} (as of {o.ordered.asOf})</span>}
-                            {o.inService && (
-                              <span className="mono-sm opacity-60">
-                                · in service {o.inService.value} (as of {o.inService.asOf}){o.inService.estimate ? ' — estimate' : ''}
-                              </span>
-                            )}
-                            {o.notes && <span className="mono-sm opacity-60">· {o.notes}</span>}
-                          </Link>
-                        </li>
-                      );
-                    })}
+                    {e.operators.slice(0, OPERATORS_SHOWN).map((o) => (
+                      <OperatorRow key={o.iso3 + (o.service ?? '')} o={o} />
+                    ))}
                   </ul>
+                  {e.operators.length > OPERATORS_SHOWN && (
+                    <details className="mt-2">
+                      <summary className="mono-sm cursor-pointer py-2 opacity-70 hover:opacity-100">
+                        Show all {e.operators.length} operators
+                      </summary>
+                      <ul className="mt-2 space-y-2">
+                        {e.operators.slice(OPERATORS_SHOWN).map((o) => (
+                          <OperatorRow key={o.iso3 + (o.service ?? '')} o={o} />
+                        ))}
+                      </ul>
+                    </details>
+                  )}
                   <p className="mono-sm mt-4 leading-relaxed opacity-60">
                     {e.operatorsNote ?? 'Operators at country level.'} Quantities are shown only where an official source states them.
                   </p>
@@ -321,17 +362,7 @@ function DossierSections({ e, seen }: { e: LibraryEntry; seen: Set<string> }) {
 
       {gallery.length > 0 && (
         <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(56px,8vw,112px)]" aria-label={`${e.name} photographs`}>
-          <div className="wrap grid gap-10 md:grid-cols-2">
-            {gallery.map((g, i) => (
-              <figure key={g.key} className={i % 2 ? 'md:mt-24' : ''}>
-                <Plate id={g.key} alt={g.alt ?? e.name} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[4/3]" imgClassName="transition-transform duration-[1.2s] hover:scale-[1.04]" />
-                <figcaption className="mt-3">
-                  {g.alt && <p className="text-[15px] text-sand">{g.alt}</p>}
-                  <Credit id={g.key} className="mt-1" />
-                </figcaption>
-              </figure>
-            ))}
-          </div>
+          <GalleryViewer label={`${e.name} photographs`} items={gallery.map((g) => galleryItem(g.key, g.alt ?? e.name))} />
         </section>
       )}
     </>

@@ -127,5 +127,12 @@
     "The Northrop Grumman RQ-4 Global Hawk is a high-altitude, remotely-piloted surveillance aircraft introduced in 2001. It was initially designed by Ryan Aeronautical (now part of Northrop Grumman), and known as Tier II+ during development. The RQ-4 provides a broad overview and systematic surveillance using high-resolution synthetic aperture radar (SAR) and electro-optical/infrared (EO/IR) sensors with long loiter times over target areas.",
     "The Global Hawk is operated by the United States Air Force (USAF). It is used as a high-altitude long endurance (HALE) platform covering the spectrum of intelligence collection capability to support forces in worldwide military operations. According to the USAF, the superior surveillance capabilities of the aircraft allow more precise weapons targeting and better protection of friendly forces."
   ],
-  "imageAlt": "RQ-4 Global Hawk — Global Hawk 1"
+  "imageAlt": "RQ-4 Global Hawk — Global Hawk 1",
+  "images": [
+    {
+      "key": "northrop-grumman-rq-4-global-hawk-g1",
+      "commons": "MQ-4C Triton flight testing.jpg",
+      "alt": "The prototype MQ-4C on its first flight"
+    }
+  ]
 }

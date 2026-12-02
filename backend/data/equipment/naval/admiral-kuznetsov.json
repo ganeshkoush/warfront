@@ -112,5 +112,12 @@
     "The Kuznetsov-class aircraft carrier, Soviet designation Project 1143.5, is a class of conventionally-powered aircraft carriers currently operated by the Chinese People's Liberation Army Navy (PLAN), and also by the Russian Navy until recently. Originally designed for the Soviet Navy, the Kuznetsov-class uses a Short Take-Off but Arrested Recovery (STOBAR) system combining a ski-jump and arresting gears for the launch and recovery of high-performance jet aircraft, representing a major advance in Soviet/Russian naval aviation over the previous, which did not have full-length flight deck and could only launch VSTOL aircraft. The official classification for the ship class by the Soviet Union and Russian Federation is \"heavy aircraft-carrying cruiser\", which permits the ships to transit the Turkish Straits without violating the Montreux Convention.",
     "Due to the dissolution of the Soviet Union in late 1991, the three Kuznetsov-class ships were built over a protracted period of almost four decades. Two ships were originally laid down at the Nikolayev South Shipyard in the Ukrainian SSR, to be followed by the nuclear-powered supercarriers. Only the lead ship had been commissioned when the Soviet Union dissolved, and the ship then served in the Russian Navy until being laid up in 2017, with reports suspecting it will eventually be decommissioned and replaced by the newly planned Shtorm-class carriers."
   ],
-  "imageAlt": "An overhead view of Admiral Flota Sovetskogo Soyuza Kuznetsov."
+  "imageAlt": "An overhead view of Admiral Flota Sovetskogo Soyuza Kuznetsov.",
+  "images": [
+    {
+      "key": "admiral-kuznetsov-g1",
+      "commons": "Admiral Kuznetsov aircraft carrier.jpg",
+      "alt": "Admiral Kuznetsov underway in 2012. The shadow of a Ka-27 is visible on the bow."
+    }
+  ]
 }

@@ -168,7 +168,13 @@
   "origin": [
     "CHN"
   ],
-  "images": [],
+  "images": [
+    {
+      "key": "chengdu-j-10-g1",
+      "commons": "PLAAF J-10B with PL-12 and PL-8B at ZhuHai Air Show 2018.jpg",
+      "alt": "The diverterless air intake of the J-10B"
+    }
+  ],
   "quantities": [
     {
       "kind": "number_built",

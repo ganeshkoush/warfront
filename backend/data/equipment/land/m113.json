@@ -341,5 +341,12 @@
     "bmp-1",
     "m2-bradley"
   ],
-  "lastVerified": "2 Dec 2026"
+  "lastVerified": "2 Dec 2026",
+  "images": [
+    {
+      "key": "m113-g1",
+      "commons": "T113 APC.jpg",
+      "alt": "FMC T113 proposal"
+    }
+  ]
 }

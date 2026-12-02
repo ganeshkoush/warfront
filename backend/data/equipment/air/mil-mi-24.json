@@ -1,0 +1,416 @@
+{
+  "slug": "mil-mi-24",
+  "name": "Mil Mi-24",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "Soviet Union",
+  "manufacturer": "Mil",
+  "year": 1972,
+  "milestone": "Entered service 1972",
+  "image": "mil-mi-24",
+  "summary": "A large Soviet attack helicopter that can also carry a small number of troops.",
+  "significance": "Often called a 'flying tank', the Mi-24 combined gunship and transport roles and was used heavily in the Soviet–Afghan War and many later conflicts.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 pilots, 1 weapons system officer and 1 technician (optional)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "17.5 m (57.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "6.5 m (21.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "6.5 m (21.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "8,500 kg (18,739 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "12,000 kg (26,455 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "270 km/h (168 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "5,750 m (18,865 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "15 m/s (2,953 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "320 km/h (199 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Isotov TV3-117 turboshaft engines, 1,641 kW (2,200 shp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1972",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mil Mi-24",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-24",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Mi24CP_(modified)_b.jpg",
+  "milestones": [
+    {
+      "date": "19 Sep 1969",
+      "text": "First flight."
+    },
+    {
+      "date": "1972",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator",
+      "notes": "Algerian Air Force"
+    },
+    {
+      "iso3": "AGO",
+      "role": "operator",
+      "notes": "Angolan Air Force"
+    },
+    {
+      "iso3": "ARM",
+      "role": "operator",
+      "notes": "Armenian Air Force; Artsakh Defence Army"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator",
+      "notes": "Belarus Air Force"
+    },
+    {
+      "iso3": "BGR",
+      "role": "operator",
+      "notes": "Bulgarian Air Force"
+    },
+    {
+      "iso3": "BFA",
+      "role": "operator",
+      "notes": "Burkina Faso Air Force"
+    },
+    {
+      "iso3": "BDI",
+      "role": "operator",
+      "notes": "National Defence Force (Burundi)"
+    },
+    {
+      "iso3": "TCD",
+      "role": "operator",
+      "notes": "Chadian Air Force; Congolese Air Force; Congolese Democratic Air Force"
+    },
+    {
+      "iso3": "CUB",
+      "role": "operator",
+      "notes": "Cuban Air Force"
+    },
+    {
+      "iso3": "DJI",
+      "role": "operator",
+      "notes": "Djibouti Air Force"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "ERI",
+      "role": "operator",
+      "notes": "Eritrean Air Force"
+    },
+    {
+      "iso3": "ETH",
+      "role": "operator",
+      "notes": "Ethiopian Air Force"
+    },
+    {
+      "iso3": "GEO",
+      "role": "operator",
+      "notes": "Georgian Air Force"
+    },
+    {
+      "iso3": "GIN",
+      "role": "operator",
+      "notes": "Guinean Air Force"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Indian Air Force"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator",
+      "notes": "Indonesian Army"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator",
+      "notes": "Iraqi Army Aviation"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "KGZ",
+      "role": "operator",
+      "notes": "Kyrgyz Air Force"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator",
+      "notes": "Libyan Air Force"
+    },
+    {
+      "iso3": "MLI",
+      "role": "operator",
+      "notes": "Air Force of Mali"
+    },
+    {
+      "iso3": "MOZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "MMR",
+      "role": "operator",
+      "notes": "Myanmar Air Force"
+    },
+    {
+      "iso3": "NAM",
+      "role": "operator",
+      "notes": "Namibian Air Force; Air Force of Niger"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "Pakistan Army"
+    },
+    {
+      "iso3": "PER",
+      "role": "operator",
+      "notes": "Peruvian Air Force"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary",
+      "notes": "Russian Naval Aviation; Border Service of Russia"
+    },
+    {
+      "iso3": "RWA",
+      "role": "operator",
+      "notes": "Rwandan Air Force"
+    },
+    {
+      "iso3": "SRB",
+      "role": "operator",
+      "notes": "Serbian Air Force"
+    },
+    {
+      "iso3": "SEN",
+      "role": "operator",
+      "notes": "Senegalese Air Force"
+    },
+    {
+      "iso3": "LKA",
+      "role": "operator",
+      "notes": "Sri Lanka Air Force"
+    },
+    {
+      "iso3": "SDN",
+      "role": "operator",
+      "notes": "Sudanese Air Force"
+    },
+    {
+      "iso3": "TJK",
+      "role": "operator",
+      "notes": "Tajik Air Force"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator",
+      "notes": "Turkmen Air Force"
+    },
+    {
+      "iso3": "UGA",
+      "role": "operator",
+      "notes": "Ugandan Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "operator",
+      "notes": "United States Air Force"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    },
+    {
+      "iso3": "VEN",
+      "role": "operator",
+      "notes": "Army of Venezuela"
+    },
+    {
+      "iso3": "YEM",
+      "role": "operator",
+      "notes": "Yemen Air Force"
+    },
+    {
+      "iso3": "ZWE",
+      "role": "operator",
+      "notes": "Air Force of Zimbabwe"
+    },
+    {
+      "iso3": "BRA",
+      "role": "former",
+      "notes": "Brazilian Air Force"
+    },
+    {
+      "iso3": "HRV",
+      "role": "former",
+      "notes": "Croatian Air Force"
+    },
+    {
+      "iso3": "CYP",
+      "role": "former",
+      "notes": "Cypriot National Guard"
+    },
+    {
+      "iso3": "CZE",
+      "role": "former",
+      "notes": "Czech Air Force; Czechoslovak Air Force"
+    },
+    {
+      "iso3": "GNQ",
+      "role": "former",
+      "notes": "East German Air Force"
+    },
+    {
+      "iso3": "DEU",
+      "role": "former",
+      "notes": "German Army"
+    },
+    {
+      "iso3": "HUN",
+      "role": "former",
+      "notes": "Hungarian Air Force; Kampuchean People's Revolutionary Air Force"
+    },
+    {
+      "iso3": "MNG",
+      "role": "former",
+      "notes": "Mongolian Air Force"
+    },
+    {
+      "iso3": "NIC",
+      "role": "former"
+    },
+    {
+      "iso3": "MKD",
+      "role": "former",
+      "notes": "Air Force of North Macedonia"
+    },
+    {
+      "iso3": "SVK",
+      "role": "former",
+      "notes": "Slovak Air Force; People's Democratic Republic of Yemen Air Force; Soviet Air Force"
+    },
+    {
+      "iso3": "SYR",
+      "role": "former",
+      "notes": "Syrian Arab Air Force; Transnistria Air Force"
+    },
+    {
+      "iso3": "VNM",
+      "role": "former",
+      "notes": "Vietnam People's Air Force"
+    },
+    {
+      "iso3": "PRK",
+      "role": "operator",
+      "notes": "Korean People's Army Air and Anti-Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Mil Mi-24 (NATO reporting name: Hind) is a large helicopter gunship, attack helicopter and low-capacity troop transport with room for eight passengers. It is produced by Mil Moscow Helicopter Plant and was introduced by the Soviet Air Force in 1972. the helicopter is used worldwide by 52 countries.",
+    "In NATO circles, the export versions, Mi-25 and Mi-35, are denoted with a letter suffix as \"Hind D\" and \"Hind E\". Soviet pilots called the Mi-24 the \"flying tank\", a term used historically with the famous World War II Soviet Il-2 Shturmovik armored ground attack aircraft. Other common unofficial nicknames were \"Galina\" (or \"Galya\"), \"Crocodile\", due to the helicopter's camouflage scheme, and \"Drinking Glass\", because of the flat glass plates that surround earlier Mi-24 variants' cockpits."
+  ],
+  "imageAlt": "Mil Mi-24 — Mi24CP (modified) b"
+}

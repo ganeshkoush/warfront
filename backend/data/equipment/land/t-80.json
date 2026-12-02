@@ -1,0 +1,216 @@
+{
+  "slug": "t-80",
+  "name": "T-80",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Soviet Union",
+  "manufacturer": "LKZ and Omsk Transmash, Russia",
+  "year": 1976,
+  "milestone": "Entered service 1976",
+  "image": "t-80",
+  "summary": "A Soviet main battle tank notable for its gas-turbine engine.",
+  "significance": "The T-80 was among the first production tanks powered mainly by a gas turbine, giving high speed at the cost of fuel consumption.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "42.5 tons (T80B), 46 tons (T80U)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "Gun forward: 9.9 m (32.5 ft) T-80B, 9.65 m (31.7 ft) T-80U; Hull: 7.4 m (24.3 ft) T-80B, 7 m (23 ft) T-80U",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.4 m (11.2 ft) T-80B; 3.6 m (11.8 ft) T-80U",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.2 m (7.22 ft) T-80B, T80U",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "70 km/h (43.5 mph) (T-80U); 48 km/h (29.8 mph) (cross country)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "5,500+",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "SG-1000 gas turbine T-80B, GTD-1250 turbine T-80U, or one of 3 diesel T80UD",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1976",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — T-80",
+      "url": "https://en.wikipedia.org/wiki/T-80",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "T-80BVM.jpg",
+  "variants": [
+    {
+      "name": "T-80",
+      "note": "/ Object 219 (1976): Initial model, with 1,000 hp gas turbine engine, coincidence rangefinder, and no missile capability."
+    },
+    {
+      "name": "T-80B",
+      "note": "/ Object 219R (1978): This model had a new turret with improved composite armour, laser rangefinder, new fire-control system, new autoloader and missile launcher system capable of firing 9M112-1 Kobra antitank guided missile through the…"
+    },
+    {
+      "name": "T-80BV",
+      "note": "(1985): T-80BV (model 1985) is a T-80B upgraded with Kontakt-1 ERA on turret and hull."
+    },
+    {
+      "name": "Object 219A",
+      "note": "Early T-80U (Object 219AS) variant."
+    },
+    {
+      "name": "T-80U /",
+      "note": "Object 219AS (1985): Further development with a better turret, Kontakt-5 explosive reactive armour, improved gunner's sight."
+    },
+    {
+      "name": "T-80UD Bereza",
+      "note": "(1987): Ukrainian diesel version with 1,000 hp 6TD engine and remote-controlled antiaircraft machine gun."
+    },
+    {
+      "name": "T-80UK",
+      "note": "Commander version equipped with Shtora-1 APS, thermal imaging night sight TO1-PO2T (detection range, target classification range = 6,400; 4,600 meters at night), new atmospheric parameter sensor, R-163U and R-163K radio stations, TNA-4…"
+    },
+    {
+      "name": "T-80UE",
+      "note": "Export version similar to T-80UK version, with Shtora-1 APS and other improvements, no orders received."
+    },
+    {
+      "name": "T-80UE-1",
+      "note": "Not to be confused with the attempted export version T-80UE, this version is made by mating the T-80UD turret with the T-80BV hull (with some improvements to bring the hull to T-80U level, such as Kontakt-5 ERA.) Along with installation…"
+    },
+    {
+      "name": "T-80UM",
+      "note": "(1995): Russian version, with the new Buran thermal imaging sight in place of the Luna IR."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1975–2001",
+      "text": "Production period."
+    },
+    {
+      "date": "1976",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "1993 Russian constitutional crisis",
+      "years": "1993",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "First Chechen War",
+      "years": "1994–1996",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Yemeni Civil War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "CYP",
+      "role": "operator"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    },
+    {
+      "iso3": "BLR",
+      "role": "former"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "former"
+    },
+    {
+      "iso3": "UZB",
+      "role": "former"
+    },
+    {
+      "iso3": "YEM",
+      "role": "former"
+    },
+    {
+      "iso3": "KOR",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The T-80 is a main battle tank (MBT) that was designed and manufactured in the former Soviet Union and manufactured in Russia. The T-80 is based on the T-64, while incorporating features from the later T-72 and changing the engine to a gas turbine. When it entered service in 1976, it was the first production tank to be powered solely by turbine.",
+    "The chief designer of the T-80 was Soviet engineer Nikolay Popov. The T-80U was last produced in 2001 in a factory in Omsk, Russia. In 2023, the CEO of Uralvagonzavod announced that production would restart."
+  ],
+  "imageAlt": "T-80 — T-80BVM"
+}

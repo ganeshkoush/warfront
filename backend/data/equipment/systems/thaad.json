@@ -1,0 +1,77 @@
+{
+  "slug": "thaad",
+  "name": "THAAD",
+  "domain": "systems",
+  "category": "Missile defence",
+  "country": "United States",
+  "manufacturer": "Lockheed Martin Missiles and Fire Control",
+  "year": 2008,
+  "milestone": "Entered service 2008",
+  "image": "thaad",
+  "summary": "An American system designed to intercept ballistic missiles in their final phase of flight.",
+  "significance": "THAAD destroys targets by direct impact rather than with an explosive warhead, an approach known as hit-to-kill.",
+  "specs": [
+    {
+      "label": "Introduced",
+      "value": "2008",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Developer",
+      "value": "Lockheed",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Terminal High Altitude Area Defense",
+      "url": "https://en.wikipedia.org/wiki/Terminal_High_Altitude_Area_Defense",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "THAAD-USArmy-MovedthrughC-17.jpg",
+  "milestones": [
+    {
+      "date": "2008",
+      "text": "Production begins."
+    },
+    {
+      "date": "2008",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "JOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Army; Andersen Air Force Base"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "Terminal High Altitude Area Defense (THAAD), formerly Theater High Altitude Area Defense, is an American anti-ballistic missile defense system, deployed since 2008, designed to intercept and destroy short-, medium-, and intermediate-range ballistic missiles in their terminal phase (descent or reentry). The THAAD interceptor carries no warhead, instead relying on its kinetic energy of impact to destroy the incoming missile. THAAD was developed after the experience of Iraq's Scud missile attacks during the Gulf War in 1991.",
+    "THAAD has an operational range of 200 km. Each battery consists of six transporter erector launcher trucks with eight launch tubes each, 48 interceptors, one AN/TPY-2 transportable radar, three control stations, and a crew of 90 soldiers. The control stations connect to the US C2BMC communications system, integrating THAAD into a layered air defense architecture alongside the longer-range Ground-Based Interceptor, the similar-range Aegis Ballistic Missile Defense System, and shorter-range MIM-104 Patriot."
+  ],
+  "imageAlt": "THAAD — THAAD-USArmy-MovedthrughC-17"
+}

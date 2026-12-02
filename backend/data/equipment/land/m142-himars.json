@@ -1,0 +1,195 @@
+{
+  "slug": "m142-himars",
+  "name": "M142 HIMARS",
+  "domain": "land",
+  "category": "Artillery",
+  "country": "United States",
+  "manufacturer": "Lockheed Martin Missiles and Fire Control",
+  "year": 2005,
+  "milestone": "Entered service 2005",
+  "image": "m142-himars",
+  "summary": "An American wheeled rocket-artillery launcher carried on a medium tactical truck.",
+  "significance": "HIMARS carries half the load of the tracked M270 on a lighter, air-transportable wheeled vehicle.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 (commander, second in command, driver)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "13.5 t (14.9 short tons) (GVW); 16.2 t (17.9 short tons) (combat weight)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.94 m (22.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.44 m (8.01 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.18 m (10.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "94 km/h (58.4 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "750; (as of November 2025)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Caterpillar 3116 ATAAC; 6.6-litre diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2005",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — M142 HIMARS",
+      "url": "https://en.wikipedia.org/wiki/M142_HIMARS",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "Fire_support_training_140313-A-DM872-123.jpg",
+  "milestones": [
+    {
+      "date": "2003–2013",
+      "text": "Production period."
+    },
+    {
+      "date": "2005",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Syrian Civil War",
+      "years": "2011–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "War in Iraq",
+      "years": "2013–2017",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "2026 Iran war",
+      "years": "2026",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "AUS",
+      "role": "operator"
+    },
+    {
+      "iso3": "EST",
+      "role": "operator"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator",
+      "notes": "Royal Jordanian Army"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator"
+    },
+    {
+      "iso3": "SGP",
+      "role": "operator",
+      "notes": "Singapore Army"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Army; 10th Army Corps"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Army"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Army; Army National Guard; Oklahoma Army National Guard"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The M142 High Mobility Artillery Rocket System (HIMARS) is a light multiple rocket launcher developed in the late 1990s for the United States Army and mounted on a standard U.S. Army Family of Medium Tactical Vehicles (FMTV) M1140 truck frame.",
+    "The HIMARS carries one pod with either six Guided Multiple Launch Rocket System (GMLRS) rockets or one Army Tactical Missile System (ATACMS) missile. It is based on the U.S. Army's FMTV five-ton truck, and is capable of launching all rockets in the Multiple Launch Rocket System Family of Munitions. HIMARS ammunition pods are interchangeable with the M270 MLRS. It has a single pod, as opposed to the standard two for the M270 and its variants."
+  ],
+  "imageAlt": "M142 HIMARS — Fire support training 140313-A-DM872-123"
+}

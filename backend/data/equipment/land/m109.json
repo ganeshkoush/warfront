@@ -1,0 +1,317 @@
+{
+  "slug": "m109",
+  "name": "M109 howitzer",
+  "domain": "land",
+  "category": "Artillery",
+  "country": "United States",
+  "manufacturer": "Cadillac",
+  "year": 1963,
+  "milestone": "Entered service 1963",
+  "image": "m109",
+  "summary": "An American tracked self-propelled 155 mm howitzer.",
+  "significance": "Repeatedly upgraded since the 1960s, the M109 became the most widely used self-propelled howitzer in the West.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "6 (commander, driver, gunner, 3 loaders); M109A6–A7: 4 (commander, driver, gunner, loader)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "M109A1/A2/A3/A4/A5: empty weight of 52,000 lbs (23.6 metric tons) and combat weight of 55,000 lbs (24.95 metric tons) M109A6: non-combat weight of 56,400 lbs (25.6 metric tons) and combat weight…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "M109: hull length of 20.3 ft and length with gun forward of 30 ft M109A1/A2/A3/A4/A5/A6/A7: hull length of 20.3 ft, length with gun forward of 32 ft",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.15 m (10 ft 4 in)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.25 m (10 ft 8 in)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "35 mph (56 km/h); M109A7: 38 mph (61 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "M109: Detroit Diesel 8V71T 8-cylinder water-cooled turbocharged diesel engine 390 hp @ 2,300 rpm; M109A1–A4: Detroit Diesel 8V71T 8-cylinder water-cooled supercharged diesel engine 405 hp @ 2.300…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1963",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — M109 howitzer",
+      "url": "https://en.wikipedia.org/wiki/M109_howitzer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "Kings_of_battle_keep_the_fire;_1-9_FA_fires_its_last_rounds_140910-A-CW513-046.jpg",
+  "milestones": [
+    {
+      "date": "1963",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Vietnam War",
+      "years": "1955–1975",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Yom Kippur War",
+      "years": "1973",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Iran–Iraq War",
+      "years": "1980–1988",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "1982 Lebanon war",
+      "years": "1982",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "South Lebanon conflict",
+      "years": "1985–2000",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Iraq War",
+      "years": "2003–2011",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "2014 Israel–Gaza conflict",
+      "years": "2014",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "War in Iraq",
+      "years": "2013–2017",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DJI",
+      "role": "operator"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator"
+    },
+    {
+      "iso3": "LBN",
+      "role": "operator"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator"
+    },
+    {
+      "iso3": "PER",
+      "role": "operator"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator",
+      "notes": "Marine Infantry"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "AUT",
+      "role": "operator"
+    },
+    {
+      "iso3": "BHR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ISR",
+      "role": "operator"
+    },
+    {
+      "iso3": "LVA",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary"
+    },
+    {
+      "iso3": "CHE",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Army; Marine Corps"
+    },
+    {
+      "iso3": "ETH",
+      "role": "former"
+    },
+    {
+      "iso3": "LBY",
+      "role": "former"
+    },
+    {
+      "iso3": "BEL",
+      "role": "former"
+    },
+    {
+      "iso3": "DNK",
+      "role": "former"
+    },
+    {
+      "iso3": "DEU",
+      "role": "former"
+    },
+    {
+      "iso3": "ITA",
+      "role": "former"
+    },
+    {
+      "iso3": "NLD",
+      "role": "former"
+    },
+    {
+      "iso3": "NOR",
+      "role": "former"
+    },
+    {
+      "iso3": "GBR",
+      "role": "former"
+    },
+    {
+      "iso3": "CAN",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The M109, is an American 155 mm turreted self-propelled howitzer, first introduced in the early 1960s to replace the M44 and M52. It has been upgraded a number of times, most recently to the M109A7. The M109 family is the most common Western indirect-fire support weapon of maneuver brigades of armored and mechanized infantry divisions.",
+    "The British Army replaced its M109s with the AS-90. Several European armed forces have or are currently replacing older M109s with the German PzH 2000. Upgrades to the M109 were introduced by the U.S. (see variants) and by Switzerland (KAWEST)."
+  ],
+  "imageAlt": "M109 howitzer — Kings of battle keep the fire; 1-9 FA fires its last rounds 140910-A-CW513-046"
+}

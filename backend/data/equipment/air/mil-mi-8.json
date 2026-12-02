@@ -629,5 +629,12 @@
     "The Mil Mi-8 (NATO reporting name: Hip) is a family of medium twin-turbine helicopters, originally designed by the Soviet Central Aerohydrodynamic Institute (TsAGI) in the 1960s and introduced into the Soviet Air Force in 1968. Russian production of the aircraft model continues. In addition to its most common role as a transport helicopter, the Mi-8 is used as an airborne command post, armed gunship, and reconnaissance platform.",
     "The Mi-8 is the world's most-produced helicopter, with over 17,000 units used by over 50 countries. As of 2015, when combined with the related Mil Mi-17, the two helicopters are the third most common operational military aircraft in the world."
   ],
-  "imageAlt": "Mil Mi-8 — Mil Mi-8P, Baltic Airlines (cropped)"
+  "imageAlt": "Mil Mi-8 — Mil Mi-8P, Baltic Airlines (cropped)",
+  "images": [
+    {
+      "key": "mil-mi-8-g1",
+      "commons": "Миль Ми-8-9-17-18-19-171-172 94620, Нежин RP130465.jpg",
+      "alt": "Mil Mi-8 — Миль Ми-8-9-17-18-19-171-172 94620, Нежин RP130465"
+    }
+  ]
 }

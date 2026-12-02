@@ -189,5 +189,12 @@
     "The Eurofighter Typhoon is a European multinational twin-engine, supersonic, canard delta wing, multirole fighter. The Typhoon was designed originally as an air-superiority fighter and is manufactured by a consortium of Airbus, BAE Systems and Leonardo that conducts the majority of the project through a joint holding company, Eurofighter Jagdflugzeug GmbH. The NATO Eurofighter and Tornado Management Agency, representing the UK, Germany, Italy and Spain, manages the project and is the prime customer.",
     "The aircraft's development began in 1983 with the Future European Fighter Aircraft programme, a multinational collaboration among the UK, Germany, France, Italy and Spain. Previously, Germany, Italy and the UK had jointly developed and deployed the Panavia Tornado combat aircraft and desired to collaborate on a new project with additional participating EU nations. However, disagreements over design authority and operational requirements led France to leave the consortium to develop the Dassault Rafale independently."
   ],
-  "imageAlt": "Eurofighter Typhoon — RAF Eurofighter EF-2000 Typhoon F2 Lofting-1"
+  "imageAlt": "Eurofighter Typhoon — RAF Eurofighter EF-2000 Typhoon F2 Lofting-1",
+  "images": [
+    {
+      "key": "eurofighter-typhoon-g1",
+      "commons": "Royal Air Force Eurofighter Typhoon FGR4 MOD 45160576.jpg",
+      "alt": "RAF Typhoon FGR4 ZK356 shows its delta wing, July 2016."
+    }
+  ]
 }

@@ -293,5 +293,12 @@
     "The Sikorsky UH-60 Black Hawk is a four-blade, twin-engine, medium-lift military utility helicopter manufactured by Sikorsky Aircraft. Sikorsky submitted a design for the United States Army's Utility Tactical Transport Aircraft System (UTTAS) competition in 1972. The Army designated the prototype as the YUH-60A and selected the Black Hawk as the winner of the program in 1976, after a fly-off competition with the Boeing Vertol YUH-61.",
     "Named after the Sauk leader Black Hawk, the UH-60A entered service with the U.S. Army in 1979, to replace the Bell UH-1 Iroquois as the Army's tactical transport helicopter. This was followed by the fielding of electronic warfare and special operations variants of the Black Hawk. Improved UH-60L and UH-60M utility variants have also been developed."
   ],
-  "imageAlt": "UH-60 Black Hawk — National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy"
+  "imageAlt": "UH-60 Black Hawk — National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy",
+  "images": [
+    {
+      "key": "sikorsky-uh-60-black-hawk-g1",
+      "commons": "Sikorsky YUH-60A and Boeing Vertol YUH-61A flyoff.jpg",
+      "alt": "The flyoff competition in the mid-1970s between the Sikorsky YUH-60A (in front) and Boeing Vertol YUH-61A prototypes"
+    }
+  ]
 }

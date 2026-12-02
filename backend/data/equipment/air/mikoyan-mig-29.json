@@ -1,0 +1,352 @@
+{
+  "slug": "mikoyan-mig-29",
+  "name": "Mikoyan MiG-29",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Soviet Union",
+  "manufacturer": "Mikoyan",
+  "year": 1983,
+  "milestone": "Entered service Aug 1983",
+  "image": "mikoyan-mig-29",
+  "summary": "A Soviet twin-engine fighter designed for air superiority over the battlefield.",
+  "significance": "Built in large numbers and exported to dozens of countries, the MiG-29 became one of the most widely used fighters of the late Cold War and after.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "17.3 m (56.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "11.4 m (37.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "4.73 m (15.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "38 m² (409 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "11,000 kg (24,251 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "18,000 kg (39,683 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "700-900",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "2,100 km (1,305 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "18,000 m (59,055 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "330 m/s (64,960 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "2,450 km/h (1,522 mph); 2.3+",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "3,500 kg (7,716 lb) internal",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Klimov RD-33 afterburning turbofan engines, 49.4 kN (11,110 lbf) each; 81.6 kN (18,340 lbf) with afterburner",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1983",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Mikoyan MiG-29",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    },
+    {
+      "label": "Wikipedia — List of Mikoyan MiG-29 operators",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mikoyan_MiG-29_operators",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "VVS_100th_IMG_0691_(7727464290)_(cropped).jpg",
+  "variants": [
+    {
+      "name": "Original Soviet variants",
+      "note": "MiG-29 (Product 9.12) 'Fulcrum-A'"
+    },
+    {
+      "name": "Upgraded variants based on original airframe",
+      "note": "MiG-29S (Product 9.12S)"
+    },
+    {
+      "name": "MiG-29SM+",
+      "note": "The MiG-29SM+ is a significantly improved version of the Serbian airforce MiG-29SE/SM fighter jet."
+    },
+    {
+      "name": "Second-generation variants with modified airframe",
+      "note": "MiG-29M / MiG-33 (Product 9.15)"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "6 Oct 1977",
+      "text": "First flight."
+    },
+    {
+      "date": "1981–2019",
+      "text": "Production period."
+    },
+    {
+      "date": "Aug 1983",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "BGD",
+      "role": "operator",
+      "notes": "Bangladesh Air Force"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator",
+      "notes": "Belarusian Air Force"
+    },
+    {
+      "iso3": "BGR",
+      "role": "operator",
+      "notes": "Bulgarian Air Force"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Indian Air Force; Indian Naval Air Arm"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator",
+      "notes": "Libyan National Army"
+    },
+    {
+      "iso3": "MNG",
+      "role": "operator",
+      "notes": "Mongolian Air Force"
+    },
+    {
+      "iso3": "MMR",
+      "role": "operator",
+      "notes": "Myanmar Air Force"
+    },
+    {
+      "iso3": "PRK",
+      "role": "operator",
+      "notes": "North Korean Air Force"
+    },
+    {
+      "iso3": "PER",
+      "role": "operator",
+      "notes": "Peruvian Air Force"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator",
+      "notes": "Polish Air Force"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary",
+      "notes": "Russian Naval Aviation; Russian Air Force"
+    },
+    {
+      "iso3": "SRB",
+      "role": "operator",
+      "notes": "Serbian Air Force and Air Defence; Serbian Air Force"
+    },
+    {
+      "iso3": "SDN",
+      "role": "operator",
+      "notes": "Sudanese Air Force"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator",
+      "notes": "Turkmen Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator",
+      "notes": "Ukrainian Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "operator"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    },
+    {
+      "iso3": "TCD",
+      "role": "former",
+      "notes": "Chadian Air Force"
+    },
+    {
+      "iso3": "CUB",
+      "role": "former",
+      "notes": "Cuban Air Force; Czechoslovak Air Force"
+    },
+    {
+      "iso3": "CZE",
+      "role": "former",
+      "notes": "Czech Air Force"
+    },
+    {
+      "iso3": "ERI",
+      "role": "former",
+      "notes": "Eritrean Air Force; Air Forces of the National People's Army"
+    },
+    {
+      "iso3": "DEU",
+      "role": "former",
+      "notes": "German Air Force"
+    },
+    {
+      "iso3": "HUN",
+      "role": "former",
+      "notes": "Hungarian Air Force; Iraqi Air Force; Israeli Air Force"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "former"
+    },
+    {
+      "iso3": "MYS",
+      "role": "former",
+      "notes": "Royal Malaysian Air Force"
+    },
+    {
+      "iso3": "MDA",
+      "role": "former",
+      "notes": "Moldovan Air Force"
+    },
+    {
+      "iso3": "ROU",
+      "role": "former",
+      "notes": "Romanian Air Force; Air Force of Serbia and Montenegro"
+    },
+    {
+      "iso3": "SVK",
+      "role": "former"
+    },
+    {
+      "iso3": "SYR",
+      "role": "former",
+      "notes": "Syrian Air Force"
+    },
+    {
+      "iso3": "YEM",
+      "role": "operator",
+      "notes": "Yemeni Air Force; Yugoslav Air Force"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (List of Mikoyan MiG-29 operators), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Mikoyan MiG-29 (NATO reporting name: Fulcrum) is a twin-engine fighter aircraft designed in the Soviet Union. Developed by the Mikoyan design bureau as an air superiority fighter during the 1970s, the MiG-29, along with the larger Sukhoi Su-27, was developed to counter U.S. fighters such as the McDonnell Douglas F-15 Eagle and the General Dynamics F-16 Fighting Falcon. The MiG-29 entered service with the Soviet Air Forces in 1983.",
+    "While originally oriented towards combat against any enemy aircraft, many MiG-29s have been furnished as multirole fighters capable of performing a number of different operations, and are commonly outfitted to use a range of air-to-surface armaments and precision munitions. The MiG-29 has been manufactured in several major variants, including the multirole Mikoyan MiG-29M and the navalised Mikoyan MiG-29K; the most advanced member of the family to date is the Mikoyan MiG-35. Later models frequently feature improved engines, glass cockpits with HOTAS (\"hands-on-throttle-and-stick\")-compatible flight controls, modern radar and infrared search and track (IRST) sensors, and considerably increased fuel capacity; some aircraft have also been equipped for aerial refueling."
+  ],
+  "imageAlt": "Mikoyan MiG-29 — VVS 100th IMG 0691 (7727464290) (cropped)"
+}

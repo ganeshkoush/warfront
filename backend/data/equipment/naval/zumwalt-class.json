@@ -1,0 +1,102 @@
+{
+  "slug": "zumwalt-class",
+  "name": "Zumwalt-class destroyer",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "United States",
+  "manufacturer": "Bath Iron Works",
+  "year": 2016,
+  "milestone": "Lead ship commissioned 15 Oct 2016",
+  "image": "zumwalt-class",
+  "summary": "A class of three large US Navy destroyers with an angular, low-signature hull.",
+  "significance": "The Zumwalt programme was cut from a planned 32 ships to three as costs rose, and the ships are being given a new role.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "15,907 t (15,656 long tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "186 m (610 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "24.6 m (80.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "8.41 m (27.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "2 × propellers driven by electric motors; Total: 78 MW",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "147 +28 in air detachment",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "AN/SPY-3 Multi-Function Radar (MFR) (X band active electronically scanned array)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 × MH-60R helicopter; 3 × MQ-8 Fire Scout VT-UAVs",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Zumwalt-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Zumwalt-class_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "USS_Zumwalt_(DDG_1000).jpg",
+  "operators": [
+    {
+      "iso3": "USA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Zumwalt-class destroyer is a class of three United States Navy large guided-missile destroyers designed as multi-mission stealth ships with a focus on land attack. The class was designed with a primary role of naval gunfire support and secondary roles of surface warfare and anti-aircraft warfare. The class design emerged from the DD-21 \"land attack destroyer\" program as \"DD(X)\" and was intended to take the role of battleships in meeting a congressional mandate for naval fire support.",
+    "The ships are classed as destroyers, but they are now the largest surface combatants in the US Navy, much larger than any other active destroyers or cruisers. The vessels' distinctive appearance results from the design requirement for a low radar cross-section (RCS). The Zumwalt class has a wave-piercing tumblehome hull form whose sides slope inward above the waterline, dramatically reducing RCS by returning much less energy than a conventional flare hull form."
+  ],
+  "imageAlt": "Zumwalt-class destroyer — USS Zumwalt (DDG 1000)"
+}

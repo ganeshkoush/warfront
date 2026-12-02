@@ -1,0 +1,111 @@
+{
+  "slug": "c1-ariete",
+  "name": "C1 Ariete",
+  "domain": "land",
+  "category": "Main battle tank",
+  "country": "Italy",
+  "manufacturer": "Consorzio Iveco Oto Melara (CIO), a consortium formed by Iveco and OTO Melara",
+  "year": 1995,
+  "milestone": "Entered service 1995",
+  "image": "c1-ariete",
+  "summary": "The main battle tank of the Italian Army.",
+  "significance": "Ariete was developed by an Italian industrial consortium and has been the Italian Army's principal tank since the 1990s.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "54 t (59.5 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "9.52 m (31.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.61 m (11.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.45 m (8.04 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "65 km/h (40.4 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "200",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Fiat MTCA 12V diesel 25.8 litre",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1995",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — C1 Ariete",
+      "url": "https://en.wikipedia.org/wiki/C1_Ariete",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "ITA"
+  ],
+  "imageCommons": "Italian_Army_-_Ariete_C2_main_battle_tank_during_acceptance_trials_03.jpg",
+  "milestones": [
+    {
+      "date": "1995",
+      "text": "Enters service."
+    },
+    {
+      "date": "1995–2002",
+      "text": "Production period."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ITA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The C1 Ariete is a 3rd generation main battle tank of the Italian Army, developed by Consorzio Iveco Oto Melara (CIO), a consortium formed by Iveco and OTO Melara. The chassis and engine were produced by Iveco, while the turret and fire-control system were supplied by OTO Melara. The vehicle carries the latest optical and digital-imaging and fire-control systems, enabling it to fight day and night and to fire on the move."
+  ],
+  "imageAlt": "C1 Ariete — Italian Army - Ariete C2 main battle tank during acceptance trials 03"
+}

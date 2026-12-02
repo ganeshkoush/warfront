@@ -21,7 +21,7 @@ const manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8'));
 async function download(url, dest) {
   if (fs.existsSync(dest) && fs.statSync(dest).size > 0) return 'cached';
   for (let attempt = 0; attempt < 6; attempt++) {
-    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(90000) });
     if (res.ok) {
       const type = res.headers.get('content-type') || '';
       if (!type.startsWith('image/')) throw new Error(`Not an image (${type}): ${url}`);
@@ -45,7 +45,8 @@ for (const [id, im] of Object.entries(manifest)) {
     const urlFile = path.join(CACHE, `${id}.url`);
     // Re-download if the source image for this id has changed.
     if (fs.existsSync(urlFile) && fs.readFileSync(urlFile, 'utf8') !== im.src) fs.rmSync(raw, { force: true });
-    const status = await download(im.src, raw);
+    // Commons throttles full-size originals hardest; fall back to its 960px thumbnail when they are refused.
+    const status = await download(im.src, raw).catch((err) => (im.srcSmall && im.srcSmall !== im.src ? download(im.srcSmall, raw) : Promise.reject(err)));
     fs.writeFileSync(urlFile, im.src);
     // Content hash in the filename: safe to cache forever, never stale after a swap.
     const hash = crypto.createHash('sha1').update(fs.readFileSync(raw)).digest('hex').slice(0, 8);

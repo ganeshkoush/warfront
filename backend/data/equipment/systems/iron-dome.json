@@ -31,5 +31,12 @@
     "The Iron Dome is an Israeli mobile all-weather air defense system, developed by Rafael Advanced Defense Systems and Israel Aerospace Industries. The system is designed to intercept and destroy short-range rockets and artillery shells fired from distances of 4 to(-) away and whose trajectory would take them to an Israeli populated area. From 2011 to 2021, the United States contributed a total of US$1.6 billion to the Iron Dome defense system, with another US$1 billion approved by the US Congress in 2022.",
     "Iron Dome was declared operational and initially deployed on 27 March 2011 near Beersheba. On 7 April 2011, the system successfully intercepted a rocket launched from Gaza for the first time. On 10 March 2012, The Jerusalem Post reported that the system shot down 90% of rockets launched from Gaza that would have landed in populated areas."
   ],
-  "imageAlt": "Iron Dome — IDF Iron Dome 2021"
+  "imageAlt": "Iron Dome — IDF Iron Dome 2021",
+  "images": [
+    {
+      "key": "iron-dome-g1",
+      "commons": "Iron Dome radar.jpg",
+      "alt": "The EL/M-2084 active electronically scanned array scaled down derivative radar of the Iron Dome"
+    }
+  ]
 }

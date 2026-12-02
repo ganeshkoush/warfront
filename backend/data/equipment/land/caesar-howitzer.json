@@ -1,0 +1,205 @@
+{
+  "slug": "caesar-howitzer",
+  "name": "CAESAR self-propelled howitzer",
+  "domain": "land",
+  "category": "Artillery",
+  "country": "France",
+  "manufacturer": "KNDS France",
+  "year": 2008,
+  "milestone": "Entered service 2008",
+  "image": "caesar-howitzer",
+  "summary": "A French 155 mm howitzer mounted on a wheeled truck chassis.",
+  "significance": "CAESAR reflects the trend towards lighter, truck-mounted artillery that can move quickly between firing positions.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "5–6 (3, emergency)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "Mk1 (Sherpa 5 6×6): 17.7 t (19.5 short tons); Mk1 (Tatra 815-7 8×8): 28.7 to 30.2 t; Mk2 (6×6): < 26.7 t (29.4 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "Mk1 (Sherpa 5 6×6): 10 m (32.8 ft); Mk1 (Tatra 817 8×8): 10 m (32.8 ft); Mk2 (6×6): 10 m (32.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "Mk1 (Sherpa 5 6×6): 2.55 m (8.37 ft); Mk1 (Tatra 817 8×8): 2.8 m (9.19 ft); Mk2 (6×6): 2.55 m (8.37 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "Mk1 (Sherpa 5 6×6): 3.7 m (12.1 ft); Mk1 (Tatra 817 8×8): 3.1 m (10.2 ft); Mk2 (6×6): 3.6 m (11.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "On-road: 100 km/h (62.1 mph); Off-road: 50 km/h (31.1 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2008",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — CAESAR self-propelled howitzer",
+      "url": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "FRA"
+  ],
+  "imageCommons": "Artillerisystemet_Caesar_8X8_155_mm_Haubits_ved_Danish_Air_Show.jpg",
+  "variants": [
+    {
+      "name": "CAESAR 6×6 Mark I",
+      "note": "The CAESAR is a wheeled, 155 mm 52-caliber self-propelled howitzer."
+    },
+    {
+      "name": "CAESAR 8×8",
+      "note": "The CAESAR 8×8 uses a modified Tatra 817 8x8 chassis, allowing a higher degree of mobility."
+    },
+    {
+      "name": "CAESAR 6×6 Mark II",
+      "note": "In February 2022, Nexter was awarded an initial €600 million contract by the French defence procurement agency (the DGA) for the development and acquisition of the CAESAR 6×6 Mark II new generation artillery system."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2004",
+      "text": "Production begins."
+    },
+    {
+      "date": "2008",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Battle of Mosul",
+      "years": "2016–2017",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russian invasion of Ukraine",
+      "years": "2022–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ARM",
+      "role": "operator"
+    },
+    {
+      "iso3": "BEL",
+      "role": "operator"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator"
+    },
+    {
+      "iso3": "CZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "EST",
+      "role": "operator"
+    },
+    {
+      "iso3": "FRA",
+      "role": "primary",
+      "notes": "French Army"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator",
+      "notes": "Indonesian Army"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator"
+    },
+    {
+      "iso3": "MYS",
+      "role": "operator"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator",
+      "notes": "Royal Moroccan Army"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Saudi Arabian National Guard"
+    },
+    {
+      "iso3": "SVN",
+      "role": "operator"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Camion Équipé d'un Système d'Artillerie (English: \"Truck equipped with an artillery system\") or CAESAR is a French 155 mm, 52-caliber self-propelled gun that can fire 39/52 caliber NATO-standard shells. It is installed on a 6×6 or 8×8 truck chassis. Equipped with an autonomous weapon network incorporating an inertial navigation system and ballistic computer, the CAESAR can accurately strike targets more than 40 km (24.9 mi) away using \"Extended Range, Full Bore\" (ERFB) ammunition with base bleed, and targets over 55 km (34.2 mi) away using rocket-assisted or smart ammunition.",
+    "The CAESAR was developed by the French defence contractor GIAT Industries (now KNDS France), and has been exported to various countries. Units manufactured for the French Army use a 6×6 Renault Sherpa 5 chassis, while some export customers have opted for systems integrated on a 6×6 Unimog U2450L or 8×8 Tatra 817 chassis."
+  ],
+  "imageAlt": "CAESAR self-propelled howitzer — Artillerisystemet Caesar 8X8 155 mm Haubits ved Danish Air Show"
+}

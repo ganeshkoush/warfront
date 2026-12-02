@@ -1,0 +1,341 @@
+{
+  "slug": "ilyushin-il-76",
+  "name": "Ilyushin Il-76",
+  "domain": "air",
+  "category": "Transport",
+  "country": "Soviet Union",
+  "manufacturer": "Tashkent Aviation Production Association (formerly)",
+  "year": 1974,
+  "milestone": "Entered service Jun 1974",
+  "image": "ilyushin-il-76",
+  "summary": "A four-engine strategic airlifter designed to operate from short and unprepared airstrips.",
+  "significance": "The Il-76 has been the main heavy transport of the Soviet and Russian air forces and is also used as the basis of tanker and airborne-warning aircraft.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "5",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "46.6 m (153 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "50.5 m (166 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "14.4 m (47.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "300 m² (3,229 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "92,500 kg (203,927 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "210,000 kg (462,970 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "750-800",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "9,700 km (6,027 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "12,200 m (40,026 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × Aviadvigatel PS-90A-76 turbofans, 157 kN (35,273 lbf) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1974",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Ilyushin Il-76",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-76",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    },
+    {
+      "label": "Wikipedia — List of Ilyushin Il-76 operators",
+      "url": "https://en.wikipedia.org/wiki/List_of_Ilyushin_Il-76_operators",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Il-76MD-90A_RF-78653.jpg",
+  "variants": [
+    {
+      "name": "Prototypes and developmental variants",
+      "note": "Il-76TD-90/Il-76MD-90: Engine upgrades to Perm PS-90s."
+    },
+    {
+      "name": "Special purpose/research variants",
+      "note": "Il-76LL: With reinforced wing (at least 3 aircraft) to be used as test-bed airplane for engine prototypes flight testing in Gromov Flight Research Institute."
+    },
+    {
+      "name": "Military variants",
+      "note": "Il-76D: ('D' for \"Desantnyi\", Десантный – \"paratrooper transport\") has a gun turret in the tail for defensive purposes."
+    },
+    {
+      "name": "Civil variants",
+      "note": "Il-76MGA: Initial commercial freighter (two prototypes and 12 production) equipped with Soloviev D-30 turbofan engines."
+    },
+    {
+      "name": "Foreign variants",
+      "note": "Beriev A-50E/I: For the Indian Air Force."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator",
+      "notes": "Algerian Air Force"
+    },
+    {
+      "iso3": "AGO",
+      "role": "operator",
+      "notes": "National Air Force of Angola"
+    },
+    {
+      "iso3": "ARM",
+      "role": "operator",
+      "notes": "Armenian Air Force"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator",
+      "notes": "Air Force and Air Defence Forces of Belarus"
+    },
+    {
+      "iso3": "CHN",
+      "role": "operator",
+      "notes": "People's Liberation Army Air Force"
+    },
+    {
+      "iso3": "COD",
+      "role": "operator",
+      "notes": "Air Force of the Democratic Republic of the Congo"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "GNQ",
+      "role": "operator",
+      "notes": "Equatorial Guinea National Guard"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator",
+      "notes": "Islamic Republic of Iran Air Force; Islamic Revolutionary Guards Corps Aerospace Force"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator",
+      "notes": "Royal Jordanian Air Force"
+    },
+    {
+      "iso3": "PRK",
+      "role": "operator",
+      "notes": "Korean People's Army Air Force"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary",
+      "notes": "Pulkovo Aviation Enterprise; Tesis Aviation Enterprise"
+    },
+    {
+      "iso3": "SDN",
+      "role": "operator",
+      "notes": "Sudanese Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator",
+      "notes": "Ukrainian Air Force; 25th Transport Aviation Brigade; 409th Aircraft Refueling Aviation Regiment"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator",
+      "notes": "Iraqi Air Force"
+    },
+    {
+      "iso3": "LBY",
+      "role": "former",
+      "notes": "Libyan Air Force"
+    },
+    {
+      "iso3": "SYR",
+      "role": "former",
+      "notes": "Syrian Arab Air Force; Syrian Air Force"
+    },
+    {
+      "iso3": "YEM",
+      "role": "operator",
+      "notes": "Yemeni Air Force"
+    },
+    {
+      "iso3": "ZWE",
+      "role": "former",
+      "notes": "Air Force of Zimbabwe"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "KGZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "Phoenix Aviation"
+    },
+    {
+      "iso3": "USA",
+      "role": "operator"
+    },
+    {
+      "iso3": "BHR",
+      "role": "former"
+    },
+    {
+      "iso3": "BFA",
+      "role": "operator"
+    },
+    {
+      "iso3": "KHM",
+      "role": "former"
+    },
+    {
+      "iso3": "IDN",
+      "role": "former"
+    },
+    {
+      "iso3": "CUB",
+      "role": "former"
+    },
+    {
+      "iso3": "GEO",
+      "role": "former"
+    },
+    {
+      "iso3": "HUN",
+      "role": "former"
+    },
+    {
+      "iso3": "LAO",
+      "role": "former"
+    },
+    {
+      "iso3": "LVA",
+      "role": "former"
+    },
+    {
+      "iso3": "MLI",
+      "role": "operator",
+      "notes": "Malian Air Force"
+    },
+    {
+      "iso3": "MDA",
+      "role": "former"
+    },
+    {
+      "iso3": "SRB",
+      "role": "former"
+    },
+    {
+      "iso3": "SLE",
+      "role": "former"
+    },
+    {
+      "iso3": "COG",
+      "role": "operator"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "Pakistan Air Force"
+    },
+    {
+      "iso3": "MWI",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (List of Ilyushin Il-76 operators), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Ilyushin Il-76 (NATO reporting name: Candid) is a multi-purpose, fixed-wing, four-engine turbofan strategic airlifter designed by the Soviet Union's Ilyushin design bureau as a commercial freighter in 1967, to replace the Antonov An-12. It was developed to deliver heavy machinery to remote and poorly served areas. Military versions of the Il-76 have been widely used in Europe, Asia and Africa, including use as an aerial refueling tanker and command center.",
+    "The Il-76 has seen extensive service as a commercial freighter for ramp-delivered cargo, especially for outsized or heavy items that cannot be carried by other means. It has also been used as an emergency response transport for civilian evacuations as well as for humanitarian aid and disaster relief around the world. Due to its ability to operate from unpaved runways, it has been useful in undeveloped areas."
+  ],
+  "imageAlt": "Ilyushin Il-76 — Il-76MD-90A RF-78653"
+}

@@ -169,8 +169,14 @@ async function info(files, width) {
     const u =
       `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=${width}&titles=` +
       encodeURIComponent(chunk.map((f) => 'File:' + f).join('|'));
-    const res = await fetch(u, { headers: { 'User-Agent': UA } });
-    const text = await res.text();
+    let res, text;
+    for (let attempt = 1; ; attempt++) {
+      // Commons rate-limits bursts: back off and retry a few times before giving up.
+      res = await fetch(u, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60000) }).catch(() => ({ status: 0, text: async () => '' }));
+      text = await res.text();
+      if (text.startsWith('{') || attempt >= 6) break;
+      await sleep(15000 * attempt);
+    }
     if (!text.startsWith('{')) throw new Error(`Commons API ${res.status}: ${text.slice(0, 120)}`);
     const r = JSON.parse(text);
     for (const p of Object.values(r.query.pages)) out[norm(p.title.slice(5))] = p.imageinfo?.[0];
@@ -210,7 +216,7 @@ for (const [id, f] of Object.entries(FILES)) {
 }
 for (const [id, im] of Object.entries(images)) {
   for (const u of new Set([im.src, im.srcSmall])) {
-    const r = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': UA } });
+    const r = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) }).catch(() => ({ ok: false, status: 'timeout' }));
     if (!r.ok) bad.push(`${id} ${r.status} ${u}`);
     await sleep(120);
   }

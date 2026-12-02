@@ -38,5 +38,12 @@
     "Stuxnet is a malicious computer worm first uncovered on 17 June 2010 and thought to have been in development since at least 2005. Stuxnet targets supervisory control and data acquisition (SCADA) systems and is believed to be responsible for causing substantial damage to the Iran nuclear program after it was first installed on a computer at the Natanz Nuclear Facility in 2009. Although neither the United States nor Israel has openly admitted responsibility, multiple independent news organizations claim Stuxnet to be a cyberweapon built jointly by the two countries in a collaborative effort known as Operation Olympic Games.",
     "Stuxnet specifically targets programmable logic controllers (PLCs), which allow the automation of electromechanical processes such as those used to control machinery and industrial processes including gas centrifuges for separating nuclear material. Exploiting four zero-day flaws in the systems, Stuxnet functions by targeting machines using the Microsoft Windows operating system and networks, then seeking out Siemens Step7 software. Stuxnet reportedly compromised Iranian PLCs, collecting information on industrial systems and causing the fast-spinning centrifuges to tear themselves apart."
   ],
-  "imageAlt": "Cyber defence — BLACK SKIES 22- STARCOM debuts new cyber warfare exercise (7426228)"
+  "imageAlt": "Cyber defence — BLACK SKIES 22- STARCOM debuts new cyber warfare exercise (7426228)",
+  "images": [
+    {
+      "key": "cyber-defence-g1",
+      "commons": "S7300.JPG",
+      "alt": "Siemens Simatic S7-300 PLC CPU with three I/O modules attached"
+    }
+  ]
 }

@@ -1,0 +1,186 @@
+{
+  "slug": "mim-104-patriot",
+  "name": "MIM-104 Patriot",
+  "domain": "systems",
+  "category": "Missile defence",
+  "country": "United States",
+  "manufacturer": "Raytheon, Lockheed Martin, and Boeing",
+  "year": 1981,
+  "milestone": "Entered service 1981",
+  "image": "mim-104-patriot",
+  "summary": "An American long-range surface-to-air missile system used against aircraft and ballistic missiles.",
+  "significance": "Patriot became widely known during the 1991 Gulf War and has since been adopted by many countries.",
+  "specs": [
+    {
+      "label": "Introduced",
+      "value": "1981",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Developer",
+      "value": "Raytheon, Hughes, and RCA",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — MIM-104 Patriot",
+      "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+  "variants": [
+    {
+      "name": "MIM-104A",
+      "note": "Patriot was first introduced with a single missile type: the MIM-104A. This was the initial \"Standard\" missile, still known as \"Standard\" today."
+    },
+    {
+      "name": "MIM-104B (PAC-1)",
+      "note": "Patriot Advanced Capability (PAC-1), known today as the PAC-1 upgrade, was a software-only upgrade."
+    },
+    {
+      "name": "MIM-104C (PAC-2)",
+      "note": "In the late 1980s, tests began to indicate that, although Patriot was certainly capable of intercepting inbound ballistic missiles, it was questionable whether the MIM-104A/B missile was capable of destroying them reliably."
+    },
+    {
+      "name": "MIM-104D (PAC-2/GEM)",
+      "note": "There were more upgrades to PAC-2 systems throughout the 1990s and into the 21st century, mostly centering on software."
+    },
+    {
+      "name": "MIM-104E (PAC-2/GEM+)",
+      "note": "Just prior to OIF, it was decided to further upgrade the GEM and PAC-2 missiles."
+    },
+    {
+      "name": "MIM-104F (PAC-3 CRI)",
+      "note": "The PAC-3 upgrade is a significant upgrade to nearly every aspect of the system."
+    },
+    {
+      "name": "PAC-3 MSE",
+      "note": "Lockheed Martin Missiles and Fire Control is the prime contractor on the PAC-3 Missile Segment Enhancement upgrade (MSE) to the Patriot air defense system which will make the missile more agile and extend its range by up to 50%."
+    },
+    {
+      "name": "PAC-3 ACE",
+      "note": "In July 2026, Lockheed Martin announced the lower-cost PAC-3 Adapted Capability Effector (ACE) missile, with initial ⁠production planned for 2028."
+    },
+    {
+      "name": "SkyCeptor (PAAC-4)",
+      "note": "In August 2013, Raytheon and Rafael Advanced Defense Systems announced plans for Patriot Advanced Affordable Capability-4 (PAAC-4), which would integrate the Stunner interceptor from the jointly-funded David's Sling program with Patriot…"
+    },
+    {
+      "name": "Upgrades",
+      "note": "PAC-3 system upgrades continue under the International Engineering Services Program (IESP) which includes all countries that rely on the Patriot for integrated air and missile defense – as of 2022, the United States of America, The…"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1969",
+      "text": "Design work."
+    },
+    {
+      "date": "1976",
+      "text": "Production begins."
+    },
+    {
+      "date": "1981",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "EGY",
+      "role": "operator"
+    },
+    {
+      "iso3": "DEU",
+      "role": "operator"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator",
+      "notes": "Hellenic Air Force"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Air Self-Defense Force"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator",
+      "notes": "Royal Jordanian Air Force"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator",
+      "notes": "Kuwait Air Force"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator",
+      "notes": "Royal Netherlands Army"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator",
+      "notes": "Qatar Emiri Air Force"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator",
+      "notes": "Romanian Air Force"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Republic of Korea Air Force"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator",
+      "notes": "Spanish Army"
+    },
+    {
+      "iso3": "SWE",
+      "role": "operator",
+      "notes": "Swedish Army; Republic of China Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator",
+      "notes": "Ukrainian Air Force"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Army"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Army"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The MIM-104 Patriot is a mobile interceptor missile surface-to-air missile (SAM) system, the primary such system used by the United States Army and several allied states. It is manufactured by the U.S. defense contractor Raytheon and derives its name from the radar component of the weapon system. The AN/MPQ-53 at the heart of the system is known as the \"Phased Array Tracking Radar to Intercept on Target\", which is a backronym for \"Patriot\". In 1984, the Patriot system began to replace the Nike Hercules system as the U.S. Army's primary high to medium air defense (HIMAD) system and the MIM-23 Hawk system as the U.S. Army's medium tactical air defense system.",
+    "Patriot uses an advanced aerial interceptor missile and high-performance radar systems. Patriot was developed at Redstone Arsenal in Huntsville, Alabama, which had previously developed the Safeguard ABM system and its component Spartan and hypersonic Sprint missiles. The symbol for Patriot is a drawing of a Revolutionary War–era minuteman."
+  ],
+  "imageAlt": "MIM-104 Patriot — U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey"
+}

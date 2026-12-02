@@ -253,7 +253,13 @@
   "origin": [
     "USA"
   ],
-  "images": [],
+  "images": [
+    {
+      "key": "f-16-fighting-falcon-g1",
+      "commons": "YF-16 and YF-17 in flight.jpg",
+      "alt": "Two jet aircraft flying together over mountain range and cloud"
+    }
+  ],
   "quantities": [
     {
       "kind": "number_built",

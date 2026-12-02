@@ -121,5 +121,12 @@
     "HMS Dreadnought was a Royal Navy battleship, the design of which revolutionised naval power. The ship's entry into service in 1906 represented such an advance in naval technology that her name came to be associated with an entire generation of battleships, the dreadnoughts, as well as the class of ships named after her. Likewise, the generation of ships she made obsolete became known as pre-dreadnoughts.",
     "Dreadnought was the first battleship of her era to have a uniform main battery, rather than having a few large guns complemented by a heavy secondary armament of smaller guns. She was also the first capital ship to be powered by steam turbines, making her the fastest battleship in the world at the time of her completion. Her launch helped spark a naval arms race as navies around the world, particularly the Imperial German Navy, rushed to match it in the build-up to the First World War."
   ],
-  "imageAlt": "HMS Dreadnought (1906) — HMS Dreadnought 1906 H61017"
+  "imageAlt": "HMS Dreadnought (1906) — HMS Dreadnought 1906 H61017",
+  "images": [
+    {
+      "key": "hms-dreadnought-1906-g1",
+      "commons": "HMSDreadnought gunsLOCBain17494.jpg",
+      "alt": "HMS Dreadnought (1906) — HMSDreadnought gunsLOCBain17494"
+    }
+  ]
 }

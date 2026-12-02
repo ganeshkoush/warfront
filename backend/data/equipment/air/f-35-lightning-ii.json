@@ -221,5 +221,12 @@
     "The Lockheed Martin F-35 Lightning II is an American family of single-seat, single-engine, supersonic stealth strike fighters. A multirole combat aircraft designed for air superiority and strike missions, it also has electronic warfare and intelligence, surveillance, and reconnaissance capabilities. Lockheed Martin is the prime contractor, with partners Northrop Grumman and BAE Systems.",
     "The aircraft descends from the Lockheed Martin X-35, which in 2001 beat the Boeing X-32 to win the Joint Strike Fighter program, to replace the F-16 Fighting Falcon, F/A-18 Hornet, the McDonnell Douglas AV-8B Harrier II, and others. Development was primarily funded by the United States, with additional funding from select NATO members and Australia; Turkey was removed from the program in 2019. the US operates all three main variants; both F-35As and F-35Bs are operated by Italy and Japan; F-35As are operated by Australia, Belgium, Denmark, Netherlands, Norway, Poland, and South Korea; and F-35Bs are operated by the United Kingdom. Israel operates its own F-35I variant."
   ],
-  "imageAlt": "F-35 Lightning II — F-35A flight (cropped)"
+  "imageAlt": "F-35 Lightning II — F-35A flight (cropped)",
+  "images": [
+    {
+      "key": "f-35-lightning-ii-g1",
+      "commons": "X-35B Edwards.jpg",
+      "alt": "X-35B flying over Edwards Air Force Base"
+    }
+  ]
 }

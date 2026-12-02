@@ -1,0 +1,118 @@
+{
+  "slug": "warrior-ifv",
+  "name": "Warrior tracked armoured vehicle",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "United Kingdom",
+  "manufacturer": "GKN Sankey/BAE Systems",
+  "year": 1987,
+  "milestone": "Entered service 1987",
+  "image": "warrior-ifv",
+  "summary": "A British tracked infantry fighting vehicle in service since the late 1980s.",
+  "significance": "Warrior carried British infantry in the Gulf War, the Balkans, Iraq and Afghanistan.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 (commander, gunner, driver) + 7 troops or full section 10 troops",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "25.4 t (28 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.3 m (20.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.03 m (9.94 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.8 m (9.19 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "46mph (75 km/h) on road, 31mph (50 km/h) off road",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "1,043 (total) (as of 1995)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Perkins V-8 Condor Diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1987",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Warrior tracked armoured vehicle",
+      "url": "https://en.wikipedia.org/wiki/Warrior_tracked_armoured_vehicle",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "GBR"
+  ],
+  "imageCommons": "Warrior_Infantry_Fighting_Vehicle.jpg",
+  "milestones": [
+    {
+      "date": "1986",
+      "text": "Production begins."
+    },
+    {
+      "date": "1987",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "GBR",
+      "role": "primary",
+      "notes": "British Army"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator",
+      "notes": "Kuwaiti Army"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The FV510 Warrior tracked vehicle family is a series of British armoured vehicles, originally developed to replace FV430 series armoured vehicles. The Warrior started life as the MCV-80, \"Mechanised Combat Vehicle for the 1980s\". One of the requirements of the new vehicle was a top speed able to keep up with the projected new MBT, the MBT-80 later cancelled and replaced by what became the Challenger 1 which the FV432 armoured personnel carrier could not. The project was begun in 1972; GKN Defence won the production contract in 1984 and the Warrior was accepted for service with the British Army in November 1984.",
+    "The first production vehicle was handed over to the Army in May 1987 to 1st Battalion Grenadier Guards, and from 1988 to 1990 four more armoured infantry battalions in the British Army of the Rhine were converted to the new vehicle. A total of 789 FV510 and variants were manufactured for the British Army and 254 of a modified version (Desert Warrior) were produced for the Kuwaiti Army."
+  ],
+  "imageAlt": "Warrior tracked armoured vehicle — Warrior Infantry Fighting Vehicle"
+}

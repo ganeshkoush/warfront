@@ -1,0 +1,142 @@
+{
+  "slug": "rooikat",
+  "name": "Rooikat",
+  "domain": "land",
+  "category": "Armoured car",
+  "country": "South Africa",
+  "manufacturer": "—",
+  "year": 1987,
+  "milestone": "Entered service 1987",
+  "image": "rooikat",
+  "summary": "A South African eight-wheeled armoured reconnaissance vehicle.",
+  "significance": "Rooikat was shaped by South African experience with long-range mobile operations across open terrain.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "4",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "28 t (30.9 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "7.1 m (23.3 ft); 8.2 m (26.9 ft) with gun forward",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.9 m (9.51 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.6 m (8.53 ft) turret roof",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "Road: 120 km/h (75 mph); Off-road: 60 km/h (37 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "10-cylinder water-cooled diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1987",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Rooikat",
+      "url": "https://en.wikipedia.org/wiki/Rooikat",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "ZAF"
+  ],
+  "imageCommons": "Rooikat_(5047111228).jpg",
+  "variants": [
+    {
+      "name": "Rooikat 105",
+      "note": "In 1990 an upgrade and redesign programme was started by Reumech OMC to customize the Rooikat for the international market, and by 1994 the development of a Rooikat 105 prototype with a 105mm rifled gun was completed."
+    },
+    {
+      "name": "ZA-35",
+      "note": "The Rooikat ZA-35 Self-Propelled Anti-Aircraft Gun (SPAAG) version was developed by ARMSCOR in the early 90s."
+    },
+    {
+      "name": "ZA-HVM",
+      "note": "The ZA-HVM was based on the same chassis as the Rooikat, and was intended to be used together with the ZA-35."
+    },
+    {
+      "name": "Rooikat 35/ZT-3",
+      "note": "A prototype Rooikat 35 was also developed with a new turret to incorporate the ZT3 Ingwe anti-tank missiles and It used a 35mm autocannon, it did not enter production."
+    },
+    {
+      "name": "Rooikat LCT-30/ZT3",
+      "note": "The Rooikat LCT-30 uses the same turret as the Badger IFV parring it with ZT-3 ATGMs."
+    },
+    {
+      "name": "Rooikat 120",
+      "note": "Was a advanced proposed Rooikat variant that never got past testing phase, it was planned to use the GT-12 cannon which would be able to use NATO standard ammunition, have a unmanned turret, autoloader, a 7.62mm Co-axial Machine Gun and…"
+    },
+    {
+      "name": "Rooikat Medium Turret Technology Demonstrator (MTTD)",
+      "note": "The MTTD is one of the most advanced Rooikat Variants acting as a testbed for new technologies, its turret houses a GT-7 cannon but has also tested the GT-8 LIW 105mm Cannon before, it can also house a 120mm cannon called the GT-12 and…"
+    },
+    {
+      "name": "Rooikat conventional vehicle electric drive technology demonstrator (CVED)",
+      "note": "One Rooikat was turned into a conventional vehicle electric drive technology demonstrator (CVED) and displayed at AAD2006 in Cape Town in September of that year."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1982",
+      "text": "Design work."
+    },
+    {
+      "date": "1987",
+      "text": "Enters service."
+    },
+    {
+      "date": "1987–2020",
+      "text": "Production period."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ZAF",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Rooikat (Afrikaans for Caracal;) is a South African armoured reconnaissance vehicle equipped with a stabilised 76 mm (2.99 in) high velocity gun for organic anti-tank and fire support purposes. The Rooikat's main armament is the GT-4 which was built with the Oto Melara 76 naval gun as its basis, to which it is nearly identical in terms of technical performance and statistics. The Rooikat can also fire the same ammunition as the naval gun, albeit modified with new percussion primers in the shells."
+  ],
+  "imageAlt": "Rooikat — Rooikat (5047111228)"
+}

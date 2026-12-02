@@ -180,5 +180,12 @@
     "The T-90 is a third-generation Russian main battle tank developed from, and designed to replace the T-72. It uses a 125mm 2A46 smoothbore main gun, the 1A45T fire-control system, an upgraded engine, and gunner's thermal sight. Standard protective measures include a blend of steel and composite armour, smoke grenade dischargers, Kontakt-5 explosive reactive armour (ERA) and the Shtora infrared anti-tank guided missile (ATGM) jamming system.",
     "The T-90 was designed and built by Uralvagonzavod, in Nizhny Tagil, Russia. It entered service with the Russian army in 1992. The tank allegedly first saw combat in the 1999 war in Dagestan, with Russian Ground Forces."
   ],
-  "imageAlt": "T-90 — T-90M"
+  "imageAlt": "T-90 — T-90M",
+  "images": [
+    {
+      "key": "t-90-g1",
+      "commons": "T-90 snorkel.jpg",
+      "alt": "An early series T-90 with cast turret during a military exercise in Russia, demonstrating deep fording"
+    }
+  ]
 }

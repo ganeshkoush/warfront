@@ -1,0 +1,210 @@
+{
+  "slug": "f-15-eagle",
+  "name": "McDonnell Douglas F-15 Eagle",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "United States",
+  "manufacturer": "McDonnell Douglas",
+  "year": 1976,
+  "milestone": "Entered service 9 Jan 1976",
+  "image": "f-15-eagle",
+  "summary": "A twin-engine, all-weather air-superiority fighter designed for the US Air Force.",
+  "significance": "Shaped by lessons from air combat over Vietnam, the F-15 combined a powerful radar with high thrust and agility; later versions such as the F-15E and F-15EX added long-range strike roles.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "1",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "19.2 m (63 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "12.8 m (42 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "5.49 m (18 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "56.5 m² (608 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "13,154 kg (29,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "30,844 kg (68,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "586 nmi (1,085 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,000 nmi (5,556 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "19,812 m (65,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "341 m/s (67,050 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "2.5, 2,655 km/h (1,650 mph) at altitude; Mach 1.2, 800 kn (1,482 km/h) at sea level",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "6,103 kg (13,455 lb) internal, or 11,499 kg (25,350 lb) with 3× 600 U.S. gal external tanks",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Pratt & Whitney F100-PW-220 afterburning turbofans, 64.9 kN (14,590 lbf) each; 106 kN (23,770 lbf) with afterburner",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1976",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — McDonnell Douglas F-15 Eagle",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    },
+    {
+      "label": "Wikipedia — List of McDonnell Douglas F-15 Eagle operators",
+      "url": "https://en.wikipedia.org/wiki/List_of_McDonnell_Douglas_F-15_Eagle_operators",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "F-15C_Eagle_from_the_44th_Fighter_Squadron_flies_during_a_routine_training_exercise_April_15,_2019.jpg",
+  "variants": [
+    {
+      "name": "Strike Eagle derivatives",
+      "note": "F-15E Strike Eagle"
+    },
+    {
+      "name": "Prototypes",
+      "note": "Twelve prototypes were built and used for trials by the F-15 Joint Test Force at Edwards Air Force Base using McDonnell Douglas and United States Air Force personnel."
+    },
+    {
+      "name": "Research and test",
+      "note": "F-15 Streak Eagle (AF Ser. No.72-0119)"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1972–1997",
+      "text": "Production period."
+    },
+    {
+      "date": "27 Jul 1972",
+      "text": "First flight."
+    },
+    {
+      "date": "9 Jan 1976",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ISR",
+      "role": "operator",
+      "notes": "Israeli Air Force"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Air Self-Defense Force"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Royal Saudi Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; Eglin Air Force Base; Kingsley Field Air National Guard Base"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Republic of Korea Air Force"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (List of McDonnell Douglas F-15 Eagle operators), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The McDonnell Douglas F-15 Eagle is an American twin-engine, all-weather fighter aircraft designed by McDonnell Douglas (now part of Boeing). Following reviews of proposals, the United States Air Force (USAF) selected McDonnell Douglas's design in 1969 to meet the service's need for a dedicated air superiority fighter. The Eagle took its maiden flight in July 1972, and entered service in 1976.",
+    "The Eagle has been exported to several countries, including Israel, Japan, and Saudi Arabia. Although the F-15 was originally envisioned as a pure air superiority fighter, its design included a secondary ground-attack capability that was largely unused. It proved flexible enough that an improved all-weather strike derivative, the F-15E Strike Eagle, was later developed."
+  ],
+  "imageAlt": "McDonnell Douglas F-15 Eagle — F-15C Eagle from the 44th Fighter Squadron flies during a routine training exercise April 15, 2019"
+}

@@ -182,5 +182,12 @@
     "The McDonnell Douglas/Boeing C-17 Globemaster III is a large military transport aircraft developed for the United States Air Force (USAF) during the 1980s and the early 1990s by McDonnell Douglas. The C-17 carries forward the name of two previous piston-engined military cargo aircraft, the Douglas C-74 Globemaster and the Douglas C-124 Globemaster II.",
     "The C-17 is based upon the YC-15, a smaller prototype airlifter designed during the 1970s. It was designed to replace the Lockheed C-141 Starlifter, and also fulfill some of the duties of the Lockheed C-5 Galaxy. The redesigned airlifter differs from the YC-15 in that it is larger and has swept wings and more powerful engines."
   ],
-  "imageAlt": "C-17 Globemaster III — C-17 test sortie"
+  "imageAlt": "C-17 Globemaster III — C-17 test sortie",
+  "images": [
+    {
+      "key": "boeing-c-17-globemaster-iii-g1",
+      "commons": "Yc15-1 072.jpg",
+      "alt": "Top view of cargo aircraft in-flight, trailed by a fighter chase aircraft. Under each un-swept wing are two engines suspended forward ahead the leading edge."
+    }
+  ]
 }

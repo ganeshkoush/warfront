@@ -121,5 +121,12 @@
     "The Type 99 or ZTZ-99 is a Chinese third generation main battle tank (MBT). The vehicle was a replacement for the aging Type 88 introduced in the late 1980s. The Type 99 MBT was China's first mass-produced third-generation main battle tank.",
     "The Type 99 is based on the Soviet T-72 chassis. The tank entered People's Liberation Army (PLA) service in 2001. The People's Liberation Army Ground Force (PLAGF) is the sole operator of the Type 99."
   ],
-  "imageAlt": "Type 99 — ZTZ-99A tank front 20170902"
+  "imageAlt": "Type 99 — ZTZ-99A tank front 20170902",
+  "images": [
+    {
+      "key": "type-99-tank-g1",
+      "commons": "ZTZ-99A tank 20170919.jpg",
+      "alt": "Type 99A's frontal armor packs"
+    }
+  ]
 }

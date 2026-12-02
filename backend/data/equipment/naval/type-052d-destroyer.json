@@ -1,0 +1,122 @@
+{
+  "slug": "type-052d-destroyer",
+  "name": "Type 052D destroyer",
+  "domain": "naval",
+  "category": "Destroyer",
+  "country": "China",
+  "manufacturer": "Jiangnan Shipyard",
+  "year": 2012,
+  "milestone": "Construction began 2012",
+  "image": "type-052d-destroyer",
+  "summary": "A class of Chinese guided-missile destroyers with phased-array radar and vertical launch cells.",
+  "significance": "Built in large numbers, the Type 052D became a mainstay of the Chinese navy's modern surface fleet.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "Type 052D: 7,500 tons (full load); Type 052DL: 7,700 tons (full load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "Type 052D: 156 m (512 ft) - 157 m (515 ft); Type 052DL: 162 m (531 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "Type 052D: 17 m (55.8 ft) - 18 m (59.1 ft); Type 052DL: 17.2 m (56.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "Type 052D: 6 m (19.7 ft); Type 052DL: 6.2 m (20.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODOG; 2 × QC-280 gas turbines; 2 × diesels",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "4,500 nmi (8,334 km) at 15 kn (27.8 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "280",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Type 346A multifunction 3D AESA radar; Type 518 or Type 517B air search radar; Type 364 surface search radar; Type 366 over-the-horizon (OTP) radar; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "Type 052D: Harbin Z-9 helicopter; Type 052DL: Harbin Z-20 helicopter",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "35 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Type 052D destroyer",
+      "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ],
+  "imageCommons": "PLANS_Guiyang_(DDG-119)_20200428.jpg",
+  "milestones": [
+    {
+      "date": "2012",
+      "text": "Construction of the class begins."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "CHN",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Type 052D destroyer (NATO/OSD reporting name: Luyang III-class destroyer) is a class of guided-missile destroyers in the Chinese People's Liberation Army Navy (PLAN), and currently one of the most numerous principal surface combatant classes in service of the PLAN Surface Force. The initial variant of the ship class is known as Type 052D and extended flight deck variant is known as Type 052DL.",
+    "The Type 052D is a larger variant of the Type 052C, and has flat-paneled active electronically scanned array (AESA) radar, The Type 052D uses a canister-type (instead of 052C's revolver-type) vertical launching system (VLS), which is not limited to surface-to-air missiles, making it China's first dedicated multi-purpose VLS-equipped destroyer."
+  ],
+  "imageAlt": "Type 052D destroyer — PLANS Guiyang (DDG-119) 20200428"
+}

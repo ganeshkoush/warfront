@@ -1,0 +1,108 @@
+{
+  "slug": "namer",
+  "name": "Namer",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "Israel",
+  "manufacturer": "IDF Ordnance (assembler)",
+  "year": 2008,
+  "milestone": "Entered service 2008",
+  "image": "namer",
+  "summary": "A heavily protected Israeli infantry fighting vehicle built on a Merkava tank chassis.",
+  "significance": "Namer reflects an Israeli design choice to give infantry carriers protection close to that of a main battle tank.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3 (commander, driver, RCWS operator) + 9 troops",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "60+ tonnes",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "85.2 km/h (52.9 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "Up to 290 are currently operational; 531 in total planned to be produced by 2027",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "895 kW (1,200 hp) turbocharged diesel engine",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2008",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Namer",
+      "url": "https://en.wikipedia.org/wiki/Namer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "ISR"
+  ],
+  "imageCommons": "Trophy_on_NAMER_AFV.jpg",
+  "milestones": [
+    {
+      "date": "2008",
+      "text": "Production begins."
+    },
+    {
+      "date": "2008",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Gaza War",
+      "years": "2008–2009",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "2026 Lebanon War",
+      "years": "2026",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ISR",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "Namer (; meaning \"leopard,\" and also a syllabic abbreviation of \"Nagmash\" (APC) and \"Merkava\") is an Israeli armoured personnel carrier based on a Merkava Mark IV tank chassis. Namer was developed by and is being assembled by the Israeli Ordnance Corps. It has entered service in limited numbers with the Israel Defense Forces since the end of 2008."
+  ],
+  "imageAlt": "Namer — Trophy on NAMER AFV"
+}

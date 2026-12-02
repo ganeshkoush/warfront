@@ -123,5 +123,12 @@
     "The Type 212A is a class of diesel-electric attack submarine developed by Howaldtswerke-Deutsche Werft AG (HDW) for the German Navy, and the Italian Navy where it is known as the Todaro class. It features diesel propulsion and an additional air-independent propulsion (AIP) system using proton-exchange membrane (PEM) compressed hydrogen fuel cells from Siemens Energy. The submarines can operate at high speed on diesel power or switch to the AIP system for silent slow cruising, staying submerged for up to three weeks with little exhaust heat.",
     "The Type 212 is the first fuel cell propulsion system equipped submarine series."
   ],
-  "imageAlt": "Type 212 — 2019-05-02 - U31-S181 in der Eckernförder Bucht"
+  "imageAlt": "Type 212 — 2019-05-02 - U31-S181 in der Eckernförder Bucht",
+  "images": [
+    {
+      "key": "type-212-submarine-g1",
+      "commons": "U 34 in Fahrt.jpg",
+      "alt": "Type 212 — U 34 in Fahrt"
+    }
+  ]
 }

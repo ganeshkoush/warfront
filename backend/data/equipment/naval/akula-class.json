@@ -1,0 +1,144 @@
+{
+  "slug": "akula-class",
+  "name": "Akula-class submarine",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "Soviet Union",
+  "manufacturer": "Komsomolsk-on-Amur",
+  "year": 1983,
+  "milestone": "Construction began 1983",
+  "image": "akula-class",
+  "summary": "A class of Soviet and Russian nuclear-powered attack submarines.",
+  "significance": "The Akula class was noted in the West for being quieter than earlier Soviet submarines.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "surfaced; 8,140 tons Akula I and Akula I Improved; 8,450–8,470 tons Akula II and III; submerged; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "110 m (362 ft) for Akula I and Akula I Improved; 113 m (372 ft) for Akula II and Akula III",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "15.4 m (50.5 ft) for Akula I and Akula I Improved; 13.6 m (44.6 ft) for Akula II and Akula III",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "9.7 m (31.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "One OK-650B/OK-650M pressurised water reactor; 1 OK-7 steam turbine 32,065 kW (43,000 hp); 2 OK-2 Turbo generators producing 2 MW; 1 seven-bladed propeller; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "10 kn (18.5 km/h) surfaced; 28–35 kn (51.9–64.8 km/h) submerged",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "100 days",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "73 for Akula I & Improved, 62 (31 officers) for Akula II & III",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "MGK-540 active/passive suite; Flank arrays; Pelamida towed array sonar; MG-70 mine detection sonar",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Test depth",
+      "value": "480 m (1,575 ft) test depth for Akula I and Akula I Improved; 520 m (1,706 ft) for Akula II and III; 600 m (1,969 ft) maximum operating depth",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "20 planned, 15 completed",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Akula-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Akula-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Akula_class_submarine.JPG",
+  "variants": [
+    {
+      "name": "Project 971 (Akula I)",
+      "note": "Of the seven original Akulas, only three are known to still be in service."
+    },
+    {
+      "name": "Project 971 and 971I (Improved Akula I)",
+      "note": "The six Akulas of this class are all thought to be in service."
+    },
+    {
+      "name": "Project 971U (Akula II)",
+      "note": "K-157 Vepr is the only completed Akula II (see the table below)."
+    },
+    {
+      "name": "Project 971M (Akula III)",
+      "note": "The K-335 Gepard is the 14th submarine of the class and the only completed Akula III (see the table below) built for the Russian Navy."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1983–1999",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Akula class, Soviet designation Project 971 Shchuka-B (NATO reporting name Akula) is a series of fourth generation nuclear-powered attack submarines (SSNs) first deployed by the Soviet Navy in 1986. There are four sub-classes or flights of Shchuka-B, consisting of the original seven Project 971 boats (codenamed Akula I), commissioned between 1984 and 1990; six Project 971Is (Improved Akulas), commissioned between 1991 and 2009; one Project 971U (Akula II), commissioned in 1995; and one Project 971M (Akula III), commissioned in 2001. The Russians call all of the submarines Shchuka-B, regardless of modifications.",
+    "Some confusion may exist as the name Akula (Russian: Акула, meaning 'shark' in Russian) was used by the Soviets for a different class of submarines, the Project 941, which is known in the West as the. The Project 971 was named Shchuka-B by the Soviets but given the designation Akula by the West after the name of the lead ship, K-284."
+  ],
+  "imageAlt": "Akula-class submarine — Akula class submarine"
+}

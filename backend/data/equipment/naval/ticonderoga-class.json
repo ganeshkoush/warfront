@@ -1,0 +1,52 @@
+{
+  "slug": "ticonderoga-class",
+  "name": "Ticonderoga-class cruiser",
+  "domain": "naval",
+  "category": "Cruiser",
+  "country": "United States",
+  "manufacturer": "Ingalls Shipbuilding",
+  "year": 1980,
+  "milestone": "Construction began 1980",
+  "image": "ticonderoga-class",
+  "summary": "A class of US Navy guided-missile cruisers, the first ships built with the Aegis combat system.",
+  "significance": "Ticonderoga cruisers provided air defence for carrier groups for decades and are being retired as newer ships take over.",
+  "specs": [
+    {
+      "label": "Ships",
+      "value": "27 completed, 5 active, 22 retired",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Ticonderoga-class cruiser",
+      "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "US_Navy_080923-N-2183K-024_The_guided-missile_cruiser_USS_Cape_St._George_(CG_71)_steams_in_the_Indian_Ocean_supporting_maritime_security_operations_in_the_U.S._5th_Fleet_area_of_responsibility.jpg",
+  "milestones": [
+    {
+      "date": "1980–1994",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Ticonderoga class of guided-missile cruisers is a class of warships of the United States Navy, first ordered and authorized in the 1978 fiscal year. It was originally planned as a class of destroyers, but the increased combat capability offered by the Aegis Combat System and the passive phased-array AN/SPY-1 radar, together with the capability of operating as a flagship, were used to justify the change of the classification from DDG (guided-missile destroyer) to CG (guided-missile cruiser) shortly before the keels were laid down for and.",
+    "Ticonderoga-class guided-missile cruisers are multirole warships. Their Mk 41 VLS can fire Tomahawk cruise missiles to strike land targets or antiaircraft SM-2MR/ERs for defense against aircraft or antiship missiles. Their LAMPS III helicopters, RUM-139 ASROCs, and sonar systems allow them to perform antisubmarine missions."
+  ],
+  "imageAlt": "Ticonderoga-class cruiser — US Navy 080923-N-2183K-024 The guided-missile cruiser USS Cape St. George (CG 71) steams in the Indian Ocean supporting maritime security operations in the U.S. 5th Fleet area of responsibility"
+}

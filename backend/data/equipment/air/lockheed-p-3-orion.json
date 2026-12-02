@@ -1,0 +1,261 @@
+{
+  "slug": "lockheed-p-3-orion",
+  "name": "Lockheed P-3 Orion",
+  "domain": "air",
+  "category": "Surveillance",
+  "country": "United States",
+  "manufacturer": "Lockheed",
+  "year": 1962,
+  "milestone": "Entered service Aug 1962",
+  "image": "lockheed-p-3-orion",
+  "summary": "A four-engine turboprop maritime patrol aircraft developed from the Lockheed Electra airliner.",
+  "significance": "The P-3 was the backbone of Western anti-submarine patrol during the Cold War and has been operated by many navies and air forces.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "11",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "35.4 m (116 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "30.2 m (99 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "10.1 m (33 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "121 m² (1,300 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "27,892 kg (61,491 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "61,235 kg (135,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "1,345 nmi (2,491 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "4,830 nmi (8,945 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "8,626 m (28,300 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "9.91 m/s (1,950 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "34,826 L (9,200 US gal) usable fuel in 5 wing and fuselage tanks; (28,350 kg (62,500 lb) maximum fuel weight); 420 L (111 US gal) usable oil in 4 tanks",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "17 hours 12 minutes at 4,572 m (15,000 ft) on two engines; 12 hours 20 minutes at 4,572 m (15,000 ft) on four engines",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × Allison T56-A-14 turboprop engines, 3,661 kW (4,910 shp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1962",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Lockheed P-3 Orion",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "P-3c_03l_(modified).jpg",
+  "variants": [
+    {
+      "name": "WP-3D",
+      "note": "Two P-3C aircraft as modified on the production line for NOAA weather research, including hurricane hunting."
+    },
+    {
+      "name": "EP-3E Aries",
+      "note": "10 P-3A and 2 EP-3B aircraft converted into ELINT aircraft."
+    },
+    {
+      "name": "EP-3E Aries II",
+      "note": "12 P-3C aircraft converted into ELINT aircraft."
+    },
+    {
+      "name": "AP-3C",
+      "note": "Royal Australian Air Force P-3C/W aircraft which have been extensively upgraded by L-3 Communications with new mission systems, including an Elta SAR/ISAR radar and a General Dynamics Canada acoustic processor system."
+    },
+    {
+      "name": "CP-140M Aurora",
+      "note": "Long-range maritime reconnaissance, anti-submarine warfare (ASW) aircraft for the Canadian Forces."
+    },
+    {
+      "name": "CP-140A Arcturus",
+      "note": "Three P-3s without ASW equipment for CP-140 Aurora crew training and various coastal patrol missions."
+    },
+    {
+      "name": "P-7",
+      "note": "proposed new-build and improved variant as a P-3 Orion replacement later canceled."
+    },
+    {
+      "name": "Orion 21",
+      "note": "proposed new-build and improved variant as a P-3 Orion replacement; lost to the Boeing P-8 Poseidon."
+    },
+    {
+      "name": "P-3K2",
+      "note": "Royal New Zealand Air Force Six P-3K2 aircraft which have been fully upgraded with totally new mission systems by L-3 Mission Integration Division, Greenville, Texas."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "Nov 1959",
+      "text": "First flight."
+    },
+    {
+      "date": "1961–1990",
+      "text": "Production period."
+    },
+    {
+      "date": "Aug 1962",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "ARG",
+      "role": "operator",
+      "notes": "Argentine Naval Aviation; Royal Norwegian Air Force"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator",
+      "notes": "Brazilian Air Force"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator",
+      "notes": "Chilean Navy"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Royal Canadian Air Force"
+    },
+    {
+      "iso3": "DEU",
+      "role": "operator",
+      "notes": "German Navy; Royal Netherlands Navy"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator",
+      "notes": "Hellenic Air Force; Hellenic Navy"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator",
+      "notes": "Islamic Republic of Iran Air Force"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Maritime Self-Defense Force"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator",
+      "notes": "Portuguese Air Force; Royal Netherlands Navy; German Navy"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Republic of Korea Navy"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Air Force; Republic of China Navy; United States Navy"
+    },
+    {
+      "iso3": "AUS",
+      "role": "former",
+      "notes": "Royal Australian Air Force; Imperial Iranian Air Force; Royal Netherlands Navy"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "Bureau of Customs and Border Protection; Office of Air and Marine; U.S. Customs and Border Protection"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Lockheed P-3 Orion is a four-engined, turboprop anti-submarine and maritime surveillance aircraft developed for the United States Navy and introduced in the 1960s. It is based on the L-188 Electra commercial airliner by Lockheed; it is easily distinguished from the Electra by its distinctive tail stinger or \"MAD\" boom, used for the magnetic anomaly detection (MAD) of submarines.",
+    "Over the years, the P-3 has seen numerous design developments, most notably in its electronics packages. Numerous navies and air forces around the world continue to use the type primarily for maritime patrol, reconnaissance, anti-surface warfare and anti-submarine warfare. A total of 757 P-3s have been built."
+  ],
+  "imageAlt": "Lockheed P-3 Orion — P-3c 03l (modified)"
+}

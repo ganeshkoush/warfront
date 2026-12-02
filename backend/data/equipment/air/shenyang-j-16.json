@@ -1,0 +1,149 @@
+{
+  "slug": "shenyang-j-16",
+  "name": "Shenyang J-16",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "China",
+  "manufacturer": "Shenyang Aircraft Corporation",
+  "year": 2015,
+  "milestone": "Entered service 2015",
+  "image": "shenyang-j-16",
+  "summary": "A Chinese two-seat multirole strike fighter based on the Su-30 layout.",
+  "significance": "The J-16 reflects China's development of the Flanker design with domestic radar, weapons and engines.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "21.9 m (71.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "14.7 m (48.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "6.36 m (20.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "62 m² (667 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "18,700 kg (41,226 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "35,000 kg (77,162 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "4,000 km (2,485 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "17,300 m (56,759 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "230 m/s (45,276 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "2,120 km/h (1,317 mph); Mach 2",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Shenyang WS-10B afterburning turbofans",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2015",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Shenyang J-16",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-16",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "CHN"
+  ],
+  "imageCommons": "J-16_at_CCAS2023_(20230724102737).jpg",
+  "variants": [
+    {
+      "name": "J-16D",
+      "note": "Electronic warfare variant."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2015",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "CHN",
+      "role": "primary",
+      "notes": "People's Liberation Army Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Shenyang J-16, also known as Qianlong (NATO reporting name: Flanker-N) is a Chinese all-weather 4.5 generation, tandem-seat, twin-engine, multirole strike fighter built by Shenyang Aircraft Corporation and operated by the People's Liberation Army Air Force (PLAAF). It is developed from the Shenyang J-11, the licensed production variant of the Russian Sukhoi Su-27. Its design is based on Su-30MKK."
+  ],
+  "imageAlt": "Shenyang J-16 — J-16 at CCAS2023 (20230724102737)"
+}

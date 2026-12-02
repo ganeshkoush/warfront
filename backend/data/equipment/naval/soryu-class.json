@@ -1,0 +1,115 @@
+{
+  "slug": "soryu-class",
+  "name": "Sōryū-class submarine",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "Japan",
+  "manufacturer": "Mitsubishi Heavy Industries",
+  "year": 2005,
+  "milestone": "Construction began 2005",
+  "image": "soryu-class",
+  "summary": "A class of Japanese diesel-electric attack submarines.",
+  "significance": "Later Sōryū boats were among the first operational submarines to use lithium-ion batteries.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "Surfaced: 2,900 t (3,197 short tons); Submerged: 4,200 t (4,630 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "84 m (276 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "9.1 m (29.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "8.5 m (27.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "1-shaft 2× Kawasaki 12V 25/25 SB-type diesel engines diesel-electric; 4× Kawasaki Kockums V4-275R Stirling engines - up to Shōryū; 2,908 kW (3,900 hp) surfaced; 5,966 kW (8,000 hp) submerged",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "Surfaced: 13 kn (24.1 km/h); Submerged: 20 kn (37 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "AIP endurance (est.): 6,100 nmi (11,297 km) at 6.5 kn (12 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "65 (9 officers, 56 enlisted)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "ZPS-6F surface/low-level air search radar; Hughes/Oki ZQQ-7 Sonar suite: 1× bow-array, 4× LF flank arrays and 1× Towed array sonar",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "12 planned, 12 completed, 12 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sōryū-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Sōryū-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "JPN"
+  ],
+  "imageCommons": "Hakuryu-130412-N-LS794-166.jpg",
+  "milestones": [
+    {
+      "date": "2005–2019",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "JPN",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Sōryū-class submarines (16SS) are diesel-electric attack submarines. The first boat in the class entered service with the Japan Maritime Self-Defense Force (JMSDF) in 2009. The design is an evolution of the, from which it can most easily be distinguished by its X-shaped stern combination diving planes and rudders.",
+    "The Sōryū class is Japan's first air-independent propulsion submarine class. From Sōryū to Shōryū are fitted with Kockums Naval Solutions Stirling engines license-built by Kawasaki Heavy Industries, allowing them to stay submerged for longer periods of time. The 11th submarine of the class, Ōryū, is the world's first lithium-ion battery submarine."
+  ],
+  "imageAlt": "Sōryū-class submarine — Hakuryu-130412-N-LS794-166"
+}

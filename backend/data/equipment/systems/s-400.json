@@ -1,0 +1,83 @@
+{
+  "slug": "s-400",
+  "name": "S-400 missile system",
+  "domain": "systems",
+  "category": "Missile defence",
+  "country": "Russia",
+  "manufacturer": "Fakel Machine-Building Design Bureau",
+  "year": 2007,
+  "milestone": "Entered service 2007",
+  "image": "s-400",
+  "summary": "A Russian long-range surface-to-air missile system.",
+  "significance": "The S-400 is a development of the S-300 family and has been exported to several countries.",
+  "specs": [
+    {
+      "label": "Introduced",
+      "value": "2007",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Developer",
+      "value": "Almaz-Antey",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — S-400 missile system",
+      "url": "https://en.wikipedia.org/wiki/S-400_missile_system",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "С-400_«Триумф».JPG",
+  "milestones": [
+    {
+      "date": "2007",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator",
+      "notes": "Belarusian Air Force"
+    },
+    {
+      "iso3": "CHN",
+      "role": "operator",
+      "notes": "People's Liberation Army Air Force"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Indian Air Force"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator",
+      "notes": "Turkish Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The S-400 Triumf ( – Triumf; translation: Triumph; NATO reporting name: SA-21 Growler), previously known as the S-300 PMU-3, is a mobile surface-to-air missile (SAM) system developed in the 1990s by Russia's NPO Almaz as an upgrade to the S-300 family of missiles. The S-400 was approved for service on 28 April 2007 and the first battalion of the systems assumed combat duty on 6 August 2007. Its longest-ranged interceptor missile, the 40N6, has a purported range of 400 km.",
+    "The S-400 has been deployed by Russia, including in Belarus and Syria, by China since 2018, by Turkey since 2019, and by India since 2021. The S-400 was deployed during Russian intervention in the Syrian civil war from 2015 until the fall of the Assad regime in 2024. China's People's Liberation Army Air Force purchased S-400 systems in 2014, receiving six batteries beginning in 2018, where its range has the potential to affect the Cross-Strait conflict and the Senkaku Islands dispute."
+  ],
+  "imageAlt": "S-400 missile system — С-400 «Триумф»"
+}

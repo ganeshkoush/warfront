@@ -282,5 +282,12 @@
     "The Leopard 2 is a third generation German main battle tank (MBT). Developed by Krauss-Maffei in the 1970s, the tank entered service in 1979 and replaced the earlier Leopard 1 as the main battle tank of the West German army. Various iterations of the Leopard 2 continue to be operated by the armed forces of Germany, as well as 13 other European countries, and several non-European countries, including Canada, Chile, Indonesia, and Singapore.",
     "There are two main development tranches of the Leopard 2. The first encompasses tanks produced up to the Leopard 2A4 standard and are characterised by their vertically faced turret armour. The second tranche, from Leopard 2A5 onwards, has an angled, arrow-shaped, turret appliqué armour, together with other improvements."
   ],
-  "imageAlt": "Leopard 2 — Leopard 2 A7V 313 Bad Frankenhausen 2024"
+  "imageAlt": "Leopard 2 — Leopard 2 A7V 313 Bad Frankenhausen 2024",
+  "images": [
+    {
+      "key": "leopard-2-g1",
+      "commons": "Leopard 2 Prototyp PT15 T02 105mm.jpg",
+      "alt": "A Leopard 2 PT15 with 105 mm smoothbore gun"
+    }
+  ]
 }

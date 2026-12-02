@@ -1,0 +1,122 @@
+{
+  "slug": "ohio-class",
+  "name": "Ohio-class submarine",
+  "domain": "naval",
+  "category": "Submarine",
+  "country": "United States",
+  "manufacturer": "General Dynamics Electric Boat",
+  "year": 1976,
+  "milestone": "Construction began 1976",
+  "image": "ohio-class",
+  "summary": "A class of large US nuclear-powered submarines, some carrying ballistic missiles and some converted to carry cruise missiles.",
+  "significance": "The Ohio class has formed the sea-based leg of the US strategic deterrent since the early 1980s.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "16,764 t (18,479 short tons) surfaced; 18,750 t (20,668 short tons) submerged",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "171 m (560 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "12.8 m (42 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "10.8 m (35.5 ft) maximum",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "1× S8G PWR nuclear reactor; 2× geared turbines; 26,100 kW (35,000 shp); 1x Fairbanks Morse auxiliary diesel; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "12 kn (22.2 km/h) surfaced; 20 kn (37 km/h) submerged (official); 25 kn (46.3 km/h) submerged (reported)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "Limited only by food supplies",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "15 officers, 140 enlisted",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "BQQ-6 passive bow-mounted array (which includes BQS-13 fire control array); BQR-19 navigation; TB-16 or BQR-23 towed array; BQR-25 conformal array; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Test depth",
+      "value": "+244 m (800 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "24 planned, 18 completed, 18 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Ohio-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Ohio-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "USA"
+  ],
+  "imageCommons": "USS_Michigan_(SSBN-727).jpg",
+  "milestones": [
+    {
+      "date": "1976–1997",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Ohio class of nuclear-powered submarines includes the United States Navy's 14 ballistic missile submarines (SSBNs) and its 4 cruise missile submarines (SSGNs). Each displacing 18,750 tons submerged, the Ohio-class boats are the largest submarines ever built for the U.S. Navy, the largest cruise missile submarines ever built, and are capable of carrying 24 Trident II ballistic missiles or 22 tubes with 7 BGM-109 Tomahawk cruise missiles apiece. They are also the third-largest submarines ever built, behind the Russian Navy's Soviet era 48,000-ton, the last of which was retired in 2023, and 24,000-ton.",
+    "Like their predecessors the and es, the Ohio-class SSBNs are part of the United States' nuclear-deterrent triad, along with U.S. Air Force strategic bombers and intercontinental ballistic missiles. The 14 SSBNs together carry about half of U.S. active strategic thermonuclear warheads. Although the Trident missiles have no preset targets when the submarines go on patrol, they can be given targets quickly, from the United States Strategic Command based in Nebraska, using secure and constant radio communications links, including very low frequency systems."
+  ],
+  "imageAlt": "Ohio-class submarine — USS Michigan (SSBN-727)"
+}

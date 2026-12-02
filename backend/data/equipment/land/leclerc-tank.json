@@ -126,5 +126,12 @@
     "The Leclerc is a third-generation French main battle tank developed and manufactured by KNDS France. It was named in honour of Marshal Philippe Leclerc de Hauteclocque, a commander of the Free French Forces, who led the 2nd Armoured Division in World War II.",
     "The Leclerc is in service with the French Army, Jordanian Army and the United Arab Emirates Army. In production since 1991, the Leclerc entered French service in 1992, replacing the AMX-30 as the country's main armoured platform. With production now complete, the French operate 222 Leclercs (with 184 more in storage, for a total of 406), while the United Arab Emirates (UAE) possesses 388."
   ],
-  "imageAlt": "Leclerc — Leclerc-openphotonet PICT6015"
+  "imageAlt": "Leclerc — Leclerc-openphotonet PICT6015",
+  "images": [
+    {
+      "key": "leclerc-tank-g1",
+      "commons": "Leclerc-IMG 1720.jpg",
+      "alt": "The gunner's position, looking down from the turret roof"
+    }
+  ]
 }

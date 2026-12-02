@@ -1,0 +1,70 @@
+{
+  "slug": "sukhoi-su-35",
+  "name": "Sukhoi Su-35",
+  "domain": "air",
+  "category": "Fighter",
+  "country": "Russia",
+  "manufacturer": "Sukhoi",
+  "year": 2014,
+  "milestone": "Entered service Feb 2014",
+  "image": "sukhoi-su-35",
+  "summary": "A Russian twin-engine air-superiority fighter developed from the Su-27.",
+  "significance": "The Su-35 adds thrust-vectoring engines and updated avionics to the Su-27 airframe and bridges the Flanker family and the Su-57.",
+  "specs": [
+    {
+      "label": "Entered service",
+      "value": "2014",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Sukhoi Su-35",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "imageCommons": "Russian_Air_Force,_RF-81719,_Sukhoi_Su-35S_(49581740157).jpg",
+  "milestones": [
+    {
+      "date": "1987–1995",
+      "text": "Production period."
+    },
+    {
+      "date": "28 Jun 1988",
+      "text": "First flight."
+    },
+    {
+      "date": "Feb 2014",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DZA",
+      "role": "operator",
+      "notes": "Algerian Air Force; Ethiopian Air Force"
+    },
+    {
+      "iso3": "CHN",
+      "role": "operator",
+      "notes": "People's Liberation Army Air Force"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Sukhoi Su-35 (-35; NATO reporting name: Flanker-E/M, occasionally nicknamed \"Super Flanker\") is the designation for two improved derivatives of the Russian Su-27 air superiority fighter. They are single-seat, twin-engine, supermaneuverable, 4.5 generation air superiority fighters, designed by the Sukhoi Design Bureau and built by Sukhoi.",
+    "The type was originally developed by the Soviet Union from the Su-27 and was known as the Su-27M. It incorporated canards and a multi-function radar giving it multi-role capabilities. The first prototype made its maiden flight in June 1988. Following the dissolution of the Soviet Union, Sukhoi relabeled it Su-35 in hopes of attracting export orders."
+  ],
+  "imageAlt": "Sukhoi Su-35 — Russian Air Force, RF-81719, Sukhoi Su-35S (49581740157)"
+}

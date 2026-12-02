@@ -1,0 +1,130 @@
+{
+  "slug": "charles-de-gaulle",
+  "name": "Charles de Gaulle",
+  "domain": "naval",
+  "category": "Aircraft carrier",
+  "country": "France",
+  "manufacturer": "DCN, Arsenal de Brest",
+  "year": 2001,
+  "milestone": "Commissioned 18 May 2001",
+  "image": "charles-de-gaulle",
+  "summary": "France's nuclear-powered aircraft carrier and the flagship of the French Navy.",
+  "significance": "Charles de Gaulle is the only nuclear-powered carrier built outside the United States and operates catapult-launched Rafale M fighters.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "42,500 t (46,848 short tons) (full load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "262 m (858 ft) LOA",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "Overall: 64.4 m (211 ft); Waterline: 31.5 m (103 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "9.43 m (30.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "2 × Areva K15 pressurised water reactors (PWR), 150 MWt each; 2 × Alstom steam turbines with a total 61 MW shaft power; 4 × diesel-electric; 2 × shafts",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "27 kn (50 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "45 days of food",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "Ship's company: 1,350; Air wing: 600",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "DRBJ 11 B tridimensional air search radar; Thales SMART-S MK2 (replacing DRBJ 11B); DRBV 26D air search radar; DRBV 15C low altitude air search radar; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "30–40 aircraft, including; 30 Rafale M (standard); 2 E-2C Hawkeye; 2 NFH Caïman Marine; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "1 planned",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — French aircraft carrier Charles de Gaulle",
+      "url": "https://en.wikipedia.org/wiki/French_aircraft_carrier_Charles_de_Gaulle",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "FRA"
+  ],
+  "imageCommons": "French_aircraft_carrier_Charles_de_Gaulle_(R91)_underway_in_the_Ionian_Sea_on_17_March_2022_(220317-N-DH793-1322)cropped.JPG",
+  "milestones": [
+    {
+      "date": "1989–2000",
+      "text": "Ships of the class built."
+    },
+    {
+      "date": "14 Apr 1989",
+      "text": "Laid down."
+    },
+    {
+      "date": "7 May 1994",
+      "text": "Launched."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "Charles de Gaulle (R91;) is the flagship of the French Navy. Commissioned in 2001, the ship is the tenth French aircraft carrier, the first French nuclear-powered surface vessel, and the only nuclear-powered carrier completed outside of the United States Navy. It is named after French president and general Charles de Gaulle.",
+    "The ship carries a complement of Dassault Rafale M and E-2C Hawkeye aircraft, AS365F Dauphin Pedro, EC725 Caracal and AS532 Cougar helicopters for combat search and rescue, as well as modern electronics and Aster missiles. She is a CATOBAR-type carrier that uses two 75 m (246 ft) C13‑3 steam catapults of a shorter version of the catapult system installed on the US aircraft carriers, one at the bow and one at the waist. As of March 2026, Charles de Gaulle and the Chinese aircraft carrier Fujian were the only non-American aircraft carriers equipped with catapult launch systems."
+  ],
+  "imageAlt": "Charles de Gaulle — French aircraft carrier Charles de Gaulle (R91) underway in the Ionian Sea on 17 March 2022 (220317-N-DH793-1322)cropped"
+}

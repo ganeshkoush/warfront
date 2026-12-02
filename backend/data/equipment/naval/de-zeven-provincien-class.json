@@ -1,0 +1,121 @@
+{
+  "slug": "de-zeven-provincien-class",
+  "name": "De Zeven Provinciën-class frigate",
+  "domain": "naval",
+  "category": "Frigate",
+  "country": "Netherlands",
+  "manufacturer": "Damen Schelde Naval Shipbuilding",
+  "year": 1998,
+  "milestone": "Construction began 1998",
+  "image": "de-zeven-provincien-class",
+  "summary": "A class of four Dutch air-defence and command frigates.",
+  "significance": "The class shares its APAR and SMART-L radars with the German Sachsen class.",
+  "specs": [
+    {
+      "label": "Displacement",
+      "value": "6,050 tonnes (full load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "144 m (473 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "18.8 m (61.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "5.18 m (17 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "Combined diesel or gas; 2 × Wärtsilä 16 V26 marine diesel engines, 5.1 MW each; 2 × Rolls-Royce Marine Spey SM 1A gas turbines, 19.5 MW each; 2 × propeller shafts, 5-bladed controllable pitch…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "4,000 nmi (7,408 km) at 18 kn (33.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "30 officers, 202 ratings",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Thales Nederland SMART-L long-range air and surface surveillance radar; Thales Nederland APAR air and surface search, tracking and guidance radar (I band); DECCA NAV navigation radar; Thales…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 × NH90 NFH helicopter",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "4 completed, 4 active",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — De Zeven Provinciën-class frigate",
+      "url": "https://en.wikipedia.org/wiki/De_Zeven_Provinciën-class_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "NLD"
+  ],
+  "imageCommons": "Hr._Ms._Tromp_(F803).jpg",
+  "milestones": [
+    {
+      "date": "1998–2005",
+      "text": "Ships of the class built."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "NLD",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The De Zeven Provinciën class is a ship class of four air-defence and command frigates (Dutch: Luchtverdedigings- en commandofregatten; LCF) that are in service with the Royal Netherlands Navy. The ships are similar to the German s in role and mission, and use the same sensors and armament for the air defence task."
+  ],
+  "imageAlt": "De Zeven Provinciën-class frigate — Hr. Ms. Tromp (F803)"
+}

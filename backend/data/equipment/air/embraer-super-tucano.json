@@ -229,5 +229,12 @@
     "The Embraer EMB 314 Super Tucano, also named ALX or A-29, is a Brazilian turboprop light attack and counter-insurgency aircraft designed and built by Embraer as a development of the Embraer EMB 312 Tucano. The A-29 Super Tucano carries a wide variety of weapons, including precision-guided munitions, and was designed to be a low-cost system operated in low-threat environments.",
     "In addition to production in Brazil, Embraer assembles A-29 Super Tucanos in Jacksonville, Florida, in partnership with Sierra Nevada Corporation, for American and Foreign Military Sales customers. In Portugal, Embraer and the Portuguese State have signed a letter of intent for the potential establishment of an A-29N final assembly line; the first Portuguese A-29Ns were delivered at OGMA's facilities."
   ],
-  "imageAlt": "Embraer EMB 314 Super Tucano — Embraer EMB-314 Super Tucano Brazilian Air Force 1"
+  "imageAlt": "Embraer EMB 314 Super Tucano — Embraer EMB-314 Super Tucano Brazilian Air Force 1",
+  "images": [
+    {
+      "key": "embraer-super-tucano-g1",
+      "commons": "A-29A Super Tucano Rob Schleiffert.jpg",
+      "alt": "Embraer EMB 314 Super Tucano — A-29A Super Tucano Rob Schleiffert"
+    }
+  ]
 }

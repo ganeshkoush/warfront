@@ -154,5 +154,12 @@
     "The Patria AMV (Armoured Modular Vehicle) is an 8×8 multi-role military vehicle produced by the Finnish defence industry company Patria.",
     "The main feature of the AMV is its modular design, which allows the incorporation of different turrets, weapons, sensors, or communications systems on the same carriage. Designs exist for different APC (armoured personnel carrier) vehicles and IFV (infantry fighting vehicle) versions, communications versions, ambulances and different fire-support versions, armed with large-caliber mortar and gun systems."
   ],
-  "imageAlt": "Patria AMV — Pansarterrängbil 360 Revinge 2015-7"
+  "imageAlt": "Patria AMV — Pansarterrängbil 360 Revinge 2015-7",
+  "images": [
+    {
+      "key": "patria-amv-g1",
+      "commons": "Artyleryjski Wóz Dowodzenia (AWD) na podzwoziu KTO Rosomak modułu batalionowego \"Rak\" podczas testów odbiorczych. Poligon Nowa Dęba 2019.jpg",
+      "alt": "KTO Rosomak of the Polish Land Forces"
+    }
+  ]
 }

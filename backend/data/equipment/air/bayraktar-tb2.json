@@ -196,5 +196,12 @@
     "Bayraktar TB2 (Turkish: Standard-bearer TB2) is a family of medium-altitude long-endurance (MALE), single-engine, propeller-driven unmanned combat aerial vehicles (UCAV) capable of remotely controlled or autonomous flight operations. It is manufactured by the Turkish company Baykar for the Turkish Armed Forces and export markets. The aircraft are monitored and controlled by an aircrew in a ground control station, including weapons employment.",
     "By December 2024, the TB2 drone had completed 1 million flight hours globally. The largest operator of TB2 drones is the Turkish military, and the drone was exported to the militaries of at least 34 other countries. Turkey has used the drone extensively in strikes on Kurdistan Workers' Party (PKK) and People's Protection Units (YPG) targets in Iraq and Syria."
   ],
-  "imageAlt": "Bayraktar TB2 — Bayraktar TB2 Runway"
+  "imageAlt": "Bayraktar TB2 — Bayraktar TB2 Runway",
+  "images": [
+    {
+      "key": "bayraktar-tb2-g1",
+      "commons": "Taktikplatfomr.JPG",
+      "alt": "Bayraktar TB2 first trial flights"
+    }
+  ]
 }

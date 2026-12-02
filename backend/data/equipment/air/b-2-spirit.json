@@ -131,5 +131,12 @@
     "The Northrop B-2 Spirit is an American nuclear-capable subsonic stealth strategic bomber, often referred to as a \"stealth bomber\", solely operated by the United States Air Force. A four-engined flying wing and lambda wing with a crew of two to three, it is designed with stealth technology to penetrate sophisticated air defenses.",
     "The B-2 was designed by Northrop (later Northrop Grumman) as the prime contractor, with Boeing, Hughes Aircraft Company, and Vought as principal subcontractors. It was produced from 1988 to 2000. The bomber can drop conventional and thermonuclear weapons, such as up to eighty 227 kg (500 lb) Mk 82 JDAM GPS-guided bombs, or sixteen 400 kiloton B61 nuclear bombs."
   ],
-  "imageAlt": "B-2 Spirit — RAF F-35B integration flying training with USAF B-2 30092019 - 4"
+  "imageAlt": "B-2 Spirit — RAF F-35B integration flying training with USAF B-2 30092019 - 4",
+  "images": [
+    {
+      "key": "b-2-spirit-g1",
+      "commons": "B-2 first flight 071201-F-9999J-034.jpg",
+      "alt": "Top view of triangular aircraft, with sawtooth trailing edge, in flight over desert"
+    }
+  ]
 }

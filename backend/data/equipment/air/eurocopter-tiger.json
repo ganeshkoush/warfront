@@ -1,0 +1,201 @@
+{
+  "slug": "eurocopter-tiger",
+  "name": "Eurocopter Tiger",
+  "domain": "air",
+  "category": "Helicopter",
+  "country": "Multinational (Europe)",
+  "manufacturer": "Eurocopter",
+  "year": 2003,
+  "milestone": "Entered service 2003",
+  "image": "eurocopter-tiger",
+  "summary": "A Franco-German attack helicopter, also operated by Spain and Australia.",
+  "significance": "Conceived during the Cold War as an anti-tank helicopter, the Tiger entered service after it ended and was adapted for escort and fire-support roles.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2 (pilot and weapon systems officer)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "13.8 m (45.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.84 m (12.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "3,060 kg (6,746 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "6,600 kg (14,550 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "271 km/h (168 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "740 km (460 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "1,130 km (702 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "4,000 m (13,123 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "10.7 m/s (2,106 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "290 km/h (180 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "1,105 kg (2,436 lb) internals",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "2.5 hours of standard mission duration, 5.0 hours max endurance with external fuel tank",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × MTR390-E turboshaft engines, 1,092 kW (1,464 shp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2003",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Eurocopter Tiger",
+      "url": "https://en.wikipedia.org/wiki/Eurocopter_Tiger",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "FRA",
+    "DEU"
+  ],
+  "imageCommons": "20170810034242!Eurocopter_EC-665_Tiger_UHT,_Germany_-_Army_AN1547188_(2).jpg",
+  "variants": [
+    {
+      "name": "Prototypes",
+      "note": "PT1 (Prototype Tiger 1: F-ZWWW) – Aerodynamic prototype with basic avionics and aerodynamic mockups of mast-mounted and roof-mounted sights, nose-mounted gun and weapon containers."
+    },
+    {
+      "name": "Tiger KHT/UHT",
+      "note": "The KHT (from Kampfhubschrauber Tiger, German for \"Attack Helicopter Tiger\") is a medium-weight multi-role fire support helicopter built for the Bundeswehr (German Armed Forces)."
+    },
+    {
+      "name": "Tiger HAC",
+      "note": "The Tiger HAC (Hélicoptère Anti-Char, \"Anti-Tank Helicopter\") was an intended French anti-tank version with the Osiris mast-mounted sight and nose-mounted thermal imager, originally intended for the French Army Light Aviation (ALAT)."
+    },
+    {
+      "name": "Tiger HAP",
+      "note": "The Tiger HAP (Hélicoptère d'Appui Protection, \"Support and Escort Helicopter\") French for \"Multipurpose Combat Helicopter\" is a medium-weight air-to-air combat and fire support helicopter built for the French Army."
+    },
+    {
+      "name": "Tiger HAD",
+      "note": "The Tiger HAD (, , \"Support Attack Helicopter\") version is essentially identical to the HAP version but better suited for operations in hot environments, with 14% more engine power available due to the upgraded Enhanced MTR390 engines…"
+    },
+    {
+      "name": "Tiger ARH",
+      "note": "The Tiger ARH (Armed Reconnaissance Helicopter) was the version ordered by the Australian Army to replace its OH-58 Kiowas and UH-1 Iroquois-based 'Bushranger' gunships."
+    },
+    {
+      "name": "Upgrades",
+      "note": "In January 2016, it was announced that France was working with Australia, Germany, and Spain to define a proposed further upgrade to its Tiger fleet, referred to as Mk III upgrade."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "27 Apr 1991",
+      "text": "First flight."
+    },
+    {
+      "date": "2003",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary",
+      "notes": "French Army"
+    },
+    {
+      "iso3": "DEU",
+      "role": "primary",
+      "notes": "German Army; Army Aviation Helicopter Regiment 36"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator",
+      "notes": "Spanish Army"
+    },
+    {
+      "iso3": "AUS",
+      "role": "former",
+      "notes": "Australian Army; 1st Aviation Regiment"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Eurocopter EC665 Tiger, is a four-blade, twin-engine attack helicopter which first entered service in 2003. It is manufactured by Airbus Helicopters, formerly Eurocopter, which arose from the merger of Aérospatiale's and DASA's respective helicopter divisions. Airbus Helicopters designates it as the EC665.",
+    "Development of the Tiger started during the Cold War, and it was initially intended as an anti-tank helicopter platform to be used against a Soviet ground invasion of Western Europe. During its prolonged development period the Soviet Union collapsed, changing the European security situation. France and Germany chose to proceed with the Tiger, developing it instead as a multirole attack helicopter."
+  ],
+  "imageAlt": "Eurocopter Tiger — 20170810034242!Eurocopter EC-665 Tiger UHT, Germany - Army AN1547188 (2)"
+}

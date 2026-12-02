@@ -101,5 +101,12 @@
     "The Queen Elizabeth-class aircraft carriers of the United Kingdom's Royal Navy consists of two vessels. The lead ship of her class,, was named on 4 July 2014 in honour of Elizabeth I and was commissioned on 7 December 2017. Her sister ship,, was launched on 21 December 2017, and was commissioned on 10 December 2019.",
     "The contract for the vessels was announced in July 2007, ending several years of delay over cost issues and British naval shipbuilding restructuring. The contracts were signed one year later on 3 July 2008, with the Aircraft Carrier Alliance, a partnership formed with Babcock International, Thales Group, A&P Group, the UK Ministry of Defence and BAE Systems. In 2014 the UK Government announced that the second carrier would be brought into service, ending years of uncertainty surrounding its future."
   ],
-  "imageAlt": "Queen Elizabeth class — HMS Queen Elizabeth and HMS Prince of Wales meet at sea for the first time"
+  "imageAlt": "Queen Elizabeth class — HMS Queen Elizabeth and HMS Prince of Wales meet at sea for the first time",
+  "images": [
+    {
+      "key": "queen-elizabeth-class-g1",
+      "commons": "HMS Queen Elizabeth.jpg",
+      "alt": "HMS Queen Elizabeth, July 2014"
+    }
+  ]
 }

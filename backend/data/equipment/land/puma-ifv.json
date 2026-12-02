@@ -1,0 +1,118 @@
+{
+  "slug": "puma-ifv",
+  "name": "Puma (IFV)",
+  "domain": "land",
+  "category": "Infantry fighting vehicle",
+  "country": "Germany",
+  "manufacturer": "Krauss-Maffei Wegmann",
+  "year": 2015,
+  "milestone": "Entered service 2015",
+  "image": "puma-ifv",
+  "summary": "A German tracked infantry fighting vehicle with modular armour and an unmanned turret.",
+  "significance": "The Puma replaced the Marder in German service; its development illustrates the cost and complexity of modern armoured vehicles.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "3",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Passengers",
+      "value": "6",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "31.4 t (34.6 short tons) (level A); 43 t (47.4 short tons) (level C)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "7.4 m (24.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.7 m (12.1 ft) with base armour; 4 m (13.1 ft) up-armoured",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.1 m (10.2 ft) for the turret roof; 3.6 m (11.8 ft) for the optics",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "70 km/h (43.5 mph) on road",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "350 as of December 2022",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "MTU Fried. v10 11.1-litre",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2015",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Puma (IFV)",
+      "url": "https://en.wikipedia.org/wiki/Puma_(IFV)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "DEU"
+  ],
+  "imageCommons": "Puma,_first_series.jpg",
+  "milestones": [
+    {
+      "date": "2009",
+      "text": "Production begins."
+    },
+    {
+      "date": "2015",
+      "text": "Enters service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DEU",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Schützenpanzer Puma (SPz Puma), meaning “Infantry fighting vehicle Puma”, is a German infantry fighting vehicle (IFV), per the Panzergrenadier-doctrine, designed to replace the aging Marder IFVs currently in service with the German Army. Production of the first batch of 350 vehicles began in 2010 and was completed in August 2021. A second batch of 229 Pumas received funding."
+  ],
+  "imageAlt": "Puma (IFV) — Puma, first series"
+}

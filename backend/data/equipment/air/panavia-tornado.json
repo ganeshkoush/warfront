@@ -1,0 +1,194 @@
+{
+  "slug": "panavia-tornado",
+  "name": "Panavia Tornado",
+  "domain": "air",
+  "category": "Attack",
+  "country": "Multinational (Europe)",
+  "manufacturer": "Panavia Aircraft GmbH",
+  "year": 1979,
+  "milestone": "Entered service 1979",
+  "image": "panavia-tornado",
+  "summary": "A twin-engine, swing-wing combat aircraft developed jointly by the UK, West Germany and Italy.",
+  "significance": "The Tornado was one of the first large European collaborative combat-aircraft programmes, a model later followed by the Eurofighter Typhoon.",
+  "specs": [
+    {
+      "label": "Crew",
+      "value": "2",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "16.7 m (54.9 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "13.9 m (45.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "5.95 m (19.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "26.6 m² (286 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "13,890 kg (30,622 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "27,215 kg (59,999 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "3,148 km (1,956 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,890 km (2,417 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,240 m (50,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "2,400 km/h (1,491 mph); Mach 2.2",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "6,350 kg (14,000 lb) internal",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Turbo-Union RB199-34R Mk 103 afterburning 3-spool turbofan, 43.8 kN (9,847 lbf) each; 76.8 kN (17,265 lbf) with afterburner",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1979",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Retired",
+      "value": "2019",
+      "refs": [
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia — Panavia Tornado",
+      "url": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    },
+    {
+      "label": "Wikipedia — List of Panavia Tornado operators",
+      "url": "https://en.wikipedia.org/wiki/List_of_Panavia_Tornado_operators",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
+    }
+  ],
+  "origin": [
+    "GBR",
+    "DEU",
+    "ITA"
+  ],
+  "imageCommons": "RAF_Tornado_GR4_MOD_45155233.jpg",
+  "variants": [
+    {
+      "name": "Tornado ECR",
+      "note": "Operated by Germany and Italy, the ECR (Electronic Combat / Reconnaissance) is a Tornado variant devoted to Suppression of Enemy Air Defences missions."
+    },
+    {
+      "name": "Tornado ADV",
+      "note": "The Tornado ADV (air defence variant) was an interceptor variant of the Tornado, developed for the RAF (designated Tornado F2 or F3) and also operated by Saudi Arabia and Italy."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "14 Aug 1974",
+      "text": "First flight."
+    },
+    {
+      "date": "1979",
+      "text": "Enters service."
+    },
+    {
+      "date": "1979–1998",
+      "text": "Production period."
+    },
+    {
+      "date": "2019",
+      "text": "Retired from service."
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "DEU",
+      "role": "primary"
+    },
+    {
+      "iso3": "ITA",
+      "role": "primary"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Royal Saudi Air Force"
+    },
+    {
+      "iso3": "GBR",
+      "role": "primary",
+      "notes": "Royal Air Force; No. II (Army Co-operation) Squadron; No. V (Army Co-operation) Squadron"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (List of Panavia Tornado operators), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Panavia Tornado is a family of twin-engine, variable-sweep wing multi-role combat aircraft, jointly developed and manufactured by Italy, the United Kingdom, and Germany. There are three primary Tornado variants: the Tornado IDS (interdictor/strike) fighter-bomber, the Tornado ECR (electronic combat/reconnaissance) SEAD aircraft, and the Tornado ADV (air defence variant) interceptor aircraft.",
+    "The Tornado was developed and built by Panavia Aircraft GmbH, a tri-national consortium consisting of British Aerospace (previously British Aircraft Corporation), MBB of West Germany, and Aeritalia of Italy. It first flew on 14 August 1974 and was introduced into service in 1979–1980. Due to its multirole design, it was able to replace several different types of aircraft in the adopting air forces."
+  ],
+  "imageAlt": "Panavia Tornado — RAF Tornado GR4 MOD 45155233"
+}
