@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Suspense } from 'react';
 import { AccountPanel } from '@/components/account/AccountPanel';
 
 export const metadata: Metadata = {
@@ -16,7 +17,9 @@ export default function AccountPage() {
         <h1 className="display mt-4 text-[clamp(56px,9vw,150px)]">Your account</h1>
       </header>
       <div className="wrap">
-        <AccountPanel />
+        <Suspense fallback={<p className="mono-sm text-[#61655c]">Loading…</p>}>
+          <AccountPanel />
+        </Suspense>
       </div>
     </div>
   );

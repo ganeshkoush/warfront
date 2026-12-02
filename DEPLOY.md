@@ -38,36 +38,29 @@ should create, and production data is never touched without you.
    - `SITE_URL`: the public site address, used by `sitemap.xml` and `robots.txt`.
 3. Deploy. The footer of `/technology` says which source was used ("WARFRONT API" or "built-in copy").
 
-## 4. Sign-in with GitHub
+## 4. Accounts: Supabase (email + password, GitHub)
 
-Sign-in is optional for visitors and stays switched off until the GitHub keys below are set.
+Accounts are optional for visitors. They run on the Supabase project **warfront** (free plan, region ap-south-1). That
+project already has the `user_data` table (with row-level security) and the `delete_my_account()` function. The
+migration is `user_data_and_account_deletion`.
 
-1. **Account database.** In the same Neon project, create a second database named `warfront_auth` and copy its
-   connection string. Keep accounts separate from the library database: Alembic manages only the library tables.
-   Create the tables once from your machine:
+1. **URL configuration.** In Supabase, go to Authentication → URL Configuration:
+   - **Site URL:** `https://<your-site>`. Use `http://localhost:3210` until the site is live.
+   - **Redirect URLs:** add `http://localhost:3210/**` and `https://<your-site>/**`.
 
-   ```
-   $env:AUTH_DATABASE_URL="<warfront_auth connection string>"
-   npm run db:migrate
-   ```
-
-   Run it again whenever `drizzle/` gains a new migration.
-2. **GitHub OAuth app.** Go to github.com → Settings → Developer settings → **OAuth Apps → New OAuth App**:
-   - Homepage URL: `https://<your-site>`
-   - Authorization callback URL: `https://<your-site>/api/auth/callback/github`
-
-   GitHub allows one callback URL per app, so keep a second app ("WARFRONT (local)") with
-   `http://localhost:3210/api/auth/callback/github` for development.
-3. **Vercel environment variables:**
-   - `BETTER_AUTH_SECRET`: a new long random value. Do not reuse the local one. Generate it with
-     `node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"`.
-   - `BETTER_AUTH_URL`: `https://<your-site>`
-   - `AUTH_DATABASE_URL`: the `warfront_auth` connection string.
-   - `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET`: from the live GitHub app.
-
-   Then redeploy. Without the GitHub keys, the sign-in page says sign-in is not set up.
-4. **Local development:** put `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` from the local app in `.env.local`. Leave
-   `AUTH_DATABASE_URL` out there, and a local database is created in `.data/auth` automatically.
+   Sign-up confirmation, password reset and GitHub sign-in all return to `/auth/callback`. Addresses not on this list are refused.
+2. **Email sending.** Supabase's built-in email service is for testing only. It sends a handful of emails per hour, and
+   only to members of your Supabase organisation. Before launch, add your own SMTP under Authentication → Emails → SMTP
+   Settings. Resend's free plan works well. Otherwise, visitors will not receive confirmation or reset emails.
+3. **Password rules (recommended).** Under Authentication → Providers → Email (or Policies), set the minimum length to 8 and
+   turn on leaked-password protection if your plan offers it.
+4. **GitHub sign-in.** In the GitHub OAuth app (github.com/settings/developers), set the **Authorization callback URL** to
+   `https://ivwhibjjpqtwsnpnfvhe.supabase.co/auth/v1/callback`. This is Supabase's address, not the site's, so one app
+   serves both local and live. Then go to Supabase → Authentication → Sign In / Providers → **GitHub**, switch it on, and
+   paste the Client ID and Client secret. The site shows "Continue with GitHub" automatically once it is on.
+5. **Vercel environment variables:** `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (from
+   Supabase → Project Settings → API). Never add the service-role or secret key to the site.
+6. **Local development** uses the same two values in `.env.local`.
 
 ## 5. After launch
 

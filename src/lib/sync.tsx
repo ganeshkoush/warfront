@@ -1,57 +1,50 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
-import { useSession } from '@/lib/auth-client';
+import { useEffect } from 'react';
+import { supabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
 import { bookmarkStore } from '@/lib/bookmarks';
 import { mergeProgress, progressStore } from '@/lib/experience/progress';
 
 /**
- * Keeps saves and Field Log progress in step with the signed-in account.
- * - On sign-in: fetch the account copy, merge it with this browser's copy (nothing is lost), store the result in both.
- * - Afterwards: any local change is sent to the account a moment later.
+ * Keeps saves and Field Log progress in step with the signed-in account (Supabase table `user_data`, one row per user,
+ * protected by row-level security).
+ * - On sign-in: read the account copy, merge it with this browser's copy (nothing is lost), store the result in both.
+ * - Afterwards: any local change is written to the account a moment later.
  * Signed out, nothing is sent anywhere and everything stays in this browser as before.
  */
 export function AccountSync() {
-  const { data } = useSession();
-  const userId = data?.user.id ?? null;
-  const synced = useRef<string | null>(null);
+  const { user } = useAccount();
+  const userId = user?.id ?? null;
 
   useEffect(() => {
-    if (!userId) {
-      synced.current = null;
-      return;
-    }
+    if (!userId || !SUPABASE_ENABLED) return;
+    const sb = supabase();
     let cancelled = false;
-    let timer: ReturnType<typeof setTimeout> | undefined;
     let ready = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
 
     const push = () => {
       if (!ready) return;
       clearTimeout(timer);
       timer = setTimeout(() => {
-        void fetch('/api/me/data', {
-          method: 'PUT',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ bookmarks: bookmarkStore.get(), progress: progressStore.get() }),
-        }).catch(() => {});
+        void sb
+          .from('user_data')
+          .upsert({ user_id: userId, bookmarks: bookmarkStore.get(), progress: progressStore.get(), updated_at: new Date().toISOString() })
+          .then(() => {});
       }, 1500);
     };
 
     (async () => {
-      try {
-        const res = await fetch('/api/me/data', { cache: 'no-store' });
-        if (!res.ok || cancelled) return;
-        const remote = (await res.json()) as { bookmarks: string[]; progress: unknown };
-        const local = bookmarkStore.get();
-        const merged = [...new Set([...local, ...(remote.bookmarks ?? [])])];
-        if (merged.length !== local.length) bookmarkStore.set(merged);
-        progressStore.set(mergeProgress(progressStore.get(), remote.progress));
-        synced.current = userId;
-        ready = true;
-        push();
-      } catch {
-        /* offline: try again on the next page load */
-      }
+      const { data, error } = await sb.from('user_data').select('bookmarks, progress').eq('user_id', userId).maybeSingle();
+      if (error || cancelled) return; // offline or not reachable: try again on the next page load
+      const remote = (data ?? { bookmarks: [], progress: {} }) as { bookmarks: unknown; progress: unknown };
+      const local = bookmarkStore.get();
+      const remoteMarks = Array.isArray(remote.bookmarks) ? remote.bookmarks.filter((x): x is string => typeof x === 'string') : [];
+      const merged = [...new Set([...local, ...remoteMarks])];
+      if (merged.length !== local.length) bookmarkStore.set(merged);
+      progressStore.set(mergeProgress(progressStore.get(), remote.progress));
+      ready = true;
+      push();
     })();
 
     const offA = bookmarkStore.subscribe(push);

@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from 'react';
-import { signIn } from '@/lib/auth-client';
+import { useEffect, useState } from 'react';
+import { callbackUrl, githubEnabled, supabase } from '@/lib/supabase/client';
 
 function GitHubIcon() {
   return (
@@ -11,16 +11,27 @@ function GitHubIcon() {
   );
 }
 
-/** Starts the GitHub OAuth redirect and returns to /account afterwards. */
+/** "Continue with GitHub" — shown only when GitHub is switched on in the Supabase project. */
 export function SignInButtons() {
+  const [enabled, setEnabled] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    let live = true;
+    void githubEnabled().then((on) => live && setEnabled(on));
+    return () => {
+      live = false;
+    };
+  }, []);
+
+  if (!enabled) return null;
   const go = async () => {
     setBusy(true);
     setError(null);
-    const res = await signIn.social({ provider: 'github', callbackURL: '/account' });
-    if (res?.error) {
-      setError(res.error.message ?? 'Sign-in could not start. Please try again.');
+    const { error: err } = await supabase().auth.signInWithOAuth({ provider: 'github', options: { redirectTo: callbackUrl('/account') } });
+    if (err) {
+      setError(err.message);
       setBusy(false);
     }
   };
@@ -40,6 +51,9 @@ export function SignInButtons() {
           {error}
         </p>
       )}
+      <div className="mono-sm my-2 flex items-center gap-3 text-[#61655c]" aria-hidden="true">
+        <span className="h-px flex-1 bg-[#1e221d]/20" /> or <span className="h-px flex-1 bg-[#1e221d]/20" />
+      </div>
     </div>
   );
 }

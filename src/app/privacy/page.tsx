@@ -25,25 +25,31 @@ export default function PrivacyPage() {
           <h2>Accounts (optional)</h2>
           <ul>
             <li>
-              <strong>What we receive.</strong> When you sign in with GitHub, GitHub sends your name, email address and profile picture. We never see your password, and we ask for no other permissions.
+              <strong>Two ways to sign in.</strong> Create an account with your name, email address and a password, or continue with GitHub, which sends us your name, email address and profile picture. We ask GitHub for no other permissions.
             </li>
             <li>
-              <strong>What we store.</strong> That profile, which provider you used, a session record (with the browser’s user agent and IP address, used to keep you signed in and to detect misuse), and your saved items and Field Log progress so they sync across devices.
+              <strong>Passwords.</strong> Passwords are stored only as a one-way hash by our account provider (Supabase). Nobody at WARFRONT can read them. We email you to confirm your address and, if you ask, to reset your password.
             </li>
             <li>
-              <strong>Cookies.</strong> Signing in sets one essential session cookie (secure, HTTP-only). It expires after 30 days without a visit, or when you sign out.
+              <strong>What we store.</strong> Your profile, how you signed in, sign-in records (time, browser and IP address, used to keep you signed in and to detect misuse), and your saved items and Field Log progress so they sync across devices.
             </li>
             <li>
-              <strong>Your control.</strong> On your account page you can download everything we hold about you as a JSON file, or delete your account, which permanently removes the profile, sign-in links, sessions and synced data.
+              <strong>Where.</strong> Accounts and synced data are held by Supabase, our database provider, in its Mumbai (India) region. Database rules ensure each account can reach only its own data.
             </li>
             <li>
-              <strong>Sharing.</strong> We do not sell or share account data. It is stored in the site’s own database and used only to run your account.
+              <strong>Cookies and storage.</strong> Signing in stores an essential session token in your browser so you stay signed in. It is removed when you sign out.
+            </li>
+            <li>
+              <strong>Your control.</strong> On your account page you can download everything we hold about you as a JSON file, or delete your account, which permanently removes your profile, sign-in records and synced data.
+            </li>
+            <li>
+              <strong>Sharing.</strong> We do not sell or share account data. It is used only to run your account.
             </li>
           </ul>
           <h2>Third-party requests</h2>
           <ul>
             <li>None while you read. Photographs are downloaded from Wikimedia Commons at build time and served from this site; fonts are self-hosted by the framework.</li>
-            <li>Signing in sends you to GitHub and back. Once signed in, your profile picture is loaded from GitHub’s image server.</li>
+            <li>Account pages talk to Supabase (our account provider). Continuing with GitHub sends you to GitHub and back, and your GitHub profile picture is then loaded from GitHub’s image server.</li>
             <li>Outbound links (sources, Commons pages) only contact those sites if you follow them.</li>
           </ul>
           <h2>Data on this site</h2>
