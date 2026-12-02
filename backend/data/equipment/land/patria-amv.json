@@ -76,5 +76,59 @@
   ],
   "origin": [
     "FIN"
+  ],
+  "variants": [
+    {
+      "name": "Patria AMV (first version)",
+      "note": "The AMV is offered in three main variants: a basic platform, a high roof platform and a heavy weapon platform."
+    },
+    {
+      "name": "Patria AMVXP",
+      "note": "In 2013 Patria launched a new upgraded version of AMV. In June 2014 Patria announced the name of its next generation 8×8 armoured vehicles, Patria AMVXP, which stands for Extra Payload, Extra Performance and Extra Protection."
+    },
+    {
+      "name": "Lockheed Patria Havoc AMV (United States)",
+      "note": "Patria and Lockheed Martin agreed to cooperate in the competition for the US Marines MPC (Marine Personnel Carrier) program that was set to replace the LAV-25."
+    },
+    {
+      "name": "Other variants",
+      "note": "The Slovenian variant \"SKOV Svarun 8×8\" uses a specially designed hydraulic door."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2004",
+      "text": "Production begins."
+    },
+    {
+      "date": "2004",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Saudi Arabian-led intervention in Yemen",
+      "years": "2015–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

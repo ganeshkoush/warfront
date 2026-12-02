@@ -91,5 +91,41 @@
   ],
   "origin": [
     "JPN"
+  ],
+  "variants": [
+    {
+      "name": "XF-2A",
+      "note": "Single-seat prototypes."
+    },
+    {
+      "name": "XF-2B",
+      "note": "Two-seat prototypes."
+    },
+    {
+      "name": "F-2A",
+      "note": "Single-seat fighter version."
+    },
+    {
+      "name": "F-2B",
+      "note": "Two-seat training version."
+    },
+    {
+      "name": "F-2 Super Kai",
+      "note": "Proposed version with the capability to carry CFTs (conformal fuel tanks), based on the F-16C Block 60."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1995–2011",
+      "text": "Production period."
+    },
+    {
+      "date": "7 Oct 1995",
+      "text": "First flight."
+    },
+    {
+      "date": "2000",
+      "text": "Enters service."
+    }
   ]
 }

@@ -98,5 +98,15 @@
   ],
   "origin": [
     "IND"
+  ],
+  "milestones": [
+    {
+      "date": "29 Mar 2010",
+      "text": "First flight."
+    },
+    {
+      "date": "3 Oct 2022",
+      "text": "Enters service."
+    }
   ]
 }

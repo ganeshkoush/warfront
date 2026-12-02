@@ -122,5 +122,23 @@
   ],
   "origin": [
     "USA"
+  ],
+  "milestones": [
+    {
+      "date": "9 Feb 1972",
+      "text": "First flight."
+    },
+    {
+      "date": "1977–1992",
+      "text": "Production period."
+    },
+    {
+      "date": "Mar 1977",
+      "text": "Enters service."
+    },
+    {
+      "date": "2021",
+      "text": "Retired from service."
+    }
   ]
 }

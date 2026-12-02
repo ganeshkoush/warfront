@@ -105,5 +105,21 @@
   ],
   "origin": [
     "KOR"
+  ],
+  "variants": [
+    {
+      "name": "Current variants",
+      "note": "T-50 Golden Eagle: Advanced trainer version."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "20 Aug 2002",
+      "text": "First flight."
+    },
+    {
+      "date": "22 Feb 2005",
+      "text": "Enters service."
+    }
   ]
 }

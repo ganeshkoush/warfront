@@ -118,5 +118,33 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "SR-71A",
+      "note": "was the main production variant."
+    },
+    {
+      "name": "SR-71B",
+      "note": "was a trainer variant."
+    },
+    {
+      "name": "SR-71C",
+      "note": "was a hybrid trainer aircraft composed of the rear fuselage of the first YF-12A (S/N ) and the forward fuselage from an SR-71 static test unit."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "22 Dec 1964",
+      "text": "First flight."
+    },
+    {
+      "date": "Jan 1966",
+      "text": "Enters service."
+    },
+    {
+      "date": "1989",
+      "text": "Retired from service."
+    }
   ]
 }

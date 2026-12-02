@@ -90,5 +90,19 @@
   ],
   "origin": [
     "IND"
+  ],
+  "milestones": [
+    {
+      "date": "28 Feb 2009",
+      "text": "Laid down."
+    },
+    {
+      "date": "12 Aug 2013",
+      "text": "Launched."
+    },
+    {
+      "date": "2 Sep 2022",
+      "text": "Commissioned."
+    }
   ]
 }

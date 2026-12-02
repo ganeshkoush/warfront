@@ -73,5 +73,17 @@
   ],
   "origin": [
     "BRA"
+  ],
+  "variants": [
+    {
+      "name": "Armament",
+      "note": "UT-30BR turret by Elbit Systems, which will be produced in Brazil by AEL Sistemas S.A (Aeroeletronica)."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2014",
+      "text": "Enters service."
+    }
   ]
 }

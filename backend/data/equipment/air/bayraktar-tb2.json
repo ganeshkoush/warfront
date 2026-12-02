@@ -30,5 +30,21 @@
   ],
   "origin": [
     "TUR"
+  ],
+  "variants": [
+    {
+      "name": "Bayraktar TB2S",
+      "note": "In October 2020, Baykar CTO Selçuk Bayraktar showed the new, improved version of TB2, named TB2S. In Bayraktar's Twitter post, the TB2S has a protrusion on its body and an antenna on its nose for satellite communication (SATCOM)."
+    },
+    {
+      "name": "Bayraktar TB2T-AI",
+      "note": "In February 2025, the CTO of Baykar, Selçuk Bayraktar, unveiled the new version on his official X page, followed by a video of the first flight of the updated drone."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "Aug 2014",
+      "text": "First flight."
+    }
   ]
 }

@@ -48,5 +48,25 @@
   "origin": [
     "DEU",
     "NLD"
+  ],
+  "milestones": [
+    {
+      "date": "2009",
+      "text": "Production begins."
+    },
+    {
+      "date": "2011",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

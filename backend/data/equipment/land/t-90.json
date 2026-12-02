@@ -86,5 +86,47 @@
   ],
   "origin": [
     "RUS"
+  ],
+  "variants": [
+    {
+      "name": "Prototype Variants",
+      "note": "Experimental upgrade of the T-90 built as a response to the rise of western technology in Main Battle Tanks such as the M1 Abrams, Leopard 2 or Leclerc, it had a significant improvement on its armor and fire power with it gaining the…"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1992",
+      "text": "Production begins."
+    },
+    {
+      "date": "1992",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Syrian Civil War",
+      "years": "2011–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Second Nagorno-Karabakh War",
+      "years": "2020",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

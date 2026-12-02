@@ -127,5 +127,41 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "F-35A",
+      "note": "The F-35A is the conventional take-off and landing (CTOL) variant intended for the USAF and other air forces."
+    },
+    {
+      "name": "F-35B",
+      "note": "The F-35B is the short take-off and vertical landing (STOVL) variant of the aircraft."
+    },
+    {
+      "name": "F-35C",
+      "note": "The F-35C is the carrier-based variant of the aircraft, designed for catapult-assisted take-off and barrier-arrested recovery (CATOBAR) operations from aircraft carriers."
+    },
+    {
+      "name": "F-35I \"Adir\"",
+      "note": "The F-35I Adir (, meaning \"Awesome\", or \"Mighty One\") is an F-35A with unique Israeli modifications."
+    },
+    {
+      "name": "CF-35",
+      "note": "The Canadian CF-35 was a proposed variant that would differ from the F-35A through the addition of a drogue parachute and the potential inclusion of an F-35B/C-style refueling probe."
+    },
+    {
+      "name": "New export variant",
+      "note": "In December 2021, it was reported that Lockheed Martin was developing a new variant for an unspecified foreign customer."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "15 Dec 2006",
+      "text": "First flight."
+    },
+    {
+      "date": "31 Jul 2015",
+      "text": "Enters service."
+    }
   ]
 }

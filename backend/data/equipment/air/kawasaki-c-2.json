@@ -91,5 +91,25 @@
   ],
   "origin": [
     "JPN"
+  ],
+  "variants": [
+    {
+      "name": "RC-2",
+      "note": "The RC-2s had been in development since 2015."
+    },
+    {
+      "name": "EC-2 Stand-Off Jammer",
+      "note": "The Stand-Off Electronic Warfare Aircraft (スタンド・オフ電子戦機), or SOJ, colloquially known as the EC-2, is an Electronic-warfare aircraft intended to replace the EC-1, which has been in service since 1986."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "26 Jan 2010",
+      "text": "First flight."
+    },
+    {
+      "date": "30 Jun 2016",
+      "text": "Enters service."
+    }
   ]
 }

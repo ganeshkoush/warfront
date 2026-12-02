@@ -91,5 +91,15 @@
   ],
   "origin": [
     "JPN"
+  ],
+  "milestones": [
+    {
+      "date": "18 Dec 2003",
+      "text": "First flight."
+    },
+    {
+      "date": "30 Mar 2007",
+      "text": "Enters service."
+    }
   ]
 }

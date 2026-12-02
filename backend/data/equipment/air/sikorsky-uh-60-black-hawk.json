@@ -94,5 +94,29 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "Utility variants",
+      "note": "YUH-60A: Initial test and evaluation variant for U.S. Army."
+    },
+    {
+      "name": "Special purpose",
+      "note": "EH-60A Black Hawk: UH-60A with modified electrical system and stations for two electronic systems mission operators."
+    },
+    {
+      "name": "VIP",
+      "note": "VH-60D Night Hawk: VIP-configured HH-60D, used for presidential transport by USMC. T700-GE-401C engines."
+    },
+    {
+      "name": "Export variants",
+      "note": "UH-60J Black Hawk: Variant for the Japanese Air Self Defense Force and Maritime Self Defense Force produced under license by Mitsubishi Heavy Industries."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "17 Oct 1974",
+      "text": "First flight."
+    }
   ]
 }

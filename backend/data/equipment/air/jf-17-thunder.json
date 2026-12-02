@@ -100,6 +100,14 @@
     {
       "name": "Block 3",
       "note": "Current version, with the RD-93MA engine (replacing the RD-93)."
+    },
+    {
+      "name": "Prototypes",
+      "note": "In chronological production order"
+    },
+    {
+      "name": "Production variants",
+      "note": "In chronological production order"
     }
   ],
   "milestones": [

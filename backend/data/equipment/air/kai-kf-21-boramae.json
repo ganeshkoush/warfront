@@ -105,5 +105,25 @@
   ],
   "origin": [
     "KOR"
+  ],
+  "variants": [
+    {
+      "name": "Current variants",
+      "note": "KF-21 Block I: The Block I focuses on the air-superiority capabilities, though it is reported to include some air-to-ground functionality as well."
+    },
+    {
+      "name": "Potential variants",
+      "note": "KF-21 Block III (project name: KF-XX): Block III will be developed as a 5.5+ generation fighter jet, featuring internal weapons bays, enhanced stealth through radar-absorbent materials, and upgraded AESA radar with next-gen avionics."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "19 Jul 2022",
+      "text": "First flight."
+    },
+    {
+      "date": "22 Sep 2026",
+      "text": "Enters service."
+    }
   ]
 }

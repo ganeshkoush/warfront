@@ -87,5 +87,57 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "AH-64A",
+      "note": "The AH-64A is the original production attack helicopter."
+    },
+    {
+      "name": "AH-64B",
+      "note": "In 1991, after Operation Desert Storm, the AH-64B was a proposed upgrade to 254 AH-64As."
+    },
+    {
+      "name": "AH-64C",
+      "note": "Additional funding from Congress in late 1991 resulted in a program to upgrade the AH-64As to an AH-64B+ variant."
+    },
+    {
+      "name": "AH-64D",
+      "note": "The AH-64D Apache Longbow is equipped with a glass cockpit and advanced sensors, the most noticeable of which being the AN/APG-78 Longbow millimeter-wave fire-control radar (FCR) target acquisition system and the Radar Frequency…"
+    },
+    {
+      "name": "AH-64E",
+      "note": "In 2012, the AH-64D Block III was redesignated the AH-64E Guardian."
+    },
+    {
+      "name": "AH-64F",
+      "note": "In 2014, Boeing conceptualized an Apache upgrade before the introduction of the U.S. Army's anticipated attack variant of the Future Vertical Lift (FVL) aircraft, forecast to replace the Apache by 2040."
+    },
+    {
+      "name": "Piasecki Speed Apache",
+      "note": "In the late 1990s, Piasecki conceived a proposal for an Apache with a tail–mounted ducted pusher rotor to enhance speed."
+    },
+    {
+      "name": "Compound Apache",
+      "note": "In October 2018, Boeing began testing the AH-64E Block 2 Compound, a compound helicopter design which added a larger fixed wing and a pusher propeller to the Apache airframe to provide additional lift and thrust, respectively."
+    },
+    {
+      "name": "Sea Apache",
+      "note": "During the 1980s, naval variants of the AH-64A for the United States Marine Corps and Navy were examined."
+    },
+    {
+      "name": "Export Apaches",
+      "note": "Several models have been derived from the AH-64A, AH-64D and AH-64E for export."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "30 Sep 1975",
+      "text": "First flight."
+    },
+    {
+      "date": "Apr 1986",
+      "text": "Enters service."
+    }
   ]
 }

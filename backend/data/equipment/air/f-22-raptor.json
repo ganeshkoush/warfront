@@ -119,5 +119,25 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "Proposed derivatives",
+      "note": "The X-44 MANTA, or multi-axis, no-tail aircraft, was a planned experimental aircraft based on the F-22 with enhanced thrust vectoring controls and no aerodynamic surface backup."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1996–2011",
+      "text": "Production period."
+    },
+    {
+      "date": "7 Sep 1997",
+      "text": "First flight."
+    },
+    {
+      "date": "15 Dec 2005",
+      "text": "Enters service."
+    }
   ]
 }

@@ -83,5 +83,95 @@
   ],
   "origin": [
     "DEU"
+  ],
+  "variants": [
+    {
+      "name": "Leopard 2",
+      "note": "The baseline Leopard 2, sometimes informally called the \"A0\" to differentiate it from later versions, was the first series manufactured version."
+    },
+    {
+      "name": "Leopard 2A1",
+      "note": "Minor modifications and the installation of the gunner's thermal sight were worked into the second batch of 450 vehicles Leopard 2, designated the A1."
+    },
+    {
+      "name": "Leopard 2A2",
+      "note": "This designation was given to upgraded vehicles of the first batch of Leopard 2s, brought up to the standard of the second and third batches."
+    },
+    {
+      "name": "Leopard 2A3",
+      "note": "The fourth batch of 300 vehicles, 165 by Krauss-Maffei (Chassis Nr. 10624 to 10788) and 135 by MaK (Chassis Nr. 20510 to 20644), was delivered between December 1984 and December 1985."
+    },
+    {
+      "name": "Leopard 2A4",
+      "note": "The most widespread version of the Leopard 2 family, the 2A4 models included more substantial changes, including an automated fire and explosion suppression system, an all-digital fire control system able to handle new ammunition types,…"
+    },
+    {
+      "name": "Leopard 2A4V",
+      "note": "On 1 September 2023, video on social media showed Ukrainian crews with 30 Leopard 2A4 upgraded with Kontakt ERA and T-80U style rubber screens, called \"Leopard 2A4V\" by observers."
+    },
+    {
+      "name": "Leopard 2 Imp",
+      "note": "\"Leopard 2 Improved\" was a series of three prototypes used to test possible further enhancements beyond the Leopard 2A4 model, developed beginning in 1988."
+    },
+    {
+      "name": "Leopard 2A5",
+      "note": "The Leopard 2 Improved was developed into the Leopard 2A5."
+    },
+    {
+      "name": "Stridsvagn 122",
+      "note": "Stridsvagn 122 (also known as Leopard 2A5S and Leopard 2 \"Improved\" A5 SE"
+    },
+    {
+      "name": "Leopard 2-140",
+      "note": "In the early 1990s, Rheinmetall began development of a 140 mm (5.51 in) smoothbore cannon for use in future tank designs."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1970s",
+      "text": "Design work."
+    },
+    {
+      "date": "1979",
+      "text": "Production begins."
+    },
+    {
+      "date": "1979",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Kosovo War",
+      "years": "1998–1999",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Syrian Civil War",
+      "years": "2011–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

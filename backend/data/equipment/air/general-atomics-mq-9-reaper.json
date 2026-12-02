@@ -105,5 +105,57 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "Mariner",
+      "note": "A navalized Reaper, named Mariner, was proposed for the U.S. Navy's Broad Area Maritime Surveillance (BAMS) program."
+    },
+    {
+      "name": "Guardian",
+      "note": "US Customs and Border Protection (CBP) operates two maritime variants of the MQ-9, known as Guardians."
+    },
+    {
+      "name": "MQ-9 Block 5",
+      "note": "On 24 May 2012, General Atomics conducted the successful first flight of its upgraded MQ-9 Block 1-plus Reaper."
+    },
+    {
+      "name": "Mojave",
+      "note": "A development of the General Atomics MQ-1C Gray Eagle incorporating some technologies from the MQ-9 family to facilitate Short take-off and landing operations from both austere and naval environments."
+    },
+    {
+      "name": "SkyGuardian",
+      "note": "International demand for a MALE RPAS capable of being certified for operation within civilian airspace drove General Atomics to develop a version of the platform known by GA-ASI as MQ-9B SkyGuardian, previously called Certifiable…"
+    },
+    {
+      "name": "SeaGuardian",
+      "note": "General Atomics continued with the development of a Naval Reaper concept, eventually culminating in a variant of the MQ-9B known as the SeaGuardian."
+    },
+    {
+      "name": "MQ-9B STOL",
+      "note": "In May 2022, at the Indo Pacific International Maritime Exposition, General Atomics unveiled their concept for a short-take-off-and-landing kit capable of being applied to any MQ-9B aircraft."
+    },
+    {
+      "name": "Reaper ER",
+      "note": "The Reaper ER is an extended range version of the MQ-9 reaper drone."
+    },
+    {
+      "name": "MQ-9A",
+      "note": "The MQ-9A is a variant of the MQ-9 Reaper family."
+    },
+    {
+      "name": "MQ-9A Block 5",
+      "note": "MQ-9A Block 5 has the latest version of the GA-ASI Lynx AN/APY-8 Block 20A synthetic aperture radar (SAR) with maritime wide area surveillance (MWAS) capability."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2 Feb 2001",
+      "text": "First flight."
+    },
+    {
+      "date": "1 May 2007",
+      "text": "Enters service."
+    }
   ]
 }

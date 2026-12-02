@@ -80,5 +80,37 @@
   ],
   "origin": [
     "CHN"
+  ],
+  "variants": [
+    {
+      "name": "Project 9910 prototype",
+      "note": "Also known as the Type 98, WZ-123."
+    },
+    {
+      "name": "Type 99",
+      "note": "Also known as the Type 99G and Type 99A1."
+    },
+    {
+      "name": "Type 99A",
+      "note": "Improved Type 99. In 2003, the 99A model was developed."
+    },
+    {
+      "name": "Type 99A Upgraded Variant",
+      "note": "This model has ERA installed on the glacis turret front and turret sides."
+    },
+    {
+      "name": "Type 99B",
+      "note": "The Type-99B upgraded variant was officially unveiled at the 2025 China Victory Day Parade."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1998–2001",
+      "text": "Production period."
+    },
+    {
+      "date": "2011",
+      "text": "Enters service."
+    }
   ]
 }

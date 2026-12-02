@@ -105,5 +105,19 @@
   ],
   "origin": [
     "USA"
+  ],
+  "milestones": [
+    {
+      "date": "1989–2000",
+      "text": "Production period."
+    },
+    {
+      "date": "17 Jul 1989",
+      "text": "First flight."
+    },
+    {
+      "date": "1 Jan 1997",
+      "text": "Enters service."
+    }
   ]
 }

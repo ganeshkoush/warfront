@@ -58,5 +58,67 @@
   ],
   "origin": [
     "GBR"
+  ],
+  "variants": [
+    {
+      "name": "Challenger 2 Driver Training Tank",
+      "note": "The Challenger 2 Driver Training Tank (DTT) is based on the Challenger 2 hull."
+    },
+    {
+      "name": "Titan",
+      "note": "The Titan armoured bridge layer is based on aspects of the Challenger 2 running gear and replaced the Chieftain Armoured Vehicle Launched Bridge (ChAVLB)."
+    },
+    {
+      "name": "Trojan",
+      "note": "The Trojan Armoured Vehicle Royal Engineers is a combat engineering vehicle designed as a replacement for the Chieftain AVRE (ChAVRE)."
+    },
+    {
+      "name": "Challenger 2E",
+      "note": "The Challenger 2E is an export version of the tank."
+    },
+    {
+      "name": "CRARRV",
+      "note": "The Challenger Armoured Repair and Recovery Vehicle (CRARRV) is an armoured recovery vehicle based on the Challenger 1 hull, designed to repair and recover damaged tanks on the battlefield."
+    },
+    {
+      "name": "Challenger 2 Streetfighter",
+      "note": "The Challenger 2 Streetfighter is a package for the Challenger 2 that aims to equip the tank for urban combat."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1993–2002",
+      "text": "Production period."
+    },
+    {
+      "date": "1998",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Kosovo War",
+      "years": "1998–1999",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Iraq War",
+      "years": "2003–2011",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "Russo-Ukrainian War",
+      "years": "2014–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

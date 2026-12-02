@@ -92,5 +92,11 @@
   "origin": [
     "FRA",
     "ITA"
+  ],
+  "milestones": [
+    {
+      "date": "2007",
+      "text": "Construction of the class begins."
+    }
   ]
 }

@@ -91,5 +91,15 @@
   ],
   "origin": [
     "CHN"
+  ],
+  "milestones": [
+    {
+      "date": "26 Jan 2013",
+      "text": "First flight."
+    },
+    {
+      "date": "6 Jul 2016",
+      "text": "Enters service."
+    }
   ]
 }

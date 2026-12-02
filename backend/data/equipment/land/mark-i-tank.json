@@ -83,5 +83,75 @@
   ],
   "origin": [
     "GBR"
+  ],
+  "variants": [
+    {
+      "name": "Mark II",
+      "note": "The Mark II incorporated minor improvements over the Mark I. With the Army declaring the Mark I still insufficiently developed for use, the Mark II (for which orders were first placed in July) would continue to be built, but would be…"
+    },
+    {
+      "name": "Mark III",
+      "note": "The Mark III was a training tank and used Lewis machine guns and a smaller sponson for the females."
+    },
+    {
+      "name": "Mark IV",
+      "note": "The Mark IV was a more heavily armoured version of the Mark I, and went into production in May 1917."
+    },
+    {
+      "name": "Mark V series",
+      "note": "The Mark V was first intended to be a completely new design of tank, of which a wooden mock-up had been finished."
+    },
+    {
+      "name": "Mark V",
+      "note": "The Mark V* was a version with a stretched hull, lengthening it by 1.83 m (6 ft)."
+    },
+    {
+      "name": "Mark VI",
+      "note": "The Mark VI was one of a pair of related projects to develop the tank initiated in late 1916."
+    },
+    {
+      "name": "Mark VII",
+      "note": "Mark Knothe, the Technical Liaison Officer between Stern, Elles and Anley, contributed to the development of the tank, designing a longer Mark I with Williams-Janney hydraulic transmission; one of the Mark IIs used as test vehicles had…"
+    },
+    {
+      "name": "Mark VIII",
+      "note": "When Stern was removed from his post following disagreements with the War Office, he was side-lined by appointment to a new department to work on a cooperative design between the Allies – assembly in France, hulls, guns and their…"
+    },
+    {
+      "name": "Mark IX",
+      "note": "The Mark IX was a troop carrier and infantry supply vehicle – among the first tracked armoured personnel carriers not counting experiments with the lengthened Mk Vs."
+    },
+    {
+      "name": "Mark X",
+      "note": "The Mark X was a paper-only project to improve the Mark V, originally known as Mark V*** (L)."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1915",
+      "text": "Design work."
+    },
+    {
+      "date": "1916",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "First World War",
+      "years": "1914–1918",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "conflict": "German Revolution of 1918–19",
+      "years": "1918",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

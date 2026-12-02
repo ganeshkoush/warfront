@@ -94,5 +94,19 @@
   ],
   "origin": [
     "ZAF"
+  ],
+  "milestones": [
+    {
+      "date": "1990–2007",
+      "text": "Production period."
+    },
+    {
+      "date": "11 Feb 1990",
+      "text": "First flight."
+    },
+    {
+      "date": "1 Apr 2011",
+      "text": "Enters service."
+    }
   ]
 }

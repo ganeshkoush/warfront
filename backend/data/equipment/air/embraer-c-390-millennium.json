@@ -91,5 +91,33 @@
   ],
   "origin": [
     "BRA"
+  ],
+  "variants": [
+    {
+      "name": "EMB-390 KC",
+      "note": "Official model designation, as certified."
+    },
+    {
+      "name": "C-390",
+      "note": "standard model of the aircraft for transport, SAR and aerial firefighting operations"
+    },
+    {
+      "name": "KC-390",
+      "note": "aerial refueling variant, developed for the Brazilian Air Force"
+    },
+    {
+      "name": "C-390 IVR",
+      "note": "anti-submarine and maritime patrol variant announced in December 2024, under studies for a joint development between Embraer and the Brazilian Air Force to replace the aging Brazilian Lockheed P-3AM Orion fleet."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "3 Feb 2015",
+      "text": "First flight."
+    },
+    {
+      "date": "2019",
+      "text": "Enters service."
+    }
   ]
 }

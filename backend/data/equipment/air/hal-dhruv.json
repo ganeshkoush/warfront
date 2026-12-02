@@ -87,5 +87,25 @@
   ],
   "origin": [
     "IND"
+  ],
+  "variants": [
+    {
+      "name": "Military variants",
+      "note": "Mk.1: The initial configuration with a conventional cockpit with mechanical gauges and Turbomeca TM 333-2B2 turboshaft engines."
+    },
+    {
+      "name": "Utility Helicopter-Marine",
+      "note": "HAL is currently developing an advanced derivative of the ALH Dhruv to address the specific needs of the Indian Navy."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "20 Aug 1992",
+      "text": "First flight."
+    },
+    {
+      "date": "Mar 2002",
+      "text": "Enters service."
+    }
   ]
 }

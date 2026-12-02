@@ -117,5 +117,29 @@
   ],
   "origin": [
     "CHN"
+  ],
+  "variants": [
+    {
+      "name": "J-20",
+      "note": "Flight testing began with prototypes in late 2010, with maiden flight in 2011."
+    },
+    {
+      "name": "J-20A",
+      "note": "Initially incorrectly referred to as the 'J-20B' by defense analysts."
+    },
+    {
+      "name": "J-20S",
+      "note": "The twin-seat variant of the J-20 is designated J-20S. The aircraft was officially revealed at the Zhuhai Airshow in 2024."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "11 Jan 2011",
+      "text": "First flight."
+    },
+    {
+      "date": "8 Mar 2017",
+      "text": "Enters service."
+    }
   ]
 }

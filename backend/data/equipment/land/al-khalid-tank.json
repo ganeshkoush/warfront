@@ -77,5 +77,33 @@
   "origin": [
     "PAK",
     "CHN"
+  ],
+  "variants": [
+    {
+      "name": "Prototypes",
+      "note": "Type 90-II – A further development of the Type 80/85 series main battle tanks introduced in 1992."
+    },
+    {
+      "name": "Pakistani variants",
+      "note": "Al-Khalid – Based on P3 prototype of MBT-2000, operational as of 2001."
+    },
+    {
+      "name": "Chinese variants",
+      "note": "Type 90-IIM/MBT-2000 – Type 90-IIM was introduced in 2000 with Ukraine's KMDB 1,200 hp 6TD-2 diesel engine."
+    },
+    {
+      "name": "Cancelled projects",
+      "note": "Type 90-IIA – An export model offered to Pakistan."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2001",
+      "text": "Enters service."
+    },
+    {
+      "date": "2001–2014",
+      "text": "Production period."
+    }
   ]
 }

@@ -136,6 +136,14 @@
     {
       "name": "JAS 39E / F",
       "note": "Larger redesign with a GE F414 engine, more internal fuel and an AESA radar; Brazil designates it F-39."
+    },
+    {
+      "name": "Upgrades",
+      "note": "Gripen aircraft are continually upgraded with hardware and software."
+    },
+    {
+      "name": "Proposals",
+      "note": "Gripen Aggressor: 'red team' weaponless variant of the Gripen C and possibly D intended for the UK's Air Support to Defence Operational Training (ASDOT) requirement, and part of the US Air Force's adversary air (AdAir) opportunity."
     }
   ],
   "milestones": [
@@ -150,6 +158,10 @@
     {
       "date": "9 Dec 1988",
       "text": "First prototype, 39-1, makes a 51-minute maiden flight."
+    },
+    {
+      "date": "9 Dec 1988",
+      "text": "First flight."
     },
     {
       "date": "9 Jun 1996",

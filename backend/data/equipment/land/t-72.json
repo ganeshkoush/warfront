@@ -81,5 +81,11 @@
       "read": "2 Dec 2026",
       "kind": "wikipedia"
     }
+  ],
+  "milestones": [
+    {
+      "date": "1973",
+      "text": "Enters service."
+    }
   ]
 }

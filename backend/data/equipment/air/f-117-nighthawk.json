@@ -97,5 +97,29 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "F-117N \"Sea Hawk\"",
+      "note": "The United States Navy tested the F-117 in 1984, but determined it was unsuitable for carrier use."
+    },
+    {
+      "name": "F-117B",
+      "note": "After being rebuffed by the Navy, Lockheed submitted an updated proposal that included afterburning capability and a larger emphasis on the F-117N as a multimission aircraft, rather than just an attack aircraft."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1981–1990",
+      "text": "Production period."
+    },
+    {
+      "date": "18 Jun 1981",
+      "text": "First flight."
+    },
+    {
+      "date": "Oct 1983",
+      "text": "Enters service."
+    }
   ]
 }

@@ -65,5 +65,53 @@
   ],
   "origin": [
     "ISR"
+  ],
+  "variants": [
+    {
+      "name": "Merkava Mark I",
+      "note": "The Mark 1, operational since 1979, is the original design created as a result of Israel Tal's decision, and was fabricated and designed for mass production."
+    },
+    {
+      "name": "Merkava Mark II",
+      "note": "The Mark II was first introduced into general service in April 1983."
+    },
+    {
+      "name": "Merkava Mark 3",
+      "note": "The Merkava Mark 3 was introduced in December 1989 and was in production until 2003."
+    },
+    {
+      "name": "BAZ System",
+      "note": "The 1995 Mark 3 BAZ (Hebrew acronym for ברק זוהר, Barak Zoher, signifying Shining Lightning) had several updates and added systems including"
+    },
+    {
+      "name": "Dor-Dalet",
+      "note": "The last generation of the Mark 3 class was the Mark 3D Dor-Dalet (Hebrew: Fourth Generation), which included several components as prototypes to be introduced in the Mark 4."
+    },
+    {
+      "name": "Merkava Mark 4",
+      "note": "The development of Merkava Mark 4 was begun in 1999, and production in 2004."
+    },
+    {
+      "name": "Mark 4 Meil Ru'ach (Mk 4M) Windbreaker",
+      "note": "The Merkava Mark 4M (Mk 4M) Windbreaker is a Merkava Mark 4 equipped with the Trophy active protection system (APS), designated \"Meil Ruach\" (; \"Windbreaker\" or \"Wind Coat\")."
+    },
+    {
+      "name": "Mark 4 Meil Ru'ach 400 (Mk. 4M 400) Windbreaker",
+      "note": "A midlife upgrade for the Mk. 4M that is somewhat of a bridge between the Mk. 4M and the Mk. 4 Barak."
+    },
+    {
+      "name": "Merkava 4 Barak",
+      "note": "The Merkava Mark 4 Barak (Lightning) entered service in 2023."
+    },
+    {
+      "name": "Iron Vision helmet-mounted display system",
+      "note": "A main feature of the Barak, unveiled in July 2018, is the integration of the Iron Vision helmet-mounted augmented reality system, using high-resolution cameras arrayed around the tank to provide a 360° virtual reality view of a tank's…"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1979",
+      "text": "Enters service."
+    }
   ]
 }

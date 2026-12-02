@@ -98,5 +98,41 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "C-17A",
+      "note": "Initial military airlifter version"
+    },
+    {
+      "name": "C-17A \"ER\"",
+      "note": "Unofficial name for C-17As with extended range due to the addition of the center wing tank."
+    },
+    {
+      "name": "C-17B",
+      "note": "A proposed tactical airlifter version with double-slotted flaps, an additional main landing gear on the center fuselage, more powerful engines, and other systems for shorter landing and take-off distances."
+    },
+    {
+      "name": "KC-17",
+      "note": "Proposed tanker variant of the C-17."
+    },
+    {
+      "name": "MD-17",
+      "note": "Proposed variant for U.S. airlines participating in the Civil Reserve Air Fleet, later redesignated as BC-17X after 1997 merger."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1991–2015",
+      "text": "Production period."
+    },
+    {
+      "date": "15 Sep 1991",
+      "text": "First flight."
+    },
+    {
+      "date": "17 Jan 1995",
+      "text": "Enters service."
+    }
   ]
 }

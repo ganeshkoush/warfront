@@ -83,5 +83,37 @@
   ],
   "origin": [
     "KOR"
+  ],
+  "variants": [
+    {
+      "name": "K10 ARV (ammunition resupply vehicle)",
+      "note": "The K10 ARV is an automatic resupply vehicle based on K9 platform, sharing most of the components and characteristics."
+    },
+    {
+      "name": "K10 AARV (armored ammunition resupply vehicle)",
+      "note": "The K10 AARV is an enhanced protection variant of the K10 ARV. The first of its kind will be produced in Australia as the AS10."
+    },
+    {
+      "name": "K11 FDCV (fire direction control vehicle)",
+      "note": "The K11 FDCV is designed for the Egyptian military to provide command and control, reconnaissance, and communication for armored vehicles."
+    },
+    {
+      "name": "K11A1 FDCV",
+      "note": "First appeared publicly at the KADEX 2024, the K11A1 FDCV is designed to operate up to three K9A3 howitzers remotely."
+    },
+    {
+      "name": "K9 Mobile Howitzer (K9MH)",
+      "note": "K9 Mobile Howitzer (K9MH) is a K9A2 variant with Tatra 8x8 chassis."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1998–2018",
+      "text": "Production period."
+    },
+    {
+      "date": "1999",
+      "text": "Enters service."
+    }
   ]
 }

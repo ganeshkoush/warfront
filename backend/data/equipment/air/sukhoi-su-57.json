@@ -113,5 +113,21 @@
   ],
   "origin": [
     "RUS"
+  ],
+  "variants": [
+    {
+      "name": "Other versions",
+      "note": "In 2008, UAC president Alexei Fedorov has said that any decision on applying fifth-generation technologies to produce a smaller fighter (comparable to the F-35) must wait until after the development of the PAK FA is completed."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "29 Jan 2010",
+      "text": "First flight."
+    },
+    {
+      "date": "2020",
+      "text": "Enters service."
+    }
   ]
 }

@@ -112,5 +112,15 @@
   ],
   "origin": [
     "USA"
+  ],
+  "milestones": [
+    {
+      "date": "29 Nov 1995",
+      "text": "First flight."
+    },
+    {
+      "date": "1999",
+      "text": "Enters service."
+    }
   ]
 }

@@ -123,5 +123,15 @@
       "read": "2 Dec 2026",
       "kind": "wikipedia"
     }
+  ],
+  "milestones": [
+    {
+      "date": "27 Mar 1994",
+      "text": "First flight."
+    },
+    {
+      "date": "4 Aug 2003",
+      "text": "Enters service."
+    }
   ]
 }

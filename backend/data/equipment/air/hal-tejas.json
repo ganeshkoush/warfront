@@ -110,6 +110,22 @@
     {
       "name": "Mk 2 (in development)",
       "note": "Larger medium-weight development with canards and the GE F414 engine; first flight was expected in late 2025 or early 2026."
+    },
+    {
+      "name": "Prototypes",
+      "note": "Aircraft already built and projected models to be built."
+    },
+    {
+      "name": "Production variants",
+      "note": "Tejas Mark 1 IOC − Single-seat operational variant for the Indian Air Force. 16 aircraft have been delivered in IOC standard constituting No. 45 Squadron IAF."
+    },
+    {
+      "name": "Future developments",
+      "note": "SPORT - Supersonic Omni-Role Trainer (SPORT) aircraft is a two-seater Lead-in Fighter Training (LiFT) aircraft being developed from the LCA Trainer Mark 1."
+    },
+    {
+      "name": "Cancelled variants",
+      "note": "Tejas Mark 1 Navy - Naval Variant based on HAL Tejas Mark 1 powered by F404 engine."
     }
   ],
   "milestones": [
@@ -132,6 +148,10 @@
     {
       "date": "17 Jan 2015",
       "text": "First series aircraft handed to the Indian Air Force."
+    },
+    {
+      "date": "17 Jan 2015",
+      "text": "Enters service."
     },
     {
       "date": "2016",

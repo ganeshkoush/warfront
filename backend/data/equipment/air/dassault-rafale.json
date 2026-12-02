@@ -156,6 +156,14 @@
     {
       "name": "Standards F1 → F4",
       "note": "Capability standards added in stages: F3R (validated 2018) added the Meteor missile; F4 work began in 2019."
+    },
+    {
+      "name": "French variants",
+      "note": "Rafale A: Technology demonstrator, first flew in 1986."
+    },
+    {
+      "name": "Export variants",
+      "note": "Rafale DM: Two-seater version for the Egyptian Air Force."
     }
   ],
   "milestones": [
@@ -174,6 +182,10 @@
     {
       "date": "18 May 2001",
       "text": "Navy squadron Flottille 12F becomes the first Rafale unit."
+    },
+    {
+      "date": "18 May 2001",
+      "text": "Enters service."
     },
     {
       "date": "Jun 2004",

@@ -111,5 +111,15 @@
   ],
   "origin": [
     "USA"
+  ],
+  "milestones": [
+    {
+      "date": "21 Oct 1960",
+      "text": "First flight."
+    },
+    {
+      "date": "Jan 1964",
+      "text": "Enters service."
+    }
   ]
 }

@@ -88,5 +88,33 @@
       "read": "2 Dec 2026",
       "kind": "wikipedia"
     }
+  ],
+  "variants": [
+    {
+      "name": "Prototypes/experimental/low production rate",
+      "note": "V-8 (NATO – Hip-A)"
+    },
+    {
+      "name": "Basic military transport/airframe",
+      "note": "Mi-8T (NATO – Hip-C)"
+    },
+    {
+      "name": "Command and electronic warfare",
+      "note": "Mi-8IV (NATO – Hip-G, a.k.a."
+    },
+    {
+      "name": "Civil",
+      "note": "Mi-8T (NATO – Hip-C)"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "7 Jul 1961",
+      "text": "First flight."
+    },
+    {
+      "date": "1967",
+      "text": "Enters service."
+    }
   ]
 }

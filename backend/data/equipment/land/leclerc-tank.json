@@ -80,5 +80,35 @@
   ],
   "origin": [
     "FRA"
+  ],
+  "variants": [
+    {
+      "name": "Built",
+      "note": "Séries 1: original production model, 134 produced."
+    },
+    {
+      "name": "Proposed concept",
+      "note": "Leclerc PTG (Poseur de Travure du Génie): proposed bridgelayer variant developed in 1996, no prototypes were built."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1990–2008",
+      "text": "Production period."
+    },
+    {
+      "date": "1992",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Yemeni Civil War",
+      "years": "2015–present",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

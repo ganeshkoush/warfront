@@ -87,5 +87,27 @@
   ],
   "origin": [
     "GBR"
+  ],
+  "milestones": [
+    {
+      "date": "1905–1906",
+      "text": "Ships of the class built."
+    },
+    {
+      "date": "2 Oct 1905",
+      "text": "Laid down."
+    },
+    {
+      "date": "10 Feb 1906",
+      "text": "Launched."
+    },
+    {
+      "date": "2 Dec 1906",
+      "text": "Commissioned."
+    },
+    {
+      "date": "Feb 1919",
+      "text": "Decommissioned."
+    }
   ]
 }

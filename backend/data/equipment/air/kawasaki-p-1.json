@@ -84,5 +84,25 @@
   ],
   "origin": [
     "JPN"
+  ],
+  "variants": [
+    {
+      "name": "XP-1",
+      "note": "Prototype, later reclassified as UP-1 and assigned to Air Development Squadron 51"
+    },
+    {
+      "name": "YPX",
+      "note": "A cancelled two-engine airliner variant"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "28 Sep 2007",
+      "text": "First flight."
+    },
+    {
+      "date": "2013",
+      "text": "Enters service."
+    }
   ]
 }

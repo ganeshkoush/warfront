@@ -79,5 +79,67 @@
   ],
   "origin": [
     "SWE"
+  ],
+  "variants": [
+    {
+      "name": "Domestic variants",
+      "note": "The following versions were developed by Hägglund/Bofors in cooperation with FOA and FMV for Försvarsmakten as part of the stridsfordon 90 (strf 90)-family."
+    },
+    {
+      "name": "Stridsfordon 9040 (Strf 9040)",
+      "note": "The original model carries eight soldiers and is equipped with a 40 mm Bofors autocannon."
+    },
+    {
+      "name": "Stridsledningspansarbandvagn 90 (Stripbv 90)",
+      "note": "Forward command vehicle variant, used by battalion and brigade commanders."
+    },
+    {
+      "name": "Eldledningspansarbandvagn 90 (Epbv 90)",
+      "note": "Forward artillery observation variant, used to direct artillery and mortar fire."
+    },
+    {
+      "name": "Luftvärnskanonvagn 9040 (Lvkv 9040)",
+      "note": "Self-propelled anti-aircraft gun vehicle"
+    },
+    {
+      "name": "Granatkastarpansarbandvagn 90 (Grkpbv 90)",
+      "note": "Tracked mortar carrier, known as \"Mjölner\", a CV90 fitted with two 120 mm mortars."
+    },
+    {
+      "name": "Bärgningsbandvagn 90 (Bgbv 90)",
+      "note": "Armoured recovery vehicle, equipped with two 9-tonnes winches, and provide a total of 72 tonnes pulling capacity through 4-way pulleys."
+    },
+    {
+      "name": "Stridsfordon 9035 MkIIIC (Strf 9035 MkIIIC)",
+      "note": "Infantry fighting vehicle ordered in December 2024 by the Swedish Army, in collaboration with Denmark, and additional ordered for Ukraine."
+    },
+    {
+      "name": "Driftstödspansarbandvagn 90 (DSpbv 90D)",
+      "note": "Armoured repair vehicle. This vehicle is designed to carry out repairs at a battalion level."
+    },
+    {
+      "name": "Pionjärpansarbandvagn 90 (Pipbv 90D)",
+      "note": "Pioneer armoured vehicle designed to carry pioneer works on the front line."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1993",
+      "text": "Production begins."
+    },
+    {
+      "date": "1994",
+      "text": "Enters service."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "War in Afghanistan",
+      "years": "2001–2021",
+      "summary": "Listed on Wikipedia among the conflicts in which it has been used.",
+      "refs": [
+        0
+      ]
+    }
   ]
 }

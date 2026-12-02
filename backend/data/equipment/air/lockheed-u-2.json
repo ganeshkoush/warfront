@@ -108,5 +108,37 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "Primary list",
+      "note": "Production aircraft (104 total)"
+    },
+    {
+      "name": "U-2E/F/H details",
+      "note": "In May 1961, in an attempt to extend the U-2's already considerable range, Lockheed modified six CIA U-2s and several USAF U-2s with aerial refueling equipment, which allowed the aircraft to receive fuel from either the KC-97 or from…"
+    },
+    {
+      "name": "U-2R/S details",
+      "note": "The U-2R, first flown in 1967, is significantly larger and more capable than the original aircraft."
+    },
+    {
+      "name": "ER-2 details",
+      "note": "A derivative of the U-2 known as the ER-2 (Earth Resources 2), in NASA's white livery, is based at the Dryden Flight Research Center (now Armstrong Flight Research Center) and is used for high-altitude civilian research including Earth…"
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1955–1989",
+      "text": "Production period."
+    },
+    {
+      "date": "1 Aug 1955",
+      "text": "First flight."
+    },
+    {
+      "date": "1956",
+      "text": "Enters service."
+    }
   ]
 }

@@ -80,5 +80,33 @@
   ],
   "origin": [
     "TUR"
+  ],
+  "variants": [
+    {
+      "name": "Altay T0",
+      "note": "baseline prototype variant."
+    },
+    {
+      "name": "Altay T1",
+      "note": "serial production variant with Korean powerpack"
+    },
+    {
+      "name": "Altay T2",
+      "note": "improved serial production variant with Turkish powerpack."
+    },
+    {
+      "name": "Altay T3",
+      "note": "planned variant with unmanned turret."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2025",
+      "text": "Production begins."
+    },
+    {
+      "date": "2025",
+      "text": "Enters service."
+    }
   ]
 }

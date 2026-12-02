@@ -117,6 +117,34 @@
     {
       "name": "J-10C / J-10CE",
       "note": "Current version with an AESA radar; J-10CE is the export model."
+    },
+    {
+      "name": "J-10AH",
+      "note": "Naval version of J-10A."
+    },
+    {
+      "name": "J-10AY",
+      "note": "Aerobatics variant of J-10A."
+    },
+    {
+      "name": "J-10SH",
+      "note": "Naval version of J-10S."
+    },
+    {
+      "name": "J-10B TVC Demonstrator",
+      "note": "A prototype fighter based on J-10B that is equipped with WS-10B thrust-vectoring control engine."
+    },
+    {
+      "name": "J-10C",
+      "note": "An upgraded version of J-10B, it is equipped with an indigenous AESA fire-control radar and is equipped with imaging infrared seeker (IIR) PL-10, WS-10B engine and PL-15 air-to-air missiles."
+    },
+    {
+      "name": "J-10CE",
+      "note": "Export version of J-10C."
+    },
+    {
+      "name": "J-10CY",
+      "note": "Aerobatics variant of J-10C, replaced J-10AY."
     }
   ],
   "milestones": [

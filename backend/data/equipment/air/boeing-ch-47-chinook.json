@@ -97,5 +97,57 @@
   ],
   "origin": [
     "USA"
+  ],
+  "variants": [
+    {
+      "name": "HC-1B",
+      "note": "The pre-1962 designation for Model 114 development aircraft that would be redesignated CH-47 Chinook."
+    },
+    {
+      "name": "CH-47A",
+      "note": "The all-weather, medium-lift CH-47A Chinook was powered initially by Lycoming T55-L-5 engines rated at 1,641 kW (2,200 hp), which were replaced by the T55-L-7 rated at 1,976 kW (2,650 hp) engines or T55-L-7C engines rated at 2,125 kW…"
+    },
+    {
+      "name": "ACH-47A",
+      "note": "The ACH-47A was known as the Armed/Armored CH-47A (or A/ACH-47A) before being designated ACH-47A as a U.S. Army Attack Cargo Helicopter, and unofficially referred to as \"Guns A Go-Go\". Four CH-47A helicopters were converted to gunships…"
+    },
+    {
+      "name": "CH-47B",
+      "note": "The CH-47B was an interim upgrade while Boeing worked on a more substantially improved CH-47C. The CH-47B was powered by two Lycoming T55-L-7C 2,125 kW (2,850 hp) engines."
+    },
+    {
+      "name": "CH-47C",
+      "note": "The CH-47C featured more powerful engines and transmissions.> Three sub-versions were built, the first with Lycoming T55-L-7C engines delivering 2,125 kW (2,850 shp)."
+    },
+    {
+      "name": "CH-47D",
+      "note": "The CH-47D shares the same airframe as earlier models, with more powerful engines."
+    },
+    {
+      "name": "MH-47D",
+      "note": "The MH-47D was developed for special forces operations and has inflight refueling capability, a fast rope-rappelling system, and other upgrades."
+    },
+    {
+      "name": "MH-47E",
+      "note": "The MH-47E has been used by U.S. Army Special Operations."
+    },
+    {
+      "name": "CH-47F",
+      "note": "In 2001, the CH-47F, an upgraded CH-47D, made its maiden flight."
+    },
+    {
+      "name": "MH-47G",
+      "note": "The MH-47G Special Operations Aviation (SOA) version is similar to the MH-47E, but features more sophisticated avionics including a digital Common Avionics Architecture System (CAAS)."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "21 Sep 1961",
+      "text": "First flight."
+    },
+    {
+      "date": "1962",
+      "text": "Enters service."
+    }
   ]
 }
