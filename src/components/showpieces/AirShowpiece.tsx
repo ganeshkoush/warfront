@@ -13,6 +13,7 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from '
 import type { ShowEntry } from '@/data/showpieces';
 import { getGsap, motionLevel } from '@/lib/gsap';
 import { useExperience } from '@/lib/experience/Experience';
+import { useMotion } from '@/lib/motion/hooks';
 import { cls } from '@/lib/format';
 import { SpecPanel } from './SpecPanel';
 import { JET_PARTS, type PartId } from './jetParts';
@@ -76,7 +77,8 @@ function FlatDiagram() {
 }
 
 export function AirShowpiece({ fighters }: { fighters: ShowEntry[] }) {
-  const { motion, quality } = useExperience();
+  const { quality } = useExperience();
+  const { motion } = useMotion();
   const hasGL = useSyncExternalStore(noSub, webglOK, () => true);
   const wide = useSyncExternalStore(subWide, () => window.matchMedia('(min-width: 1024px)').matches, () => true);
   // Below the fold, the quality setting is applied only once the section is about a screen away,

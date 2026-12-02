@@ -11,8 +11,7 @@ import Link from 'next/link';
 import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import type { NavalShip, HullKind } from '@/data/showpieces';
 import { getGsap, motionLevel } from '@/lib/gsap';
-import { useExperience } from '@/lib/experience/Experience';
-import { useCountUp, formatCount } from '@/lib/motion/hooks';
+import { useCountUp, formatCount, useMotion } from '@/lib/motion/hooks';
 import { cls } from '@/lib/format';
 import { useIdleEffect } from '@/lib/motion/idle';
 
@@ -55,7 +54,7 @@ function Length({ ship }: { ship: NavalShip }) {
 }
 
 export function NavalScale({ ships }: { ships: NavalShip[] }) {
-  const { motion } = useExperience();
+  const { motion } = useMotion();
   const wide = useSyncExternalStore(
     subWide,
     () => window.matchMedia('(min-width: 1024px)').matches,

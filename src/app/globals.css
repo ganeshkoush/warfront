@@ -578,10 +578,12 @@ html[data-motion='off'] [data-era-track] {
   outline: 2px solid var(--paper);
   outline-offset: 3px;
 }
-.game-card {
+.game-card,
+.start-tile {
   transition: transform 0.45s var(--ease), border-color 0.45s var(--ease), box-shadow 0.45s var(--ease), background 0.45s var(--ease);
 }
-.game-card::before {
+.game-card::before,
+.start-tile::before {
   /* a thin signal line that draws across the top edge on hover */
   content: '';
   position: absolute;
@@ -594,17 +596,22 @@ html[data-motion='off'] [data-era-track] {
   transition: transform 0.6s var(--ease);
 }
 .game-card:hover,
-.game-card:focus-visible {
+.game-card:focus-visible,
+.start-tile:hover,
+.start-tile:focus-visible {
   transform: translateY(-4px);
   border-color: rgba(213, 93, 81, 0.45);
   background: var(--ink-1);
   box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.9);
 }
 .game-card:hover::before,
-.game-card:focus-visible::before {
+.game-card:focus-visible::before,
+.start-tile:hover::before,
+.start-tile:focus-visible::before {
   transform: scaleX(1);
 }
-.game-card:focus-visible {
+.game-card:focus-visible,
+.start-tile:focus-visible {
   outline: 2px solid var(--signal);
   outline-offset: 2px;
 }
@@ -630,6 +637,7 @@ html[data-motion='off'] :is(.brief-in, .game-in, dialog[open]) {
   animation: none;
 }
 html[data-motion='off'] .game-card,
+html[data-motion='off'] .start-tile,
 html[data-motion='off'] .btn-start {
   transition: none;
   transform: none;

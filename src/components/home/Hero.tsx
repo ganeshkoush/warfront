@@ -205,6 +205,8 @@ export function Hero() {
       </div>
       {/* Atmosphere: vignette, top fade for nav, bottom fade into next section */}
       <div className="pointer-events-none absolute inset-y-0 left-[24%] hidden w-[22%] bg-gradient-to-r from-ink-0 to-transparent lg:block" />
+      {/* Reading shade behind the headline, so the type stays crisp over any photograph */}
+      <div className="pointer-events-none absolute inset-y-0 left-0 hidden w-[72%] bg-gradient-to-r from-ink-0/85 via-ink-0/35 to-transparent lg:block" />
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_90%_at_70%_70%,transparent_30%,rgba(9,11,9,.75)_80%)]" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-ink-0/80 to-transparent" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink-0 via-ink-0/60 to-transparent" />
@@ -231,7 +233,7 @@ export function Hero() {
           </div>
 
           <div className="grid items-end gap-10 lg:grid-cols-12">
-            <h1 className="display text-[clamp(48px,8.6vw,164px)] text-paper lg:col-span-9">
+            <h1 className="display text-[clamp(48px,8.2vw,164px)] text-paper lg:col-span-8">
               <span className="sr-only">WARFRONT — </span>
               <span className="mask-line">
                 <span data-hero-line className="block">
@@ -267,12 +269,12 @@ export function Hero() {
               </span>
             </h1>
 
-            <div className="lg:col-span-3 lg:pb-4">
+            <div className="lg:col-span-4 lg:mb-4 lg:max-w-[380px] lg:justify-self-end lg:border-l lg:border-signal/40 lg:bg-ink-0/60 lg:px-5 lg:py-4 lg:backdrop-blur-[3px]">
               <p data-hero-fade className="lede max-w-sm text-paper/90">
                 An interactive atlas of the world’s armed forces, military technology and military history — every continent, every figure sourced.
               </p>
               <div data-hero-fade className="mt-7 flex flex-wrap items-center gap-5">
-                <Link href="/countries" className="btn text-paper" data-cursor="launch" data-cursor-label="Globe">
+                <Link href="/countries" className="btn whitespace-nowrap text-paper" data-cursor="launch" data-cursor-label="Globe">
                   Open the globe <span aria-hidden="true">→</span>
                 </Link>
                 <Link href="#intro" className="mono-sm link-u text-sand hover:text-paper">
@@ -283,8 +285,8 @@ export function Hero() {
           </div>
 
           <div data-hero-fade className="mt-10 grid gap-6 border-t border-[var(--line)] pt-5 md:grid-cols-12">
-            <nav aria-label="Chapters" className="md:col-span-8">
-              <ol className="flex flex-wrap gap-x-6 gap-y-2">
+            <nav aria-label="Chapters" className="md:col-span-9">
+              <ol className="flex flex-wrap gap-x-5 gap-y-2 xl:flex-nowrap">
                 {CHAPTERS.map((c) => (
                   <li key={c.href}>
                     <a href={c.href} className="mono-sm group inline-flex gap-2 text-sand transition-colors hover:text-paper">
@@ -299,7 +301,7 @@ export function Hero() {
               key={PLATES[plate].id}
               id={PLATES[plate].id}
               label={PLATES[plate].label}
-              className="line-clamp-2 animate-[fadein_.8s_ease] md:col-span-4 md:line-clamp-none md:text-right"
+              className="line-clamp-2 animate-[fadein_.8s_ease] md:col-span-3 md:text-right"
             />
           </div>
         </div>

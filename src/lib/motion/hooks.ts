@@ -11,7 +11,7 @@
  *   const ref = useScrollReveal<HTMLDivElement>({ selector: '.card', stagger: 0.1 });
  *   return <div ref={ref}>{cards.map(c => <div className="card" …/>)}</div>;
  */
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useSyncExternalStore } from 'react';
 import { getGsap, motionLevel, EASE } from '@/lib/gsap';
 import { useExperience } from '@/lib/experience/Experience';
 import { attachMagnetic, attachScramble, attachTilt } from './interactions';
@@ -19,8 +19,18 @@ import { useIdleEffect } from '@/lib/motion/idle';
 
 /** Current effective motion level and render quality, for render-time decisions. */
 export function useMotion() {
-  const { motion, quality } = useExperience();
+  const { motion: live, quality } = useExperience();
+  // Until this component has hydrated, answer with the server's default ('full'). Sections that
+  // hydrate late (inside Suspense) would otherwise render the visitor's reduced/off layout over
+  // server HTML built for 'full', and React would throw the whole section away and rebuild it.
+  const motion = useHydrated() ? live : 'full';
   return { motion, quality, full: motion === 'full', off: motion === 'off' };
+}
+
+const noSubscribe = () => () => {};
+/** false while React hydrates this component, true afterwards (and on every client-only render). */
+export function useHydrated() {
+  return useSyncExternalStore(noSubscribe, () => true, () => false);
 }
 
 /**

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { Hero } from '@/components/home/Hero';
+import { StartHere } from '@/components/home/StartHere';
 import { Manifesto } from '@/components/home/Manifesto';
 import { EraFilmstrip } from '@/components/home/EraFilmstrip';
 import { Figures, type BarItem, type FigureItem } from '@/components/home/Figures';
@@ -112,6 +113,7 @@ export default function Home() {
           the page responsive while dozens of scroll scenes are set up. */}
       <ChapterRail chapters={RAIL} />
       <Hero />
+      <StartHere />
       <Suspense fallback={null}>
         <Manifesto />
         <ChapterLaunch compact href="#eras" variant="reel" index="01" title="History" teaser="Three thousand years of military history across every continent — dated facts, kept apart from interpretation." />

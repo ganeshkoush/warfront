@@ -18,6 +18,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore
 import type { AtlasCountry, AtlasSources } from '@/data/atlas';
 import { getGsap, motionLevel } from '@/lib/gsap';
 import { useExperience } from '@/lib/experience/Experience';
+import { useMotion } from '@/lib/motion/hooks';
 import { cls, usdShort } from '@/lib/format';
 import { ProfileCard } from './ProfileCard';
 import { GLOBE_COLORS } from './texture';
@@ -68,7 +69,8 @@ function Legend({ lo, hi }: { lo: number; hi: number }) {
 }
 
 export function GlobeTour({ countries, leaders, sources }: { countries: AtlasCountry[]; leaders: AtlasCountry[]; sources: AtlasSources }) {
-  const { motion, quality, discover, play } = useExperience();
+  const { quality, discover, play } = useExperience();
+  const { motion } = useMotion();
   const hasGL = useSyncExternalStore(noSub, webglOK, () => true);
   const wide = useSyncExternalStore(subWide, () => window.matchMedia(wideQuery).matches, () => true);
   // Below the fold, the quality setting is applied only once the section is about a screen away,

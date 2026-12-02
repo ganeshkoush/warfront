@@ -9,7 +9,7 @@
 import { useRef, useState, useSyncExternalStore } from 'react';
 import type { ShowEntry } from '@/data/showpieces';
 import { getGsap, motionLevel } from '@/lib/gsap';
-import { useExperience } from '@/lib/experience/Experience';
+import { useMotion } from '@/lib/motion/hooks';
 import { cls } from '@/lib/format';
 import { SpecPanel } from './SpecPanel';
 import { useIdleEffect } from '@/lib/motion/idle';
@@ -61,7 +61,7 @@ const subWide = (cb: () => void) => {
 };
 
 export function TankCutaway({ tanks }: { tanks: ShowEntry[] }) {
-  const { motion } = useExperience();
+  const { motion } = useMotion();
   const wide = useSyncExternalStore(subWide, () => window.matchMedia('(min-width: 1024px)').matches, () => true);
   const pinned = motion === 'full' && wide;
   const root = useRef<HTMLElement>(null);
