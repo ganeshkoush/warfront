@@ -98,7 +98,7 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
   const params = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
-  const { markCompared, play } = useExperience();
+  const { markCompared } = useExperience();
   const byIso = useMemo(() => Object.fromEntries(all.map((c) => [c.iso3, c])), [all]);
   const picked = useMemo(
     () =>
@@ -119,7 +119,6 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
   }, [rows.length, markCompared]);
 
   const setPicked = (next: string[]) => {
-    play('tick');
     const q = next.length ? `?c=${next.join(',')}` : '';
     router.replace(`${pathname}${q}`, { scroll: false });
   };

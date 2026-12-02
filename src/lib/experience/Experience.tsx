@@ -3,7 +3,7 @@
 import { createContext, startTransition, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { settingsStore, effectiveMotion, liveMotion, detectLowEnd, type Settings, type MotionPref, type Quality } from './settings';
 import { progressStore, BADGES, type Progress } from './progress';
-import { play as playCue, setAmbient, type Cue } from './sound';
+import { play as playCue, type Cue } from './sound';
 
 export type { Settings, MotionPref, QualityPref, Quality } from './settings';
 export { effectiveMotion } from './settings';
@@ -74,10 +74,11 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
   const [toasts, setToasts] = useState<Toast[]>([]);
   const [launch, setLaunch] = useState<LaunchRequest | null>(null);
   const toastId = useRef(0);
-  const soundOn = useRef(settings.sound);
+  // Only the games make sound (play() is used by them alone), and only while "game sound" is on.
+  const soundOn = useRef(settings.gameSound);
   useEffect(() => {
-    soundOn.current = settings.sound;
-  }, [settings.sound]);
+    soundOn.current = settings.gameSound;
+  }, [settings.gameSound]);
 
   // Keep <html data-motion / data-quality> in sync for CSS and for effects that read it.
   useEffect(() => {
@@ -87,17 +88,13 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
     document.documentElement.dataset.quality = quality;
   }, [motion, quality]);
 
-  useEffect(() => {
-    setAmbient(settings.sound && settings.ambient);
-  }, [settings.sound, settings.ambient]);
-
   const play = useCallback((c: Cue) => {
     if (soundOn.current) playCue(c);
   }, []);
 
   const setSetting = useCallback(<K extends keyof Settings>(k: K, v: Settings[K]) => {
     settingsStore.set((cur) => ({ ...cur, [k]: v }));
-    if (k === 'sound' && v === true) playCue('tick'); // confirms the toggle, and is a user gesture
+    if (k === 'gameSound' && v === true) playCue('tick'); // confirms the toggle, and is a user gesture
     if (k === 'motion') {
       // Write the new level before the page remounts so every effect reads it.
       document.documentElement.dataset.motion = effectiveMotion(v as MotionPref, window.matchMedia(mq).matches);
@@ -110,10 +107,9 @@ export function ExperienceProvider({ children }: { children: React.ReactNode }) 
     (t: Omit<Toast, 'id'>) => {
       const id = ++toastId.current;
       setToasts((cur) => [...cur.slice(-2), { ...t, id }]);
-      play('achievement');
       window.setTimeout(() => setToasts((cur) => cur.filter((x) => x.id !== id)), 5200);
     },
-    [play],
+    [],
   );
   const dismissToast = useCallback((id: number) => setToasts((cur) => cur.filter((x) => x.id !== id)), []);
 

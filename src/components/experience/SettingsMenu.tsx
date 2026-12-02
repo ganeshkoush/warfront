@@ -5,10 +5,9 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { useExperience, type MotionPref, type QualityPref } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
 
-type BoolKey = 'sound' | 'ambient' | 'cinematic' | 'cursor';
+type BoolKey = 'gameSound' | 'cinematic' | 'cursor';
 const ROWS: { k: BoolKey; label: string; hint: string }[] = [
-  { k: 'sound', label: 'Sound effects', hint: 'Off by default' },
-  { k: 'ambient', label: 'Ambient soundscape', hint: 'Needs sound on' },
+  { k: 'gameSound', label: 'Sound in games', hint: 'The rest of the site is silent' },
   { k: 'cinematic', label: 'Cinematic transitions', hint: 'Off when your system reduces motion' },
   { k: 'cursor', label: 'Custom cursor', hint: 'Mouse and trackpad only' },
 ];
@@ -59,7 +58,7 @@ const QUALITY_OPTS: { v: QualityPref; label: string }[] = [
   { v: 'low', label: 'Low' },
 ];
 
-/** Mute control (always visible) + a settings panel for motion, quality, sound, transitions and the cursor. */
+/** Settings panel for motion, quality, game sound, transitions and the cursor. */
 export function SettingsMenu() {
   const { settings, setSetting, reducedMotion, motion, quality, progress } = useExperience();
   const osCapped = settings.motion === 'full' && motion !== 'full';
@@ -83,26 +82,6 @@ export function SettingsMenu() {
 
   return (
     <div className="relative flex items-center gap-1">
-      <button
-        type="button"
-        onClick={() => setSetting('sound', !settings.sound)}
-        className="grid h-9 w-9 place-items-center text-sand hover:text-paper"
-        aria-pressed={settings.sound}
-        aria-label={settings.sound ? 'Mute sound' : 'Turn sound on'}
-        title={settings.sound ? 'Sound on — click to mute' : 'Sound off — click to turn on'}
-      >
-        <svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true">
-          <path d="M1 5h3l4-3.5v11L4 9H1z" fill="none" stroke="currentColor" strokeWidth="1.2" />
-          {settings.sound ? (
-            <g fill="none" stroke="var(--signal)" strokeWidth="1.2">
-              <path d="M11 4.5q1.6 2.5 0 5" />
-              <path d="M13.5 2.5q3.4 4.5 0 9" />
-            </g>
-          ) : (
-            <path d="M11.5 4.5l5 5M16.5 4.5l-5 5" stroke="currentColor" strokeWidth="1.2" />
-          )}
-        </svg>
-      </button>
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -137,7 +116,7 @@ export function SettingsMenu() {
                   <span className="block text-[14px] text-paper">{r.label}</span>
                   <span className="mono-sm text-steel">{r.k === 'cinematic' && reducedMotion ? 'Needs motion set to Full' : r.hint}</span>
                 </span>
-                <Toggle on={settings[r.k]} onChange={(v) => setSetting(r.k, v)} label={r.label} disabled={(r.k === 'ambient' && !settings.sound) || (r.k === 'cinematic' && reducedMotion)} />
+                <Toggle on={settings[r.k]} onChange={(v) => setSetting(r.k, v)} label={r.label} disabled={r.k === 'cinematic' && reducedMotion} />
               </li>
             ))}
           </ul>

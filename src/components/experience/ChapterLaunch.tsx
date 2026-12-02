@@ -38,7 +38,7 @@ export function ChapterLaunch({
   tone?: 'dark' | 'paper';
   compact?: boolean;
 }) {
-  const { startLaunch, play, settings, reducedMotion } = useExperience();
+  const { startLaunch, settings, reducedMotion } = useExperience();
   const [charging, setCharging] = useState(false);
   const timer = useRef<number>(0);
 
@@ -46,7 +46,6 @@ export function ChapterLaunch({
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
     e.preventDefault();
     if (charging) return;
-    play('tick');
     const instant = !settings.cinematic || reducedMotion;
     setCharging(true);
     timer.current = window.setTimeout(

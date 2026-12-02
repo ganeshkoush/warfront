@@ -376,91 +376,99 @@ html.wf-cursor input:not([type="range"]):not([type="checkbox"]):not([type="radio
 html.wf-cursor textarea {
   cursor: text !important;
 }
-.wf-dot,
-.wf-ring {
+/* Targeting reticle (Cursor.tsx): crosshair at the pointer + corner brackets that lock onto targets. */
+.wf-cross,
+.wf-box {
   position: fixed;
   left: 0;
   top: 0;
   pointer-events: none;
   transition: opacity 0.2s;
   will-change: transform;
-}
-.wf-dot {
-  width: 4px;
-  height: 4px;
-  margin: -2px 0 0 -2px;
-  background: var(--paper);
-  border-radius: 50%;
-  transition: opacity 0.2s, background-color 0.25s;
-}
-.wf-dot[data-state="text"] { opacity: 0 !important; }
-.wf-ring {
-  width: 34px;
-  height: 34px;
-  margin: -17px 0 0 -17px;
   color: var(--paper);
-  transition: opacity 0.2s, color 0.25s;
 }
-.wf-ring-svg {
-  width: 100%;
-  height: 100%;
+.wf-cross {
+  width: 24px;
+  height: 24px;
+  margin: -12px 0 0 -12px;
+}
+.wf-cross svg {
+  display: block;
   overflow: visible;
-  transition: transform 0.45s var(--ease);
+  transition: transform 0.35s var(--ease);
 }
-.wf-ring-circle {
+.wf-cross path {
   fill: none;
   stroke: currentColor;
-  stroke-opacity: 0.55;
-  stroke-width: 1;
-  vector-effect: non-scaling-stroke;
-  transition: stroke-opacity 0.3s, stroke-dasharray 0.4s;
+  stroke-width: 1.25;
+  stroke-linecap: square;
 }
-.wf-ticks line {
-  stroke: currentColor;
-  stroke-width: 1;
-  vector-effect: non-scaling-stroke;
+.wf-cross circle {
+  fill: var(--signal);
 }
-.wf-ticks {
-  transform-origin: 40px 40px;
-  animation: wf-spin 9s linear infinite;
-  transition: opacity 0.3s;
+.wf-cross[data-locked] { color: var(--signal); }
+.wf-cross[data-locked] svg { transform: scale(0.72) rotate(45deg); }
+.wf-cross[data-state="text"],
+.wf-box[data-state="text"] { opacity: 0 !important; }
+.wf-box {
+  /* width/height/transform are set every frame from Cursor.tsx */
+  width: 26px;
+  height: 26px;
 }
-.wf-progress {
-  fill: none;
-  stroke: var(--signal);
-  stroke-width: 1.5;
-  vector-effect: non-scaling-stroke;
-  stroke-dasharray: 0.25 0.75;
-  opacity: 0;
-  transform-origin: 40px 40px;
-}
-.wf-label {
+.wf-c {
   position: absolute;
-  left: calc(100% + 6px);
-  top: calc(100% - 2px);
-  font-size: 9px;
-  white-space: nowrap;
-  color: var(--paper);
+  width: 8px;
+  height: 8px;
+  border-color: currentColor;
+  border-style: solid;
+  border-width: 0;
+  opacity: 0.6;
+  transition: opacity 0.3s, width 0.35s var(--ease), height 0.35s var(--ease), border-color 0.3s;
 }
+.wf-c-tl { left: 0; top: 0; border-left-width: 1.5px; border-top-width: 1.5px; }
+.wf-c-tr { right: 0; top: 0; border-right-width: 1.5px; border-top-width: 1.5px; }
+.wf-c-bl { left: 0; bottom: 0; border-left-width: 1.5px; border-bottom-width: 1.5px; }
+.wf-c-br { right: 0; bottom: 0; border-right-width: 1.5px; border-bottom-width: 1.5px; }
+.wf-box[data-locked] .wf-c {
+  opacity: 1;
+  width: 12px;
+  height: 12px;
+  border-color: var(--signal);
+}
+.wf-box.is-pressed .wf-c { width: 6px; height: 6px; }
+.wf-tag {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 6px;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+  color: var(--ink-0);
+  background: var(--signal);
+  animation: wf-tag-in 0.25s var(--ease) both;
+}
+.wf-tag-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ink-0);
+  animation: wf-blink 1s steps(2) infinite;
+}
+.wf-box[data-state="loading"] .wf-c { border-color: var(--signal); opacity: 1; animation: wf-blink 0.6s steps(2) infinite; }
 /* On light (paper) surfaces the reticle switches to dark ink — see isLight() in Cursor.tsx. */
-.wf-layer[data-light] .wf-dot { background: var(--ink-1); }
-.wf-layer[data-light] .wf-ring { color: var(--ink-1); }
-.wf-layer[data-light] .wf-ring-circle { stroke-opacity: 0.75; }
-.wf-layer[data-light] .wf-label { color: var(--ink-1); }
-.wf-ring[data-state="nav"] .wf-ring-svg { transform: scale(1.65); }
-.wf-ring[data-state="nav"] .wf-ticks { opacity: 0; }
-.wf-ring[data-state="interactive"] .wf-ring-svg { transform: scale(1.3); }
-.wf-ring[data-state="interactive"] .wf-ring-circle { stroke-opacity: 1; }
-.wf-ring[data-state="card"] .wf-ring-svg { transform: scale(2.1); }
-.wf-ring[data-state="card"] .wf-ring-circle { stroke-dasharray: 0.02 0.03; }
-.wf-ring[data-state="drag"] .wf-ring-svg { transform: scale(1.8); }
-.wf-ring[data-state="drag"] .wf-ticks { animation-duration: 3s; }
-.wf-ring[data-state="launch"] .wf-ring-svg { transform: scale(2.6); }
-.wf-ring[data-state="launch"] .wf-ring-circle { stroke-dasharray: 0.06 0.04; animation: wf-spin 2.4s linear infinite reverse; transform-origin: 40px 40px; }
-.wf-ring[data-state="launch"] .wf-ticks { animation-duration: 1.2s; }
-.wf-ring[data-state="text"] { opacity: 0 !important; }
-.wf-ring[data-state="loading"] .wf-progress { opacity: 1; animation: wf-spin 0.8s linear infinite; }
-.wf-ring[data-state="loading"] .wf-ticks { opacity: 0; }
+.wf-layer[data-light] .wf-cross,
+.wf-layer[data-light] .wf-box { color: var(--ink-1); }
+.wf-layer[data-light] .wf-cross[data-locked] { color: var(--alert); }
+.wf-layer[data-light] .wf-box[data-locked] .wf-c { border-color: var(--alert); }
+.wf-layer[data-light] .wf-tag { background: var(--ink-1); color: var(--paper); }
+.wf-layer[data-light] .wf-tag-dot { background: var(--signal); }
+@keyframes wf-tag-in { from { opacity: 0; transform: translateY(-3px); } to { opacity: 1; transform: none; } }
+@keyframes wf-blink { 50% { opacity: 0.25; } }
+html[data-motion='off'] :is(.wf-tag, .wf-tag-dot, .wf-box .wf-c) { animation: none; }
 .wf-pulse {
   position: fixed;
   width: 10px;
@@ -545,4 +553,84 @@ html.wf-cursor textarea {
 html[data-motion='reduced'] [data-era-track],
 html[data-motion='off'] [data-era-track] {
   overflow-x: auto;
+}
+
+/* ---------- Simulations: briefing, cards, start button ---------- */
+.btn-start {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.6rem;
+  background: var(--signal);
+  color: var(--ink-0);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  box-shadow: 0 0 0 0 rgba(213, 93, 81, 0.45);
+  transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), background 0.35s var(--ease);
+}
+.btn-start:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 40px -12px rgba(213, 93, 81, 0.65);
+}
+.btn-start:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 3px;
+}
+.game-card {
+  transition: transform 0.45s var(--ease), border-color 0.45s var(--ease), box-shadow 0.45s var(--ease), background 0.45s var(--ease);
+}
+.game-card::before {
+  /* a thin signal line that draws across the top edge on hover */
+  content: '';
+  position: absolute;
+  inset: 0 auto auto 0;
+  height: 2px;
+  width: 100%;
+  background: var(--signal);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s var(--ease);
+}
+.game-card:hover,
+.game-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(213, 93, 81, 0.45);
+  background: var(--ink-1);
+  box-shadow: 0 24px 60px -30px rgba(0, 0, 0, 0.9);
+}
+.game-card:hover::before,
+.game-card:focus-visible::before {
+  transform: scaleX(1);
+}
+.game-card:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+@keyframes wf-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.brief-in,
+.game-in {
+  animation: wf-rise 0.55s var(--ease) both;
+}
+dialog[open] {
+  animation: wf-rise 0.35s var(--ease) both;
+}
+html[data-motion='reduced'] :is(.brief-in, .game-in, dialog[open]),
+html[data-motion='off'] :is(.brief-in, .game-in, dialog[open]) {
+  animation: none;
+}
+html[data-motion='off'] .game-card,
+html[data-motion='off'] .btn-start {
+  transition: none;
+  transform: none;
 }

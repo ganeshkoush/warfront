@@ -15,8 +15,14 @@ const subscribeFine = (cb: () => void) => {
 
 const LABEL: Partial<Record<State, string>> = { nav: 'Go', interactive: 'Select', launch: 'Launch', card: 'View', drag: 'Drag', loading: 'Loading' };
 
+/** Size of the idle bracket box around the pointer, and padding when it locks onto an element. */
+const IDLE = 26;
+const PAD = 7;
+
 /**
- * The WARFRONT reticle. Pointer-events none, never over text inputs (the native caret returns there),
+ * The WARFRONT targeting reticle: a precise crosshair at the pointer and four corner brackets that
+ * follow it smoothly and "lock on" to whatever interactive element is under it (links, buttons,
+ * cards), framing it. Pointer-events none, hidden over text inputs (the native caret returns there),
  * absent on touch devices, and off entirely when the visitor disables it in settings.
  */
 export function Cursor() {
@@ -26,9 +32,8 @@ export function Cursor() {
   const pathname = usePathname();
 
   const layer = useRef<HTMLDivElement>(null);
-  const dot = useRef<HTMLDivElement>(null);
-  const ring = useRef<HTMLDivElement>(null);
-  const label = useRef<HTMLSpanElement>(null);
+  const cross = useRef<HTMLDivElement>(null);
+  const box = useRef<HTMLDivElement>(null);
   const pulseLayer = useRef<HTMLDivElement>(null);
   const [state, setState] = useState<State>('default');
   const [text, setText] = useState('');
@@ -43,8 +48,9 @@ export function Cursor() {
   useEffect(() => {
     if (!enabled) return;
     const pos = { x: innerWidth / 2, y: innerHeight / 2 };
-    const ringPos = { ...pos };
-    const vel = { x: 0, y: 0 };
+    // the bracket box: centre and size, eased towards its target every frame
+    const b = { x: pos.x, y: pos.y, w: IDLE, h: IDLE };
+    let target: HTMLElement | null = null;
     let visible = false;
     let raf = 0;
     let cur: State = 'default';
@@ -65,16 +71,31 @@ export function Cursor() {
     };
 
     const tick = () => {
-      const k = reducedMotion ? 1 : 0.2;
-      const dx = pos.x - ringPos.x, dy = pos.y - ringPos.y;
-      ringPos.x += dx * k;
-      ringPos.y += dy * k;
-      vel.x = vel.x * 0.8 + dx * 0.2;
-      vel.y = vel.y * 0.8 + dy * 0.2;
-      // Cards lean the ring gently in the direction of travel.
-      const lean = cur === 'card' && !reducedMotion ? 0.35 : 0;
-      if (dot.current) dot.current.style.transform = `translate3d(${pos.x}px, ${pos.y}px, 0)`;
-      if (ring.current) ring.current.style.transform = `translate3d(${ringPos.x + vel.x * lean}px, ${ringPos.y + vel.y * lean}px, 0)`;
+      // Where the brackets want to be: framing the locked element, or a small box around the pointer.
+      let tx = pos.x, ty = pos.y, tw = IDLE, th = IDLE;
+      if (target && target.isConnected) {
+        const r = target.getBoundingClientRect();
+        // Lock only onto elements of a sensible size; very large ones just get a bigger idle box.
+        if (r.width > 0 && r.width < innerWidth * 0.7 && r.height < innerHeight * 0.6) {
+          tx = r.left + r.width / 2;
+          ty = r.top + r.height / 2;
+          tw = r.width + PAD * 2;
+          th = r.height + PAD * 2;
+        } else {
+          tw = th = IDLE * 1.6;
+        }
+      }
+      const k = reducedMotion ? 1 : 0.22;
+      b.x += (tx - b.x) * k;
+      b.y += (ty - b.y) * k;
+      b.w += (tw - b.w) * k;
+      b.h += (th - b.h) * k;
+      if (cross.current) cross.current.style.transform = `translate3d(${pos.x}px, ${pos.y}px, 0)`;
+      if (box.current) {
+        box.current.style.transform = `translate3d(${b.x - b.w / 2}px, ${b.y - b.h / 2}px, 0)`;
+        box.current.style.width = `${b.w}px`;
+        box.current.style.height = `${b.h}px`;
+      }
       raf = requestAnimationFrame(tick);
     };
     raf = requestAnimationFrame(tick);
@@ -82,25 +103,24 @@ export function Cursor() {
     const show = (v: boolean) => {
       if (v === visible) return;
       visible = v;
-      dot.current?.style.setProperty('opacity', v ? '1' : '0');
-      ring.current?.style.setProperty('opacity', v ? '1' : '0');
+      cross.current?.style.setProperty('opacity', v ? '1' : '0');
+      box.current?.style.setProperty('opacity', v ? '1' : '0');
     };
 
-    const classify = (t: Element | null): { s: State; l: string } => {
-      if (!t) return { s: 'default', l: '' };
+    const classify = (t: Element | null): { s: State; l: string; el: HTMLElement | null } => {
+      if (!t) return { s: 'default', l: '', el: null };
       const textField = t.closest('input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=button]):not([type=submit]), textarea, [contenteditable=true]');
-      if (textField) return { s: 'text', l: '' };
+      if (textField) return { s: 'text', l: '', el: null };
       const tagged = t.closest<HTMLElement>('[data-cursor]');
-      const custom = tagged?.dataset.cursorLabel ?? '';
       if (tagged) {
         const s = tagged.dataset.cursor as State;
-        return { s, l: custom || LABEL[s] || '' };
+        return { s, l: tagged.dataset.cursorLabel || LABEL[s] || '', el: tagged };
       }
-      const nav = t.closest('header nav a, header nav button, footer a');
-      if (nav) return { s: 'nav', l: '' };
-      const inter = t.closest('a, button, select, summary, label, [role=button], [role=option], [role=tab], input[type=range], input[type=checkbox]');
-      if (inter) return { s: 'interactive', l: (inter as HTMLElement).dataset?.cursorLabel ?? '' };
-      return { s: 'default', l: '' };
+      const nav = t.closest<HTMLElement>('header nav a, header nav button, footer a');
+      if (nav) return { s: 'nav', l: '', el: nav };
+      const inter = t.closest<HTMLElement>('a, button, select, summary, label, [role=button], [role=option], [role=tab], input[type=range], input[type=checkbox]');
+      if (inter) return { s: 'interactive', l: inter.dataset?.cursorLabel ?? '', el: inter };
+      return { s: 'default', l: '', el: null };
     };
 
     const onMove = (e: PointerEvent) => {
@@ -108,8 +128,8 @@ export function Cursor() {
       pos.x = e.clientX;
       pos.y = e.clientY;
       if (!visible) {
-        ringPos.x = pos.x;
-        ringPos.y = pos.y;
+        b.x = pos.x;
+        b.y = pos.y;
       }
       show(true);
       const l2 = isLight(e.target as Element);
@@ -117,7 +137,8 @@ export function Cursor() {
         light = l2;
         layer.current?.toggleAttribute('data-light', light);
       }
-      const { s, l } = classify(e.target as Element);
+      const { s, l, el } = classify(e.target as Element);
+      target = el;
       if (s !== cur) {
         cur = s;
         setState(s);
@@ -127,6 +148,7 @@ export function Cursor() {
     const onLeave = () => show(false);
     const onDown = (e: PointerEvent) => {
       if (e.pointerType !== 'mouse' || !pulseLayer.current) return;
+      box.current?.classList.add('is-pressed');
       const p = document.createElement('span');
       p.className = 'wf-pulse';
       p.style.left = `${e.clientX}px`;
@@ -142,6 +164,7 @@ export function Cursor() {
         mark.remove();
       }, 700);
     };
+    const onUp = () => box.current?.classList.remove('is-pressed');
     const onClick = (e: MouseEvent) => {
       const a = (e.target as Element | null)?.closest('a[href]') as HTMLAnchorElement | null;
       if (!a || a.target === '_blank' || e.metaKey || e.ctrlKey) return;
@@ -151,12 +174,14 @@ export function Cursor() {
 
     window.addEventListener('pointermove', onMove, { passive: true });
     window.addEventListener('pointerdown', onDown, { passive: true });
+    window.addEventListener('pointerup', onUp, { passive: true });
     window.addEventListener('click', onClick, true);
     document.documentElement.addEventListener('mouseleave', onLeave);
     return () => {
       cancelAnimationFrame(raf);
       window.removeEventListener('pointermove', onMove);
       window.removeEventListener('pointerdown', onDown);
+      window.removeEventListener('pointerup', onUp);
       window.removeEventListener('click', onClick, true);
       document.documentElement.removeEventListener('mouseleave', onLeave);
     };
@@ -164,27 +189,29 @@ export function Cursor() {
 
   if (!enabled) return null;
   const shown: State = loading ? 'loading' : state;
+  const locked = shown !== 'default' && shown !== 'text' && shown !== 'loading';
   const lbl = loading ? 'Loading' : text;
 
   return (
     <div ref={layer} aria-hidden="true" className="wf-layer pointer-events-none fixed inset-0 z-[120]">
-      <div ref={ring} className="wf-ring" data-state={shown} style={{ opacity: 0 }}>
-        <svg viewBox="0 0 80 80" className="wf-ring-svg">
-          <circle cx="40" cy="40" r="38" className="wf-ring-circle" pathLength="1" />
-          <g className="wf-ticks">
-            {[0, 90, 180, 270].map((a) => (
-              <line key={a} x1="40" y1="0" x2="40" y2="7" transform={`rotate(${a} 40 40)`} />
-            ))}
-          </g>
-          <circle cx="40" cy="40" r="34" className="wf-progress" pathLength="1" />
-        </svg>
-        {lbl && (
-          <span ref={label} className="wf-label mono-sm">
-            {lbl}
+      <div ref={box} className="wf-box" data-state={shown} data-locked={locked || undefined} style={{ opacity: 0 }}>
+        <span className="wf-c wf-c-tl" />
+        <span className="wf-c wf-c-tr" />
+        <span className="wf-c wf-c-bl" />
+        <span className="wf-c wf-c-br" />
+        {(locked || loading) && (
+          <span className="wf-tag mono-sm">
+            <span className="wf-tag-dot" />
+            {loading ? 'Loading' : lbl || 'Target'}
           </span>
         )}
       </div>
-      <div ref={dot} className="wf-dot" data-state={shown} style={{ opacity: 0 }} />
+      <div ref={cross} className="wf-cross" data-state={shown} data-locked={locked || undefined} style={{ opacity: 0 }}>
+        <svg viewBox="-12 -12 24 24" width="24" height="24">
+          <path d="M-11 0h7M4 0h7M0 -11v7M0 4v7" />
+          <circle r="1.1" />
+        </svg>
+      </div>
       <div ref={pulseLayer} />
     </div>
   );

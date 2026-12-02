@@ -11,10 +11,8 @@ export type QualityPref = 'auto' | 'high' | 'low';
 export type Quality = 'high' | 'low';
 
 export interface Settings {
-  /** UI sound effects — off until the visitor opts in */
-  sound: boolean;
-  /** Quiet ambient drone — separate opt-in */
-  ambient: boolean;
+  /** Sound effects inside the games and simulations (nothing else on the site makes sound) */
+  gameSound: boolean;
   /** Custom cursor on fine-pointer devices */
   cursor: boolean;
   /** Full cinematic chapter transitions (also off when motion is not full) */
@@ -28,13 +26,12 @@ export interface Settings {
 const MOTIONS: MotionPref[] = ['full', 'reduced', 'off'];
 const QUALITIES: QualityPref[] = ['auto', 'high', 'low'];
 
-export const DEFAULT_SETTINGS: Settings = { sound: false, ambient: false, cursor: true, cinematic: true, motion: 'full', quality: 'auto' };
+export const DEFAULT_SETTINGS: Settings = { gameSound: true, cursor: true, cinematic: true, motion: 'full', quality: 'auto' };
 
 export const settingsStore = createStore<Settings>('warfront:settings:v1', DEFAULT_SETTINGS, (v) => {
   const o = (v && typeof v === 'object' ? v : {}) as Partial<Settings>;
   return {
-    sound: o.sound === true,
-    ambient: o.ambient === true,
+    gameSound: o.gameSound !== false,
     cursor: o.cursor !== false,
     cinematic: o.cinematic !== false,
     motion: MOTIONS.includes(o.motion as MotionPref) ? (o.motion as MotionPref) : 'full',

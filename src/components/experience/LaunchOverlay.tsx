@@ -11,16 +11,6 @@ import { getGsap } from '@/lib/gsap';
 
 type Phase = 'idle' | 'in' | 'waiting' | 'out';
 
-const CUE: Record<Variant, Parameters<ReturnType<typeof useExperience>['play']>[0]> = {
-  rocket: 'launch',
-  flyby: 'flyby',
-  wave: 'wave',
-  armour: 'rumble',
-  orbit: 'orbit',
-  reel: 'reel',
-  map: 'map',
-};
-
 // ---------- particles (smoke, dust, sparks) ----------
 interface P { x: number; y: number; vx: number; vy: number; r: number; gr: number; life: number; max: number; c: string; a: number }
 function particles(canvas: HTMLCanvasElement) {
@@ -178,7 +168,7 @@ function Scene({ variant }: { variant: Variant }) {
 }
 
 export function LaunchOverlay() {
-  const { launch, endLaunch, settings, reducedMotion, play } = useExperience();
+  const { launch, endLaunch, settings, reducedMotion } = useExperience();
   const router = useRouter();
   const pathname = usePathname();
   const root = useRef<HTMLDivElement>(null);
@@ -231,7 +221,6 @@ export function LaunchOverlay() {
       endLaunch();
       return;
     }
-    play(CUE[launch.variant]);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [launch]);
 

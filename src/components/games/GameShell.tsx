@@ -4,6 +4,8 @@ import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import { useExperience } from '@/lib/experience/Experience';
 import { cls } from '@/lib/format';
+import { gameByN } from './catalog';
+import { HowToContent, SoundToggle } from './HowToPlay';
 
 /** One answered round, shown on the result card with its explanation and a link to read more. */
 export interface Review {
@@ -13,27 +15,59 @@ export interface Review {
   link?: { href: string; label: string };
 }
 
-/** Frame shared by every simulation: title bar, score, exit; focus moves to the title on open. */
+/** Frame shared by every simulation: title bar, status, sound switch, "How to play", exit; focus moves to the title on open. */
 export function GameShell({ n, title, status, onExit, children, className }: { n: string; title: string; status?: React.ReactNode; onExit: () => void; children: React.ReactNode; className?: string }) {
   const h = useRef<HTMLHeadingElement>(null);
+  const help = useRef<HTMLDialogElement>(null);
+  const info = gameByN(n);
   useEffect(() => h.current?.focus({ preventScroll: false }), []);
   return (
-    <section aria-labelledby="game-title" className={cls('border border-[var(--line)] bg-ink-0 text-paper', className)}>
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--line)] px-5 py-3">
+    <section aria-labelledby="game-title" className={cls('game-in border border-[var(--line)] bg-ink-0 text-paper', className)}>
+      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--line)] bg-ink-1/60 px-5 py-3">
         <div className="flex items-baseline gap-3">
           <span className="mono-sm text-signal">Simulation {n}</span>
           <h2 id="game-title" ref={h} tabIndex={-1} className="font-display text-[26px] leading-none outline-none">
             {title}
           </h2>
         </div>
-        <div className="flex items-center gap-4">
-          {status && <div className="mono-sm text-sand">{status}</div>}
+        <div className="flex flex-wrap items-center gap-3">
+          {status && <div className="mono-sm border border-[var(--line)] px-3 py-1.5 text-sand">{status}</div>}
+          {info && (
+            <button type="button" onClick={() => help.current?.showModal()} className="mono-sm inline-flex h-9 items-center gap-2 border border-[var(--line)] px-3 text-sand hover:border-paper hover:text-paper" aria-haspopup="dialog">
+              <span aria-hidden="true" className="grid h-4 w-4 place-items-center rounded-full border border-current text-[10px]">?</span>
+              How to play
+            </button>
+          )}
+          <SoundToggle />
           <button type="button" onClick={onExit} className="mono-sm link-u text-steel hover:text-paper">
             ← All simulations
           </button>
         </div>
       </header>
       <div className="p-5">{children}</div>
+      {info && (
+        <dialog
+          ref={help}
+          aria-labelledby="help-title"
+          className="m-auto max-h-[88vh] w-[min(920px,94vw)] overflow-y-auto border border-[var(--line)] bg-ink-0 p-0 text-paper backdrop:bg-black/70 backdrop:backdrop-blur-sm"
+          onClick={(e) => e.target === e.currentTarget && help.current?.close()}
+          // keys pressed while reading the help must not steer the game underneath
+          onKeyDown={(e) => e.key !== 'Escape' && e.stopPropagation()}
+        >
+          <div className="flex items-center justify-between gap-4 border-b border-[var(--line)] px-6 py-4">
+            <p id="help-title" className="font-display text-[28px] leading-none">
+              How to play · <span className="text-sand">{title}</span>
+            </p>
+            <button type="button" onClick={() => help.current?.close()} className="mono-sm border border-[var(--line)] px-3 py-1.5 hover:border-paper" autoFocus>
+              Back to game ✕
+            </button>
+          </div>
+          <div className="px-6 py-6">
+            {info.how.controls.some((c) => c.keys.split(' / ')[0] === 'P') && <p className="mono-sm mb-6 text-steel">Real-time game: press P to pause before reading, then P again to carry on.</p>}
+            <HowToContent g={info} />
+          </div>
+        </dialog>
+      )}
     </section>
   );
 }

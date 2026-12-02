@@ -1,8 +1,8 @@
 'use client';
 
 /**
- * Synthesised UI audio (Web Audio API) — no audio files, nothing autoplays.
- * The AudioContext is only created after the visitor turns sound on, which is itself a user gesture.
+ * Synthesised game audio (Web Audio API) — no audio files, nothing autoplays.
+ * Only the games and simulations call play(); the AudioContext is created on the first game action, a user gesture.
  */
 export type Cue =
   | 'tick'
@@ -33,7 +33,6 @@ export type Cue =
 
 let ctx: AudioContext | null = null;
 let master: GainNode | null = null;
-let ambient: { stop: () => void } | null = null;
 
 function ac() {
   if (!ctx) {
@@ -163,48 +162,6 @@ export function play(cue: Cue) {
       case 'wrong':
         return tone(180, 0.25, 0.04, 'triangle', 0, 140);
     }
-  } catch {
-    /* audio unavailable */
-  }
-}
-
-/** Very quiet low drone: filtered brown noise with a slow swell. */
-export function setAmbient(on: boolean) {
-  if (!on) {
-    ambient?.stop();
-    ambient = null;
-    return;
-  }
-  if (ambient) return;
-  try {
-    const { ctx: c, out } = ac();
-    const src = c.createBufferSource();
-    src.buffer = noiseBuffer(c, 8, true);
-    src.loop = true;
-    const f = c.createBiquadFilter();
-    f.type = 'lowpass';
-    f.frequency.value = 220;
-    const g = c.createGain();
-    g.gain.value = 0;
-    g.gain.linearRampToValueAtTime(0.05, c.currentTime + 3);
-    const lfo = c.createOscillator();
-    const lfoGain = c.createGain();
-    lfo.frequency.value = 0.05;
-    lfoGain.gain.value = 0.02;
-    lfo.connect(lfoGain).connect(g.gain);
-    src.connect(f).connect(g).connect(out);
-    src.start();
-    lfo.start();
-    ambient = {
-      stop: () => {
-        const t = c.currentTime;
-        g.gain.cancelScheduledValues(t);
-        g.gain.setValueAtTime(g.gain.value, t);
-        g.gain.linearRampToValueAtTime(0, t + 0.8);
-        src.stop(t + 0.9);
-        lfo.stop(t + 0.9);
-      },
-    };
   } catch {
     /* audio unavailable */
   }

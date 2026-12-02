@@ -6,6 +6,7 @@ import { WORLD_COUNTRIES } from '@/data/world';
 import { defaultSrc } from '@/lib/images';
 import silhouettes from '@/data/silhouettes.generated.json';
 import { Simulations } from '@/components/games/Simulations';
+import { GAMES } from '@/components/games/catalog';
 
 export const metadata: Metadata = {
   title: 'Challenges',
@@ -50,8 +51,9 @@ export default function ChallengesPage() {
           </h1>
         </div>
         <p className="lede text-[#2c302a] lg:col-span-5">
-          Seven simulations and five quick quizzes built from the library, the timeline and the world atlas. Every answer comes with an explanation
-          and a link to read more. Nothing to shoot — the skill is reading the evidence.
+          {GAMES.length} simulations and five quick quizzes built from the library, the timeline and the world atlas. Each opens with a short
+          briefing — goal, controls and scoring — and every answer comes with an explanation and a link to read more. Nothing to shoot: the skill is
+          reading the evidence.
         </p>
       </header>
       <section className="wrap pb-16" aria-labelledby="sims-h">

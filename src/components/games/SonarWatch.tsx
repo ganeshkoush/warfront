@@ -185,7 +185,7 @@ export default function SonarWatch({ seed, daily, onExit, onAgain }: GameProps) 
           phase === 'brief' ? (
             <Card kicker="Watch brief" title="Listen, don’t ping" action="Take the watch" onAction={begin}>
               <p>Eight contacts will appear on the waterfall over the next few minutes. Select one (click its trace or press Tab), read its frequency lines on the right, then classify it before it fades.</p>
-              <p className="mono-sm text-steel">1 Merchant · 2 Trawler · 3 Whale · 4 Quiet submarine · 5 Rain · L listen{settings.sound ? '' : ' (turn sound on in ⊕ to hear contacts — optional)'} · P pause</p>
+              <p className="mono-sm text-steel">1 Merchant · 2 Trawler · 3 Whale · 4 Quiet submarine · 5 Rain · L listen{settings.gameSound ? '' : ' (game sound is off: switch it on with the speaker button to hear contacts)'} · P pause</p>
             </Card>
           ) : phase === 'paused' ? (
             <Card
@@ -206,7 +206,7 @@ export default function SonarWatch({ seed, daily, onExit, onAgain }: GameProps) 
             {i + 1} · {LABEL[k]}
           </button>
         ))}
-        <button type="button" onClick={listen} disabled={phase !== 'play' || !hud.selected || !settings.sound} className="mono-sm h-11 border border-[var(--line)] px-3 text-sand hover:text-paper disabled:opacity-40">
+        <button type="button" onClick={listen} disabled={phase !== 'play' || !hud.selected || !settings.gameSound} className="mono-sm h-11 border border-[var(--line)] px-3 text-sand hover:text-paper disabled:opacity-40">
           L · Listen
         </button>
         <button type="button" onClick={cycle} disabled={phase !== 'play'} className="mono-sm h-11 px-3 text-sand hover:text-paper disabled:opacity-40">
