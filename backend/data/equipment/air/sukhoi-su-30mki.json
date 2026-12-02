@@ -150,5 +150,10 @@
       "ref": 0
     }
   ],
-  "operatorsNote": "The Su-30MKI itself is flown by India; related versions have been exported."
+  "operatorsNote": "The Su-30MKI itself is flown by India; related versions have been exported.",
+  "description": [
+    "The Sukhoi Su-30MKI (NATO reporting name: Flanker-H) is a two-seater, twinjet multirole air superiority fighter developed by Russian aircraft manufacturer Sukhoi and built under licence by India's Hindustan Aeronautics Limited (HAL) for the Indian Air Force (IAF). A variant of the Sukhoi Su-30, it is a heavy, all-weather, long-range fighter.",
+    "Development of the variant started after India signed a deal with Russia in 2000 to manufacture 140 Su-30 fighter aircraft. The first Russian-made Su-30MKI variant was accepted into the Indian Air Force in 2002, while the first Su-30MKI assembled in India entered service with the IAF in November 2004. The IAF has nearly 260 Su-30MKIs in inventory."
+  ],
+  "imageAlt": "Sukhoi Su-30MKI — Darwin Pitch Black 2022 5WAL8054 (52336923377)"
 }

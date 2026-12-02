@@ -133,5 +133,61 @@
       "date": "4 Aug 2003",
       "text": "Enters service."
     }
-  ]
+  ],
+  "origin": [
+    "GBR",
+    "DEU",
+    "ITA",
+    "ESP"
+  ],
+  "operators": [
+    {
+      "iso3": "AUT",
+      "role": "operator",
+      "notes": "Austrian Air Force"
+    },
+    {
+      "iso3": "DEU",
+      "role": "primary"
+    },
+    {
+      "iso3": "ITA",
+      "role": "primary"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator"
+    },
+    {
+      "iso3": "OMN",
+      "role": "operator"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Royal Saudi Air Force"
+    },
+    {
+      "iso3": "ESP",
+      "role": "primary"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "GBR",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Eurofighter Typhoon is a European multinational twin-engine, supersonic, canard delta wing, multirole fighter. The Typhoon was designed originally as an air-superiority fighter and is manufactured by a consortium of Airbus, BAE Systems and Leonardo that conducts the majority of the project through a joint holding company, Eurofighter Jagdflugzeug GmbH. The NATO Eurofighter and Tornado Management Agency, representing the UK, Germany, Italy and Spain, manages the project and is the prime customer.",
+    "The aircraft's development began in 1983 with the Future European Fighter Aircraft programme, a multinational collaboration among the UK, Germany, France, Italy and Spain. Previously, Germany, Italy and the UK had jointly developed and deployed the Panavia Tornado combat aircraft and desired to collaborate on a new project with additional participating EU nations. However, disagreements over design authority and operational requirements led France to leave the consortium to develop the Dassault Rafale independently."
+  ],
+  "imageAlt": "Eurofighter Typhoon — RAF Eurofighter EF-2000 Typhoon F2 Lofting-1"
 }

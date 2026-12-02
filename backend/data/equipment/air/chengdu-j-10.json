@@ -177,5 +177,9 @@
       "ref": 0
     }
   ],
-  "operatorsNote": "Operators listed by Wikipedia. Fleet sizes are external estimates and are not shown."
+  "operatorsNote": "Operators listed by Wikipedia. Fleet sizes are external estimates and are not shown.",
+  "description": [
+    "The Chengdu J-10, also known as Menglong (NATO reporting name: Firebird) is a Chinese medium-weight, single-engine, multirole combat aircraft using a delta wing and canard design, with a maximum speed of Mach 1.8. It is produced by the Chengdu Aircraft Corporation (CAC) for the People's Liberation Army Air Force (PLAAF) of China, and exported to the Pakistan Air Force (PAF) and the Uzbekistan Air and Air Defence Forces."
+  ],
+  "imageAlt": "Chengdu J-10 — J-10B with PL-10 and PL-12"
 }

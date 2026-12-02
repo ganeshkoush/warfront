@@ -122,5 +122,27 @@
       "date": "1999",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AUS",
+      "role": "operator",
+      "notes": "Royal Australian Air Force"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator",
+      "notes": "Kuwait Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Boeing F/A-18E and F/A-18F Super Hornet are a series of American supersonic twin-engine, carrier-capable, multirole fighter aircraft derived from the McDonnell Douglas F/A-18 Hornet. The Super Hornet is in service with the armed forces of the United States, Australia, and Kuwait. The F/A-18E single-seat and F tandem-seat variants are larger and more advanced versions of the F/A-18C and D Hornet, respectively.",
+    "A strike fighter capable of air-to-air and air-to-ground/surface missions, the Super Hornet has an internal 20 mm M61A2 rotary cannon and can carry air-to-air missiles, air-to-surface missiles, and a variety of other weapons. Additional fuel can be carried in up to five external fuel tanks and the aircraft can be configured as an airborne tanker by adding an external air-to-air refueling system. Designed and initially produced by McDonnell Douglas, the Super Hornet first flew in 1995."
+  ],
+  "imageAlt": "F/A-18E/F Super Hornet — US Navy 071203-N-8923M-074 An F-A-18F Super Hornet, from the Red Rippers of Strike Fighter Squadron (VFA) 11, makes a sharp turn above the flight deck aboard the Nimitz-class nuclear-powered aircraft carrier USS Harry S. Trum"
 }

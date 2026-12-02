@@ -20,7 +20,7 @@
       "value": "19.76 m"
     },
     {
-      "label": "Main rotor diameter",
+      "label": "Rotor diameter",
       "value": "16.36 m"
     },
     {
@@ -118,5 +118,180 @@
       "date": "17 Oct 1974",
       "text": "First flight."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "ALB",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARG",
+      "role": "operator",
+      "notes": "Argentine Army"
+    },
+    {
+      "iso3": "AUS",
+      "role": "operator"
+    },
+    {
+      "iso3": "AUT",
+      "role": "operator",
+      "notes": "Austrian Air Force"
+    },
+    {
+      "iso3": "BHR",
+      "role": "operator",
+      "notes": "Royal Bahraini Air Force"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator",
+      "notes": "Brazilian Air Force; Brazilian Army; Brazilian Navy"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Royal Canadian Mounted Police"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator",
+      "notes": "Chilean Air Force"
+    },
+    {
+      "iso3": "CHN",
+      "role": "operator",
+      "notes": "People's Liberation Army"
+    },
+    {
+      "iso3": "COL",
+      "role": "operator"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "ISR",
+      "role": "operator",
+      "notes": "Israeli Air Force"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Air Self-Defence Force; Japan Ground Self-Defence Force; Japan Maritime Self-Defence Force"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator",
+      "notes": "Royal Jordanian Air Force"
+    },
+    {
+      "iso3": "LVA",
+      "role": "operator"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator",
+      "notes": "Lithuanian Air Force"
+    },
+    {
+      "iso3": "MYS",
+      "role": "operator",
+      "notes": "Royal Malaysian Air Force"
+    },
+    {
+      "iso3": "MEX",
+      "role": "operator",
+      "notes": "Mexican Air Force; Mexican Navy"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator",
+      "notes": "Royal Moroccan Gendarmerie"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "PHL",
+      "role": "operator",
+      "notes": "Philippine Air Force"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Royal Saudi Air Force; Saudi Arabian National Guard; Royal Saudi Navy"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Republic of Korea Air Force; Republic of Korea Army; Republic of Korea Navy"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "SWE",
+      "role": "operator",
+      "notes": "Swedish Air Force; Republic of China Air Force; Republic of China Army"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator",
+      "notes": "Royal Thai Army; Royal Thai Air Force; Royal Thai Navy"
+    },
+    {
+      "iso3": "TUN",
+      "role": "operator",
+      "notes": "Tunisian Air Force"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; United States Army; United States Navy"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Sikorsky UH-60 Black Hawk is a four-blade, twin-engine, medium-lift military utility helicopter manufactured by Sikorsky Aircraft. Sikorsky submitted a design for the United States Army's Utility Tactical Transport Aircraft System (UTTAS) competition in 1972. The Army designated the prototype as the YUH-60A and selected the Black Hawk as the winner of the program in 1976, after a fly-off competition with the Boeing Vertol YUH-61.",
+    "Named after the Sauk leader Black Hawk, the UH-60A entered service with the U.S. Army in 1979, to replace the Bell UH-1 Iroquois as the Army's tactical transport helicopter. This was followed by the fielding of electronic warfare and special operations variants of the Black Hawk. Improved UH-60L and UH-60M utility variants have also been developed."
+  ],
+  "imageAlt": "UH-60 Black Hawk — National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy"
 }

@@ -26,5 +26,10 @@
       "read": "2 Dec 2026",
       "kind": "wikipedia"
     }
-  ]
+  ],
+  "description": [
+    "Galileo is a global navigation satellite system (GNSS) created by the European Union through the European Space Agency (ESA) and operated by the European Union Agency for the Space Programme (EUSPA). It is headquartered in Prague, Czechia, with two ground operations centres in Oberpfaffenhofen, Germany (mostly responsible for the control of the satellites), and in Fucino, Italy (mostly responsible for providing the navigation data). The €10 billion project began offering limited services in 2016.",
+    "One of the aims of Galileo is to provide an independent high-precision positioning system so European political and military authorities do not have to rely on the United States GPS or the Russian GLONASS systems, which could be disabled or degraded by their operators at any time. The use of basic (lower-precision) Galileo services is free and open to everyone. A higher-precision service is available for free since 24 January 2023, what had previously been only available to government-authorized users."
+  ],
+  "imageAlt": "Galileo — GalileoSatModel"
 }

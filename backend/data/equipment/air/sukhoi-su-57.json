@@ -129,5 +129,21 @@
       "date": "2020",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "RUS",
+      "role": "primary"
+    },
+    {
+      "iso3": "DZA",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Sukhoi Su-57 (NATO reporting name: Felon) is a twin-engine stealth multirole fighter aircraft developed by Sukhoi. It is the product of the PAK FA (prospective aeronautical complex of front-line aviation) programme, which was initiated in 1999 as a more modern and affordable alternative to the MFI (Mikoyan Project 1.44/1.42). Sukhoi's internal designation for the aircraft is T-50.",
+    "A multirole fighter capable of aerial combat as well as ground and maritime strike, the Su-57 incorporates stealth, supermaneuverability, supercruise, integrated avionics and large payload capacity. According to the US, it will be nuclear-capable via a forthcoming missile similar to the Kinzhal. The aircraft is expected to succeed the MiG-29 and Su-27 in the Russian military service and has also been marketed for export."
+  ],
+  "imageAlt": "Sukhoi Su-57 — Sukhoi Design Bureau, 054, Sukhoi T-50 (Su-57 prototype) (49581303977)"
 }

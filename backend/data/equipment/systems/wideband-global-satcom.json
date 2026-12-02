@@ -33,5 +33,10 @@
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "description": [
+    "The Wideband Global SATCOM system (WGS) is a high capacity United States Space Force satellite communications system planned for use in partnership by the United States Department of Defense (DoD), Canadian Department of National Defence (DND) and the Australian Department of Defence. The system is composed of the Space Segment satellites, the Terminal Segment users and the Control Segment operators.",
+    "DoD wideband satellite communication services are currently provided by a combination of the existing Defense Satellite Communications System (DSCS) and Global Broadcast Service (GBS) satellites. According to United Launch Alliance, quoted on Spaceflight Now, \"A single WGS spacecraft has as much bandwidth as the entire existing DSCS constellation.\" WGS operations are currently run by the 4th Space Operations Squadron, out of Schriever Space Force Base, as well as the 53rd Space Operations Squadron."
+  ],
+  "imageAlt": "Military satellite communications — MC-2941 Wideband Global SATCOM Satellite"
 }

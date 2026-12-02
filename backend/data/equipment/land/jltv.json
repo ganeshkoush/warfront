@@ -70,9 +70,46 @@
       "iso3": "USA",
       "service": "US Marine Corps",
       "role": "operator"
+    },
+    {
+      "iso3": "BEL",
+      "role": "operator"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator"
+    },
+    {
+      "iso3": "ISR",
+      "role": "operator"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator"
+    },
+    {
+      "iso3": "MNE",
+      "role": "operator"
+    },
+    {
+      "iso3": "MKD",
+      "role": "operator"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator",
+      "notes": "Romanian Army"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "SVN",
+      "role": "operator"
     }
   ],
-  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked. Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
   "variants": [
     {
       "name": "M1278 Heavy Guns Carrier",

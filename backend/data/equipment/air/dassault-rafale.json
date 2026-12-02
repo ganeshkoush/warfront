@@ -225,5 +225,10 @@
       "ref": 0
     }
   ],
-  "operatorsNote": "Countries listed under “Current operators” by Wikipedia; some have aircraft still on order or in delivery."
+  "operatorsNote": "Countries listed under “Current operators” by Wikipedia; some have aircraft still on order or in delivery.",
+  "description": [
+    "The Dassault Rafale (literally meaning \"gust of wind\", or \"burst of fire\" in a more military sense) is a French twin-engine, canard delta wing, multirole fighter aircraft designed and built by Dassault Aviation. Equipped with a wide range of weapons, the Rafale is intended to perform air supremacy, interdiction, aerial reconnaissance, ground support, in-depth strike, anti-ship strike and nuclear deterrence missions. Dassault markets the aircraft as an \"omnirole\" fighter due to its ability to perform multiple distinct mission roles during a single sortie.",
+    "In the late 1970s, the French Air Force and French Navy sought to replace and consolidate their existing fleets of aircraft. In order to reduce development costs and boost prospective sales, France entered into an arrangement with the UK, Germany, Italy and Spain to produce an agile multi-purpose \"Future European Fighter Aircraft\" (which would become the Eurofighter Typhoon). Subsequent disagreements over workshare and differing requirements led France to pursue its own development programme."
+  ],
+  "imageAlt": "Dassault Rafale — Rafale - RIAT 2009 (3751416421)"
 }

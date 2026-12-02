@@ -108,5 +108,21 @@
       "date": "3 Oct 2022",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The HAL Prachand is an Indian multi-role light attack helicopter designed and manufactured by Hindustan Aeronautics Limited (HAL) under Project Light Combat Helicopter (LCH). It has been ordered by the Indian Air Force (IAF) and the Indian Army's Aviation Corps (AAC). On 3 October 2022, the LCH was formally inducted into the IAF and was officially named \"Prachand\".",
+    "The impetus for the development of the LCH Prachand came in the form of the Kargil War, a conflict fought between India and neighbouring Pakistan in 1999, which revealed the Indian Armed Forces lacked a suitable armed rotorcraft capable of operating unrestricted in the high-altitude theatre. During 2006, the company announced that it had launched a development programme to produce such a rotorcraft, referred to simply as the LCH or Light Combat Helicopter. Originally, the LCH was anticipated to attain initial operating capability (IOC) by December 2010."
+  ],
+  "imageAlt": "HAL Prachand — HAL Prachand (ZF 4834)"
 }

@@ -101,5 +101,18 @@
       "date": "6 Jul 2016",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "CHN",
+      "role": "primary",
+      "notes": "People's Liberation Army Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Xi'an Y-20 Kunpeng is a large four-engine military transport aircraft that was developed by the Xi'an Aircraft Industrial Corporation for the People's Liberation Army Air Force of China.",
+    "While the official series name of the aircraft is Kunpeng, a mythical giant fish-bird from the Taoist classic Zhuangzi, it is nicknamed \"Chubby Girl\" in the Chinese aviation industry because its fuselage is much wider than aircraft previously developed in China.<Ref>"
+  ],
+  "imageAlt": "Xi’an Y-20 — PLAAF Y-20 - 1 (cropped)"
 }

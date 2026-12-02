@@ -20,8 +20,11 @@
       "value": "7.7 m"
     },
     {
-      "label": "Road speed",
-      "value": "100+ km/h"
+      "label": "Speed (road)",
+      "value": "Over 100 km/h (62.1 mph) on land; up to 10 km/h (6.21 mph) in water",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Weight",
@@ -40,13 +43,6 @@
     {
       "label": "Height",
       "value": "2.3 m (7.55 ft)",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "Over 100 km/h (62.1 mph) on land; up to 10 km/h (6.21 mph) in water",
       "refs": [
         0
       ]
@@ -130,5 +126,33 @@
         0
       ]
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "FIN",
+      "role": "primary"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "SWE",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Patria AMV (Armoured Modular Vehicle) is an 8×8 multi-role military vehicle produced by the Finnish defence industry company Patria.",
+    "The main feature of the AMV is its modular design, which allows the incorporation of different turrets, weapons, sensors, or communications systems on the same carriage. Designs exist for different APC (armoured personnel carrier) vehicles and IFV (infantry fighting vehicle) versions, communications versions, ambulances and different fire-support versions, armed with large-caliber mortar and gun systems."
+  ],
+  "imageAlt": "Patria AMV — Pansarterrängbil 360 Revinge 2015-7"
 }

@@ -136,5 +136,98 @@
       "date": "2003",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AFG",
+      "role": "operator"
+    },
+    {
+      "iso3": "BRA",
+      "role": "primary",
+      "notes": "Brazilian Air Force; Burkina Faso Air Force"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator",
+      "notes": "Chilean Air Force"
+    },
+    {
+      "iso3": "COL",
+      "role": "operator"
+    },
+    {
+      "iso3": "DOM",
+      "role": "operator",
+      "notes": "Dominican Air Force"
+    },
+    {
+      "iso3": "ECU",
+      "role": "operator",
+      "notes": "Ecuadorian Air Force"
+    },
+    {
+      "iso3": "GHA",
+      "role": "operator"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator",
+      "notes": "Indonesian Air Force; Abdul Rachman Saleh Air Force Base"
+    },
+    {
+      "iso3": "LBN",
+      "role": "operator"
+    },
+    {
+      "iso3": "MLI",
+      "role": "operator"
+    },
+    {
+      "iso3": "MRT",
+      "role": "operator"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator",
+      "notes": "Nigerian Air Force"
+    },
+    {
+      "iso3": "PAN",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRY",
+      "role": "operator"
+    },
+    {
+      "iso3": "PHL",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator",
+      "notes": "Portuguese Air Force"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator",
+      "notes": "Turkmen Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "operator",
+      "notes": "EP Aviation; United States Navy; United States Air Force"
+    },
+    {
+      "iso3": "URY",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Embraer EMB 314 Super Tucano, also named ALX or A-29, is a Brazilian turboprop light attack and counter-insurgency aircraft designed and built by Embraer as a development of the Embraer EMB 312 Tucano. The A-29 Super Tucano carries a wide variety of weapons, including precision-guided munitions, and was designed to be a low-cost system operated in low-threat environments.",
+    "In addition to production in Brazil, Embraer assembles A-29 Super Tucanos in Jacksonville, Florida, in partnership with Sierra Nevada Corporation, for American and Foreign Military Sales customers. In Portugal, Embraer and the Portuguese State have signed a letter of intent for the potential establishment of an A-29N final assembly line; the first Portuguese A-29Ns were delivered at OGMA's facilities."
+  ],
+  "imageAlt": "Embraer EMB 314 Super Tucano — Embraer EMB-314 Super Tucano Brazilian Air Force 1"
 }

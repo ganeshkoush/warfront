@@ -38,5 +38,10 @@
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "description": [
+    "The Global Positioning System (GPS) is a satellite-based hyperbolic navigation system owned by the United States Space Force and operated by Mission Delta 31. It is one of the global navigation satellite systems (GNSS) that provide geolocation and time information to a GPS receiver anywhere on or near the Earth where signal quality permits. It does not require the user to transmit any data, and operates independently of any telephone or Internet reception, though these technologies can enhance the usefulness of the GPS positioning information.",
+    "The GPS project was started by the U.S. Department of Defense in 1973. The prototype spacecraft was launched in 1978 and the ultimate constellation of 24 satellites became operational in 1993. After Korean Air Lines Flight 007 was shot down when it mistakenly entered Soviet airspace, President Ronald Reagan made the GPS system available for civilian use as of 1988."
+  ],
+  "imageAlt": "Global Positioning System — GPS Block IIIA"
 }

@@ -24,8 +24,11 @@
       "value": "6.9 m"
     },
     {
-      "label": "Road speed",
-      "value": "110 km/h"
+      "label": "Speed (road)",
+      "value": "110 km/h (68.4 mph)",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Width",
@@ -37,13 +40,6 @@
     {
       "label": "Height",
       "value": "2.34 m (7.68 ft)",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "110 km/h (68.4 mph)",
       "refs": [
         0
       ]
@@ -85,5 +81,25 @@
       "date": "2014",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "BRA",
+      "role": "primary",
+      "notes": "Brazilian Army"
+    },
+    {
+      "iso3": "GHA",
+      "role": "operator"
+    },
+    {
+      "iso3": "PHL",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The VBTP-MR Guarani (Portuguese Viatura Blindada Transporte de Pessoal – Média sobre Rodas; \"Armored Personnel Transport Vehicle – Medium on Wheels\") is a 6×6 armoured personnel carrier developed by Iveco and the Brazilian Army as part of its \"Urutu-III\" modernization program aimed to replace all EE-11 Urutu by 2015. The VBTP-MR is the base of Iveco's Superav armoured personnel carrier. Other Brazilian companies also participated in the program, such as IMBEL (Communications), Elbit (Armaments), Usiminas and (development of national ballistic structural steel)."
+  ],
+  "imageAlt": "VBTP-MR Guarani — VBTP-MR Guarani (7810193370)"
 }

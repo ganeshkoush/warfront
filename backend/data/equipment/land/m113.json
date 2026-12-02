@@ -87,9 +87,222 @@
       "iso3": "USA",
       "service": "US Army",
       "role": "primary"
+    },
+    {
+      "iso3": "ARG",
+      "role": "operator",
+      "notes": "Argentine Army"
+    },
+    {
+      "iso3": "AUS",
+      "role": "operator",
+      "notes": "Australian Army"
+    },
+    {
+      "iso3": "BHR",
+      "role": "operator"
+    },
+    {
+      "iso3": "BEN",
+      "role": "operator",
+      "notes": "Benin Army"
+    },
+    {
+      "iso3": "BOL",
+      "role": "operator",
+      "notes": "Bolivian Army"
+    },
+    {
+      "iso3": "BIH",
+      "role": "operator"
+    },
+    {
+      "iso3": "BRA",
+      "role": "operator",
+      "notes": "Brazilian Army; Brazilian Marine Corps"
+    },
+    {
+      "iso3": "KHM",
+      "role": "operator",
+      "notes": "Royal Cambodian Army"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Canadian Army"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator",
+      "notes": "Chilean Army"
+    },
+    {
+      "iso3": "COL",
+      "role": "operator"
+    },
+    {
+      "iso3": "CYP",
+      "role": "operator"
+    },
+    {
+      "iso3": "ECU",
+      "role": "operator"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator"
+    },
+    {
+      "iso3": "DEU",
+      "role": "operator"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator"
+    },
+    {
+      "iso3": "GTM",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator",
+      "notes": "Iranian Army"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator"
+    },
+    {
+      "iso3": "LBN",
+      "role": "operator",
+      "notes": "Lebanese Army"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator",
+      "notes": "Libyan National Army"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator"
+    },
+    {
+      "iso3": "MKD",
+      "role": "operator",
+      "notes": "Norwegian Army"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "Pakistan Army"
+    },
+    {
+      "iso3": "PER",
+      "role": "operator"
+    },
+    {
+      "iso3": "PHL",
+      "role": "operator",
+      "notes": "Philippine Army"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator",
+      "notes": "Portuguese Army"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator",
+      "notes": "Saudi Arabian Army"
+    },
+    {
+      "iso3": "SGP",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator"
+    },
+    {
+      "iso3": "SDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "SYR",
+      "role": "operator"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Army"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator"
+    },
+    {
+      "iso3": "TUN",
+      "role": "operator"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "URY",
+      "role": "operator"
+    },
+    {
+      "iso3": "VNM",
+      "role": "operator"
+    },
+    {
+      "iso3": "YEM",
+      "role": "operator"
+    },
+    {
+      "iso3": "CRI",
+      "role": "former"
+    },
+    {
+      "iso3": "ETH",
+      "role": "former"
+    },
+    {
+      "iso3": "ITA",
+      "role": "former"
+    },
+    {
+      "iso3": "NZL",
+      "role": "former"
     }
   ],
-  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked. Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
   "variants": [
     {
       "name": "M113A1",

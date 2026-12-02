@@ -29,5 +29,9 @@
       "label": "Wikipedia — Lethal autonomous weapon",
       "url": "https://en.wikipedia.org/wiki/Lethal_autonomous_weapon"
     }
-  ]
+  ],
+  "description": [
+    "Artificial intelligence (AI) has many applications in warfare, including in communications, intelligence, and munitions control. Military AI systems are more capable of data processing than traditional systems. As a result, AI has become of increased use in military strategizing, weaponry, communications and control."
+  ],
+  "imageAlt": "Artificial intelligence in defence — Arpanet logical map, march 1977"
 }

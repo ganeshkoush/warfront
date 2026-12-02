@@ -16,7 +16,7 @@
       "value": "3"
     },
     {
-      "label": "Main gun",
+      "label": "Main armament",
       "value": "120 mm 55-calibre smoothbore"
     },
     {
@@ -82,5 +82,26 @@
       "date": "2014",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "primary",
+      "notes": "Republic of Korea Army; VII Maneuver Corps"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "K2 Black Panther is a South Korean fourth-generation main battle tank (MBT), designed by the Agency for Defense Development and manufactured by Hyundai Rotem. The tank's design began in the 1990s to meet the strategic requirements of the Republic of Korea Army's reform for three-dimensional, high-speed maneuver warfare based on use of network-centric warfare.",
+    "Over its predecessor, the K1, the K2 features improved protection, mobility, firepower, increased indigenous production, and crew operability. The focus of the design places emphasis on lower weight, higher mobility and increased modularity. The K2 Black Panther also acquired several modern features such as extensive integration of Vetronics, advanced sensors, space optimization, and increased automation."
+  ],
+  "imageAlt": "K2 Black Panther — U.S., ROK forces forge interoperability with combined arms exercise - 8 of 8"
 }

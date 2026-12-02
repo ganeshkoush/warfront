@@ -26,5 +26,13 @@
       "read": "2 Dec 2026",
       "kind": "wikipedia"
     }
-  ]
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "description": [
+    "The Global Navigation Satellite System, usually referred to by the acronym GLONASS (ГЛОНАСС,), is a Russian satellite navigation system operating as part of a radionavigation-satellite service. It provides an alternative to the Global Positioning System (GPS) and was the second navigational system in operation with global coverage and of comparable precision.",
+    "Satellite navigation devices supporting both GPS and GLONASS have more satellites available, meaning positions can be fixed more quickly and accurately, especially in built-up areas where buildings may obscure the view to some satellites. Owing to its higher orbital inclination, GLONASS supplementation of GPS systems also improves positioning in high latitudes (near the poles)."
+  ],
+  "imageAlt": "GLONASS — Glonass-M - MAKS2015part8-13"
 }

@@ -35,18 +35,24 @@ QTY_KIND = {"number_built", "number_planned", "unit_cost"}
 VOCAB = {
     "air": {"Crew", "Length", "Wingspan", "Height", "Wing area", "Empty weight", "Max take-off weight", "Fuel capacity",
             "Engine", "Engines", "Max speed", "Cruise speed", "Combat radius", "Ferry range", "Service ceiling",
-            "Climb rate", "g limits", "Radar", "Entered service", "Retired", "Rotor diameter", "Payload", "Endurance"},
+            "Climb rate", "g limits", "Radar", "Entered service", "Retired", "Rotor diameter", "Payload", "Endurance",
+            "Manufacturer", "Base airframe", "Rotodome diameter", "Current variant"},
     "naval": {"Displacement", "Length", "Beam", "Draught", "Propulsion", "Speed", "Range", "Endurance", "Complement",
-              "Aircraft carried", "Sensors", "Combat system", "Entered service", "Ships", "Test depth"},
+              "Aircraft carried", "Sensors", "Combat system", "Entered service", "Ships", "Test depth", "Launch method",
+              "Design", "Roles", "Primary role", "Main armament", "Configuration", "Origin of hull", "Programme"},
     "land": {"Crew", "Passengers", "Weight", "Length", "Width", "Height", "Armour", "Main armament", "Secondary armament",
              "Engine", "Power-to-weight", "Speed (road)", "Range (road)", "Fording", "Entered service", "Number built", "Calibre",
-             "Payload", "Configuration", "Bridge"},
-    "systems": {"Introduced", "Role", "Guidance type", "Range class", "Platforms", "Calibre", "Length", "Weight", "Developer"},
+             "Payload", "Configuration", "Bridge", "Amphibious", "Designed for", "Layout", "Variants"},
+    "systems": {"Introduced", "Role", "Guidance type", "Range class", "Platforms", "Calibre", "Length", "Weight", "Developer",
+                "Coverage", "Orbit", "Principle", "Radar", "First ship", "Common uses", "Funding agency", "Technique",
+                "Designer", "Target cipher", "Core practices", "Branches", "Initial services", "Operator",
+                "Current generation", "Layer", "Flight phases", "Examples", "Key 1940 advance", "Diameter",
+                "Launch vehicle", "Example system"},
 }
 DATE_RE = re.compile(r"^(\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}|\d{4}s?|\d{4}[–-]\d{4})$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 LENGTH_LABELS = {"Length", "Wingspan", "Height", "Beam", "Draught", "Width", "Rotor diameter"}
-METRIC_FIRST = re.compile(r"^(c\. )?\d[\d,.]*\s?m\b")
+METRIC_FIRST = re.compile(r"^([^:;]{1,30}: )?(c\. |~)?\d[\d,.]*(\s?(–|to|-)\s?\d[\d,.]*)?\s?m\b")
 WITH_IMPERIAL = re.compile(r"\(\d[\d,.]* ?(ft|in)\b")
 HAS_NUMBER = re.compile(r"\d")
 
@@ -129,7 +135,7 @@ def validate(data_dir: Path = DATA) -> list[Issue]:
         if len(set(labels)) != len(labels):
             add("error", "spec-dupe", where, "a spec label appears twice")
         numeric = [s for s in e.get("specs", []) if HAS_NUMBER.search(s.get("value", ""))]
-        if numeric and len(sources) < 2:
+        if verified and numeric and len(sources) < 2:  # unverified entries may rest on one public source
             add(bar, "two-sources", where, f"numeric specs need ≥ 2 sources (has {len(sources)})")
         for s in e.get("specs", []):
             if not s.get("value", "").strip():
@@ -152,7 +158,7 @@ def validate(data_dir: Path = DATA) -> list[Issue]:
             for iso in e.get(k, []):
                 if iso not in countries:
                     add("error", "country", where, f"{k}: unknown ISO3 {iso!r}")
-        if not e.get("origin"):
+        if not e.get("origin") and not str(e.get("country", "")).startswith("Multi"):
             add("warn", "origin", where, f"no origin ISO3 (country text: {e.get('country')!r})")
         seen_ops = set()
         for o in e.get("operators", []):

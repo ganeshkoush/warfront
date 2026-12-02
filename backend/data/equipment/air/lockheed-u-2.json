@@ -140,5 +140,28 @@
       "date": "1956",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "Beale Air Force Base; Davis-Monthan Air Force Base; Laughlin Air Force Base"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator",
+      "notes": "Royal Air Force"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Lockheed U-2, nicknamed the \"Dragon Lady\", is an American single-engine, high–altitude reconnaissance aircraft operated by the United States Air Force (USAF) and the Central Intelligence Agency (CIA) since the 1950s. Designed for all-weather, day-and-night intelligence gathering at altitudes above 21,336 m (70,000 ft), the U-2 has played a pivotal role in aerial surveillance for decades.",
+    "Lockheed Corporation originally proposed the aircraft in 1953. It was approved in 1954, and its first test flight was in 1955. Between 1956 and 1962, U-2 aircraft conducted covert reconnaissance missions over the Soviet Union, China, Vietnam, and Cuba, gathering critical imagery intelligence throughout the Cold War."
+  ],
+  "imageAlt": "Lockheed U-2 — Usaf.u2.750pix"
 }

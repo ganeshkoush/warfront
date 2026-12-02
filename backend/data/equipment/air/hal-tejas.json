@@ -191,5 +191,10 @@
       "ref": 0
     }
   ],
-  "operatorsNote": "Only India operates the Tejas. Several export bids are listed by Wikipedia as potential or failed."
+  "operatorsNote": "Only India operates the Tejas. Several export bids are listed by Wikipedia as potential or failed.",
+  "description": [
+    "The HAL Tejas is an Indian single-engine, 4.5 generation, delta wing, multirole combat aircraft designed by the Aeronautical Development Agency and manufactured by Hindustan Aeronautics Limited (HAL) for the Indian Air Force (IAF) and the Indian Navy. The aircraft made its first flight in 2001 and entered into service with the IAF in 2015. It is the smallest and lightest of the supersonic fighter jets of its generation.",
+    "The aircraft was officially named as Tejas in 2003. The name means 'radiance' or 'brilliance' in Sanskrit, and continued an Indian tradition of choosing Sanskrit-language names for both domestically produced and imported combat aircraft."
+  ],
+  "imageAlt": "HAL Tejas — Tejas MK1 in service for 7 years"
 }

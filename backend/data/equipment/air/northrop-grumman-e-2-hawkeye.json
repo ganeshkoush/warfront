@@ -121,5 +121,48 @@
       "date": "Jan 1964",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "FRA",
+      "role": "operator",
+      "notes": "French Navy"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Air Self-Defense Force"
+    },
+    {
+      "iso3": "MEX",
+      "role": "operator",
+      "notes": "Mexican Navy"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Navy; U.S. Coast Guard; U.S. Navy"
+    },
+    {
+      "iso3": "ISR",
+      "role": "former",
+      "notes": "Israeli Air Force; Republic of Singapore Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Northrop Grumman E-2 Hawkeye is an American all-weather, carrier-capable, tactical airborne early warning (AEW) aircraft. This twin-turboprop aircraft was designed and developed during the late 1950s and early 1960s by the Grumman Aircraft Company for the United States Navy as a replacement for the earlier, piston-engined E-1 Tracer, which was rapidly becoming obsolete. The aircraft's performance has been upgraded with the E-2B and E-2C versions, where most of the changes were made to the radar and radio communications due to advances in electronic integrated circuits and other electronics.",
+    "The fourth major version of the Hawkeye is the E-2D, which first flew in 2007. The E-2 was the first aircraft designed specifically for AEW, as opposed to a modification of an existing airframe, such as the Boeing E-3 Sentry. Variants of the Hawkeye have been in continuous production since 1960, giving it the longest production run of any carrier-based aircraft."
+  ],
+  "imageAlt": "E-2 Hawkeye — E-2D Advanced Hawkeye aircraft conduct a test flight"
 }

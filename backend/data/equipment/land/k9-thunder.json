@@ -20,8 +20,11 @@
       "value": "12 m overall"
     },
     {
-      "label": "Road speed",
-      "value": "67 km/h"
+      "label": "Speed (road)",
+      "value": "67 km/h (41.6 mph)",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Weight",
@@ -40,13 +43,6 @@
     {
       "label": "Height",
       "value": "2.73 m (8.96 ft)",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "67 km/h (41.6 mph)",
       "refs": [
         0
       ]
@@ -115,5 +111,68 @@
       "date": "1999",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AUS",
+      "role": "operator"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator"
+    },
+    {
+      "iso3": "FIN",
+      "role": "operator",
+      "notes": "Finnish Army"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator",
+      "notes": "Norwegian Army"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "primary",
+      "notes": "Republic of Korea Army; Republic of Korea Marine Corps"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "operator"
+    },
+    {
+      "iso3": "SWE",
+      "role": "operator"
+    },
+    {
+      "iso3": "EST",
+      "role": "operator"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The K9 Thunder is a South Korean 155 mm self-propelled howitzer designed and developed by the Agency for Defense Development and private corporations including Samsung Aerospace Industries, Kia Heavy Industry, Dongmyeong Heavy Industries, and Poongsan Corporation for the Republic of Korea Armed Forces, and is now manufactured by Hanwha Aerospace. K9 howitzers operate in groups with the K10 ammunition resupply vehicle variant.",
+    "The entire K9 fleet operated by the ROK Armed Forces is now undergoing upgrades to K9A1, and a further upgrade variant K9A2 is being tested for production. As of 2022, the K9 series commands a 52% share of the global self-propelled howitzer market—including wheeled variants—for all systems delivered since 2000."
+  ],
+  "imageAlt": "K9 Thunder — 2011.2.17 육군6포병여단 k-9,k-55 자주포사격 (7633864346)"
 }

@@ -87,6 +87,12 @@
       "url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
       "read": "2 Dec 2026",
       "kind": "wikipedia"
+    },
+    {
+      "label": "Wikipedia — List of Mil Mi-8/17 operators",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mil_Mi-8/17_operators",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "variants": [
@@ -116,5 +122,512 @@
       "date": "1967",
       "text": "Enters service."
     }
-  ]
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "operators": [
+    {
+      "iso3": "AFG",
+      "role": "operator",
+      "notes": "Afghan Air Force"
+    },
+    {
+      "iso3": "DZA",
+      "role": "operator",
+      "notes": "Algerian Air Force"
+    },
+    {
+      "iso3": "AGO",
+      "role": "operator",
+      "notes": "National Air Force of Angola"
+    },
+    {
+      "iso3": "ARG",
+      "role": "operator",
+      "notes": "Argentine Air Force"
+    },
+    {
+      "iso3": "ARM",
+      "role": "operator",
+      "notes": "Armenian Air Force"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator",
+      "notes": "Azerbaijan Air Force"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator",
+      "notes": "Belarus Air Force"
+    },
+    {
+      "iso3": "BTN",
+      "role": "operator",
+      "notes": "Royal Bhutan Army"
+    },
+    {
+      "iso3": "BIH",
+      "role": "operator"
+    },
+    {
+      "iso3": "BGR",
+      "role": "operator",
+      "notes": "Bulgarian Air Force"
+    },
+    {
+      "iso3": "BFA",
+      "role": "operator",
+      "notes": "Burkina Faso Air Force"
+    },
+    {
+      "iso3": "KHM",
+      "role": "operator",
+      "notes": "Royal Cambodian Air Force"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Royal Canadian Air Force; 427 Special Operations Aviation Squadron"
+    },
+    {
+      "iso3": "CHN",
+      "role": "operator",
+      "notes": "People's Liberation Army Air Force; People's Liberation Army Ground Force Aviation; People's Liberation Army Naval Air Force"
+    },
+    {
+      "iso3": "COL",
+      "role": "operator",
+      "notes": "Colombian National Army Aviation; Colombian Navy"
+    },
+    {
+      "iso3": "CUB",
+      "role": "operator",
+      "notes": "Cuban Revolutionary Air and Air Defense Force"
+    },
+    {
+      "iso3": "CZE",
+      "role": "operator",
+      "notes": "Czech Air Force"
+    },
+    {
+      "iso3": "DJI",
+      "role": "operator",
+      "notes": "Djibouti Air Force"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "ERI",
+      "role": "operator",
+      "notes": "Eritrean Air Force"
+    },
+    {
+      "iso3": "ETH",
+      "role": "operator",
+      "notes": "Ethiopian Air Force"
+    },
+    {
+      "iso3": "GEO",
+      "role": "operator",
+      "notes": "Georgian Air Force; Abkhazian Air Force"
+    },
+    {
+      "iso3": "GIN",
+      "role": "operator",
+      "notes": "Guinea Air Force"
+    },
+    {
+      "iso3": "GNB",
+      "role": "operator"
+    },
+    {
+      "iso3": "HUN",
+      "role": "operator",
+      "notes": "Hungarian Air Force"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Indian Air Force"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator",
+      "notes": "Indonesian Army"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator",
+      "notes": "Islamic Republic of Iran Navy Aviation; Islamic Revolutionary Guard Corps Air and Space Force"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator",
+      "notes": "Iraqi Air Force; Iraqi Army Aviation"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "KGZ",
+      "role": "operator",
+      "notes": "Kyrgyz Air Force"
+    },
+    {
+      "iso3": "LAO",
+      "role": "operator",
+      "notes": "Lao People's Liberation Army Air Force"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator",
+      "notes": "Libyan Air Force; Libyan National Army"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator",
+      "notes": "Lithuanian Air Force"
+    },
+    {
+      "iso3": "MDV",
+      "role": "operator"
+    },
+    {
+      "iso3": "MEX",
+      "role": "operator",
+      "notes": "Mexican Air Force; Mexican Naval Aviation"
+    },
+    {
+      "iso3": "MLI",
+      "role": "operator",
+      "notes": "Malian Air Force"
+    },
+    {
+      "iso3": "MDA",
+      "role": "operator",
+      "notes": "Moldovan Air Force; Transnistria Air Force"
+    },
+    {
+      "iso3": "MNG",
+      "role": "operator",
+      "notes": "Mongolian Air Force"
+    },
+    {
+      "iso3": "MOZ",
+      "role": "operator",
+      "notes": "Mozambique Air Force"
+    },
+    {
+      "iso3": "NPL",
+      "role": "operator",
+      "notes": "Nepalese Army Air Service"
+    },
+    {
+      "iso3": "PRK",
+      "role": "operator",
+      "notes": "Korean People's Army Air Force"
+    },
+    {
+      "iso3": "PER",
+      "role": "operator",
+      "notes": "Peruvian Air Force; Peruvian Army; Peruvian Navy"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator",
+      "notes": "Polish Air Force; Polish Police; Polish Navy"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary",
+      "notes": "Russian Air Force; Russian Naval Aviation; Border Service of Russia"
+    },
+    {
+      "iso3": "SRB",
+      "role": "operator",
+      "notes": "Serbian Air Force and Air Defense"
+    },
+    {
+      "iso3": "SDN",
+      "role": "operator",
+      "notes": "Sudanese Air Force"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator",
+      "notes": "Turkish Gendarmerie"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator",
+      "notes": "Turkmen Air Force"
+    },
+    {
+      "iso3": "TJK",
+      "role": "operator",
+      "notes": "Tajik Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator",
+      "notes": "Ukrainian Air Force; 15th Transport Aviation Brigade; 25th Transport Aviation Brigade"
+    },
+    {
+      "iso3": "USA",
+      "role": "operator",
+      "notes": "United States Air Force; United States Army"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    },
+    {
+      "iso3": "VEN",
+      "role": "operator",
+      "notes": "Bolivarian Military Aviation of Venezuela; Bolivarian Army of Venezuela; Bolivarian Navy of Venezuela"
+    },
+    {
+      "iso3": "VNM",
+      "role": "operator",
+      "notes": "Vietnam People's Air Force"
+    },
+    {
+      "iso3": "ALB",
+      "role": "former",
+      "notes": "Albanian Air Force"
+    },
+    {
+      "iso3": "BGD",
+      "role": "operator",
+      "notes": "Bangladesh Air Force; Bangladesh Army; Border Guard Bangladesh"
+    },
+    {
+      "iso3": "BEN",
+      "role": "former"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator",
+      "notes": "Croatian Air Force"
+    },
+    {
+      "iso3": "FIN",
+      "role": "former",
+      "notes": "Finnish Army; Finnish Border Guard"
+    },
+    {
+      "iso3": "DEU",
+      "role": "former",
+      "notes": "German Air Force; German Navy"
+    },
+    {
+      "iso3": "GUY",
+      "role": "former"
+    },
+    {
+      "iso3": "LVA",
+      "role": "former",
+      "notes": "Latvian Air Force"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "Pakistan Air Force; Pakistan Army"
+    },
+    {
+      "iso3": "PRY",
+      "role": "operator",
+      "notes": "National Police of Paraguay"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator",
+      "notes": "Romanian Air Force"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator",
+      "notes": "Slovak Air Force"
+    },
+    {
+      "iso3": "SOM",
+      "role": "former",
+      "notes": "Somali Air Corps"
+    },
+    {
+      "iso3": "SYR",
+      "role": "former",
+      "notes": "Syrian Air Force; Syrian Arab Air Force"
+    },
+    {
+      "iso3": "CMR",
+      "role": "operator",
+      "notes": "Cameroon Air Force"
+    },
+    {
+      "iso3": "TCD",
+      "role": "operator",
+      "notes": "Chad Air Force"
+    },
+    {
+      "iso3": "COG",
+      "role": "operator",
+      "notes": "Congolese Air Force"
+    },
+    {
+      "iso3": "COD",
+      "role": "operator",
+      "notes": "Congo Democratic Air Force"
+    },
+    {
+      "iso3": "ECU",
+      "role": "operator",
+      "notes": "Ecuadorian Army Aviation"
+    },
+    {
+      "iso3": "GNQ",
+      "role": "operator",
+      "notes": "Equatorial Guinea Air Force"
+    },
+    {
+      "iso3": "GHA",
+      "role": "operator",
+      "notes": "Ghana Air Force"
+    },
+    {
+      "iso3": "CIV",
+      "role": "operator",
+      "notes": "Ivory Coast Air Force"
+    },
+    {
+      "iso3": "KEN",
+      "role": "operator",
+      "notes": "Kenya Air Force"
+    },
+    {
+      "iso3": "MMR",
+      "role": "operator",
+      "notes": "Myanmar Air Force; United Wa State Army"
+    },
+    {
+      "iso3": "NAM",
+      "role": "operator",
+      "notes": "Namibian Air Force"
+    },
+    {
+      "iso3": "NIC",
+      "role": "operator",
+      "notes": "Nicaraguan Air Force"
+    },
+    {
+      "iso3": "NER",
+      "role": "operator",
+      "notes": "Niger Air Force"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator",
+      "notes": "Nigerian Air Force"
+    },
+    {
+      "iso3": "MKD",
+      "role": "operator",
+      "notes": "North Macedonia Air Force"
+    },
+    {
+      "iso3": "RWA",
+      "role": "operator"
+    },
+    {
+      "iso3": "SEN",
+      "role": "operator",
+      "notes": "Senegalese Air Force"
+    },
+    {
+      "iso3": "SLE",
+      "role": "operator"
+    },
+    {
+      "iso3": "SSD",
+      "role": "operator",
+      "notes": "South Sudan Air Force"
+    },
+    {
+      "iso3": "LKA",
+      "role": "operator",
+      "notes": "Sri Lanka Air Force"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator",
+      "notes": "Royal Thai Army"
+    },
+    {
+      "iso3": "TGO",
+      "role": "operator",
+      "notes": "Togolese Air Force"
+    },
+    {
+      "iso3": "UGA",
+      "role": "operator",
+      "notes": "Ugandan Air Force"
+    },
+    {
+      "iso3": "YEM",
+      "role": "operator",
+      "notes": "Yemen Air Force"
+    },
+    {
+      "iso3": "ZMB",
+      "role": "operator",
+      "notes": "Zambia Air Force"
+    },
+    {
+      "iso3": "ZWE",
+      "role": "operator",
+      "notes": "Air Force of Zimbabwe"
+    },
+    {
+      "iso3": "MYS",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "National Police Agency (South Korea)"
+    },
+    {
+      "iso3": "CRI",
+      "role": "former"
+    },
+    {
+      "iso3": "JPN",
+      "role": "former"
+    },
+    {
+      "iso3": "MDG",
+      "role": "former",
+      "notes": "Malagasy Air Force"
+    },
+    {
+      "iso3": "NZL",
+      "role": "former"
+    },
+    {
+      "iso3": "GBR",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (List of Mil Mi-8/17 operators), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Mil Mi-8 (NATO reporting name: Hip) is a family of medium twin-turbine helicopters, originally designed by the Soviet Central Aerohydrodynamic Institute (TsAGI) in the 1960s and introduced into the Soviet Air Force in 1968. Russian production of the aircraft model continues. In addition to its most common role as a transport helicopter, the Mi-8 is used as an airborne command post, armed gunship, and reconnaissance platform.",
+    "The Mi-8 is the world's most-produced helicopter, with over 17,000 units used by over 50 countries. As of 2015, when combined with the related Mil Mi-17, the two helicopters are the third most common operational military aircraft in the world."
+  ],
+  "imageAlt": "Mil Mi-8 — Mil Mi-8P, Baltic Airlines (cropped)"
 }

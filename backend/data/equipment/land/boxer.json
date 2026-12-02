@@ -68,5 +68,21 @@
         0
       ]
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "DEU",
+      "role": "primary"
+    },
+    {
+      "iso3": "NLD",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Boxer is a family of armoured fighting vehicles designed by an international consortium to accomplish a number of operations through the use of installable mission modules. The governments participating in the Boxer programme have changed as the programme has developed. The Boxer vehicle is produced by the ARTEC GmbH (armoured vehicle technology) industrial group, and the programme is being managed by OCCAR (Organisation for Joint Armament Cooperation).",
+    "A distinctive and unique feature of the vehicle is its composition of a drive module and interchangeable mission modules which allow several configurations to meet different operational requirements. The drive module has been produced in the following build configurations: A0, A1, A2, A3 and an A2/A3 hybrid. These configuration changes are the result of improvements resulting primarily from the mission in Afghanistan, and modifications required by some users."
+  ],
+  "imageAlt": "Boxer — DSCN7330-crop - Copy"
 }

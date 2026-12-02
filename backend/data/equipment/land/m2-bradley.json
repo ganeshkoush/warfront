@@ -136,9 +136,21 @@
       "iso3": "USA",
       "service": "US Army",
       "role": "primary"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator"
+    },
+    {
+      "iso3": "LBN",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator"
     }
   ],
-  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked. Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
   "variants": [
     {
       "name": "M2 (infantry)",

@@ -141,5 +141,49 @@
         0
       ]
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "DNK",
+      "role": "operator"
+    },
+    {
+      "iso3": "EST",
+      "role": "operator"
+    },
+    {
+      "iso3": "FIN",
+      "role": "operator"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "SWE",
+      "role": "primary"
+    },
+    {
+      "iso3": "CHE",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Combat Vehicle 90 (CV90) (strf 90 or Stridsfordon 90) is a family of Swedish tracked armoured combat vehicles designed by the Swedish Defence Materiel Administration (FMV), Hägglund & Söner and Bofors during the mid-1980s to early 1990s, before entering service in Sweden in the mid-1990s. The CV90 platform design has continuously evolved from the Mk 0 to the current Mk IV with technological advances and changing battlefield requirements.",
+    "The Swedish version of the main infantry fighting vehicle (IFV) is fitted with a turret from Bofors equipped with a 40 mm Bofors autocannon. Export versions are fitted with Hägglunds E-series turrets, armed with either a 30 mm Mk44 or a 35 mm Bushmaster autocannon. Over time, the involvement of Hägglund & Söner has been superseded by Alvis Hägglunds (from 1997) and BAE Systems Hägglunds (from 2004)."
+  ],
+  "imageAlt": "CV90 — Stridsfordon 90 Revinge 2012-2"
 }

@@ -24,8 +24,11 @@
       "value": "11 m (gun forward)"
     },
     {
-      "label": "Road speed",
-      "value": "76 km/h (99A)"
+      "label": "Speed (road)",
+      "value": "Road: 76 kph; (Type 99A) Off-road: 54 kph",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Width",
@@ -37,13 +40,6 @@
     {
       "label": "Height",
       "value": "Hull: 2.35 m (7.71 ft)",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "Road: 76 kph; (Type 99A) Off-road: 54 kph",
       "refs": [
         0
       ]
@@ -112,5 +108,18 @@
       "date": "2011",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "CHN",
+      "role": "primary",
+      "notes": "People's Liberation Army Ground Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Type 99 or ZTZ-99 is a Chinese third generation main battle tank (MBT). The vehicle was a replacement for the aging Type 88 introduced in the late 1980s. The Type 99 MBT was China's first mass-produced third-generation main battle tank.",
+    "The Type 99 is based on the Soviet T-72 chassis. The tank entered People's Liberation Army (PLA) service in 2001. The People's Liberation Army Ground Force (PLAGF) is the sole operator of the Type 99."
+  ],
+  "imageAlt": "Type 99 — ZTZ-99A tank front 20170902"
 }

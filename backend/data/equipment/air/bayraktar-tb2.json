@@ -46,5 +46,155 @@
       "date": "Aug 2014",
       "text": "First flight."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "TUR",
+      "role": "primary",
+      "notes": "Turkish Naval Forces; Gendarmerie General Command; Coast Guard Command"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator",
+      "notes": "Libyan Air Force"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator",
+      "notes": "Azerbaijani Air Force"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator",
+      "notes": "Turkmen Air Force"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ETH",
+      "role": "operator"
+    },
+    {
+      "iso3": "KGZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "SOM",
+      "role": "operator",
+      "notes": "Somali Air Force"
+    },
+    {
+      "iso3": "PAK",
+      "role": "operator",
+      "notes": "Pakistan Army; Pakistan Air Force"
+    },
+    {
+      "iso3": "DJI",
+      "role": "operator",
+      "notes": "Djibouti Air Force"
+    },
+    {
+      "iso3": "BFA",
+      "role": "operator",
+      "notes": "Burkina Faso Air Force"
+    },
+    {
+      "iso3": "RWA",
+      "role": "operator",
+      "notes": "Air Force"
+    },
+    {
+      "iso3": "TGO",
+      "role": "operator",
+      "notes": "Air Force"
+    },
+    {
+      "iso3": "TUN",
+      "role": "operator",
+      "notes": "Tunisian Air Force"
+    },
+    {
+      "iso3": "NER",
+      "role": "operator",
+      "notes": "Niger Air Force"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "MLI",
+      "role": "operator",
+      "notes": "Malian Air Force"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Air Force"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Ground Self-Defense Force"
+    },
+    {
+      "iso3": "BGD",
+      "role": "operator",
+      "notes": "Bangladesh Army"
+    },
+    {
+      "iso3": "ROU",
+      "role": "operator"
+    },
+    {
+      "iso3": "ALB",
+      "role": "operator"
+    },
+    {
+      "iso3": "MDV",
+      "role": "operator",
+      "notes": "Maldives National Defence Force"
+    },
+    {
+      "iso3": "KEN",
+      "role": "operator"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator"
+    },
+    {
+      "iso3": "BIH",
+      "role": "operator"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator",
+      "notes": "Croatian Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "Bayraktar TB2 (Turkish: Standard-bearer TB2) is a family of medium-altitude long-endurance (MALE), single-engine, propeller-driven unmanned combat aerial vehicles (UCAV) capable of remotely controlled or autonomous flight operations. It is manufactured by the Turkish company Baykar for the Turkish Armed Forces and export markets. The aircraft are monitored and controlled by an aircrew in a ground control station, including weapons employment.",
+    "By December 2024, the TB2 drone had completed 1 million flight hours globally. The largest operator of TB2 drones is the Turkish military, and the drone was exported to the militaries of at least 34 other countries. Turkey has used the drone extensively in strikes on Kurdistan Workers' Party (PKK) and People's Protection Units (YPG) targets in Iraq and Syria."
+  ],
+  "imageAlt": "Bayraktar TB2 — Bayraktar TB2 Runway"
 }

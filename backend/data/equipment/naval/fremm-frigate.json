@@ -98,5 +98,21 @@
       "date": "2007",
       "text": "Construction of the class begins."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary"
+    },
+    {
+      "iso3": "ITA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The European multi-purpose frigate or FREMM is a Franco-Italian family of warships designed by Naval Group and Fincantieri. This surface combatant is known in France as the Aquitaine class (17 units planned, of which 9 were later cancelled) and in Italy as the Bergamini class (10 units planned). The lead ship of the class,, was commissioned in November 2012 by the French Navy.",
+    "The FREMM has also been exported to various countries. Prior to the cancellation of the project, the United States Navy had intended to use a FREMM variant for the of 20 frigates."
+  ],
+  "imageAlt": "FREMM frigate — Nave Bergamini 3"
 }

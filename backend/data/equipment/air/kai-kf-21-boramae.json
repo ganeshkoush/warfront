@@ -125,5 +125,18 @@
       "date": "22 Sep 2026",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "KOR",
+      "role": "primary",
+      "notes": "Republic of Korea Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The KAI KF-21 Boramae (formerly KF-X; commonly KF-21) is a South Korean twin-engine fighter aircraft. The initial goal of the program was to develop an indigenous multirole fighter for the Republic of Korea Air Force (ROKAF). The airframe of Blocks I and II adopts semi-stealth technology with partially embedded external weapons and MUM-T (Manned-Unmanned Teaming) capabilities, while full stealth, including internal weapons bays is planned for the Block III or KF-21EX variant.",
+    "The Block I program is led by the South Korean government, which holds 60% of the shares. An additional 20% is held by the manufacturer Korea Aerospace Industries (KAI), with Indonesia holding the final 20% stake. Later, in August 2024, Indonesia's stake was reduced to 7.5% due to a request from the Indonesian government."
+  ],
+  "imageAlt": "KAI KF-21 Boramae — KF-21 Boramae First Production"
 }

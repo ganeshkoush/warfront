@@ -134,5 +134,53 @@
       "date": "17 Jan 1995",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AUS",
+      "role": "operator",
+      "notes": "Royal Australian Air Force"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Royal Canadian Air Force"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Indian Air Force"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator",
+      "notes": "Kuwait Air Force"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator",
+      "notes": "Qatar Emiri Air Force"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Air Force"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator",
+      "notes": "Royal Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; Travis Air Force Base; McGuire Air Force Base"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The McDonnell Douglas/Boeing C-17 Globemaster III is a large military transport aircraft developed for the United States Air Force (USAF) during the 1980s and the early 1990s by McDonnell Douglas. The C-17 carries forward the name of two previous piston-engined military cargo aircraft, the Douglas C-74 Globemaster and the Douglas C-124 Globemaster II.",
+    "The C-17 is based upon the YC-15, a smaller prototype airlifter designed during the 1970s. It was designed to replace the Lockheed C-141 Starlifter, and also fulfill some of the duties of the Lockheed C-5 Galaxy. The redesigned airlifter differs from the YC-15 in that it is larger and has swept wings and more powerful engines."
+  ],
+  "imageAlt": "C-17 Globemaster III — C-17 test sortie"
 }

@@ -24,8 +24,11 @@
       "value": "10.19 m (gun forward)"
     },
     {
-      "label": "Road speed",
-      "value": "c. 70 km/h"
+      "label": "Speed (road)",
+      "value": "MK1: ~70 km/h (43.5 mph); 40 km/h (24.9 mph) cross country",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Width",
@@ -37,13 +40,6 @@
     {
       "label": "Height",
       "value": "MK1: 2.32 m (7.61 ft); MK1A: ~2.8 m (9.19 ft)",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "MK1: ~70 km/h (43.5 mph); 40 km/h (24.9 mph) cross country",
       "refs": [
         0
       ]
@@ -79,5 +75,18 @@
       "date": "2004",
       "text": "Production begins."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary",
+      "notes": "Indian Army"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Arjun is a third generation main battle tank developed by the Combat Vehicles Research and Development Establishment (CVRDE) of the Defence Research and Development Organisation (DRDO), for the Indian Army. The tank is named after Arjuna, the archer prince who is the main protagonist of the Indian epic poem Mahabharata. Design work began in 1986 and was finished in 1996.",
+    "The Arjun features a 120 mm rifled main gun with indigenously developed armour-piercing fin-stabilized discarding-sabot ammunition, one PKT 7.62 mm coaxial machine gun and a NSVT 12.7 mm machine gun. Powered by a single MTU multi-fuel diesel engine rated at 1,400 hp, it can achieve a maximum speed of 70 km/h (43.5 mph) and a cross-country speed of 40 km/h (24.9 mph). It has a four-man crew: commander, gunner, loader and driver."
+  ],
+  "imageAlt": "Arjun — Arjun MK1A field trials"
 }

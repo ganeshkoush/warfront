@@ -16,7 +16,7 @@
       "value": "4"
     },
     {
-      "label": "Main gun",
+      "label": "Main armament",
       "value": "120 mm smoothbore"
     },
     {
@@ -173,5 +173,114 @@
         0
       ]
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AUT",
+      "role": "operator"
+    },
+    {
+      "iso3": "DEU",
+      "role": "primary",
+      "notes": "Austrian Army; German Army; Army of the Czech Republic"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator"
+    },
+    {
+      "iso3": "CHL",
+      "role": "operator"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator"
+    },
+    {
+      "iso3": "CZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "DNK",
+      "role": "operator"
+    },
+    {
+      "iso3": "FIN",
+      "role": "operator"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator"
+    },
+    {
+      "iso3": "HUN",
+      "role": "operator"
+    },
+    {
+      "iso3": "IDN",
+      "role": "operator"
+    },
+    {
+      "iso3": "LTU",
+      "role": "operator"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator"
+    },
+    {
+      "iso3": "NOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "PRT",
+      "role": "operator"
+    },
+    {
+      "iso3": "QAT",
+      "role": "operator"
+    },
+    {
+      "iso3": "SGP",
+      "role": "operator"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator"
+    },
+    {
+      "iso3": "SWE",
+      "role": "operator"
+    },
+    {
+      "iso3": "CHE",
+      "role": "operator"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Leopard 2 is a third generation German main battle tank (MBT). Developed by Krauss-Maffei in the 1970s, the tank entered service in 1979 and replaced the earlier Leopard 1 as the main battle tank of the West German army. Various iterations of the Leopard 2 continue to be operated by the armed forces of Germany, as well as 13 other European countries, and several non-European countries, including Canada, Chile, Indonesia, and Singapore.",
+    "There are two main development tranches of the Leopard 2. The first encompasses tanks produced up to the Leopard 2A4 standard and are characterised by their vertically faced turret armour. The second tranche, from Leopard 2A5 onwards, has an angled, arrow-shaped, turret appliqué armour, together with other improvements."
+  ],
+  "imageAlt": "Leopard 2 — Leopard 2 A7V 313 Bad Frankenhausen 2024"
 }

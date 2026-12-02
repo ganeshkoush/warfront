@@ -24,7 +24,7 @@
       "value": "9.49 m"
     },
     {
-      "label": "Speed",
+      "label": "Speed (road)",
       "value": "70 km/h (forward and reverse)"
     },
     {
@@ -79,5 +79,17 @@
       "date": "2012",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "JPN",
+      "role": "primary",
+      "notes": "Japan Ground Self-Defense Force; Northern Army; Western Army"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The is a Japanese fourth generation main battle tank produced by Mitsubishi Heavy Industries for the Japanese Ground Self Defense Force. It entered service in 2012. Compared with other currently-serving main battle tanks in the JGSDF, the Type 10 is better equipped to deal with anti-tank weapons."
+  ],
+  "imageAlt": "Type 10 — Type10MBT"
 }

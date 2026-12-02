@@ -16,7 +16,7 @@
       "value": "4"
     },
     {
-      "label": "Main gun",
+      "label": "Main armament",
       "value": "120 mm L30 rifled"
     },
     {
@@ -120,5 +120,27 @@
         0
       ]
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "GBR",
+      "role": "primary",
+      "notes": "British Army"
+    },
+    {
+      "iso3": "OMN",
+      "role": "operator",
+      "notes": "Royal Army of Oman"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The FV4034 Challenger 2 (MoD designation \"CR2\") is a third generation British main battle tank (MBT) in service with the armies of the United Kingdom, Oman, and Ukraine.",
+    "It was designed by Vickers Defence Systems (now Rheinmetall BAE Systems Land (RBSL)) as a private venture in 1986, and was an extensive redesign of the company's earlier Challenger 1 tank. The Ministry of Defence ordered a prototype in December 1988. The Challenger 2 has four crew members consisting of a commander, gunner, loader, and driver."
+  ],
+  "imageAlt": "Challenger 2 — Challenger 2 Main Battle Tank patrolling outside Basra, Iraq MOD 45148325"
 }

@@ -201,5 +201,10 @@
       "ref": 0
     }
   ],
-  "operatorsNote": "Countries listed under “Operators” by Wikipedia. Future operators named there are not shown."
+  "operatorsNote": "Countries listed under “Operators” by Wikipedia. Future operators named there are not shown.",
+  "description": [
+    "The Saab JAS 39 Gripen is a light single-engine supersonic multirole fighter aircraft manufactured by the Swedish aerospace and defence company Saab AB. The Gripen has a delta wing and canard configuration with relaxed stability design and fly-by-wire flight controls. Later aircraft are fully NATO interoperable. more than 280 Gripens of all models, A–F, have been delivered.",
+    "In 1979, the Swedish government began development studies for \"an aircraft for fighter, attack, and reconnaissance\" (hence \"JAS\") to replace the Saab 35 Draken and 37 Viggen in the Swedish Air Force. A new design from Saab was selected and developed as the JAS 39. The first flight took place in 1988, with delivery of the first serial-production airplane in 1993."
+  ],
+  "imageAlt": "Saab JAS 39 Gripen — Saab JAS 39 Gripen at Kaivopuisto Air Show, June 2017 (altered) copy"
 }

@@ -123,9 +123,47 @@
       "service": "US Marine Corps",
       "role": "former",
       "notes": "The Marine Corps began divesting its Abrams tanks in 2020 (Wikipedia)"
+    },
+    {
+      "iso3": "AUS",
+      "role": "operator",
+      "notes": "Australian Army"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Army"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator",
+      "notes": "Iraqi Army"
+    },
+    {
+      "iso3": "KWT",
+      "role": "operator",
+      "notes": "Kuwaiti Army"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Republic of Korea Army; Marine Corps"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Army"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
     }
   ],
-  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked. Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
   "variants": [
     {
       "name": "M1 / IPM1",

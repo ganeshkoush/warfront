@@ -111,5 +111,17 @@
       "date": "30 Jun 2016",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "JPN",
+      "role": "primary",
+      "notes": "Japan Air Self-Defense Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Kawasaki C-2 (previously XC-2 and C-X) is a mid-size, twin-turbofan engine, long range, high speed military transport aircraft developed and manufactured by Kawasaki Aerospace Company. Designed to replace the older Kawasaki C-1, the C-2 formally entered service with the Japan Air Self-Defense Force (JASDF) in June 2016. There are ongoing efforts to sell it overseas."
+  ],
+  "imageAlt": "Kawasaki C-2 — JASDF C-2 fly over at Miho Air Base"
 }

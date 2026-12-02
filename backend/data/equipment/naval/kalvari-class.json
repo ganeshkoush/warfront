@@ -20,7 +20,7 @@
       "value": "Diesel-electric"
     },
     {
-      "label": "Boats",
+      "label": "Ships",
       "value": "6"
     }
   ],
@@ -34,5 +34,13 @@
   ],
   "origin": [
     "IND"
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "imageAlt": "Kalvari class — INS Kalvari (S21) at sea"
 }

@@ -96,5 +96,16 @@
       "date": "2010",
       "text": "Construction of the class begins."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "BRA",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Riachuelo class are a Brazilian class of diesel-electric and nuclear-powered attack submarines developed by the state-owned shipyard Itaguaí Construções Navais (ICN), based on the French as part of the Submarine Development Program."
+  ],
+  "imageAlt": "Riachuelo class — Submarino Riachuelo (S40) (52816921064) (cropped)"
 }

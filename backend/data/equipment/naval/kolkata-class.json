@@ -96,5 +96,17 @@
       "date": "2003–2015",
       "text": "Ships of the class built."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Kolkata-class destroyers, also known Project 15A or Project 15 Alpha, is a class of three VLS-equipped stealth guided-missile destroyers constructed for the Indian Navy. The class comprises three ships – Kolkata, Kochi and Chennai, all of which were built by Mazagon Dock Limited (MDL) in India, and are the largest destroyers to be operated by the Indian Navy. Due to delays in construction and sea trials, the initial commissioning date of the first ship of the class was pushed back from 2010 to 2014.",
+    "The destroyers are a follow-on of the Project 15 s, but are considerably more capable due to major improvements in the design, the addition of substantial land-attack capabilities, the fitting-out of modern sensors and weapons systems, and the expanded use of net-centric capability such as Cooperative Engagement Capability."
+  ],
+  "imageAlt": "Kolkata class — INS Kolkata steams alongside the guided-missile destroyer USS Sterett (DDG 104) during Malabar 2020 (cropped)"
 }

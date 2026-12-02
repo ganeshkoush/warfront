@@ -108,5 +108,18 @@
       "date": "1 Apr 2011",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "ZAF",
+      "role": "primary",
+      "notes": "South African Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Denel Rooivalk (previously designated AH-2 and CSH-2) is an attack helicopter manufactured by Denel Aviation of South Africa. Rooivalk is Afrikaans for \"Red Falcon\", which refers to the lesser kestrel. Development of the type began in 1984 by the Atlas Aircraft Corporation.",
+    "Development of the Rooivalk was protracted due to the impact of limited budgets during the 1990s. The South African Air Force (SAAF) ordered 12 Rooivalk, designated the Rooivalk Mk 1 in SAAF service, the first of which were officially handed over in April 2011. The helicopters are flown by 16 Squadron, based at AFB Bloemspruit near Bloemfontein."
+  ],
+  "imageAlt": "Denel Rooivalk — Rooivalk in flight (cropped)"
 }

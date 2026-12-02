@@ -16,14 +16,6 @@
       "value": "None onboard"
     },
     {
-      "label": "Length (RQ-4B)",
-      "value": "14.5 m"
-    },
-    {
-      "label": "Wingspan (RQ-4B)",
-      "value": "39.9 m"
-    },
-    {
       "label": "Length",
       "value": "14.5 m (47.6 ft)",
       "refs": [
@@ -118,5 +110,22 @@
       "date": "Nov 2001",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "KOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; Grand Forks Air Force Base; Andersen Air Force Base"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Northrop Grumman RQ-4 Global Hawk is a high-altitude, remotely-piloted surveillance aircraft introduced in 2001. It was initially designed by Ryan Aeronautical (now part of Northrop Grumman), and known as Tier II+ during development. The RQ-4 provides a broad overview and systematic surveillance using high-resolution synthetic aperture radar (SAR) and electro-optical/infrared (EO/IR) sensors with long loiter times over target areas.",
+    "The Global Hawk is operated by the United States Air Force (USAF). It is used as a high-altitude long endurance (HALE) platform covering the spectrum of intelligence collection capability to support forces in worldwide military operations. According to the USAF, the superior surveillance capabilities of the aircraft allow more precise weapons targeting and better protection of friendly forces."
+  ],
+  "imageAlt": "RQ-4 Global Hawk — Global Hawk 1"
 }

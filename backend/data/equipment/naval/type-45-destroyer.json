@@ -103,5 +103,17 @@
       "date": "2003–2012",
       "text": "Ships of the class built."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "GBR",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Type 45 destroyer, also known as the D or Daring class, is a class of six guided-missile destroyers built for the United Kingdom's Royal Navy in the early 21st century. The class is primarily designed for anti-aircraft and anti-missile warfare and is built around the PAAMS (Sea Viper) air-defence system using the SAMPSON Active electronically scanned array (AESA) and the S1850M long-range radars. The first three destroyers were assembled by BAE Systems Surface Fleet Solutions from partially prefabricated \"blocks\" built at different shipyards; the remaining three were built by BAE Systems Maritime – Naval Ships.",
+    "The Type 45 destroyers were built to replace the Type 42 (Sheffield-class) destroyers that had served during the Falklands War, with the last Type 42 being decommissioned in 2013. The National Audit Office reported that, during an \"intensive attack\", a single Type 45 could simultaneously track, engage and destroy more targets than five Type 42 destroyers operating together. After the launch of Daring on 1 February 2006, Admiral Sir Alan West, then First Sea Lord, stated that it would be the Royal Navy's most capable destroyer ever, as well as the world's best air-defence ship."
+  ],
+  "imageAlt": "Type 45 destroyer — HMS Daring-1"
 }

@@ -24,8 +24,11 @@
       "value": "10.3 m (gun forward)"
     },
     {
-      "label": "Road speed",
-      "value": "65 km/h"
+      "label": "Speed (road)",
+      "value": "On road: 65 km/h (40.4 mph); Off road: 45 km/h (28 mph) (T1)",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Width",
@@ -37,13 +40,6 @@
     {
       "label": "Height",
       "value": "2.6 m (8.53 ft)",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "On road: 65 km/h (40.4 mph); Off road: 45 km/h (28 mph) (T1)",
       "refs": [
         0
       ]
@@ -108,5 +104,17 @@
       "date": "2025",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "TUR",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "Altay (Turkish for Red foal/colt) is a Turkish fourth generation main battle tank designed by Otokar, based on the South Korean K2 Black Panther. It is produced by BMC with design assistance and technology transferring by Hyundai Rotem. It is named in honor of Army General Fahrettin Altay who commanded the 5th Cavalry Corps in the final stage of the Turkish War of Independence.",
+    "Altay is combined with MKE made 55 calibre 120 mm main gun, Roketsan made advanced composite and reactive armor package along with Aselsan made electronics such as active protection, remote controlled weapon and fire control systems. The first batch will be produced using HD Hyundai Infracore engine and SNT Dynamics transmission, while the second batch will use BMC-made domestic powerpack."
+  ],
+  "imageAlt": "Altay — Altay Tank"
 }

@@ -30,5 +30,10 @@
       "label": "Wikipedia — MIM-104 Patriot",
       "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
     }
-  ]
+  ],
+  "description": [
+    "Missile defense is a system, weapon, or technology involved in the detection, tracking, interception, and also the destruction of attacking missiles. Conceived as a defense against nuclear-armed intercontinental ballistic missiles (ICBMs), its application has broadened to include shorter-ranged non-nuclear tactical and theater missiles.",
+    "China, France, India, Iran, Israel, Italy, Russia, Taiwan, the United Kingdom and the United States have all developed such air defense systems."
+  ],
+  "imageAlt": "Missile defence (overview) — U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey"
 }

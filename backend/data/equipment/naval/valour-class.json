@@ -103,5 +103,17 @@
       "date": "2001–2002",
       "text": "Ships of the class built."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "ZAF",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Valour class is a class of frigates built for the South African Navy. Part of the MEKO family of warships, the German shipbuilder Blohm+Voss officially designate the class as the MEKO A-200SAN.",
+    "Designed as a multiple purpose, multi capable frigate, the Valour class encompasses the general guided-missile anti-surface and anti-air role forming the core of the South African surface fleet. The Valour class frigates employ the use of stealth technology to avoid enemy radar and infra-red detection."
+  ],
+  "imageAlt": "Valour class — SAS Spioenkop during Exercise IBSAMAR V (cropped)"
 }

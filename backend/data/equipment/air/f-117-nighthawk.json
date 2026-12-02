@@ -121,5 +121,18 @@
       "date": "Oct 1983",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Lockheed F-117 Nighthawk is a retired American single-seat, subsonic, twin-engined stealth attack aircraft developed by Lockheed's Skunk Works division and operated by the United States Air Force (USAF). It was the first operational aircraft to be designed with stealth technology.",
+    "Work on what would become the F-117 began in the 1970s to counter increasingly sophisticated Soviet surface-to-air missiles (SAMs). In 1976, the Defense Advanced Research Projects Agency (DARPA) issued Lockheed a contract to produce the Have Blue technology demonstrator, whose test data validated the concept. On 1 November 1978, Lockheed decided to develop the F-117."
+  ],
+  "imageAlt": "Top view of angular aircraft banking left while flying over mountain range"
 }

@@ -20,18 +20,6 @@
       "value": "Mach 1.6"
     },
     {
-      "label": "Length (F-35A)",
-      "value": "15.7 m"
-    },
-    {
-      "label": "Wingspan (F-35A)",
-      "value": "10.7 m"
-    },
-    {
-      "label": "Entered service",
-      "value": "2015 (F-35B, USMC)"
-    },
-    {
       "label": "Length",
       "value": "15.7 m (51.4 ft)",
       "refs": [
@@ -44,6 +32,10 @@
       "refs": [
         0
       ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2015 (F-35B, USMC)"
     },
     {
       "label": "Height",
@@ -123,6 +115,12 @@
     {
       "label": "U.S. Air Force — Fact Sheets",
       "url": "https://www.af.mil/About-Us/Fact-Sheets/"
+    },
+    {
+      "label": "Wikipedia — Lockheed Martin F-35 Lightning II operators",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II_operators",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
@@ -163,5 +161,65 @@
       "date": "31 Jul 2015",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AUS",
+      "role": "operator"
+    },
+    {
+      "iso3": "BEL",
+      "role": "operator",
+      "notes": "Belgian Air Force; Luke Air Force Base"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator"
+    },
+    {
+      "iso3": "FIN",
+      "role": "operator"
+    },
+    {
+      "iso3": "DEU",
+      "role": "operator"
+    },
+    {
+      "iso3": "ITA",
+      "role": "operator"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Air Self-Defense Force"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator",
+      "notes": "Royal Air Force; Royal Navy"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; United States Marine Corps; United States Navy"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (Lockheed Martin F-35 Lightning II operators), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Lockheed Martin F-35 Lightning II is an American family of single-seat, single-engine, supersonic stealth strike fighters. A multirole combat aircraft designed for air superiority and strike missions, it also has electronic warfare and intelligence, surveillance, and reconnaissance capabilities. Lockheed Martin is the prime contractor, with partners Northrop Grumman and BAE Systems.",
+    "The aircraft descends from the Lockheed Martin X-35, which in 2001 beat the Boeing X-32 to win the Joint Strike Fighter program, to replace the F-16 Fighting Falcon, F/A-18 Hornet, the McDonnell Douglas AV-8B Harrier II, and others. Development was primarily funded by the United States, with additional funding from select NATO members and Australia; Turkey was removed from the program in 2019. the US operates all three main variants; both F-35As and F-35Bs are operated by Italy and Japan; F-35As are operated by Australia, Belgium, Denmark, Netherlands, Norway, Poland, and South Korea; and F-35Bs are operated by the United Kingdom. Israel operates its own F-35I variant."
+  ],
+  "imageAlt": "F-35 Lightning II — F-35A flight (cropped)"
 }

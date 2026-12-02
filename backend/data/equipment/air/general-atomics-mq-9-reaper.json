@@ -157,5 +157,72 @@
       "date": "1 May 2007",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "BEL",
+      "role": "operator"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator"
+    },
+    {
+      "iso3": "DNK",
+      "role": "operator"
+    },
+    {
+      "iso3": "FRA",
+      "role": "operator"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator"
+    },
+    {
+      "iso3": "ITA",
+      "role": "operator"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Coast Guard"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator",
+      "notes": "Royal Moroccan Air Force"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Air Force; Holloman Air Force Base; Eglin Air Force Base"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The General Atomics MQ-9 Reaper (sometimes called Predator B) is a medium-altitude long-endurance (MALE), single-engine, propeller-driven unmanned aerial vehicle (UAV), one component of an Unmanned Aircraft System (UAS) capable of either remotely controlled or autonomous flight operations, developed by General Atomics Aeronautical Systems (GA-ASI) primarily for the United States Air Force (USAF). The MQ-9 and other UAVs are referred to as Remotely Piloted Vehicles (RPVs) or Remotely Piloted Aircraft (RPAs) by the USAF to signify ground control by humans.",
+    "The MQ-9 is a larger, heavier, more capable aircraft than the earlier General Atomics MQ-1 Predator and can be controlled by the same ground systems. The Reaper has a 950-shaft-horsepower (712 kW) turboprop engine (compared to the Predator's 85.8 kW (115 hp) piston engine). The greater power allows the Reaper to carry 15 times more ordnance payload and cruise at about three times the speed of the MQ-1."
+  ],
+  "imageAlt": "MQ-9 Reaper — MQ-9 Reaper UAV (cropped)"
 }

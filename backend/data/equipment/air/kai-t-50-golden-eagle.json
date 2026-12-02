@@ -121,5 +121,48 @@
       "date": "22 Feb 2005",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "IDN",
+      "role": "operator",
+      "notes": "Indonesian Air Force"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator",
+      "notes": "Iraqi Air Force"
+    },
+    {
+      "iso3": "MYS",
+      "role": "operator",
+      "notes": "Royal Malaysian Air Force"
+    },
+    {
+      "iso3": "PHL",
+      "role": "operator",
+      "notes": "Philippine Air Force"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator",
+      "notes": "Polish Air Force"
+    },
+    {
+      "iso3": "KOR",
+      "role": "primary",
+      "notes": "Republic of Korea Air Force"
+    },
+    {
+      "iso3": "THA",
+      "role": "operator",
+      "notes": "Royal Thai Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The KAI T-50 Golden Eagle is a family of advanced, supersonic, South Korean jet trainers, light combat aircraft, light strike fighters and multirole light fighters developed by Korea Aerospace Industries (KAI) with Lockheed Martin. It is South Korea's first indigenous supersonic aircraft and one of the world's few supersonic trainers.",
+    "Development of the T-50 began in the late 1990s, and its maiden flight occurred in 2002. It entered service with the Republic of Korea Air Force (ROKAF) in 2005. The T-50 has been further developed into aerobatic and combat variants, namely T-50B, TA-50, and FA-50."
+  ],
+  "imageAlt": "KAI T-50 / FA-50 — Philippine Air Force FA-50PH"
 }

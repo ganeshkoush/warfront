@@ -113,5 +113,22 @@
       "date": "1979",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "ISR",
+      "role": "primary"
+    },
+    {
+      "iso3": "PHL",
+      "role": "operator",
+      "notes": "Philippine Army"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Merkava (, \"chariot\") is a series of main battle tanks used by the Israel Defense Forces (IDF) which are the backbone of the IDF's Armored Corps. This tank is considered broadly equivalent to the capabilities of the M1 Abrams, Leopard 2 and the Challenger 2. The Merkava uses the same MTU EuroPowerPack powerplant as a number of other tanks.",
+    "Development began in 1970, and its first generation, the Merkava Mark 1, entered official service in 1979. Four main variants have been deployed. As of 2023, Merkava Mark 4 Barak is the latest version."
+  ],
+  "imageAlt": "Merkava — The Merkava IV Tank in the 7th Armored Brigade (15127809574)"
 }

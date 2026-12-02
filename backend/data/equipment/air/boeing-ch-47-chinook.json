@@ -149,5 +149,135 @@
       "date": "1962",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "AUS",
+      "role": "operator",
+      "notes": "Australian Army; Royal Australian Air Force"
+    },
+    {
+      "iso3": "CAN",
+      "role": "operator",
+      "notes": "Royal Canadian Air Force"
+    },
+    {
+      "iso3": "TWN",
+      "role": "operator",
+      "notes": "Republic of China Army; National Airborne Service Corps"
+    },
+    {
+      "iso3": "EGY",
+      "role": "operator",
+      "notes": "Egyptian Air Force"
+    },
+    {
+      "iso3": "DEU",
+      "role": "operator"
+    },
+    {
+      "iso3": "GRC",
+      "role": "operator",
+      "notes": "Hellenic Army"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator",
+      "notes": "Indian Air Force"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator",
+      "notes": "Islamic Republic of Iran Army"
+    },
+    {
+      "iso3": "ITA",
+      "role": "operator",
+      "notes": "Italian Army"
+    },
+    {
+      "iso3": "JPN",
+      "role": "operator",
+      "notes": "Japan Air Self-Defense Force; Japan Ground Self-Defense Force"
+    },
+    {
+      "iso3": "KOR",
+      "role": "operator",
+      "notes": "Republic of Korea Army"
+    },
+    {
+      "iso3": "LBY",
+      "role": "operator",
+      "notes": "Libyan Air Force"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator",
+      "notes": "Royal Moroccan Air Force"
+    },
+    {
+      "iso3": "NLD",
+      "role": "operator"
+    },
+    {
+      "iso3": "SAU",
+      "role": "operator"
+    },
+    {
+      "iso3": "SGP",
+      "role": "operator",
+      "notes": "Republic of Singapore Air Force"
+    },
+    {
+      "iso3": "ESP",
+      "role": "operator",
+      "notes": "Spanish Army Airmobile Force"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator",
+      "notes": "Turkish Army"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator",
+      "notes": "United Arab Emirates Air Force"
+    },
+    {
+      "iso3": "GBR",
+      "role": "operator",
+      "notes": "Royal Air Force"
+    },
+    {
+      "iso3": "USA",
+      "role": "primary",
+      "notes": "United States Army; Army National Guard; United States Army Reserve"
+    },
+    {
+      "iso3": "ARG",
+      "role": "former",
+      "notes": "Argentine Air Force; Argentine Army"
+    },
+    {
+      "iso3": "IDN",
+      "role": "former",
+      "notes": "Republic of Vietnam Air Force"
+    },
+    {
+      "iso3": "THA",
+      "role": "former",
+      "notes": "Royal Thai Army"
+    },
+    {
+      "iso3": "VNM",
+      "role": "former",
+      "notes": "Vietnam People's Air Force"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Boeing CH-47 Chinook is a tandem-rotor helicopter originally developed by American rotorcraft company Vertol and now manufactured by Boeing Defense, Space & Security. The Chinook is the second-heaviest-lifting Western heavy-lift helicopter, behind the Sikorsky CH-53. Its name comes from the Chinook people, who are indigenous to the Pacific Northwest of the United States.",
+    "The Chinook was designed by Vertol, which had begun work in 1957 on a new tandem-rotor helicopter, designated as the Vertol Model 107 or V-107. Around the same time, the United States Department of the Army announced its intention to replace the piston-engine–powered Sikorsky CH-37 Mojave with a new, gas turbine–powered helicopter. During June 1958, the U.S. Army ordered a small number of V-107s from Vertol under the YHC-1A designation; following testing, some Army officials considered it to be too heavy for the assault missions and too light for transport purposes."
+  ],
+  "imageAlt": "CH-47 Chinook — CH-47 assigned to 3rd General Support Aviation Battalion, 82nd Combat Aviation Brigade"
 }

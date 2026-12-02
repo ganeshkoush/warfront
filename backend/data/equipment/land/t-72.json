@@ -21,8 +21,11 @@
       "estimate": true
     },
     {
-      "label": "Road speed",
-      "value": "60 km/h"
+      "label": "Speed (road)",
+      "value": "60 km/h (37.3 mph); 4 km/h (2.49 mph) (reverse)",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Weight",
@@ -53,13 +56,6 @@
       ]
     },
     {
-      "label": "Speed (road)",
-      "value": "60 km/h (37.3 mph); 4 km/h (2.49 mph) (reverse)",
-      "refs": [
-        0
-      ]
-    },
-    {
       "label": "Engine",
       "value": "V12 diesel; V-46-4 (T-72 Ural), V-46-6 (T-72A), V-84-1 (T-72B), V-92S2F (T-72B3 & T-72B3M)",
       "refs": [
@@ -80,6 +76,12 @@
       "url": "https://en.wikipedia.org/wiki/T-72",
       "read": "2 Dec 2026",
       "kind": "wikipedia"
+    },
+    {
+      "label": "Wikipedia — T-72 operators and variants",
+      "url": "https://en.wikipedia.org/wiki/T-72_operators_and_variants",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "milestones": [
@@ -87,5 +89,169 @@
       "date": "1973",
       "text": "Enters service."
     }
-  ]
+  ],
+  "origin": [
+    "RUS"
+  ],
+  "operators": [
+    {
+      "iso3": "SYR",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRQ",
+      "role": "operator"
+    },
+    {
+      "iso3": "DZA",
+      "role": "operator"
+    },
+    {
+      "iso3": "ARM",
+      "role": "operator",
+      "notes": "thumb|[[Armenian Ground Forces|Armenian Army"
+    },
+    {
+      "iso3": "AZE",
+      "role": "operator"
+    },
+    {
+      "iso3": "BLR",
+      "role": "operator"
+    },
+    {
+      "iso3": "BGR",
+      "role": "operator"
+    },
+    {
+      "iso3": "HRV",
+      "role": "operator"
+    },
+    {
+      "iso3": "GEO",
+      "role": "operator"
+    },
+    {
+      "iso3": "HUN",
+      "role": "operator"
+    },
+    {
+      "iso3": "IND",
+      "role": "operator"
+    },
+    {
+      "iso3": "IRN",
+      "role": "operator"
+    },
+    {
+      "iso3": "KAZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "KGZ",
+      "role": "operator"
+    },
+    {
+      "iso3": "LAO",
+      "role": "operator"
+    },
+    {
+      "iso3": "MYS",
+      "role": "operator"
+    },
+    {
+      "iso3": "MAR",
+      "role": "operator"
+    },
+    {
+      "iso3": "MNG",
+      "role": "operator"
+    },
+    {
+      "iso3": "MMR",
+      "role": "operator"
+    },
+    {
+      "iso3": "NIC",
+      "role": "operator"
+    },
+    {
+      "iso3": "NGA",
+      "role": "operator"
+    },
+    {
+      "iso3": "POL",
+      "role": "operator"
+    },
+    {
+      "iso3": "RUS",
+      "role": "primary",
+      "notes": "Russian Army; Russian Naval Infantry; 1st Army Corps"
+    },
+    {
+      "iso3": "SRB",
+      "role": "operator"
+    },
+    {
+      "iso3": "SVK",
+      "role": "operator"
+    },
+    {
+      "iso3": "SSD",
+      "role": "operator"
+    },
+    {
+      "iso3": "TJK",
+      "role": "operator"
+    },
+    {
+      "iso3": "TKM",
+      "role": "operator"
+    },
+    {
+      "iso3": "UGA",
+      "role": "operator"
+    },
+    {
+      "iso3": "UKR",
+      "role": "operator"
+    },
+    {
+      "iso3": "UZB",
+      "role": "operator"
+    },
+    {
+      "iso3": "VEN",
+      "role": "operator"
+    },
+    {
+      "iso3": "YEM",
+      "role": "operator"
+    },
+    {
+      "iso3": "CZE",
+      "role": "former"
+    },
+    {
+      "iso3": "DEU",
+      "role": "former"
+    },
+    {
+      "iso3": "FIN",
+      "role": "former"
+    },
+    {
+      "iso3": "MKD",
+      "role": "former"
+    },
+    {
+      "iso3": "SLE",
+      "role": "former"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list (T-72 operators and variants), read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The T-72 is a family of Soviet main battle tanks that entered production in 1973. The T-72, made by Uralvagonzavod, was a development based on the T-64 using thought and design of the previous Object 167M. About 25,000 T-72 tanks have been built, and refurbishment has enabled many to remain in service for decades. It has been widely exported and has seen service in 40 countries and in numerous conflicts."
+  ],
+  "imageAlt": "T-72 — Alabino05042017-40"
 }

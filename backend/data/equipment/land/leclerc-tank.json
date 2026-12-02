@@ -24,8 +24,11 @@
       "value": "9.87 m (gun forward)"
     },
     {
-      "label": "Road speed",
-      "value": "71 km/h"
+      "label": "Speed (road)",
+      "value": "71 km/h (44.1 mph) on the road; 55 km/h (34.2 mph) off-road",
+      "refs": [
+        0
+      ]
     },
     {
       "label": "Width",
@@ -37,13 +40,6 @@
     {
       "label": "Height",
       "value": "2.53 m",
-      "refs": [
-        0
-      ]
-    },
-    {
-      "label": "Speed (road)",
-      "value": "71 km/h (44.1 mph) on the road; 55 km/h (34.2 mph) off-road",
       "refs": [
         0
       ]
@@ -110,5 +106,25 @@
         0
       ]
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "FRA",
+      "role": "primary"
+    },
+    {
+      "iso3": "ARE",
+      "role": "operator"
+    },
+    {
+      "iso3": "JOR",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The Leclerc is a third-generation French main battle tank developed and manufactured by KNDS France. It was named in honour of Marshal Philippe Leclerc de Hauteclocque, a commander of the Free French Forces, who led the 2nd Armoured Division in World War II.",
+    "The Leclerc is in service with the French Army, Jordanian Army and the United Arab Emirates Army. In production since 1991, the Leclerc entered French service in 1992, replacing the AMX-30 as the country's main armoured platform. With production now complete, the French operate 222 Leclercs (with 184 more in storage, for a total of 406), while the United Arab Emirates (UAE) possesses 388."
+  ],
+  "imageAlt": "Leclerc — Leclerc-openphotonet PICT6015"
 }

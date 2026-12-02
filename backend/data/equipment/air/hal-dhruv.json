@@ -107,5 +107,45 @@
       "date": "Mar 2002",
       "text": "Enters service."
     }
-  ]
+  ],
+  "operators": [
+    {
+      "iso3": "IND",
+      "role": "primary",
+      "notes": "Indian Air Force"
+    },
+    {
+      "iso3": "ISR",
+      "role": "operator"
+    },
+    {
+      "iso3": "MDV",
+      "role": "operator",
+      "notes": "National Defence Force; Mauritius Police Force"
+    },
+    {
+      "iso3": "NPL",
+      "role": "operator",
+      "notes": "Nepalese Army Air Service"
+    },
+    {
+      "iso3": "ECU",
+      "role": "former",
+      "notes": "Ecuadorian Air Force"
+    },
+    {
+      "iso3": "TUR",
+      "role": "operator"
+    },
+    {
+      "iso3": "PER",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Countries added from Wikipedia's operator list, read 2 Dec 2026; not cross-checked. Captured, non-state and on-order users are not listed.",
+  "description": [
+    "The HAL Dhruv is a utility helicopter designed and developed by Hindustan Aeronautics Limited (HAL) in November 1984. The helicopter first flew in 1992; though its development was prolonged due to multiple factors including the Indian Army's requirement for design changes, budget restrictions, and sanctions placed on India following the 1998 Pokhran-II nuclear tests.",
+    "The HAL Dhruv entered operational service in 2002. It is designed to meet the requirement of both military and civil operators, with military variants of the helicopter being developed for the Indian Armed Forces, while a variant for civilian/commercial use has also been developed. Military versions in production include transport, utility, reconnaissance and medical evacuation variants."
+  ],
+  "imageAlt": "HAL Dhruv — Indian air force dhruv helicopter j4042 arp"
 }
