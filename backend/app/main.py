@@ -68,7 +68,7 @@ def to_out(e: Equipment, countries: dict[str, Country]) -> EquipmentOut:
             "slug", "name", "domain", "category", "country", "manufacturer", "year", "milestone", "image", "summary",
             "significance", "facts", "designation", "nickname", "subcategory", "status", "generation", "designer",
             "family", "role", "first_flight", "entered_service", "retired", "last_verified", "description",
-            "armament_types", "avionics", "sensors", "builders", "treaty_context")},
+            "armament_types", "avionics", "sensors", "builders", "treaty_context", "operators_note")},
         "specs": e.specs,
         "sources": [{"label": s.label, "url": s.url, "read_on": s.read_on, "kind": s.kind} for s in e.sources],
         "origin": [c.iso3 for c in e.countries if c.role == "origin"],

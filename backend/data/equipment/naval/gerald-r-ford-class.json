@@ -9,36 +9,209 @@
   "milestone": "Lead ship commissioned 22 Jul 2017",
   "image": "ford",
   "summary": "The US Navy’s newest class of nuclear-powered aircraft carrier, succeeding the Nimitz class.",
-  "significance": "The Ford class replaced steam catapults with the Electromagnetic Aircraft Launch System (EMALS) and introduced Advanced Arresting Gear, redesigned flight-deck layouts and a new reactor plant generating far more electrical power than its predecessors.",
+  "significance": "The Ford class replaced steam catapults with the Electromagnetic Aircraft Launch System (EMALS), introduced Advanced Arresting Gear and a redesigned flight deck, and uses more automation so that it needs several hundred fewer crew than a Nimitz-class carrier.",
   "specs": [
     {
       "label": "Displacement",
-      "value": "c. 100,000 t (full load)"
+      "value": "c. 101,600 t (c. 100,000 long tons) full load",
+      "refs": [
+        0,
+        2
+      ]
     },
     {
       "label": "Length",
-      "value": "337 m"
+      "value": "332.8 m (1,092 ft)",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia gives 1,092–1,106 ft"
+    },
+    {
+      "label": "Beam",
+      "value": "40.8 m (134 ft) at the waterline; flight deck 78 m (256 ft)",
+      "refs": [
+        0,
+        2
+      ]
     },
     {
       "label": "Propulsion",
-      "value": "2 × A1B nuclear reactors"
+      "value": "Two nuclear reactors, four shafts",
+      "refs": [
+        0,
+        2
+      ]
     },
     {
-      "label": "Launch system",
-      "value": "EMALS (electromagnetic)"
+      "label": "Speed",
+      "value": "30+ knots (56+ km/h)",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "c. 4,550 including air wing and staff",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia lists 508 officers and 3,789 enlisted"
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "75+",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "22 Jul 2017 (USS Gerald R. Ford)",
+      "refs": [
+        0,
+        2
+      ]
     }
   ],
   "sources": [
     {
-      "label": "Wikipedia — Gerald R. Ford-class aircraft carrier",
-      "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier"
+      "label": "All Hands Magazine (US Navy) — Gerald R. Ford (CVN 78): technical specifications, Nimitz and Ford classes",
+      "url": "https://allhands.navy.mil/Features/Ford/",
+      "read": "2 Dec 2026",
+      "kind": "official"
     },
     {
-      "label": "U.S. Navy — Fact Files",
-      "url": "https://www.navy.mil/Resources/Fact-Files/"
+      "label": "US Navy fact file — Aircraft Carriers (CVN), last updated 27 Feb 2025",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169795/aircraft-carriers-cvn/",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
+      "label": "Wikipedia — Gerald R. Ford-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "aircraft-carrier",
+  "status": "in-production",
+  "enteredService": "22 Jul 2017",
+  "builders": [
+    "Huntington Ingalls Industries – Newport News Shipbuilding"
+  ],
+  "imageAlt": "USS Gerald R. Ford seen from ahead at sea, her flat flight deck and island superstructure clear against the sky.",
+  "description": [
+    "The Gerald R. Ford class is the US Navy’s newest generation of nuclear-powered aircraft carrier. Its hull is close in size to the Nimitz class it follows, but much of what happens on and below the deck is new: an electromagnetic catapult system and new arresting gear for launching and recovering aircraft, and more automation, which lets the ship run with several hundred fewer crew than a Nimitz-class carrier.",
+    "Like the Nimitz class, each ship is designed for a service life of about 50 years with a single refuelling of its reactors at mid-life. The lead ship, USS Gerald R. Ford, was delivered in 2017 to replace USS Enterprise, the first nuclear-powered carrier, which had been inactivated in 2012.",
+    "The class is being built one ship at a time at Newport News, Virginia, the only US shipyard that builds nuclear-powered carriers. The second ship, John F. Kennedy, was on sea trials at the time of writing; later ships were under construction or planned."
+  ],
+  "armamentTypes": [
+    "Evolved Sea Sparrow Missile (ESSM)",
+    "Rolling Airframe Missile (RAM)",
+    "Phalanx close-in weapon system (CIWS)"
+  ],
+  "sensors": [
+    "AN/SPY-3 multi-function radar (CVN-78)",
+    "AN/SPY-4 volume search radar (CVN-78)",
+    "AN/SPY-6(V)3 Enterprise Air Surveillance Radar (CVN-79 onward)"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Built for and operated only by the US Navy.",
+  "milestones": [
+    {
+      "date": "14 Nov 2009",
+      "text": "Keel of the lead ship, Gerald R. Ford (CVN-78), laid at Newport News."
+    },
+    {
+      "date": "17 Nov 2013",
+      "text": "Gerald R. Ford launched."
+    },
+    {
+      "date": "2017",
+      "text": "Gerald R. Ford delivered to the Navy as the replacement for USS Enterprise (CVN-65)."
+    },
+    {
+      "date": "22 Jul 2017",
+      "text": "Gerald R. Ford commissioned."
+    },
+    {
+      "date": "29 Oct 2019",
+      "text": "Second ship, John F. Kennedy (CVN-79), launched."
+    },
+    {
+      "date": "27 Aug 2022",
+      "text": "Keel laid for the third ship, Enterprise (CVN-80)."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Gerald R. Ford",
+      "pennant": "CVN-78",
+      "fate": "active",
+      "commissioned": "22 Jul 2017",
+      "lead": true
+    },
+    {
+      "name": "John F. Kennedy",
+      "pennant": "CVN-79",
+      "fate": "building",
+      "note": "Launched 29 Oct 2019; on sea trials, commissioning expected 2027"
+    },
+    {
+      "name": "Enterprise",
+      "pennant": "CVN-80",
+      "fate": "building",
+      "note": "Keel laid 27 Aug 2022"
+    },
+    {
+      "name": "Doris Miller",
+      "pennant": "CVN-81",
+      "note": "Planned"
+    },
+    {
+      "name": "William J. Clinton",
+      "pennant": "CVN-82",
+      "note": "Planned"
+    },
+    {
+      "name": "George W. Bush",
+      "pennant": "CVN-83",
+      "note": "Planned"
+    }
+  ],
+  "quantities": [
+    {
+      "kind": "number_planned",
+      "value": "10",
+      "asOf": "Dec 2026",
+      "ref": 2
+    }
+  ],
+  "images": [
+    {
+      "key": "ford-cvn79-trials",
+      "commons": "USS John F. Kennedy (CVN-79) during her first sea trials.jpg",
+      "alt": "John F. Kennedy (CVN-79), the second Ford-class carrier, under way on her first sea trials.",
+      "matchNote": "Commons title and description identify CVN-79 on sea trials; a Ford-class ship."
+    }
+  ],
+  "related": [
+    "nimitz-class",
+    "uss-enterprise-cvn-65"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

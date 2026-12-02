@@ -11,10 +11,9 @@
  * Run it with:  npm run data:validate
  */
 import { TECH } from './tech';
-import { DOSSIERS, TRIO } from './fighters';
+import { TRIO } from './fighters';
 import { GLOSSARY } from './glossary';
 import { TREATIES } from './treaties';
-import { BY_ISO3 } from './world';
 import images from './images.generated.json';
 import type { TechEntry } from '@/lib/types';
 
@@ -72,16 +71,8 @@ export function validate(): Issue[] {
     if (t.domain !== 'systems' && t.specs.length < 4) add('warn', 'thin-entry', where, `only ${t.specs.length} specs`);
   }
 
-  // ── dossiers (flagship pages) ──
-  for (const [slug, d] of Object.entries(DOSSIERS)) {
-    const where = `dossier/${slug}`;
-    if (!seen.has(slug)) add('error', 'related-target', where, 'dossier for a slug that is not in the library');
-    const isos = d.operators.map((o) => o.iso3);
-    if (new Set(isos).size !== isos.length) add('error', 'operator-dupe', where, 'operator listed twice');
-    for (const iso of isos) if (!BY_ISO3[iso]) add('error', 'operator-country', where, `unknown country ${iso}`);
-    for (const m of d.timeline) if (!DATE_RE.test(m.date) && !/^\d{4}[–-]\d{4}$/.test(m.date)) add('warn', 'date-format', where, `milestone date "${m.date}"`);
-    for (const g of d.gallery) if (!img[g.image]) add('error', 'image', where, `gallery image "${g.image}" missing`);
-  }
+  // Operators, milestones, galleries and the other rich fields live in backend/data/ and are checked by
+  // backend/validate_data.py (run by `npm run data:library` and pytest).
   for (const j of TRIO) if (!seen.has(j.slug)) add('error', 'related-target', `trio/${j.slug}`, 'comparison entry not in library');
 
   // ── glossary and treaties ──

@@ -8,33 +8,901 @@
   "year": 1991,
   "milestone": "Lead ship commissioned 4 Jul 1991",
   "image": "burke",
-  "summary": "A large class of guided-missile destroyers built around the Aegis combat system and SPY-1 phased-array radar.",
-  "significance": "Built in successive \"flights\" over more than three decades, the class became the most numerous large surface combatant of the post-Cold War US Navy, providing air defence, anti-submarine and land-attack capabilities.",
+  "summary": "A large class of guided-missile destroyers built around the Aegis Weapon System and its multi-function phased-array radar.",
+  "significance": "Built in successive flights over more than three decades — 74 delivered by July 2026, with more on contract — the class provides the US Navy’s destroyer force for air defence, anti-submarine warfare, anti-surface warfare and land attack.",
   "specs": [
     {
-      "label": "Length",
-      "value": "c. 155 m"
+      "label": "Displacement",
+      "value": "8,360–9,860 t (8,230–9,700 long tons)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Varies by flight; Wikipedia: 8,300 long tons (Flight I) to 9,700 long tons (Flight III) full load"
     },
     {
-      "label": "Combat system",
-      "value": "Aegis / AN/SPY-1D"
+      "label": "Length",
+      "value": "153.92 m (505 ft) Flights I–II; 155.29 m (509 ft 6 in) Flights IIA–III",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "18 m (59 ft)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 66 ft (20.1 m) — probably measured at a different point"
     },
     {
       "label": "Propulsion",
-      "value": "4 × gas turbines"
+      "value": "Four General Electric LM2500 gas turbines, two shafts, 100,000 shp total",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 105,000 bhp total"
+    },
+    {
+      "label": "Speed",
+      "value": "30+ knots (56+ km/h)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: in excess of 31 knots"
+    },
+    {
+      "label": "Complement",
+      "value": "329 (Flight IIA); 359 (Flight III)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 23 officers and 300 enlisted (Flight IIA)"
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "Up to two MH-60R helicopters (Flights IIA and III)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Combat system",
+      "value": "Aegis Weapon System",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "4 Jul 1991 (USS Arleigh Burke)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "74 delivered; 25 more under construction or on contract",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "As of Jul 2026 (Navy). Wikipedia: 77 completed"
     }
   ],
   "sources": [
     {
-      "label": "Wikipedia — Arleigh Burke-class destroyer",
-      "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+      "label": "US Navy fact file — Destroyers (DDG 51), last updated 7 Jul 2026",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/",
+      "read": "2 Dec 2026",
+      "kind": "official"
     },
     {
-      "label": "U.S. Navy — Fact Files",
-      "url": "https://www.navy.mil/Resources/Fact-Files/"
+      "label": "Wikipedia — Arleigh Burke-class destroyer",
+      "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "destroyer",
+  "status": "in-production",
+  "enteredService": "4 Jul 1991",
+  "builders": [
+    "General Dynamics – Bath Iron Works",
+    "Huntington Ingalls Industries – Ingalls Shipbuilding"
+  ],
+  "imageAlt": "The destroyer USS Roosevelt (DDG 80) under way in the Atlantic, seen from the side.",
+  "description": [
+    "The Arleigh Burke class is the US Navy’s guided-missile destroyer: the first ship was commissioned in 1991 and new ones are still being built more than three decades later. The ships can fight aircraft, missiles, submarines and surface ships, and those with later Aegis software are equipped for ballistic-missile defence.",
+    "At the centre of each ship is the Aegis Weapon System — a multi-function phased-array radar linked to vertical missile launchers — which had been proven on Kidd-class destroyers and installed on the larger Ticonderoga-class cruisers. The hull was all-new, but much of the propulsion machinery came from the earlier Spruance class.",
+    "The class has been built in four versions, called flights. Flight IIA added the ability to carry two helicopters, and Flight III is built around the much more capable AN/SPY-6 radar. Older ships are being modernised so that new and in-service ships stay as common as possible."
+  ],
+  "armamentTypes": [
+    "Mk 41 Vertical Launching System",
+    "Standard Missile family",
+    "Evolved Sea Sparrow Missile (ESSM)",
+    "Tomahawk cruise missile",
+    "Vertical Launch ASROC (VLA)",
+    "Mk 46 torpedoes (two triple tube mounts)",
+    "5-inch Mk 45 gun",
+    "Phalanx close-in weapon system (CIWS)"
+  ],
+  "sensors": [
+    "Aegis multi-function phased-array radar (Flights I–IIA)",
+    "AN/SPY-6(V)1 Air and Missile Defense Radar (Flight III)"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Operated only by the US Navy; related Aegis destroyers built abroad are separate classes.",
+  "variants": [
+    {
+      "name": "Flight I",
+      "years": "DDG-51 to 71",
+      "note": "The original design."
+    },
+    {
+      "name": "Flight II",
+      "years": "DDG-72 to 78",
+      "note": "Improvements to the original design."
+    },
+    {
+      "name": "Flight IIA",
+      "years": "DDG-79 to 124, 127",
+      "note": "Adds a hangar and support for two MH-60R helicopters."
+    },
+    {
+      "name": "Flight III",
+      "years": "DDG-125, 126, 128 onward",
+      "note": "Built around the AN/SPY-6(V)1 radar, able to handle air defence and ballistic-missile defence at the same time."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "4 Jul 1991",
+      "text": "USS Arleigh Burke (DDG-51) commissioned."
+    },
+    {
+      "date": "Jul 2026",
+      "text": "74 ships delivered, with 25 more under construction or on contract."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Arleigh Burke",
+      "pennant": "DDG-51",
+      "fate": "active",
+      "commissioned": "4 Jul 1991",
+      "homeportRegion": "Spain (forward-deployed)",
+      "flight": "Flight I",
+      "lead": true
+    },
+    {
+      "name": "USS Barry",
+      "pennant": "DDG-52",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS John Paul Jones",
+      "pennant": "DDG-53",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Curtis Wilbur",
+      "pennant": "DDG-54",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Stout",
+      "pennant": "DDG-55",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS John S McCain",
+      "pennant": "DDG-56",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Mitscher",
+      "pennant": "DDG-57",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Laboon",
+      "pennant": "DDG-58",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Russell",
+      "pennant": "DDG-59",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Paul Hamilton",
+      "pennant": "DDG-60",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Ramage",
+      "pennant": "DDG-61",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Fitzgerald",
+      "pennant": "DDG-62",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Stethem",
+      "pennant": "DDG-63",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Carney",
+      "pennant": "DDG-64",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Benfold",
+      "pennant": "DDG-65",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Gonzalez",
+      "pennant": "DDG-66",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Cole",
+      "pennant": "DDG-67",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS The Sullivans",
+      "pennant": "DDG-68",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Milius",
+      "pennant": "DDG-69",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Hopper",
+      "pennant": "DDG-70",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Ross",
+      "pennant": "DDG-71",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight I"
+    },
+    {
+      "name": "USS Mahan",
+      "pennant": "DDG-72",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS Decatur",
+      "pennant": "DDG-73",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS McFaul",
+      "pennant": "DDG-74",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS Donald Cook",
+      "pennant": "DDG-75",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS Higgins",
+      "pennant": "DDG-76",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS O'Kane",
+      "pennant": "DDG-77",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS Porter",
+      "pennant": "DDG-78",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight II"
+    },
+    {
+      "name": "USS Oscar Austin",
+      "pennant": "DDG-79",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Roosevelt",
+      "pennant": "DDG-80",
+      "fate": "active",
+      "homeportRegion": "Spain (forward-deployed)",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Winston S Churchill",
+      "pennant": "DDG-81",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Lassen",
+      "pennant": "DDG-82",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Howard",
+      "pennant": "DDG-83",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Bulkeley",
+      "pennant": "DDG-84",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS McCampbell",
+      "pennant": "DDG-85",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Shoup",
+      "pennant": "DDG-86",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Mason",
+      "pennant": "DDG-87",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Preble",
+      "pennant": "DDG-88",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Mustin",
+      "pennant": "DDG-89",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Chafee",
+      "pennant": "DDG-90",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Pinckney",
+      "pennant": "DDG-91",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Momsen",
+      "pennant": "DDG-92",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Chung-Hoon",
+      "pennant": "DDG-93",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Nitze",
+      "pennant": "DDG-94",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS James E Williams",
+      "pennant": "DDG-95",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Bainbridge",
+      "pennant": "DDG-96",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Halsey",
+      "pennant": "DDG-97",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Forrest Sherman",
+      "pennant": "DDG-98",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Farragut",
+      "pennant": "DDG-99",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Kidd",
+      "pennant": "DDG-100",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Gridley",
+      "pennant": "DDG-101",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Sampson",
+      "pennant": "DDG-102",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Truxtun",
+      "pennant": "DDG-103",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Sterett",
+      "pennant": "DDG-104",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Dewey",
+      "pennant": "DDG-105",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Stockdale",
+      "pennant": "DDG-106",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Gravely",
+      "pennant": "DDG-107",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Wayne E. Meyer",
+      "pennant": "DDG-108",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Jason Dunham",
+      "pennant": "DDG-109",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS William P. Lawrence",
+      "pennant": "DDG-110",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Spruance",
+      "pennant": "DDG-111",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Michael Murphy",
+      "pennant": "DDG-112",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS John Finn",
+      "pennant": "DDG-113",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Ralph Johnson",
+      "pennant": "DDG-114",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Rafael Peralta",
+      "pennant": "DDG-115",
+      "fate": "active",
+      "homeportRegion": "Japan",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Thomas Hudner",
+      "pennant": "DDG-116",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Paul Ignatius",
+      "pennant": "DDG-117",
+      "fate": "active",
+      "homeportRegion": "Spain (forward-deployed)",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Daniel Inouye",
+      "pennant": "DDG-118",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Delbert D. Black",
+      "pennant": "DDG-119",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Carl M. Levin",
+      "pennant": "DDG-120",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Frank E. Petersen, Jr.",
+      "pennant": "DDG-121",
+      "fate": "active",
+      "homeportRegion": "Hawaii",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "John Basilone",
+      "pennant": "DDG-122",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Lenah H. Sutcliffe Higbee",
+      "pennant": "DDG-123",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "Harvey C. Barnum, Jr.",
+      "pennant": "DDG-124",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "USS Jack H. Lucas",
+      "pennant": "DDG-125",
+      "fate": "active",
+      "homeportRegion": "US Pacific coast",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Louis H. Wilson Jr.",
+      "pennant": "DDG-126",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Patrick Gallagher",
+      "pennant": "DDG-127",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight IIA"
+    },
+    {
+      "name": "Ted Stevens",
+      "pennant": "DDG-128",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Jeremiah Denton",
+      "pennant": "DDG-129",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "William Charette",
+      "pennant": "DDG-130",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "George M. Neal",
+      "pennant": "DDG-131",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Quentin Walsh",
+      "pennant": "DDG-132",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Sam Nunn",
+      "pennant": "DDG-133",
+      "fate": "building",
+      "note": "Under construction",
+      "flight": "Flight III"
+    },
+    {
+      "name": "John E. Kilmer",
+      "pennant": "DDG-134",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Thad Cochran",
+      "pennant": "DDG-135",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Richard G Lugar",
+      "pennant": "DDG-136",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "John F. Lehman",
+      "pennant": "DDG-137",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "J. William Middendorf",
+      "pennant": "DDG-138",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Telesforo Trinidad",
+      "pennant": "DDG-139",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Thomas G. Kelley",
+      "pennant": "DDG-140",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Ernest E. Evans",
+      "pennant": "DDG-141",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Charles J. French",
+      "pennant": "DDG-142",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Richard J. Danzig",
+      "pennant": "DDG-143",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Michael G. Mullen",
+      "pennant": "DDG-144",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Intrepid",
+      "pennant": "DDG-145",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Robert Kerrey",
+      "pennant": "DDG-146",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Ray Mabus",
+      "pennant": "DDG-147",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Kyle Carpenter",
+      "pennant": "DDG-148",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    },
+    {
+      "name": "Robert R. Ingram",
+      "pennant": "DDG-149",
+      "fate": "building",
+      "note": "Under contract",
+      "flight": "Flight III"
+    }
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "74 delivered",
+      "asOf": "Jul 2026",
+      "ref": 0
+    },
+    {
+      "kind": "number_planned",
+      "value": "99 named or on contract",
+      "asOf": "Jul 2026",
+      "ref": 0
+    }
+  ],
+  "images": [
+    {
+      "key": "burke-flight3",
+      "commons": "DDG-125 acceptance trials.jpg",
+      "alt": "The Flight III destroyer Jack H. Lucas (DDG-125) under way during acceptance trials.",
+      "matchNote": "Commons title identifies DDG-125, the first Flight III Arleigh Burke-class ship."
+    }
+  ],
+  "related": [
+    "type-45-destroyer"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

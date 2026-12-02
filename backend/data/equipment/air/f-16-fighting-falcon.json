@@ -117,5 +117,14 @@
   "origin": [
     "USA"
   ],
-  "images": []
+  "images": [],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "4,604",
+      "asOf": "2026",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "Wikipedia counts 25 other users besides the US Air Force; see its list of F-16 operators for each country."
 }

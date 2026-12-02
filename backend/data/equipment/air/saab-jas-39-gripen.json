@@ -157,5 +157,14 @@
       "key": "gripen-canard",
       "alt": "The close-coupled canard foreplanes ahead of the delta wing."
     }
-  ]
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "about 300",
+      "asOf": "2023",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "Countries listed under “Operators” by Wikipedia. Future operators named there are not shown."
 }

@@ -6,31 +6,420 @@
   "country": "United States",
   "manufacturer": "General Dynamics Electric Boat / HII",
   "year": 2004,
-  "milestone": "Lead boat commissioned 23 Oct 2004",
+  "milestone": "Lead boat commissioned 3 Oct 2004",
   "image": "virginia",
   "summary": "Nuclear-powered fast-attack submarines designed for both open-ocean and coastal operations.",
-  "significance": "Virginia-class boats replaced traditional periscopes with non-penetrating photonics masts and were designed for modular construction. The class is central to the AUKUS arrangement announced in 2021.",
+  "significance": "Virginia-class boats replaced traditional periscopes with photonics masts and were designed for modular construction, so new systems can be added through their lives. Australia plans to acquire Virginia-class boats under the AUKUS arrangement.",
   "specs": [
     {
+      "label": "Displacement",
+      "value": "c. 7,925 t (c. 7,800 tons) submerged; 10,364 t (10,200 tons) with Virginia Payload Module",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 7,900 t (Blocks I–IV), 10,200 t (Block V)"
+    },
+    {
       "label": "Length",
-      "value": "115 m (early blocks)"
+      "value": "114.8 m (377 ft); 140.5 m (461 ft) with Virginia Payload Module",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 460 ft for Block V"
+    },
+    {
+      "label": "Beam",
+      "value": "10.36 m (34 ft)",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
       "label": "Propulsion",
-      "value": "S9G nuclear reactor, pump-jet"
+      "value": "One nuclear reactor, one shaft",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "25+ knots (46.3+ km/h)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "145 (17 officers, 128 enlisted)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 135 (15 officers, 120 enlisted)"
+    },
+    {
+      "label": "Entered service",
+      "value": "3 Oct 2004 (USS Virginia)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "24 commissioned; 16 more christened, under construction or on contract",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "As of Nov 2025 (Navy). Wikipedia: 26 completed"
     }
   ],
   "sources": [
     {
-      "label": "Wikipedia — Virginia-class submarine",
-      "url": "https://en.wikipedia.org/wiki/Virginia-class_submarine"
+      "label": "US Navy fact file — Attack Submarines (SSN), last updated 24 Nov 2025",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/article/2169558/attack-submarines-ssn/",
+      "read": "2 Dec 2026",
+      "kind": "official"
     },
     {
-      "label": "U.S. Navy — Fact Files",
-      "url": "https://www.navy.mil/Resources/Fact-Files/"
+      "label": "Wikipedia — Virginia-class submarine",
+      "url": "https://en.wikipedia.org/wiki/Virginia-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "submarine-SSN",
+  "status": "in-production",
+  "enteredService": "3 Oct 2004",
+  "builders": [
+    "General Dynamics Electric Boat",
+    "HII – Newport News Shipbuilding"
+  ],
+  "imageAlt": "The submarine Virginia (SSN 774) on the surface returning to the Electric Boat shipyard, with only her fin and upper hull visible.",
+  "description": [
+    "The Virginia class is the US Navy’s current nuclear-powered attack submarine, built jointly by two shipyards since the early 2000s and steadily replacing the older Los Angeles class. Attack submarines hunt other submarines and surface ships, gather intelligence, support special forces and can strike targets ashore with cruise missiles.",
+    "The design breaks with tradition in several places: the periscopes are replaced by two photonics masts carrying digital cameras, which let the control room move down a deck, and a reconfigurable torpedo room can carry special-forces teams and their equipment. Modular construction and commercial components are meant to let the boats take new systems throughout their lives.",
+    "The class is built in blocks. Block III redesigned the bow with a large water-backed sonar array and two large payload tubes in place of twelve smaller missile tubes; Block V adds the Virginia Payload Module, a new hull section with four more large tubes, making those boats markedly longer."
+  ],
+  "armamentTypes": [
+    "Tomahawk cruise missiles",
+    "12 vertical launch tubes (SSN-774 to 783)",
+    "Two Virginia Payload Tubes (SSN-784 onward)",
+    "Four more payload tubes in the Virginia Payload Module (SSN-803 onward)",
+    "Mk 48 ADCAP torpedoes, four torpedo tubes"
+  ],
+  "sensors": [
+    "Large Aperture Bow sonar array (Block III onward)",
+    "Two photonics masts in place of periscopes"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Operated by the US Navy. Australia plans to acquire Virginia-class boats under the AUKUS arrangement (Wikipedia); none had been transferred when this entry was verified.",
+  "variants": [
+    {
+      "name": "Blocks I–II",
+      "note": "The first ten boats (SSN-774 to 783), with twelve vertical missile tubes."
+    },
+    {
+      "name": "Block III",
+      "note": "Bow redesigned — a water-backed Large Aperture Bow array and two large Virginia Payload Tubes in place of twelve smaller tubes — to cut cost."
+    },
+    {
+      "name": "Block V",
+      "note": "Ten boats ordered 2019–2025 (SSN-802 to 811); from SSN-803 they add the Virginia Payload Module amidships."
+    },
+    {
+      "name": "Blocks VI and VII",
+      "note": "Future blocks building on Block V."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "3 Oct 2004",
+      "text": "Lead boat USS Virginia (SSN-774) commissioned."
+    },
+    {
+      "date": "Nov 2025",
+      "text": "24 boats commissioned; the Navy describes the class as replacing the Los Angeles class as those boats retire."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Virginia",
+      "pennant": "SSN-774",
+      "fate": "active",
+      "commissioned": "3 Oct 2004",
+      "homeportRegion": "US Atlantic coast",
+      "lead": true
+    },
+    {
+      "name": "USS Texas",
+      "pennant": "SSN-775",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Hawaii",
+      "pennant": "SSN-776",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS North Carolina",
+      "pennant": "SSN-777",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS New Hampshire",
+      "pennant": "SSN-778",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS New Mexico",
+      "pennant": "SSN-779",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Missouri",
+      "pennant": "SSN-780",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS California",
+      "pennant": "SSN-781",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Mississippi",
+      "pennant": "SSN-782",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS Minnesota",
+      "pennant": "SSN-783",
+      "fate": "active",
+      "homeportRegion": "Guam"
+    },
+    {
+      "name": "USS North Dakota",
+      "pennant": "SSN-784",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS John Warner",
+      "pennant": "SSN-785",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Illinois",
+      "pennant": "SSN-786",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS Washington",
+      "pennant": "SSN-787",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Colorado",
+      "pennant": "SSN-788",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS Indiana",
+      "pennant": "SSN-789",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS South Dakota",
+      "pennant": "SSN-790",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Delaware",
+      "pennant": "SSN-791",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Vermont",
+      "pennant": "SSN-792",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS Oregon",
+      "pennant": "SSN-793",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Montana",
+      "pennant": "SSN-794",
+      "fate": "active",
+      "homeportRegion": "Hawaii"
+    },
+    {
+      "name": "USS Hyman G. Rickover",
+      "pennant": "SSN-795",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS New Jersey",
+      "pennant": "SSN-796",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Iowa",
+      "pennant": "SSN-797",
+      "fate": "active",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "Massachusetts",
+      "pennant": "SSN-798",
+      "fate": "building",
+      "note": "Christened 6 May 2023"
+    },
+    {
+      "name": "Idaho",
+      "pennant": "SSN-799",
+      "fate": "building",
+      "note": "Christened 16 Mar 2024"
+    },
+    {
+      "name": "Arkansas",
+      "pennant": "SSN-800",
+      "fate": "building",
+      "note": "Christened 7 Dec 2024"
+    },
+    {
+      "name": "Utah",
+      "pennant": "SSN-801",
+      "fate": "building",
+      "note": "Christened 25 Oct 2025"
+    },
+    {
+      "name": "Oklahoma",
+      "pennant": "SSN-802",
+      "fate": "building",
+      "note": "Keel laid 2 Aug 2023"
+    },
+    {
+      "name": "Arizona",
+      "pennant": "SSN-803",
+      "fate": "building",
+      "note": "Keel laid 7 Dec 2022"
+    },
+    {
+      "name": "Barb",
+      "pennant": "SSN-804",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "Tang",
+      "pennant": "SSN-805",
+      "fate": "building",
+      "note": "Keel laid 17 Aug 2023"
+    },
+    {
+      "name": "Wahoo",
+      "pennant": "SSN-806",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "Silversides",
+      "pennant": "SSN-807",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "John H. Dalton",
+      "pennant": "SSN-808",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "Long Island",
+      "pennant": "SSN-809",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "San Francisco",
+      "pennant": "SSN-810",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "Miami",
+      "pennant": "SSN-811",
+      "fate": "building",
+      "note": "Under construction"
+    },
+    {
+      "name": "Baltimore",
+      "pennant": "SSN-812",
+      "fate": "building",
+      "note": "Under contract"
+    },
+    {
+      "name": "Atlanta",
+      "pennant": "SSN-813",
+      "fate": "building",
+      "note": "Under construction"
+    }
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "24 commissioned",
+      "asOf": "Nov 2025",
+      "ref": 0
+    }
+  ],
+  "images": [
+    {
+      "key": "virginia-minnesota",
+      "commons": "PCU Minnesota conducts sea trials. (9018283272).jpg",
+      "alt": "The Virginia-class submarine Minnesota on the surface during sea trials.",
+      "matchNote": "Commons title identifies Pre-Commissioning Unit Minnesota (SSN-783), a Virginia-class boat."
+    }
+  ],
+  "related": [
+    "uss-nautilus-ssn-571",
+    "astute-class"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

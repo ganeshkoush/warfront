@@ -9,24 +9,168 @@
   "milestone": "Commissioned 30 Sep 1954",
   "image": "nautilus",
   "summary": "The world’s first operational nuclear-powered submarine.",
-  "significance": "On 17 January 1955 Nautilus signalled \"underway on nuclear power\". In August 1958 she became the first vessel to reach the North Pole submerged — proving that a true submarine, independent of the surface, was now possible.",
+  "significance": "On 17 January 1955 Nautilus got under way on nuclear power for the first time. In August 1958 she travelled beneath the Arctic ice to become the first ship to reach the geographic North Pole.",
   "specs": [
     {
-      "label": "Length",
-      "value": "97 m"
+      "label": "Displacement",
+      "value": "3,533 tons surfaced; 4,092 tons submerged",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Decommissioned",
-      "value": "1980 (now a museum ship)"
+      "label": "Length",
+      "value": "98.7 m (323 ft 9 in)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 320 ft"
+    },
+    {
+      "label": "Beam",
+      "value": "8.4 m (27 ft 8 in)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 28 ft"
+    },
+    {
+      "label": "Draught",
+      "value": "6.7 m (22 ft)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 26 ft"
+    },
+    {
+      "label": "Propulsion",
+      "value": "Nuclear reactor, geared steam turbines, two shafts",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "22 knots (41 km/h) surfaced; 20+ knots (37+ km/h) submerged",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 23 knots"
+    },
+    {
+      "label": "Complement",
+      "value": "105",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "30 Sep 1954",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
+      "label": "NHHC — Dictionary of American Naval Fighting Ships: Nautilus IV (SSN-571)",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/n/nautilus-ssn-571-iv.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — USS Nautilus (SSN-571)",
-      "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)"
+      "url": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "submarine-SSN",
+  "status": "museum",
+  "enteredService": "30 Sep 1954",
+  "retired": "3 Mar 1980",
+  "builders": [
+    "General Dynamics Electric Boat, Groton, Connecticut"
+  ],
+  "imageAlt": "USS Nautilus on the surface, her long dark hull and sail visible above the water.",
+  "description": [
+    "USS Nautilus was the world’s first nuclear-powered submarine. Laid down at Groton, Connecticut, in 1952 and commissioned in September 1954, she first got under way on nuclear power on 17 January 1955.",
+    "Her reactor needed no air, so unlike the diesel-electric submarines before her she did not have to surface or snorkel to recharge batteries. In August 1958 she crossed beneath the Arctic ice and became the first ship to reach the geographic North Pole.",
+    "Nautilus was decommissioned in 1980, named a National Historic Landmark in 1982 and is now preserved as a museum ship at Groton."
+  ],
+  "armamentTypes": [
+    "Six torpedo tubes"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "former",
+      "years": "1954–1980"
+    }
+  ],
+  "operatorsNote": "Operated only by the US Navy.",
+  "milestones": [
+    {
+      "date": "14 Jun 1952",
+      "text": "Laid down at Groton, Connecticut."
+    },
+    {
+      "date": "21 Jan 1954",
+      "text": "Launched."
+    },
+    {
+      "date": "30 Sep 1954",
+      "text": "Commissioned."
+    },
+    {
+      "date": "17 Jan 1955",
+      "text": "First got under way on nuclear power."
+    },
+    {
+      "date": "3 Aug 1958",
+      "text": "Became the first ship to reach the geographic North Pole, travelling under the Arctic ice."
+    },
+    {
+      "date": "3 Mar 1980",
+      "text": "Decommissioned at Mare Island."
+    },
+    {
+      "date": "20 May 1982",
+      "text": "Designated a National Historic Landmark."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Nautilus",
+      "pennant": "SSN-571",
+      "fate": "museum",
+      "commissioned": "30 Sep 1954",
+      "note": "Museum ship at Groton, Connecticut",
+      "lead": true
+    }
+  ],
+  "images": [
+    {
+      "key": "nautilus-1985",
+      "commons": "USS Nautilus (SSN-571) being towed to Groton in May 1985.jpeg",
+      "alt": "The decommissioned Nautilus being towed to Groton in May 1985 to become a museum ship.",
+      "matchNote": "Commons title identifies USS Nautilus (SSN-571) under tow to Groton, May 1985."
+    }
+  ],
+  "related": [
+    "virginia-class"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

@@ -148,6 +148,7 @@ class EquipmentOut(Out):
     sensors: list[str] | None = None
     builders: list[str] | None = None
     treaty_context: list[str] | None = None
+    operators_note: str | None = None
     origin: list[str] = []
     co_developers: list[str] = []
     quantities: list[QuantityOut] = []

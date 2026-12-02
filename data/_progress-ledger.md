@@ -30,13 +30,13 @@ Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profi
 | land | jltv | United States | 1 | 1 | not started | | |
 | land | m104-wolverine | United States | 2 | 1 | not started | | |
 | land | assault-breacher-vehicle | United States | 2 | 1 | not started | | |
-| naval | gerald-r-ford-class | United States | 4 | 2 | not started | | |
-| naval | nimitz-class | United States | 4 | 2 | not started | | |
-| naval | uss-enterprise-cvn-65 | United States | 3 | 1 | not started | | |
-| naval | arleigh-burke-class | United States | 3 | 2 | not started | | |
-| naval | virginia-class | United States | 2 | 2 | not started | | |
-| naval | uss-nautilus-ssn-571 | United States | 2 | 1 | not started | | |
-| naval | wasp-class | United States | 3 | 2 | not started | | |
+| naval | gerald-r-ford-class | United States | 4 | 2 | published | 2 Dec 2026 | 8 specs; sources All Hands + Navy CVN fact file + Wikipedia; no draught (one source only); 6 ships; gallery CVN-79 (PD) |
+| naval | nimitz-class | United States | 4 | 2 | published | 2 Dec 2026 | 9 specs; displacement sources differ (97,000 short tons vs >100,000 long tons) — both shown; 10 ships; gallery CVN-76 (PD) |
+| naval | uss-enterprise-cvn-65 | United States | 3 | 1 | published | 2 Dec 2026 | 8 specs; DANFS + Wikipedia; reactor count omitted (Wikipedia only); length/displacement differ by era — both shown; gallery 1962 (PD) |
+| naval | arleigh-burke-class | United States | 3 | 2 | published | 2 Dec 2026 | 10 specs; Navy fact file (7 Jul 2026) + Wikipedia; beam 59 ft vs 66 ft shown; 99 ships (homeport region only); no range (one source); gallery DDG-125 (PD) |
+| naval | virginia-class | United States | 2 | 2 | published | 2 Dec 2026 | 8 specs; commissioning date corrected 23 → 3 Oct 2004; crew 145 vs 135 shown; 40 boats; no test depth (one source); gallery SSN-783 (PD) |
+| naval | uss-nautilus-ssn-571 | United States | 2 | 1 | published | 2 Dec 2026 | 8 specs; DANFS + Wikipedia; length/beam/draught differ slightly — both shown; gallery 1985 tow (PD) |
+| naval | wasp-class | United States | 3 | 2 | published | 2 Dec 2026 | 9 specs; Navy fact file (21 Oct 2026) + Wikipedia; length 253.2 m vs 257 m shown; 8 ships incl. decommissioned LHD-6; no range (one source); gallery F-35B on LHD-1 (PD) |
 | land | mark-i-tank | United Kingdom | 3 | 1 | not started | | |
 | land | bmp-1 | Soviet Union | 2 | 1 | not started | | |
 | land | leopard-2 | Germany | 3 | 1 | not started | | |
@@ -140,7 +140,7 @@ Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profi
 
 | tier | country | air | naval | land | systems | history | notes / open questions |
 |---|---|---|---|---|---|---|---|
-| 1 | United States | not started | not started | not started | not started | not started | |
+| 1 | United States | not started | drafted (7/7 existing classes verified; new classes not started) | not started | not started | not started | |
 | 1 | China | not started | not started | not started | not started | not started | |
 | 1 | Russia | not started | not started | not started | not started | not started | |
 | 1 | India | not started | not started | not started | not started | not started | |

@@ -80,6 +80,13 @@ def seed(reset: bool = False) -> dict[str, int]:
                 counts["equipment_created"] += 1
             else:
                 counts["equipment_updated"] += 1
+                # Remove the old child rows FIRST. If we only reassigned the lists, SQLAlchemy could insert the new
+                # operators before deleting the old ones, briefly breaking the "each operator once" rule
+                # (UNIQUE equipment_id + iso3 + service). Clearing and flushing makes the order explicit.
+                for rel in ("specs", "sources", "quantities", "countries", "operators", "variants", "milestones",
+                            "combat_history", "ships", "images", "links"):
+                    setattr(item, rel, [])
+                db.flush()
             for field in ("name", "domain", "category", "country", "manufacturer", "year", "milestone", "image",
                           "summary", "significance", "facts", "designation", "nickname", "subcategory", "status",
                           "generation", "designer", "family", "role", "retired", "description", "avionics", "sensors", "builders"):
@@ -89,6 +96,7 @@ def seed(reset: bool = False) -> dict[str, int]:
             item.last_verified = e.get("lastVerified")
             item.armament_types = e.get("armamentTypes")
             item.treaty_context = e.get("treatyContext")
+            item.operators_note = e.get("operatorsNote")
             item.specs = [Spec(position=i, label=s["label"], value=s["value"], estimate=bool(s.get("estimate")),
                                refs=s.get("refs"), as_of=s.get("asOf"), note=s.get("note"))
                           for i, s in enumerate(e.get("specs", []))]

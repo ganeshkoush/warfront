@@ -118,5 +118,14 @@
     "RUS",
     "IND"
   ],
-  "images": []
+  "images": [],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "272",
+      "asOf": "Mar 2020",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "The Su-30MKI itself is flown by India; related versions have been exported."
 }

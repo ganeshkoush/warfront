@@ -3,15 +3,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Plate, Credit } from '@/components/ui/Plate';
-import { Sources } from '@/components/ui/Sources';
+import { Sources, Refs } from '@/components/ui/Sources';
 import { BookmarkButton } from '@/components/ui/BookmarkButton';
 import { TECH, techBySlug } from '@/data/tech';
+import { libraryEntry, type LibraryEntry } from '@/data/library';
 import { domainById } from '@/data/domains';
-import { dossierFor, TRIO, TRIO_SLUGS, DOSSIER_READ, type Dossier } from '@/data/fighters';
+import { TRIO, TRIO_SLUGS } from '@/data/fighters';
 import { BY_ISO3 } from '@/data/world';
 import { DriftPlate } from '@/components/ui/DriftPlate';
 import { TrioCompare } from '@/components/showpieces/TrioCompare';
 import { Glossed } from '@/components/ui/Glossed';
+import { cls } from '@/lib/format';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -26,24 +28,45 @@ export async function generateMetadata({ params }: PageProps<'/technology/[domai
   return t ? { title: t.name, description: t.summary } : {};
 }
 
+const STATUS_LABEL: Record<string, string> = {
+  prototype: 'Prototype',
+  'in-production': 'In production',
+  'in-service': 'In service',
+  retired: 'Retired',
+  cancelled: 'Cancelled',
+  museum: 'Museum',
+};
+const QTY_LABEL = { number_built: 'Number built', number_planned: 'Number planned', unit_cost: 'Unit cost' } as const;
+
 export default async function TechDetail({ params }: PageProps<'/technology/[domain]/[slug]'>) {
   const { domain, slug } = await params;
-  const t = techBySlug(slug);
-  if (!t || t.domain !== domain) notFound();
-  const d = domainById(t.domain)!;
-  const siblings = TECH.filter((x) => x.domain === t.domain).sort((a, b) => a.year - b.year);
-  const i = siblings.findIndex((x) => x.slug === t.slug);
+  const e = libraryEntry(slug);
+  if (!e || e.domain !== domain) notFound();
+  const d = domainById(e.domain)!;
+  const siblings = TECH.filter((x) => x.domain === e.domain).sort((a, b) => a.year - b.year);
+  const i = siblings.findIndex((x) => x.slug === e.slug);
   const prev = siblings[i - 1];
   const next = siblings[i + 1];
-  const related = siblings.filter((x) => x.category === t.category && x.slug !== t.slug).slice(0, 3);
-  const dossier = dossierFor(t.slug);
+  const linked = e.links.filter((l) => l.kind === 'related').map((l) => techBySlug(l.slug)).filter((x) => !!x);
+  const related = linked.length ? linked : siblings.filter((x) => x.category === e.category && x.slug !== e.slug).slice(0, 3);
+  const primaryAlt = e.images.find((im) => im.isPrimary)?.alt ?? e.name;
   const seen = new Set<string>(); // gloss each term once per page
+
+  const facts: { label: string; value: string; estimate?: boolean; refs?: number[]; note?: string }[] = [
+    { label: 'Country of origin', value: e.country },
+    ...(e.manufacturer ? [{ label: 'Manufacturer', value: e.manufacturer }] : []),
+    ...(e.builders?.length ? [{ label: 'Builders', value: e.builders.join(' · ') }] : []),
+    ...(e.status ? [{ label: 'Status', value: STATUS_LABEL[e.status] ?? e.status }] : []),
+    { label: 'Milestone', value: e.milestone },
+    ...e.quantities.map((q) => ({ label: QTY_LABEL[q.kind], value: `${q.value}${q.label ? ` (${q.label})` : ''}`, estimate: q.estimate, refs: q.sourceRef != null ? [q.sourceRef] : undefined, note: `as of ${q.asOf}` })),
+    ...e.specs.map((s) => ({ ...s, note: [s.note, s.asOf && `as of ${s.asOf}`].filter(Boolean).join(' · ') || undefined })),
+  ];
 
   return (
     <article>
-      <Discover kind="tech" id={`${t.domain}/${t.slug}`} />
+      <Discover kind="tech" id={`${e.domain}/${e.slug}`} />
       <header className="relative min-h-[88svh] overflow-hidden bg-ink-0">
-        <DriftPlate id={t.image} alt={t.name} bank={t.domain === 'air'} className="absolute inset-0" />
+        <DriftPlate id={e.image} alt={primaryAlt} bank={e.domain === 'air'} className="absolute inset-0" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink-0 via-ink-0/30 to-ink-0/50" />
         <div className="grain pointer-events-none absolute inset-0 overflow-hidden" />
         <div className="wrap relative flex min-h-[88svh] flex-col justify-end pb-12 pt-[calc(var(--nav-h)+40px)]">
@@ -52,15 +75,15 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
             <span aria-hidden="true">/</span>
             <Link href={`/technology/${d.id}`} className="link-u">{d.title}</Link>
             <span aria-hidden="true">/</span>
-            <span className="text-paper" aria-current="page">{t.name}</span>
+            <span className="text-paper" aria-current="page">{e.name}</span>
           </nav>
-          <p className="mono text-signal">{t.category} · {t.country}</p>
-          <h1 className="display mt-3 text-[clamp(52px,9vw,170px)]">{t.name}</h1>
+          <p className="mono text-signal">{e.category} · {e.country}</p>
+          <h1 className="display mt-3 text-[clamp(52px,9vw,170px)]">{e.name}</h1>
           <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--line)] pt-4">
-            <p className="mono-sm text-sand">{t.milestone}{t.manufacturer && ` · ${t.manufacturer}`}</p>
+            <p className="mono-sm text-sand">{e.milestone}{e.manufacturer && ` · ${e.manufacturer}`}</p>
             <div className="flex items-center gap-6">
-              <BookmarkButton id={`tech:${t.slug}`} label={t.name} />
-              <Credit id={t.image} />
+              <BookmarkButton id={`tech:${e.slug}`} label={e.name} />
+              <Credit id={e.image} />
             </div>
           </div>
         </div>
@@ -68,51 +91,83 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
 
       <div className="bg-ink-0 py-[clamp(56px,8vw,112px)]">
         <div className="wrap grid gap-14 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-            <p className="dropcap font-display text-[clamp(24px,2.2vw,36px)] leading-[1.2]"><Glossed text={t.summary} seen={seen} /></p>
+          <div className="min-w-0 lg:col-span-7">
+            <p className="dropcap font-display text-[clamp(24px,2.2vw,36px)] leading-[1.2]"><Glossed text={e.summary} seen={seen} /></p>
+            {e.description && e.description.length > 0 && (
+              <div className="mt-10 max-w-[64ch] space-y-5 text-[17px] leading-relaxed text-sand">
+                {e.description.map((p) => (
+                  <p key={p.slice(0, 40)}><Glossed text={p} seen={seen} /></p>
+                ))}
+              </div>
+            )}
             <h2 className="mono mt-14 text-steel">Historical significance</h2>
-            <p className="mt-4 max-w-[64ch] text-[17px] leading-relaxed text-sand"><Glossed text={t.significance} seen={seen} /></p>
-            {t.facts && t.facts.length > 0 && (
+            <p className="mt-4 max-w-[64ch] text-[17px] leading-relaxed text-sand"><Glossed text={e.significance} seen={seen} /></p>
+            {e.facts && e.facts.length > 0 && (
               <>
                 <h2 className="mono mt-12 text-steel">Notes</h2>
                 <ul className="mt-4 space-y-4">
-                  {t.facts.map((f) => (
+                  {e.facts.map((f) => (
                     <li key={f} className="border-l-2 border-signal pl-4 text-[16px] leading-relaxed text-sand"><Glossed text={f} seen={seen} /></li>
                   ))}
                 </ul>
               </>
             )}
-            <Sources sources={t.sources} className="mt-14" />
+            {(e.armamentTypes?.length || e.sensors?.length) ? (
+              <div className="mt-12 grid gap-10 sm:grid-cols-2">
+                {e.armamentTypes?.length ? <TypeList title="Armament (types)" items={e.armamentTypes} /> : null}
+                {e.sensors?.length ? <TypeList title="Sensors" items={e.sensors} /> : null}
+              </div>
+            ) : null}
+            {e.combatHistory.length > 0 && (
+              <>
+                <h2 className="mono mt-12 text-steel">Documented service history</h2>
+                <ol className="mt-4 space-y-5">
+                  {e.combatHistory.map((c) => (
+                    <li key={c.conflict + c.years} className="border-l-2 border-[var(--line)] pl-4">
+                      <p className="text-[16px] text-paper">{c.conflict} <span className="mono-sm text-steel">· {c.years}</span><Refs refs={c.refs} /></p>
+                      <p className="mt-1 text-[15px] leading-relaxed text-sand">{c.summary}</p>
+                    </li>
+                  ))}
+                </ol>
+              </>
+            )}
+            <Sources sources={e.sources} className="mt-14" />
           </div>
 
-          <aside className="lg:col-span-4 lg:col-start-9">
+          <aside className="min-w-0 lg:col-span-4 lg:col-start-9">
             <div className="lg:sticky lg:top-[calc(var(--nav-h)+24px)]">
               <h2 className="mono text-steel">Documented specifications</h2>
               <dl className="mt-4 border-t border-[var(--line)]">
-                {[{ label: 'Country of origin', value: t.country }, ...(t.manufacturer ? [{ label: 'Manufacturer', value: t.manufacturer }] : []), { label: 'Milestone', value: t.milestone }, ...t.specs].map((s) => (
+                {facts.map((s) => (
                   <div key={s.label} className="grid grid-cols-[9rem_1fr] gap-4 border-b border-[var(--line)] py-3">
                     <dt className="mono-sm pt-1 text-steel">{s.label}</dt>
-                    <dd className="text-[15px]">
-                      {s.value} {'estimate' in s && s.estimate && <span className="tag-est ml-1">Estimate</span>}
+                    <dd className="min-w-0 text-[15px]">
+                      {s.value}
+                      <Refs refs={s.refs} />
+                      {s.estimate && <span className="tag-est ml-1">Estimate</span>}
+                      {s.note && <span className="mono-sm mt-0.5 block text-steel">{s.note}</span>}
                     </dd>
                   </div>
                 ))}
               </dl>
               <p className="mono-sm mt-4 leading-relaxed text-steel">
-                Only publicly documented figures are shown. “—” or omission means no reliable public figure. Estimates are labelled.
+                Only publicly documented figures are shown. “—” or omission means no reliable public figure. Estimates are labelled.{' '}
+                {e.lastVerified
+                  ? `Every figure checked against at least two sources (numbers in brackets), last verified ${e.lastVerified}.`
+                  : 'This entry has not yet been upgraded to the two-source standard.'}
               </p>
             </div>
           </aside>
         </div>
       </div>
 
-      {dossier && <DossierSections name={t.name} d={dossier} seen={seen} />}
-      {TRIO_SLUGS.has(t.slug) && <TrioCompare jets={TRIO} current={t.slug} />}
+      <DossierSections e={e} seen={seen} />
+      {TRIO_SLUGS.has(e.slug) && <TrioCompare jets={TRIO} current={e.slug} />}
 
       {related.length > 0 && (
         <section className="border-t border-[var(--line)] bg-ink-1 py-16" aria-labelledby="rel-h">
           <div className="wrap">
-            <h2 id="rel-h" className="mono text-steel">Related — {t.category}</h2>
+            <h2 id="rel-h" className="mono text-steel">{linked.length ? 'Related entries' : `Related — ${e.category}`}</h2>
             <ul className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
                 <li key={r.slug} className="group">
@@ -146,72 +201,114 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
   );
 }
 
-/** Timeline, variants, operators and gallery for the flagship fighter pages (src/data/fighters.ts). */
-function DossierSections({ name, d, seen }: { name: string; d: Dossier; seen: Set<string> }) {
+function TypeList({ title, items }: { title: string; items: string[] }) {
+  return (
+    <div>
+      <h2 className="mono text-steel">{title}</h2>
+      <ul className="mt-3 space-y-1.5 text-[15px] text-sand">
+        {items.map((a) => (
+          <li key={a} className="border-b border-[var(--line)] pb-1.5">{a}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+const FATE_LABEL: Record<string, string> = { building: 'Building', active: 'Active', reserve: 'Reserve', decommissioned: 'Decommissioned', lost: 'Lost', museum: 'Museum ship' };
+
+/** Milestones, variants, operators, ships and gallery — shown only when the entry has them (backend/data/equipment). */
+function DossierSections({ e, seen }: { e: LibraryEntry; seen: Set<string> }) {
+  const gallery = e.images.filter((im) => !im.isPrimary);
+  const hasDossier = e.milestones.length > 0 || e.variants.length > 0 || e.operators.length > 0;
   return (
     <>
-      <section className="paper border-t border-[var(--line)] py-[clamp(56px,8vw,112px)]" aria-labelledby="dossier-h">
-        <div className="wrap grid gap-14 lg:grid-cols-12">
-          <div className="lg:col-span-6">
-            <p className="mono opacity-60">Dossier · {d.status}</p>
-            <h2 id="dossier-h" className="display mt-3 text-[clamp(40px,4.4vw,76px)]">
-              Milestones
-            </h2>
-            <ol className="relative mt-8 border-l border-current/20">
-              {d.timeline.map((m) => (
-                <li key={m.date + m.text} className="relative pb-7 pl-6 last:pb-0">
-                  <span aria-hidden="true" className="absolute -left-[5px] top-[7px] h-[9px] w-[9px] rounded-full bg-[var(--alert)]" />
-                  <p className="mono-sm opacity-60">{m.date}</p>
-                  <p className="mt-1 max-w-[52ch] text-[16px] leading-relaxed"><Glossed text={m.text} seen={seen} /></p>
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className="lg:col-span-5 lg:col-start-8">
-            <h2 className="mono opacity-60">Variants</h2>
-            <dl className="mt-4 border-t border-current/15">
-              {d.variants.map((v) => (
-                <div key={v.name} className="border-b border-current/15 py-4">
-                  <dt className="font-display text-[26px] leading-none">{v.name}</dt>
-                  <dd className="mt-2 text-[15px] leading-relaxed opacity-80"><Glossed text={v.note} seen={seen} /></dd>
-                </div>
-              ))}
-            </dl>
+      {hasDossier && (
+        <section className="paper border-t border-[var(--line)] py-[clamp(56px,8vw,112px)]" aria-labelledby="dossier-h">
+          <div className="wrap grid gap-14 lg:grid-cols-12">
+            <div className="min-w-0 lg:col-span-6">
+              <p className="mono opacity-60">Dossier</p>
+              <h2 id="dossier-h" className="display mt-3 text-[clamp(40px,4.4vw,76px)]">
+                Milestones
+              </h2>
+              {e.milestones.length ? (
+                <ol className="relative mt-8 border-l border-current/20">
+                  {e.milestones.map((m) => (
+                    <li key={m.date + m.text} className="relative pb-7 pl-6 last:pb-0">
+                      <span aria-hidden="true" className="absolute -left-[5px] top-[7px] h-[9px] w-[9px] rounded-full bg-[var(--alert)]" />
+                      <p className="mono-sm opacity-60">{m.date}</p>
+                      <p className="mt-1 max-w-[52ch] text-[16px] leading-relaxed"><Glossed text={m.text} seen={seen} /></p>
+                    </li>
+                  ))}
+                </ol>
+              ) : (
+                <p className="mt-6 opacity-60">—</p>
+              )}
+            </div>
+            <div className="min-w-0 lg:col-span-5 lg:col-start-8">
+              {e.variants.length > 0 && (
+                <>
+                  <h2 className="mono opacity-60">Variants</h2>
+                  <dl className="mt-4 border-t border-current/15">
+                    {e.variants.map((v) => (
+                      <div key={v.name} className="border-b border-current/15 py-4">
+                        <dt className="font-display text-[26px] leading-none">
+                          {v.name} {v.years && <span className="mono-sm align-middle opacity-60">{v.years}</span>}
+                        </dt>
+                        <dd className="mt-2 text-[15px] leading-relaxed opacity-80"><Glossed text={v.note} seen={seen} /></dd>
+                      </div>
+                    ))}
+                  </dl>
+                </>
+              )}
 
-            <h2 className="mono mt-12 opacity-60">Operators</h2>
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {d.operators.map((o) => {
-                const c = BY_ISO3[o.iso3];
-                if (!c) return null;
-                return (
-                  <li key={o.iso3}>
-                    <Link href={`/countries/${c.slug}`} className="flex items-center gap-2 border border-current/20 px-3 py-2 text-[14px] hover:border-current/60">
-                      {/* eslint-disable-next-line @next/next/no-img-element -- static flag SVG */}
-                      <img src={`/flags/${c.iso2}.svg`} alt="" width={20} height={15} className="h-[13px] w-[18px] object-cover shadow-[0_0_0_1px_rgba(0,0,0,.15)]" />
-                      <span>{c.name}</span>
-                      {o.note && <span className="mono-sm opacity-60">· {o.note}</span>}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-            <p className="mono-sm mt-4 leading-relaxed opacity-60">
-              {d.operatorsNote} Country level only. Read {DOSSIER_READ}.
-            </p>
-            <Sources sources={d.sources} className="mt-10" title="Dossier sources" />
+              {e.operators.length > 0 && (
+                <>
+                  <h2 className={cls('mono opacity-60', e.variants.length > 0 && 'mt-12')}>Operators</h2>
+                  <ul className="mt-4 space-y-2">
+                    {e.operators.map((o) => {
+                      const c = BY_ISO3[o.iso3];
+                      if (!c) return null;
+                      return (
+                        <li key={o.iso3 + (o.service ?? '')}>
+                          <Link href={`/countries/${c.slug}`} className="flex flex-wrap items-center gap-x-2 gap-y-1 border border-current/20 px-3 py-2 text-[14px] hover:border-current/60">
+                            {/* eslint-disable-next-line @next/next/no-img-element -- static flag SVG */}
+                            <img src={`/flags/${c.iso2}.svg`} alt="" width={20} height={15} className="h-[13px] w-[18px] object-cover shadow-[0_0_0_1px_rgba(0,0,0,.15)]" />
+                            <span>{c.name}</span>
+                            {o.service && <span className="opacity-70">· {o.service}</span>}
+                            <span className="mono-sm opacity-60">· {o.role === 'primary' ? 'primary operator' : o.role === 'former' ? 'former operator' : 'operator'}{o.years ? `, ${o.years}` : ''}</span>
+                            {o.ordered && <span className="mono-sm opacity-60">· ordered {o.ordered.value} (as of {o.ordered.asOf})</span>}
+                            {o.inService && (
+                              <span className="mono-sm opacity-60">
+                                · in service {o.inService.value} (as of {o.inService.asOf}){o.inService.estimate ? ' — estimate' : ''}
+                              </span>
+                            )}
+                            {o.notes && <span className="mono-sm opacity-60">· {o.notes}</span>}
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  <p className="mono-sm mt-4 leading-relaxed opacity-60">
+                    {e.operatorsNote ?? 'Operators at country level.'} Quantities are shown only where an official source states them.
+                  </p>
+                </>
+              )}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
 
-      {d.gallery.length > 0 && (
-        <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(56px,8vw,112px)]" aria-label={`${name} photographs`}>
+      {e.ships.length > 0 && <ShipList e={e} />}
+
+      {gallery.length > 0 && (
+        <section className="border-t border-[var(--line)] bg-ink-0 py-[clamp(56px,8vw,112px)]" aria-label={`${e.name} photographs`}>
           <div className="wrap grid gap-10 md:grid-cols-2">
-            {d.gallery.map((g, i) => (
-              <figure key={g.image} className={i % 2 ? 'md:mt-24' : ''}>
-                <Plate id={g.image} alt={g.caption} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[4/3]" imgClassName="transition-transform duration-[1.2s] hover:scale-[1.04]" />
+            {gallery.map((g, i) => (
+              <figure key={g.key} className={i % 2 ? 'md:mt-24' : ''}>
+                <Plate id={g.key} alt={g.alt ?? e.name} sizes="(min-width: 768px) 50vw, 100vw" className="aspect-[4/3]" imgClassName="transition-transform duration-[1.2s] hover:scale-[1.04]" />
                 <figcaption className="mt-3">
-                  <p className="text-[15px] text-sand">{g.caption}</p>
-                  <Credit id={g.image} className="mt-1" />
+                  {g.alt && <p className="text-[15px] text-sand">{g.alt}</p>}
+                  <Credit id={g.key} className="mt-1" />
                 </figcaption>
               </figure>
             ))}
@@ -219,5 +316,47 @@ function DossierSections({ name, d, seen }: { name: string; d: Dossier; seen: Se
         </section>
       )}
     </>
+  );
+}
+
+/** Ships of a naval class. Long lists stay compact: a table that scrolls sideways on small screens. */
+function ShipList({ e }: { e: LibraryEntry }) {
+  return (
+    <section className="border-t border-[var(--line)] bg-ink-1 py-[clamp(56px,8vw,112px)]" aria-labelledby="ships-h">
+      <div className="wrap">
+        <p className="mono text-steel">The class</p>
+        <h2 id="ships-h" className="display mt-3 text-[clamp(36px,4vw,64px)]">
+          {e.ships.length} ship{e.ships.length === 1 ? '' : 's'}
+        </h2>
+        <div className="mt-8 overflow-x-auto">
+          <table className="w-full min-w-[36rem] text-left text-[14px]">
+            <thead className="mono-sm text-steel">
+              <tr className="border-b border-[var(--line)]">
+                <th scope="col" className="py-2 pr-4 font-normal">Ship</th>
+                <th scope="col" className="py-2 pr-4 font-normal">Pennant</th>
+                <th scope="col" className="py-2 pr-4 font-normal">Commissioned</th>
+                <th scope="col" className="py-2 pr-4 font-normal">Status</th>
+                <th scope="col" className="py-2 font-normal">Note</th>
+              </tr>
+            </thead>
+            <tbody>
+              {e.ships.map((s) => (
+                <tr key={s.name + (s.pennant ?? '')} className="border-b border-[var(--line)]">
+                  <th scope="row" className="py-2 pr-4 font-normal text-paper">
+                    {s.name}
+                    {s.isLead && <span className="mono-sm ml-2 text-steel">lead ship</span>}
+                    {s.flight && <span className="mono-sm ml-2 text-steel">{s.flight}</span>}
+                  </th>
+                  <td className="mono-sm py-2 pr-4 text-sand">{s.pennant ?? '—'}</td>
+                  <td className="py-2 pr-4 text-sand">{s.commissioned ?? '—'}</td>
+                  <td className="py-2 pr-4 text-sand">{s.fate ? FATE_LABEL[s.fate] : '—'}</td>
+                  <td className="py-2 text-steel">{s.note ?? ''}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   );
 }

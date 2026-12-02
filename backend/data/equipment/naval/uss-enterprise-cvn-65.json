@@ -9,28 +9,181 @@
   "milestone": "Commissioned 25 Nov 1961",
   "image": "enterprise",
   "summary": "The world’s first nuclear-powered aircraft carrier.",
-  "significance": "Enterprise proved nuclear propulsion at carrier scale, using eight reactors — more than any other warship. She served for 51 years before inactivation in 2012.",
+  "significance": "Enterprise proved that nuclear power could drive a ship of carrier size. She served for 51 years, from her commissioning in 1961 to her inactivation in 2012.",
   "specs": [
     {
+      "label": "Displacement",
+      "value": "85,600 tons full load (1960s)",
+      "refs": [
+        1,
+        3
+      ],
+      "note": "Wikipedia gives 93,284 long tons full load later in her career"
+    },
+    {
       "label": "Length",
-      "value": "342 m"
+      "value": "335.6 m (1,101 ft)",
+      "refs": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: 1,088 ft as built, 1,123 ft after refits"
+    },
+    {
+      "label": "Beam",
+      "value": "40.5 m (133 ft); extreme width 76.8 m (252 ft)",
+      "refs": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: 132.8 ft waterline, 257.2 ft extreme"
+    },
+    {
+      "label": "Draught",
+      "value": "10.7 m (35 ft)",
+      "refs": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: 39 ft"
     },
     {
       "label": "Propulsion",
-      "value": "8 × A2W nuclear reactors"
+      "value": "Nuclear reactors and steam turbines, four shafts",
+      "refs": [
+        3
+      ]
     },
     {
-      "label": "Inactivated",
-      "value": "1 Dec 2012"
+      "label": "Speed",
+      "value": "30+ knots (56+ km/h)",
+      "refs": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: 33.6 knots"
+    },
+    {
+      "label": "Complement",
+      "value": "4,600 (1960s)",
+      "refs": [
+        1,
+        3
+      ],
+      "note": "Wikipedia: up to 5,828 including air wing"
+    },
+    {
+      "label": "Entered service",
+      "value": "25 Nov 1961",
+      "refs": [
+        0,
+        3
+      ]
     }
   ],
   "sources": [
     {
+      "label": "NHHC — Dictionary of American Naval Fighting Ships: Enterprise VIII (CVAN-65), 1961–1965",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-cvan-65-viii-1961-1965.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
+      "label": "NHHC — Dictionary of American Naval Fighting Ships: Enterprise VIII (CVAN-65), 1966–1970",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/e/enterprise-cvan-65-viii-1966-1970.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
+      "label": "US Navy fact file — Aircraft Carriers (CVN), last updated 27 Feb 2025",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169795/aircraft-carriers-cvn/",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — USS Enterprise (CVN-65)",
-      "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)"
+      "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(CVN-65)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "aircraft-carrier",
+  "status": "retired",
+  "enteredService": "25 Nov 1961",
+  "retired": "3 Feb 2017",
+  "builders": [
+    "Newport News Shipbuilding"
+  ],
+  "imageAlt": "USS Enterprise (CVN-65) under way in the Atlantic in 2004, seen from the side with aircraft on deck.",
+  "description": [
+    "USS Enterprise was the world’s first nuclear-powered aircraft carrier. Laid down at Newport News in 1958 and commissioned in November 1961, she exceeded expectations on her first trials: according to the Navy’s official history, her reactors produced so much power that she out-ran her destroyer escort.",
+    "She was the only ship of her class: five sister ships were planned but cancelled, and the Navy went on to build the Nimitz class instead. Enterprise served for just over half a century, including combat cruises off Vietnam in the second half of the 1960s.",
+    "She was inactivated in 2012 and formally decommissioned in 2017. Her role in the fleet passed to USS Gerald R. Ford, and her name to a new Ford-class carrier, CVN-80."
+  ],
+  "armamentTypes": [
+    "NATO Sea Sparrow launchers",
+    "Phalanx close-in weapon system (CIWS)",
+    "Rolling Airframe Missile (RAM) — later career"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "former",
+      "years": "1961–2017"
+    }
+  ],
+  "operatorsNote": "Operated only by the US Navy.",
+  "milestones": [
+    {
+      "date": "4 Feb 1958",
+      "text": "Laid down at Newport News, Virginia, as the world’s first nuclear-powered aircraft carrier."
+    },
+    {
+      "date": "24 Sep 1960",
+      "text": "Launched."
+    },
+    {
+      "date": "25 Nov 1961",
+      "text": "Commissioned."
+    },
+    {
+      "date": "1966",
+      "text": "Combat cruises off Vietnam continue through the late 1960s."
+    },
+    {
+      "date": "2012",
+      "text": "Inactivated after more than 50 years of service."
+    },
+    {
+      "date": "3 Feb 2017",
+      "text": "Formally decommissioned."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Enterprise",
+      "pennant": "CVN-65",
+      "fate": "decommissioned",
+      "commissioned": "25 Nov 1961",
+      "note": "Only ship of her class; five sisters were cancelled",
+      "lead": true
+    }
+  ],
+  "images": [
+    {
+      "key": "enterprise-1962",
+      "commons": "A-5As USS Enterprise CVAN-65 1962.jpg",
+      "alt": "Early jet aircraft parked on the flight deck of USS Enterprise in 1962.",
+      "matchNote": "Commons title identifies USS Enterprise (CVAN-65), 1962."
+    }
+  ],
+  "related": [
+    "nimitz-class",
+    "gerald-r-ford-class"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

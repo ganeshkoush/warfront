@@ -174,5 +174,14 @@
       "key": "rafale-landing",
       "alt": "An Indian Air Force Rafale landing."
     }
-  ]
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "316",
+      "asOf": "2026",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "Countries listed under “Current operators” by Wikipedia; some have aircraft still on order or in delivery."
 }

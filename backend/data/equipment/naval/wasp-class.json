@@ -12,29 +12,227 @@
   "significance": "Ships like the Wasp class resemble small aircraft carriers but are built around moving people and equipment ashore by air and sea — tiltrotors and helicopters above, landing craft below.",
   "specs": [
     {
-      "label": "Length",
-      "value": "257 m"
-    },
-    {
       "label": "Displacement",
-      "value": "c. 41,000 t"
+      "value": "41,006–42,442 t (40,358–41,772 tons) full load",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Varies by ship group; Wikipedia: 41,150 t full load"
     },
     {
-      "label": "Aviation",
-      "value": "MV-22, helicopters, AV-8B / F-35B"
+      "label": "Length",
+      "value": "253.2 m (844 ft)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 257 m"
+    },
+    {
+      "label": "Beam",
+      "value": "31.8 m (106 ft)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "LHD 1–7: two boilers, two geared steam turbines, two shafts, 70,000 bhp; LHD 8: two gas turbines, two shafts, 70,000 shp",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "20+ knots (37+ km/h)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 22 knots"
+    },
+    {
+      "label": "Complement",
+      "value": "Ship's company 1,070 (66 officers, 1,004 enlisted); Marine detachment 1,687 (+184 surge)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "A mix of helicopters, MV-22 Osprey tiltrotors and AV-8B Harrier or F-35B jets",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "29 Jul 1989 (USS Wasp)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "8 built; 7 in service",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
-      "label": "Wikipedia — Wasp-class amphibious assault ship",
-      "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship"
+      "label": "US Navy fact file — Amphibious Assault Ships (LHD/LHA(R)), last updated 21 Oct 2026",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169814/amphibious-assault-ships-lhdlhar/",
+      "read": "2 Dec 2026",
+      "kind": "official"
     },
     {
-      "label": "U.S. Navy — Fact Files",
-      "url": "https://www.navy.mil/Resources/Fact-Files/"
+      "label": "Wikipedia — Wasp-class amphibious assault ship",
+      "url": "https://en.wikipedia.org/wiki/Wasp-class_amphibious_assault_ship",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "amphibious",
+  "status": "in-service",
+  "enteredService": "29 Jul 1989",
+  "builders": [
+    "Ingalls Shipbuilding, Pascagoula, Mississippi"
+  ],
+  "imageAlt": "USS Wasp (LHD-1) with an MV-22 Osprey tiltrotor on her flight deck.",
+  "description": [
+    "The Wasp-class amphibious assault ships look like small aircraft carriers. They carry a US Marine Corps landing force of more than 1,600 troops and move them ashore two ways: by helicopter and tiltrotor from the flight deck, and by landing craft — including air-cushion craft — from a floodable well deck in the stern.",
+    "Their aircraft mix changes with the mission. It can include transport and attack helicopters, MV-22 Osprey tiltrotors and short take-off, vertical-landing jets — first the AV-8B Harrier and now the F-35B. The ships have taken part in combat operations, and in humanitarian relief such as the response to Hurricane Katrina.",
+    "Eight ships were built at Ingalls Shipbuilding between the late 1980s and 2009. The last, Makin Island, replaced steam boilers with gas turbines. One ship, Bonhomme Richard, was decommissioned in 2021. The America class, designed to carry F-35Bs and Ospreys, follows the Wasp class."
+  ],
+  "armamentTypes": [
+    "Rolling Airframe Missile (RAM) launchers",
+    "NATO Sea Sparrow launchers",
+    "Phalanx close-in weapon system (CIWS)",
+    "25 mm Mk 38 guns",
+    ".50 calibre machine guns"
+  ],
+  "sensors": [
+    "AN/SPS-48 3-D air search radar",
+    "AN/SPS-49 2-D air search radar",
+    "AN/SPS-67 surface search radar",
+    "AN/SPN-43 and AN/SPN-35 air traffic control radars"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Operated only by the US Navy, carrying US Marine Corps forces.",
+  "milestones": [
+    {
+      "date": "30 May 1985",
+      "text": "Keel of USS Wasp laid."
+    },
+    {
+      "date": "29 Jul 1989",
+      "text": "USS Wasp commissioned at Norfolk, Virginia."
+    },
+    {
+      "date": "24 Oct 2009",
+      "text": "Makin Island (LHD-8), the eighth and last ship, commissioned — the first US Navy amphibious assault ship with gas turbines instead of steam boilers."
+    },
+    {
+      "date": "15 Apr 2021",
+      "text": "Bonhomme Richard (LHD-6) decommissioned."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Wasp",
+      "pennant": "LHD-1",
+      "fate": "active",
+      "commissioned": "29 Jul 1989",
+      "homeportRegion": "US Atlantic coast",
+      "lead": true
+    },
+    {
+      "name": "USS Essex",
+      "pennant": "LHD-2",
+      "fate": "active",
+      "commissioned": "17 Oct 1992",
+      "homeportRegion": "US Pacific coast"
+    },
+    {
+      "name": "USS Kearsarge",
+      "pennant": "LHD-3",
+      "fate": "active",
+      "commissioned": "16 Oct 1993",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Boxer",
+      "pennant": "LHD-4",
+      "fate": "active",
+      "commissioned": "11 Feb 1995",
+      "homeportRegion": "US Pacific coast"
+    },
+    {
+      "name": "USS Bataan",
+      "pennant": "LHD-5",
+      "fate": "active",
+      "commissioned": "20 Sep 1997",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Bonhomme Richard",
+      "pennant": "LHD-6",
+      "fate": "decommissioned",
+      "commissioned": "15 Aug 1998",
+      "note": "Decommissioned 15 Apr 2021 and scrapped"
+    },
+    {
+      "name": "USS Iwo Jima",
+      "pennant": "LHD-7",
+      "fate": "active",
+      "commissioned": "30 Jun 2001",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Makin Island",
+      "pennant": "LHD-8",
+      "fate": "active",
+      "commissioned": "24 Oct 2009",
+      "homeportRegion": "US Pacific coast",
+      "note": "Gas-turbine propulsion"
+    }
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "8",
+      "asOf": "2009",
+      "ref": 1
+    }
+  ],
+  "images": [
+    {
+      "key": "wasp-f35b",
+      "commons": "F-35B Lightning landing on USS Wasp (LHD-1) 2013.JPG",
+      "alt": "An F-35B jet descending vertically to land on the flight deck of USS Wasp in 2013.",
+      "matchNote": "Commons title identifies USS Wasp (LHD-1) with an F-35B landing."
+    }
+  ],
+  "related": [
+    "mistral-class"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

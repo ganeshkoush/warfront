@@ -66,6 +66,8 @@ class Equipment(Base):
     sensors: Mapped[list | None] = mapped_column(JSON)              # public names only
     builders: Mapped[list | None] = mapped_column(JSON)
     treaty_context: Mapped[list | None] = mapped_column(JSON)       # treaty slugs → /treaties
+    # ── added in migration 0003 ──
+    operators_note: Mapped[str | None] = mapped_column(Text)        # how the operator list was compiled, its limits
 
     specs: Mapped[list["Spec"]] = relationship(back_populates="equipment", cascade="all, delete-orphan", order_by="Spec.position")
     sources: Mapped[list["Source"]] = relationship(back_populates="equipment", cascade="all, delete-orphan", order_by="Source.position")

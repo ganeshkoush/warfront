@@ -3004,5 +3004,166 @@
    "w": 1692,
    "h": 1040
   }
+ },
+ "burke-flight3": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/DDG-125_acceptance_trials.jpg/1920px-DDG-125_acceptance_trials.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/DDG-125_acceptance_trials.jpg/960px-DDG-125_acceptance_trials.jpg",
+  "w": 4788,
+  "h": 3192,
+  "credit": "United States Navy/Huntington Ingalls Industries",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:DDG-125_acceptance_trials.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/3a/DDG-125_acceptance_trials.jpg",
+  "title": "DDG-125 acceptance trials",
+  "date": "2023-05-18",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "burke-flight3.3fc493d2",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "ford-cvn79-trials": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/USS_John_F._Kennedy_%28CVN-79%29_during_her_first_sea_trials.jpg/1920px-USS_John_F._Kennedy_%28CVN-79%29_during_her_first_sea_trials.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/USS_John_F._Kennedy_%28CVN-79%29_during_her_first_sea_trials.jpg/960px-USS_John_F._Kennedy_%28CVN-79%29_during_her_first_sea_trials.jpg",
+  "w": 5850,
+  "h": 3101,
+  "credit": "United States Navy/Ricky Thompson/HII",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_John_F._Kennedy_(CVN-79)_during_her_first_sea_trials.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/a/a8/USS_John_F._Kennedy_%28CVN-79%29_during_her_first_sea_trials.jpg",
+  "title": "USS John F. Kennedy (CVN-79) during her first sea trials",
+  "date": "2026-02-04 11:00",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "ford-cvn79-trials.77e1c979",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1018
+  }
+ },
+ "nimitz-reagan": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/USS_Ronald_Reagan_is_underway_off_the_island_of_Iwo_To._%2821842614836%29.jpg/1920px-USS_Ronald_Reagan_is_underway_off_the_island_of_Iwo_To._%2821842614836%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/USS_Ronald_Reagan_is_underway_off_the_island_of_Iwo_To._%2821842614836%29.jpg/960px-USS_Ronald_Reagan_is_underway_off_the_island_of_Iwo_To._%2821842614836%29.jpg",
+  "w": 3000,
+  "h": 2002,
+  "credit": "Official U.S. Navy Page from United States of America",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Ronald_Reagan_is_underway_off_the_island_of_Iwo_To._(21842614836).jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/7/7c/USS_Ronald_Reagan_is_underway_off_the_island_of_Iwo_To._%2821842614836%29.jpg",
+  "title": "USS Ronald Reagan is underway off the island of Iwo To. (21842614836)",
+  "date": "Taken on 29 September 2015 08:43",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "nimitz-reagan.f8c035a8",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1281
+  }
+ },
+ "enterprise-1962": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A-5As_USS_Enterprise_CVAN-65_1962.jpg/1920px-A-5As_USS_Enterprise_CVAN-65_1962.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A-5As_USS_Enterprise_CVAN-65_1962.jpg/960px-A-5As_USS_Enterprise_CVAN-65_1962.jpg",
+  "w": 2134,
+  "h": 1672,
+  "credit": "U.S. Navy",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:A-5As_USS_Enterprise_CVAN-65_1962.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/0/09/A-5As_USS_Enterprise_CVAN-65_1962.jpg",
+  "title": "A-5As USS Enterprise CVAN-65 1962",
+  "date": "1962",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "enterprise-1962.2369683b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1504
+  }
+ },
+ "nautilus-1985": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/USS_Nautilus_%28SSN-571%29_being_towed_to_Groton_in_May_1985.jpeg/1920px-USS_Nautilus_%28SSN-571%29_being_towed_to_Groton_in_May_1985.jpeg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/USS_Nautilus_%28SSN-571%29_being_towed_to_Groton_in_May_1985.jpeg/960px-USS_Nautilus_%28SSN-571%29_being_towed_to_Groton_in_May_1985.jpeg",
+  "w": 3000,
+  "h": 2017,
+  "credit": "PHC John Kristoffersen, U.S. Navy",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:USS_Nautilus_(SSN-571)_being_towed_to_Groton_in_May_1985.jpeg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/6/6d/USS_Nautilus_%28SSN-571%29_being_towed_to_Groton_in_May_1985.jpeg",
+  "title": "USS Nautilus (SSN-571) being towed to Groton in May 1985",
+  "date": "1985-05-28",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "nautilus-1985.734d1235",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1291
+  }
+ },
+ "virginia-minnesota": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/PCU_Minnesota_conducts_sea_trials._%289018283272%29.jpg/1920px-PCU_Minnesota_conducts_sea_trials._%289018283272%29.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/PCU_Minnesota_conducts_sea_trials._%289018283272%29.jpg/960px-PCU_Minnesota_conducts_sea_trials._%289018283272%29.jpg",
+  "w": 3900,
+  "h": 2600,
+  "credit": "Official U.S. Navy Page from United States of America",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:PCU_Minnesota_conducts_sea_trials._(9018283272).jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/5/5b/PCU_Minnesota_conducts_sea_trials._%289018283272%29.jpg",
+  "title": "PCU Minnesota conducts sea trials. (9018283272)",
+  "date": "Taken on 11 June 2013 13:27",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "virginia-minnesota.693ea533",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "wasp-f35b": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/F-35B_Lightning_landing_on_USS_Wasp_%28LHD-1%29_2013.JPG/1920px-F-35B_Lightning_landing_on_USS_Wasp_%28LHD-1%29_2013.JPG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/F-35B_Lightning_landing_on_USS_Wasp_%28LHD-1%29_2013.JPG/960px-F-35B_Lightning_landing_on_USS_Wasp_%28LHD-1%29_2013.JPG",
+  "w": 4066,
+  "h": 2904,
+  "credit": "U.S. Navy photo by Mass Communication Specialist 3rd Class Markus Castaneda",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:F-35B_Lightning_landing_on_USS_Wasp_(LHD-1)_2013.JPG",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/d9/F-35B_Lightning_landing_on_USS_Wasp_%28LHD-1%29_2013.JPG",
+  "title": "F-35B Lightning landing on USS Wasp (LHD-1) 2013",
+  "date": "Taken on 12 August 2013",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "wasp-f35b.b11c7197",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1371
+  }
  }
 }

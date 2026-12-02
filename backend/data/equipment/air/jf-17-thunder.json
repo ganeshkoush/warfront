@@ -126,5 +126,14 @@
     "PAK",
     "CHN"
   ],
-  "images": []
+  "images": [],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "more than 200",
+      "asOf": "Jun 2026",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "Operators listed by Wikipedia. About 58% of each airframe is built in Pakistan and 42% in China."
 }

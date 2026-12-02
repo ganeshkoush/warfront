@@ -146,5 +146,14 @@
       "key": "tejas-trainer",
       "alt": "Two-seat Tejas trainer at the 62nd Republic Day parade, New Delhi."
     }
-  ]
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "84 (incl. 17 prototypes)",
+      "asOf": "2026",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "Only India operates the Tejas. Several export bids are listed by Wikipedia as potential or failed."
 }

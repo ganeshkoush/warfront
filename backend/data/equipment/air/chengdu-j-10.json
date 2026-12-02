@@ -110,5 +110,14 @@
   "origin": [
     "CHN"
   ],
-  "images": []
+  "images": [],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "600+",
+      "asOf": "2024",
+      "ref": 0
+    }
+  ],
+  "operatorsNote": "Operators listed by Wikipedia. Fleet sizes are external estimates and are not shown."
 }

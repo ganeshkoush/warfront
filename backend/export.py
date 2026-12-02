@@ -19,7 +19,11 @@ from app.database import SessionLocal
 from app.main import FULL, _countries, to_out
 from app.models import Equipment
 
-OUT = Path(__file__).parent.parent / "src" / "data" / "generated" / "library.json"
+GEN = Path(__file__).parent.parent / "src" / "data" / "generated"
+OUT = GEN / "library.json"            # everything — read on the server only (src/data/library.ts)
+INDEX = GEN / "library-index.json"    # core TechEntry fields only — safe to import into browser code (src/data/tech.ts)
+CORE = ("slug", "name", "domain", "category", "country", "manufacturer", "year", "milestone", "image", "summary",
+        "significance", "specs", "facts", "sources")
 
 
 def export() -> int:
@@ -27,7 +31,11 @@ def export() -> int:
         items = db.scalars(select(Equipment).options(*FULL).order_by(Equipment.domain, Equipment.year, Equipment.slug)).all()
         cs = _countries(db)
         data = [to_out(i, cs).model_dump(by_alias=True, exclude_none=True) for i in items]
-    OUT.write_text(json.dumps({"generated": date.today().isoformat(), "count": len(data), "items": data}, ensure_ascii=False) + "\n", encoding="utf-8")
+    today = date.today().isoformat()
+    OUT.write_text(json.dumps({"generated": today, "count": len(data), "items": data}, ensure_ascii=False) + "\n", encoding="utf-8")
+    slim = [{k: d[k] for k in CORE if k in d} | {"specs": [{k: s[k] for k in ("label", "value", "estimate") if k in s} for s in d["specs"]],
+                                                   "sources": [{"label": s["label"], "url": s["url"]} for s in d["sources"]]} for d in data]
+    INDEX.write_text(json.dumps({"generated": today, "count": len(slim), "items": slim}, ensure_ascii=False) + "\n", encoding="utf-8")
     return len(data)
 
 

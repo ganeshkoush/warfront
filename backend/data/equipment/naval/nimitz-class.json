@@ -12,33 +12,258 @@
   "significance": "For decades the Nimitz-class ships were the largest warships in the world. Nuclear propulsion gives them effectively unlimited range between refuellings, which take place roughly once in their service life.",
   "specs": [
     {
-      "label": "Ships",
-      "value": "10"
-    },
-    {
       "label": "Displacement",
-      "value": "c. 100,000 t (full load)"
+      "value": "c. 88,000–101,600 t full load",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "All Hands: about 97,000 tons (87,997 metric tons); Wikipedia: over 100,000 long tons"
     },
     {
       "label": "Length",
-      "value": "332.8 m"
+      "value": "332.9 m (1,092.2 ft)",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "40.84 m (134 ft) at the waterline; flight deck 76.8 m (252 ft)",
+      "refs": [
+        0,
+        2
+      ]
     },
     {
       "label": "Propulsion",
-      "value": "2 × A4W nuclear reactors"
+      "value": "Two nuclear reactors, four shafts",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "30+ knots (56+ km/h)",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "c. 5,500 including air wing and staff",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 5,000–5,200 including air wing"
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "75+",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: up to 90 aircraft and helicopters"
+    },
+    {
+      "label": "Entered service",
+      "value": "3 May 1975 (USS Nimitz)",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "10 (CVN-68 to CVN-77)",
+      "refs": [
+        0,
+        2
+      ]
     }
   ],
   "sources": [
     {
-      "label": "Wikipedia — Nimitz-class aircraft carrier",
-      "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+      "label": "All Hands Magazine (US Navy) — Gerald R. Ford (CVN 78): technical specifications, Nimitz and Ford classes",
+      "url": "https://allhands.navy.mil/Features/Ford/",
+      "read": "2 Dec 2026",
+      "kind": "official"
     },
     {
-      "label": "U.S. Navy — Fact Files",
-      "url": "https://www.navy.mil/Resources/Fact-Files/"
+      "label": "US Navy fact file — Aircraft Carriers (CVN), last updated 27 Feb 2025",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169795/aircraft-carriers-cvn/",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
+      "label": "Wikipedia — Nimitz-class aircraft carrier",
+      "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "aircraft-carrier",
+  "status": "in-service",
+  "enteredService": "3 May 1975",
+  "builders": [
+    "Huntington Ingalls Industries – Newport News Shipbuilding"
+  ],
+  "imageAlt": "USS Nimitz, a large grey aircraft carrier, moored in harbour with aircraft parked on her flight deck.",
+  "description": [
+    "The ten Nimitz-class carriers, commissioned between 1975 and 2009, have formed the core of the US carrier fleet for half a century. Each carries an air wing of 75 or more aircraft and helicopters and works as the centre of a carrier strike group.",
+    "The ships were designed to serve about 50 years, with one long refuelling and overhaul at mid-life. By early 2025 the first six ships had completed that overhaul at Newport News and a seventh was in it. Later ships were built in slightly different sub-classes as the design was updated.",
+    "The Nimitz class is being replaced one for one by the Gerald R. Ford class, starting with the oldest ship, USS Nimitz."
+  ],
+  "armamentTypes": [
+    "NATO Sea Sparrow / Evolved Sea Sparrow Missile",
+    "Rolling Airframe Missile (RAM)",
+    "Phalanx close-in weapon system (CIWS)"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Navy",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Built for and operated only by the US Navy.",
+  "variants": [
+    {
+      "name": "Nimitz sub-class",
+      "years": "1975–1982",
+      "note": "The first three ships, CVN-68 to CVN-70."
+    },
+    {
+      "name": "Theodore Roosevelt sub-class",
+      "years": "1986–1998",
+      "note": "CVN-71 to CVN-75, built to an updated design."
+    },
+    {
+      "name": "Ronald Reagan sub-class",
+      "years": "2003–2009",
+      "note": "The last two ships, CVN-76 and CVN-77, with further design changes."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "22 Jun 1968",
+      "text": "Keel of USS Nimitz laid at Newport News."
+    },
+    {
+      "date": "3 May 1975",
+      "text": "USS Nimitz commissioned."
+    },
+    {
+      "date": "10 Jan 2009",
+      "text": "USS George H. W. Bush, the tenth and last ship, commissioned."
+    },
+    {
+      "date": "Feb 2025",
+      "text": "Six ships (CVN-68 to CVN-73) had completed their mid-life refuelling overhaul; John C. Stennis was in hers."
+    }
+  ],
+  "ships": [
+    {
+      "name": "USS Nimitz",
+      "pennant": "CVN-68",
+      "fate": "active",
+      "commissioned": "3 May 1975",
+      "homeportRegion": "US Pacific coast",
+      "lead": true
+    },
+    {
+      "name": "USS Dwight D. Eisenhower",
+      "pennant": "CVN-69",
+      "fate": "active",
+      "commissioned": "18 Oct 1977",
+      "homeportRegion": "US Atlantic coast"
+    },
+    {
+      "name": "USS Carl Vinson",
+      "pennant": "CVN-70",
+      "fate": "active",
+      "commissioned": "13 Mar 1982",
+      "homeportRegion": "US Pacific coast"
+    },
+    {
+      "name": "USS Theodore Roosevelt",
+      "pennant": "CVN-71",
+      "fate": "active",
+      "commissioned": "25 Oct 1986",
+      "homeportRegion": "US Pacific coast"
+    },
+    {
+      "name": "USS Abraham Lincoln",
+      "pennant": "CVN-72",
+      "fate": "active",
+      "commissioned": "11 Nov 1989",
+      "homeportRegion": "US Pacific coast"
+    },
+    {
+      "name": "USS George Washington",
+      "pennant": "CVN-73",
+      "fate": "active",
+      "commissioned": "4 Jul 1992",
+      "homeportRegion": "Japan"
+    },
+    {
+      "name": "USS John C. Stennis",
+      "pennant": "CVN-74",
+      "fate": "active",
+      "commissioned": "9 Dec 1995",
+      "homeportRegion": "US Atlantic coast",
+      "note": "In refuelling and complex overhaul"
+    },
+    {
+      "name": "USS Harry S. Truman",
+      "pennant": "CVN-75",
+      "fate": "active",
+      "commissioned": "25 Jul 1998",
+      "homeportRegion": "US Atlantic coast",
+      "note": "In refuelling and complex overhaul from 2026"
+    },
+    {
+      "name": "USS Ronald Reagan",
+      "pennant": "CVN-76",
+      "fate": "active",
+      "commissioned": "12 Jul 2003",
+      "homeportRegion": "US Pacific coast"
+    },
+    {
+      "name": "USS George H. W. Bush",
+      "pennant": "CVN-77",
+      "fate": "active",
+      "commissioned": "10 Jan 2009",
+      "homeportRegion": "US Atlantic coast"
+    }
+  ],
+  "quantities": [
+    {
+      "kind": "number_built",
+      "value": "10",
+      "asOf": "2009",
+      "ref": 0
+    }
+  ],
+  "images": [
+    {
+      "key": "nimitz-reagan",
+      "commons": "USS Ronald Reagan is underway off the island of Iwo To. (21842614836).jpg",
+      "alt": "USS Ronald Reagan, a Nimitz-class carrier, under way at sea off a small island.",
+      "matchNote": "Commons title names USS Ronald Reagan (CVN-76), a Nimitz-class ship."
+    }
+  ],
+  "related": [
+    "gerald-r-ford-class",
+    "uss-enterprise-cvn-65"
+  ],
+  "lastVerified": "2 Dec 2026"
 }
