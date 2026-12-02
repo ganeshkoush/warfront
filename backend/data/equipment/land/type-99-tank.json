@@ -26,12 +26,56 @@
     {
       "label": "Road speed",
       "value": "76 km/h (99A)"
+    },
+    {
+      "label": "Width",
+      "value": "Hull: 3.7 m (12.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "Hull: 2.35 m (7.71 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "Road: 76 kph; (Type 99A) Off-road: 54 kph",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "~1,400",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "150HB liquid-cooled V12 twin-turbo diesel 33.9 litre",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2001",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Type 99 tank",
-      "url": "https://en.wikipedia.org/wiki/Type_99_tank"
+      "url": "https://en.wikipedia.org/wiki/Type_99_tank",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

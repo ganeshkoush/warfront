@@ -193,3 +193,7 @@ Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profi
 |---|---|---|---|
 | Country “What it operates” tab from operators[] | not started | | |
 | Search index, filters, Compare, Challenges, Glossary, sitemap | not started | | |
+
+## Bulk web fill (2 Dec 2026)
+
+At the user's request, the 93 entries not yet verified were filled from their Wikipedia infoboxes without cross-checking (`backend/batches/wiki_fetch.py` + `wiki_fill.py`): 576 spec figures added, existing figures kept, each new figure cites the entry's Wikipedia source (read 2 Dec 2026). Entries are not stamped `lastVerified`; pages say the figures have not been cross-checked. Armour/protection fields and missile ranges are never copied. Systems entries (concept pages) and TB2, F-16, JF-17, Kalvari class gained nothing (no usable infobox or already complete).

@@ -30,6 +30,76 @@
     {
       "label": "Entered service",
       "value": "15 Dec 2005"
+    },
+    {
+      "label": "Height",
+      "value": "5.08 m (16.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "78 m² (840 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "19,700 kg (43,431 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "38,000 kg (83,776 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "460 nmi (852 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "1,740 nmi (3,222 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "19,812 m (65,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "8,165 kg (18,000 lb) internally, or 11,793 kg (26,000 lb) with 2× 2,271 L (600 US gal) tanks",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9.0/−3.0",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Pratt & Whitney F119-PW-100 augmented turbofans, 116 kN (26,078 lbf) each; 156 kN (35,070 lbf) with afterburner",
+      "refs": [
+        0
+      ]
     }
   ],
   "facts": [
@@ -38,7 +108,9 @@
   "sources": [
     {
       "label": "Wikipedia — Lockheed Martin F-22 Raptor",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

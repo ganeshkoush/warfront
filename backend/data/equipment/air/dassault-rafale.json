@@ -58,12 +58,42 @@
     {
       "label": "Entered service",
       "value": "18 May 2001 (navy)"
+    },
+    {
+      "label": "Combat radius",
+      "value": "1,056 km (656 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,700 km (2,299 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "305 m/s (60,000 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "4,700 kg (10,362 lb) internal for single-seater (C); 4,400 kg (9,700 lb) for two-seater (B); With external tanks: 4,700 kg (10,362 lb) internal and 6,700 kg (14,771 lb) external; Maximum fuel:…",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Dassault Rafale",
-      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale"
+      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "status": "in-service",

@@ -30,12 +30,63 @@
     {
       "label": "Entered service",
       "value": "30 Jun 2016"
+    },
+    {
+      "label": "Height",
+      "value": "14.2 m (46.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "69,000 kg (152,119 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "141,400 kg (311,733 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "890 km/h (553 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "9,800 km (6,089 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "13,100 m (42,979 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × General Electric CF6-80C2K1F turbofan engines, 266 kN (59,740 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Kawasaki C-2",
-      "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2"
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_C-2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

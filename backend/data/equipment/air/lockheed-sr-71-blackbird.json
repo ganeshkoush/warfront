@@ -22,12 +22,98 @@
     {
       "label": "Entered service",
       "value": "Jan 1966"
+    },
+    {
+      "label": "Length",
+      "value": "32.6 m (107 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "16.8 m (55 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "5.49 m (18 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "167 m² (1,800 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "30,617 kg (67,500 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "78,018 kg (172,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "2,824 nmi (5,230 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "25,908 m (85,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "60 m/s (11,820 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "46,255 L (12,219 US gal) in 6 tank groups (9 tanks)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Pratt & Whitney J58 (JT11D-20J or JT11D-20K) afterburning turbojets, 111 kN (25,000 lbf) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Retired",
+      "value": "1989",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Lockheed SR-71 Blackbird",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+      "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

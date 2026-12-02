@@ -22,12 +22,70 @@
     {
       "label": "Configuration",
       "value": "STOBAR"
+    },
+    {
+      "label": "Beam",
+      "value": "62 m (203 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "8.4 m (27.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "4×General Electric LM2500 Gas Turbine (100 MW); 2 × Elecon COGAG Gearbox",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "8,000 nmi (14,816 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Elta EL/M-2248 MF-STAR AESA multifunction radar; Selex RAN-40L 3D L-Band Air Surveillance Radar",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "36 aircraft; Fixed-wing; Mikoyan MiG-29K carrier-based multirole fighter; Rafale M (on order); …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2022",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — INS Vikrant (2013)",
-      "url": "https://en.wikipedia.org/wiki/INS_Vikrant_(2013)"
+      "url": "https://en.wikipedia.org/wiki/INS_Vikrant_(2013)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

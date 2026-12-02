@@ -173,7 +173,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
                 Only publicly documented figures are shown. “—” or omission means no reliable public figure. Estimates are labelled.{' '}
                 {e.lastVerified
                   ? `Every figure checked against at least two sources (numbers in brackets), last verified ${e.lastVerified}.`
-                  : 'This entry has not yet been upgraded to the two-source standard.'}
+                  : 'Figures on this entry are taken from the public sources listed (mostly Wikipedia) and have not been cross-checked against a second source.'}
               </p>
             </div>
           </aside>

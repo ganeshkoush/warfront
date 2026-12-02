@@ -14,12 +14,35 @@
     {
       "label": "Configuration",
       "value": "8×8 wheeled, modular"
+    },
+    {
+      "label": "Crew",
+      "value": "See Boxer variants and mission modules",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "1,866 as of February (deliveries and confirmed orders for which quantities are given:See Operators)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2011",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Boxer (armoured fighting vehicle)",
-      "url": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)"
+      "url": "https://en.wikipedia.org/wiki/Boxer_(armoured_fighting_vehicle)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

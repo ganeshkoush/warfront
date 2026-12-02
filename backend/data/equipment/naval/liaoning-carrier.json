@@ -21,12 +21,70 @@
     {
       "label": "Launch method",
       "value": "Ski-jump"
+    },
+    {
+      "label": "Displacement",
+      "value": "43,000 tons, light; 54,500 tons, normal; 60,900 tons, full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "306 m (1,005 ft) o/a; 270 m (886 ft) w/l",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "74.4 m (244 ft) o/a; 35 m (115 ft) w/l",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "Steam TV12 turbines, 8 KVG-4 boilers, 4 shafts, 149,140 kW (200,000 hp); 4 × 37,285 kW (50,000 hp) turbines; 9 × 1,500 kW (2,011 hp) turbogenerators; 6 × 1,500 kW (2,011 hp) diesel generators; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "3,850 nmi (7,130 km) at 32 knots",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "45 days",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "1,960 crew; 626 air group; 40 flag staff",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Type 346 radar S-band AESA; Type 382 Radar 3-D search",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Chinese aircraft carrier Liaoning",
-      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning"
+      "url": "https://en.wikipedia.org/wiki/Chinese_aircraft_carrier_Liaoning",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -18,12 +18,84 @@
     {
       "label": "Propulsion",
       "value": "Diesel-electric + fuel-cell AIP"
+    },
+    {
+      "label": "Displacement",
+      "value": "1,524 t (1,680 short tons) surfaced; 1,830 t (2,017 short tons) submerged",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "6.8 m (22.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "6.4 m (21 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "Under diesel propulsion; Surfaced: 12 kn (22.2 km/h); Submerged: 20 kn (37 km/h); Under fuel-cells silent propulsion; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "8,000 nmi (14,816 km) at 8 kn (14.8 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "12 weeks overall; 3 weeks without snorkeling",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "Germany: 28; Italy: 9 officers, 15 sailors, 3 extra-crew possible",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Systems; Combat management system; Kongsberg MSI-90U (S181-186, S526-527); Kongsberg MSI-90U Mk2 (S528-529); …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Test depth",
+      "value": "250 m (820 ft); crush depth over 700 m (2,296 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "10 planned, 10 completed, 10 active",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Type 212 submarine",
-      "url": "https://en.wikipedia.org/wiki/Type_212_submarine"
+      "url": "https://en.wikipedia.org/wiki/Type_212_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

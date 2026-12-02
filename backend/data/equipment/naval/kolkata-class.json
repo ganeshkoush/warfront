@@ -22,12 +22,70 @@
     {
       "label": "Ships",
       "value": "3"
+    },
+    {
+      "label": "Displacement",
+      "value": "7,400 t (8,157 short tons) full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "17.4 m (57.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "6.5 m (21.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "Combined gas and gas system: 4 × Zorya-Mashproekt DT-59 reversible gas turbines producing 16.55MW each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "6,000 nmi (11,112 km) at 18 kn (33.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "300 (50 officers + 250 sailors)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Radar :-; IAI EL/M-2248 MF-STAR S-band AESA multi-function radar; Thales LW-08 D-band air search radar; Indra - TASL Lanza-N L-band air surveillance radar (INS Kolkata); …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "2 × Westland Sea King, Sikorsky SH-60 Seahawk or HAL Dhruv helicopters",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Kolkata-class destroyer",
-      "url": "https://en.wikipedia.org/wiki/Kolkata-class_destroyer"
+      "url": "https://en.wikipedia.org/wiki/Kolkata-class_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

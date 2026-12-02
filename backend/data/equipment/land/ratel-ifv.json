@@ -22,12 +22,63 @@
     {
       "label": "Road speed",
       "value": "105 km/h"
+    },
+    {
+      "label": "Weight",
+      "value": "18.5 t (20.4 short tons) (Ratel-20/Ratel-60); 19 t (20.9 short tons) (Ratel-90)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.5 m (8.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.39 m (7.84 ft) (Ratel-20); 3.11 m (10.2 ft) (Ratel-60); 2.91 m (9.55 ft) (Ratel-90)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "105 km/h (65.2 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "1,381",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Büssing D 3256 BTXF six-cylinder turbocharged diesel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1976",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Ratel IFV",
-      "url": "https://en.wikipedia.org/wiki/Ratel_IFV"
+      "url": "https://en.wikipedia.org/wiki/Ratel_IFV",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -22,12 +22,84 @@
     {
       "label": "Combat system",
       "value": "Aegis"
+    },
+    {
+      "label": "Displacement",
+      "value": "Batch I; 7,650 tons standard displacement; 10,000 tons full load; Batch II; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "21.4 m (70.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "6.25 m (20.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "4 × General Electric LM2500 COGAG; 2 × shafts; 74,570 kW (100,000 shp) produced power",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "5,500 nmi (10,186 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "30 days",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "300",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "AN/SPY-1D(V) multi-function radar; AN/SPG-62 fire control radar; DSQS-21BZ-M hull-mounted sonar; SQR-220K towed array sonar system; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "2 × Super Lynx or SH-60 Seahawk",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "6 planned, 4 completed, 4 active, 2 building",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Sejong the Great-class destroyer",
-      "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+      "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

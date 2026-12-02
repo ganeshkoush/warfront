@@ -22,12 +22,63 @@
     {
       "label": "Road speed",
       "value": "67 km/h"
+    },
+    {
+      "label": "Weight",
+      "value": "K9 & K9A1: 47 t (51.8 short tons), combat K9A2: 48.5 t (53.5 short tons), combat, with metal track",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.4 m (11.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.73 m (8.96 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "67 km/h (41.6 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "1,900 (2025)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "STX Engine/MTU Friedrichshafen MT881Ka-500 8-cylinder water-cooled diesel engine 735 kW (1,000 hp) @ 2,700 rpmSTX Engine SMV1000 8-cylinder water-cooled diesel engine 735 kW (1,000 hp) @ 2,700 rpm…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1999",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — K9 Thunder",
-      "url": "https://en.wikipedia.org/wiki/K9_Thunder"
+      "url": "https://en.wikipedia.org/wiki/K9_Thunder",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

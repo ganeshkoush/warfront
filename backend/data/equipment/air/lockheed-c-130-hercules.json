@@ -26,12 +26,77 @@
     {
       "label": "Entered service",
       "value": "Dec 1956"
+    },
+    {
+      "label": "Length",
+      "value": "29.6 m (97 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "11.6 m (38 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "162 m² (1,745 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "34,382 kg (75,800 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "70,307 kg (155,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,995 nmi (7,399 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "10,058 m (33,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "9.3 m/s (1,830 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × Allison T56-A-15 turboprop engines, 3,423 kW (4,590 shp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Lockheed C-130 Hercules",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+      "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

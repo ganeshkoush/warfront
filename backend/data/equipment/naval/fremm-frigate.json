@@ -23,12 +23,70 @@
     {
       "label": "Roles",
       "value": "Anti-submarine, air defence, general purpose"
+    },
+    {
+      "label": "Beam",
+      "value": "France: 20 m (65.6 ft); Italy: 19.7 m (64.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "France: 7.6 m (24.9 ft); Italy: 8.7 m (28.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "France: CODLOG; Italy: CODLAG; 1 × 32MW General Electric/Avio LM2500+G4 gas turbine; 2 × 2.5MW Jeumont Electric electric motors; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "France: In excess of 27 kn (50 km/h); Italy: In excess of 30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "France: 6,000 nmi (11,112 km) at 15 kn (27.8 km/h); Italy: 6,800 nmi (12,594 km) at 15 kn (27.8 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "France: 145; Italy: 199 GP version / 201 ASW version",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "France: Héraklès multi-purpose passive electronically scanned array radar; Hull-mounted Thales USM 4110 sonar; CAPTAS-4 towed system combining low-frequency active sonar and passive array; Italy:…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "France: 1 × NH90 and 1 × Schiebel Camcopter S-100 unmanned air system; Italy: 2 × SH90 or 1 × SH90 and 1 × AW101 (armed with MU 90 torpedoes or MBDA Marte Mk2/S missiles)",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — FREMM multipurpose frigate",
-      "url": "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate"
+      "url": "https://en.wikipedia.org/wiki/FREMM_multipurpose_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

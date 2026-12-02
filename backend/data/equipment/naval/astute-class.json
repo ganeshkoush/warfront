@@ -18,12 +18,84 @@
     {
       "label": "Propulsion",
       "value": "PWR2 nuclear reactor"
+    },
+    {
+      "label": "Displacement",
+      "value": "Surfaced: 7,000–7,400 t (7,716–8,157 short tons); Submerged: 7,400–7,800 t (8,157–8,598 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "11.3 m (37.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "10 m (32.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "30 kn (55.6 km/h), submerged",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "Unlimited",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "Unlimited in terms of propulsion, air and water, but otherwise typically 90 days, based on the amount of food carried and endurance of the crew",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "98 (capacity for 109)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Thales Sonar 2076; Atlas DESO 25 echosounder; 2 × Thales CM010 optronic masts; Raytheon Successor IFF",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Test depth",
+      "value": "Over 300 m (984 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "7 planned, 6 completed, 5 active, 1 building",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Astute-class submarine",
-      "url": "https://en.wikipedia.org/wiki/Astute-class_submarine"
+      "url": "https://en.wikipedia.org/wiki/Astute-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

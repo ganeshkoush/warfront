@@ -18,12 +18,42 @@
     {
       "label": "Main gun",
       "value": "120 mm L30 rifled"
+    },
+    {
+      "label": "Height",
+      "value": "2.49 m (8.17 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "about 447",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Perkins CV12-6A V12 diesel; 26.1 L (6.89 US gal)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1998",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Challenger 2",
-      "url": "https://en.wikipedia.org/wiki/Challenger_2"
+      "url": "https://en.wikipedia.org/wiki/Challenger_2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

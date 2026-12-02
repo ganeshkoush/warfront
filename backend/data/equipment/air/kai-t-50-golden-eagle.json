@@ -30,12 +30,77 @@
     {
       "label": "Entered service",
       "value": "22 Feb 2005"
+    },
+    {
+      "label": "Height",
+      "value": "4.82 m (15.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "23.7 m² (255 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "6,470 kg (14,264 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "10,722 kg (23,638 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "14,630 m (47,999 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "198 m/s (38,976 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "2,655 L (701 US gal) internal",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+8 −3",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × General Electric F404-GE-102 afterburning turbofan engine (built under license by Samsung Techwin), 53.1 kN (11,931 lbf) each; 78.7 kN (17,692 lbf) with afterburner",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — KAI T-50 Golden Eagle",
-      "url": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle"
+      "url": "https://en.wikipedia.org/wiki/KAI_T-50_Golden_Eagle",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -23,7 +23,9 @@
   "sources": [
     {
       "label": "Wikipedia — Aegis Combat System",
-      "url": "https://en.wikipedia.org/wiki/Aegis_Combat_System"
+      "url": "https://en.wikipedia.org/wiki/Aegis_Combat_System",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "Wikipedia — AN/SPY-1",

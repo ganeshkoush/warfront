@@ -23,12 +23,70 @@
       "label": "Displacement",
       "value": "c. 13,000 t (full load)",
       "estimate": true
+    },
+    {
+      "label": "Beam",
+      "value": "20 m (65.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "6.6 m (21.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "COGAG; 4 × QC-280 gas turbines (28 MW each); Total: 112 MW",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "5,000 nmi (9,260 km) at 12 kn (22.2 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "300+",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Type 346B Dragon Eye (C/S-band) multifunctional radar; X-band multifunctional radar; Navigational radar; Optronic system; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "2 medium-lift helicopters; Harbin Z-9; Changhe Z-18; Harbin Z-20",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "16 planned, 10 active, 4 building",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Type 055 destroyer",
-      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer"
+      "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -30,12 +30,70 @@
     {
       "label": "Entered service",
       "value": "3 Oct 2022"
+    },
+    {
+      "label": "Wingspan",
+      "value": "4.6 m (15.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "4.7 m (15.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "2,250 kg (4,960 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "6,500 m (21,325 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "12 m/s (2,362 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "1800 kg (1440 Liters)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "3 hours 10 minutes",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × HAL/Turbomeca Shakti-1H1 turboshaft, 1,032 kW (1,384 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — HAL Prachand",
-      "url": "https://en.wikipedia.org/wiki/HAL_Prachand"
+      "url": "https://en.wikipedia.org/wiki/HAL_Prachand",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

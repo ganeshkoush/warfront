@@ -26,12 +26,56 @@
     {
       "label": "Road speed",
       "value": "65 km/h"
+    },
+    {
+      "label": "Width",
+      "value": "3.9 m (12.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.6 m (8.53 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "On road: 65 km/h (40.4 mph); Off road: 45 km/h (28 mph) (T1)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "7 (2 prototypes)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "T1: HD Hyundai Infracore DV27K 4-long stroke, 12-cylinder water-cooled diesel, dry weight: 2550 kg; 1,500 hp (1,110 kW); T2: BMC Power BATU V12 4-short stroke, 12-cylinder water-cooled diesel;…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2025",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Altay (tank)",
-      "url": "https://en.wikipedia.org/wiki/Altay_(tank)"
+      "url": "https://en.wikipedia.org/wiki/Altay_(tank)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

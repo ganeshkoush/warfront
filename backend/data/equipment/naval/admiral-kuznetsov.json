@@ -22,12 +22,70 @@
     {
       "label": "Launch method",
       "value": "Ski-jump"
+    },
+    {
+      "label": "Displacement",
+      "value": "43,000 t (47,399 short tons), light; 55,000 t (60,627 short tons), standard; 58,600 t (64,595 short tons), max",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "72 m (236 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "11 m (36.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "Steam turbines 59,656 kW (80,000 shp); 149,140 kW (200,000 shp)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "8,500 nmi (15,742 km) at 18 kn (33.3 km/h); 3,800 nmi (7,038 km) at 29 kn (53.7 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "1,500",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "30–50; 18–32 × fixed-wing aircraft; 18–24 × helicopters",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "3 completed, 2 active",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Admiral Kuznetsov-class aircraft carrier",
-      "url": "https://en.wikipedia.org/wiki/Admiral_Kuznetsov-class_aircraft_carrier"
+      "url": "https://en.wikipedia.org/wiki/Admiral_Kuznetsov-class_aircraft_carrier",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "Wikipedia — Russian aircraft carrier Admiral Kuznetsov",

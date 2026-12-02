@@ -22,7 +22,9 @@
   "sources": [
     {
       "label": "Wikipedia — Sputnik 1",
-      "url": "https://en.wikipedia.org/wiki/Sputnik_1"
+      "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

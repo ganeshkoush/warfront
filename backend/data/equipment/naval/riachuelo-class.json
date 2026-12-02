@@ -22,12 +22,70 @@
     {
       "label": "Programme",
       "value": "PROSUB"
+    },
+    {
+      "label": "Displacement",
+      "value": "Diesel-electric: 1,900 t (2,094 short tons); Nuclear: 6,000 t (6,614 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "Diesel-electric: 70.6 m (232 ft); Nuclear: 100 m (328 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "Diesel-electric: 6.2 m (20.3 ft); Nuclear: 9.8 m (32.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "Diesel-electric: 21 kn (38.9 km/h); Nuclear: 25 kn (46.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "Diesel-electric: 32; Nuclear: 100",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Naval Group SUBTICS combat management system; Thales TSM 2233 Eledone hull and flank array passive sonar; Thales Safare/S-Cube hull active sonar; Safran Series 20 target identification and…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Test depth",
+      "value": "400 m (1,312 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "4 completed, 3 active, 1 building",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Riachuelo-class submarine",
-      "url": "https://en.wikipedia.org/wiki/Riachuelo-class_submarine"
+      "url": "https://en.wikipedia.org/wiki/Riachuelo-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

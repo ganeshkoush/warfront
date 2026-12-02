@@ -26,12 +26,63 @@
     {
       "label": "Entered service",
       "value": "Mar 2002"
+    },
+    {
+      "label": "Height",
+      "value": "4.98 m (16.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "6,096 m (20,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "10.3 m/s (2,033 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "1,055 kg (2,326 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "3 hours and 42 minutes for Mk III",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "3.5",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Turbomeca TM 333-2B2 turboshaft, 807 kW (1,082 shp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — HAL Dhruv",
-      "url": "https://en.wikipedia.org/wiki/HAL_Dhruv"
+      "url": "https://en.wikipedia.org/wiki/HAL_Dhruv",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

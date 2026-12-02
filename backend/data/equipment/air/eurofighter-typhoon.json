@@ -30,12 +30,98 @@
     {
       "label": "Entered service",
       "value": "4 Aug 2003"
+    },
+    {
+      "label": "Height",
+      "value": "5.28 m (17.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "51.2 m² (551 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "11,000 kg (24,251 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "23,500 kg (51,809 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "1,389 km (863 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,790 km (2,355 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "16,764 m (55,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "315 m/s (62,008 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "Internal 4,500 kg (9,921 lb) (approx), including external stores 7,600 kg (16,755 lb).",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "3 hours combat air patrol (air defence) at 185 km (115 mi); 10 minutes air-defence loiter at 1,389 km (863 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9 / -3",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Eurojet EJ200 afterburning turbofan engines, 60.1 kN (13,500 lbf) each; 89.9 kN (20,200 lbf) with afterburner",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Eurofighter Typhoon",
-      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon"
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

@@ -18,12 +18,56 @@
     {
       "label": "Main gun",
       "value": "120 mm 55-calibre smoothbore"
+    },
+    {
+      "label": "Weight",
+      "value": "Curb weight: 55 t (60.6 short tons); Combat weight: 56 t (61.7 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "Overall: 10.8 m (35.4 ft); Chassis: 7.5 m (24.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.6 m (11.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "Highest: 2.4 m (7.87 ft); Lowest: 2 m (6.56 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "Paved road: 70 km/h (43.5 mph); Cross country: 50 km/h (31.1 mph); Acceleration from 0–32 km/h (0–19.9 mph) in 7.47 seconds (MT883 Ka-501) or 8.77 seconds (DV27K)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2014",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — K2 Black Panther",
-      "url": "https://en.wikipedia.org/wiki/K2_Black_Panther"
+      "url": "https://en.wikipedia.org/wiki/K2_Black_Panther",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -58,12 +58,35 @@
     {
       "label": "Entered service",
       "value": "27 Sep 2002"
+    },
+    {
+      "label": "Ferry range",
+      "value": "8,000 km (4,971 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "300 m/s (59,055 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "9640 kg",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Sukhoi Su-30MKI",
-      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI"
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-30MKI",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "status": "in-service",

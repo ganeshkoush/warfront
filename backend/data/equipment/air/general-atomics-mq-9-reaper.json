@@ -26,12 +26,77 @@
     {
       "label": "Entered service",
       "value": "1 May 2007"
+    },
+    {
+      "label": "Height",
+      "value": "3.81 m (12.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "2,223 kg (4,901 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "4,760 kg (10,494 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "313 km/h (194 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,420 m (50,591 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "482 km/h (300 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "4,000 lb (1,800 kg); Payload: 1,724 kg (3,800 lb); Internal: 363 kg (800 lb); External: 1,361 kg (3,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "27 hr",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × Honeywell TPE331-10 turboprop, 671 kW (900 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — General Atomics MQ-9 Reaper",
-      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper"
+      "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

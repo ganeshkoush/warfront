@@ -26,12 +26,56 @@
     {
       "label": "Road speed",
       "value": "71 km/h"
+    },
+    {
+      "label": "Width",
+      "value": "3.60 m",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.53 m",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "71 km/h (44.1 mph) on the road; 55 km/h (34.2 mph) off-road",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "≈862",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "V8X SACM (Wärtsilä) 8-cylinder diesel engine",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1992",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Leclerc tank",
-      "url": "https://en.wikipedia.org/wiki/Leclerc_tank"
+      "url": "https://en.wikipedia.org/wiki/Leclerc_tank",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

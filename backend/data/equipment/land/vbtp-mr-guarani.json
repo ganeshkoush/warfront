@@ -26,12 +26,49 @@
     {
       "label": "Road speed",
       "value": "110 km/h"
+    },
+    {
+      "label": "Width",
+      "value": "2.7 m (8.86 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.34 m (7.68 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "110 km/h (68.4 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Iveco Cursor 9 diesel engine",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2014",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — VBTP-MR Guarani",
-      "url": "https://en.wikipedia.org/wiki/VBTP-MR_Guarani"
+      "url": "https://en.wikipedia.org/wiki/VBTP-MR_Guarani",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

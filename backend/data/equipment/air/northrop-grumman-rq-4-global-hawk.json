@@ -22,12 +22,84 @@
     {
       "label": "Wingspan (RQ-4B)",
       "value": "39.9 m"
+    },
+    {
+      "label": "Length",
+      "value": "14.5 m (47.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "39.9 m (131 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "4.66 m (15.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "6,781 kg (14,950 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "570 km/h (354 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "18,288 m (60,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "629 km/h (391 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "34+ hours",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × Rolls-Royce F137-RR-100 turbofan engine, 33.8 kN (7,600 lbf) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "2001",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Northrop Grumman RQ-4 Global Hawk",
-      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk"
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_RQ-4_Global_Hawk",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

@@ -30,12 +30,98 @@
     {
       "label": "Entered service",
       "value": "2003"
+    },
+    {
+      "label": "Height",
+      "value": "3.97 m (13 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "19.4 m² (209 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "3,200 kg (7,055 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "520 km/h (323 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "550 km (342 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "2,855 km (1,774 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "10,668 m (35,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "16.4 m/s (3,228 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "590 km/h (367 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "8 hours 24 minutes",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+7 /−3.5",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × Pratt & Whitney Canada PT6A-68C turboprop engine, 1,196 kW (1,604 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Embraer EMB 314 Super Tucano",
-      "url": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano"
+      "url": "https://en.wikipedia.org/wiki/Embraer_EMB_314_Super_Tucano",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

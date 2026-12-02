@@ -30,12 +30,77 @@
     {
       "label": "Entered service",
       "value": "2013"
+    },
+    {
+      "label": "Height",
+      "value": "14.7 m (48.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "225 m² (2,423 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "78,600 kg (173,283 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "141,000 kg (310,851 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "781 km/h (485 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "8,700 km (5,406 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "12,200 m (40,026 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "50,500 kg (111,300 lb) internal fuel",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × Europrop TP400-D6 turboprop, 8,200 kW (10,996 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Airbus A400M Atlas",
-      "url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas"
+      "url": "https://en.wikipedia.org/wiki/Airbus_A400M_Atlas",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

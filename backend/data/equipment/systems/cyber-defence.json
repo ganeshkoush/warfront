@@ -21,7 +21,9 @@
   "sources": [
     {
       "label": "Wikipedia — Stuxnet",
-      "url": "https://en.wikipedia.org/wiki/Stuxnet"
+      "url": "https://en.wikipedia.org/wiki/Stuxnet",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "Wikipedia — United States Cyber Command",

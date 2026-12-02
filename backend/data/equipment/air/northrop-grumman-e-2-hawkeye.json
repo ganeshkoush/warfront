@@ -18,12 +18,91 @@
     {
       "label": "Current variant",
       "value": "E-2D Advanced Hawkeye"
+    },
+    {
+      "label": "Length",
+      "value": "17.4 m (57 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "24.4 m (80 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "5.49 m (18 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "65 m² (700 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "18,234 kg (40,200 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "26,082 kg (57,500 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "1,462 nmi (2,708 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "10,577 m (34,700 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "6 hours (8 hours land-based)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Allison/Rolls-Royce T56-A-427 (E-2C), T56-A-427A (E-2D) turboprop, 3,803 kW (5,100 shp) each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1964",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Northrop Grumman E-2 Hawkeye",
-      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye"
+      "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-2_Hawkeye",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Navy — Fact Files",

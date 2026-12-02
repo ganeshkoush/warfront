@@ -26,12 +26,70 @@
     {
       "label": "Entered service",
       "value": "1 Apr 2011"
+    },
+    {
+      "label": "Height",
+      "value": "5.19 m (17 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "5,730 kg (12,632 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "278 km/h (173 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "720 km (447 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "6,100 m (20,013 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "13.3 m/s (2,618 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "1,854 L (490 US gal)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Turbomeca Makila 1K2 turboshaft engines, 1,420 kW (1,904 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Denel Rooivalk",
-      "url": "https://en.wikipedia.org/wiki/Denel_Rooivalk"
+      "url": "https://en.wikipedia.org/wiki/Denel_Rooivalk",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

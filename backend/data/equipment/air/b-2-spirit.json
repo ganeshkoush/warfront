@@ -26,12 +26,77 @@
     {
       "label": "Entered service",
       "value": "1 Jan 1997"
+    },
+    {
+      "label": "Height",
+      "value": "5.18 m (17 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "478 m² (5,145 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "71,700 kg (158,071 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "170,600 kg (376,108 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "900 km/h (559 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,200 m (49,869 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "1,010 km/h (628 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "167,000 pounds (75,750 kg)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × General Electric F118-GE-100 non-afterburning turbofans, 77 kN (17,310 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Northrop B-2 Spirit",
-      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit"
+      "url": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

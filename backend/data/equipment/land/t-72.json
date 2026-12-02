@@ -23,12 +23,63 @@
     {
       "label": "Road speed",
       "value": "60 km/h"
+    },
+    {
+      "label": "Weight",
+      "value": "41 t (45.2 short tons) (T-72 Ural); 41.5 t (45.7 short tons) (T-72A); 44.5 t (49.1 short tons) (T-72B)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "9.73 m (31.9 ft) gun forward; 6.67 to 6.86 m hull",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.40 to 3.59 m",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.23 m (7.32 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "60 km/h (37.3 mph); 4 km/h (2.49 mph) (reverse)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "V12 diesel; V-46-4 (T-72 Ural), V-46-6 (T-72A), V-84-1 (T-72B), V-92S2F (T-72B3 & T-72B3M)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1973",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — T-72",
-      "url": "https://en.wikipedia.org/wiki/T-72"
+      "url": "https://en.wikipedia.org/wiki/T-72",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

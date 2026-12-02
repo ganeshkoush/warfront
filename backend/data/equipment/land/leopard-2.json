@@ -22,12 +22,63 @@
     {
       "label": "Engine",
       "value": "MTU diesel, 1,500 PS"
+    },
+    {
+      "label": "Weight",
+      "value": "2A4: 55.2 t (60.8 short tons); 2A5: 59.5 t (65.6 short tons); 2A6: 62.3 t (68.7 short tons); 2A7V: 66.5 t (73.3 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "2A4: 9.97 m (32.7 ft) (gun forward); 2A6: 11 m (36 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2A4: 3.7 m (12.1 ft); 2A6: 3.75 m (12.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2A4: 2.8 m (9.19 ft); 2A6: 3 m (9.84 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "70 kph",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "3,600",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1979",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Leopard 2",
-      "url": "https://en.wikipedia.org/wiki/Leopard_2"
+      "url": "https://en.wikipedia.org/wiki/Leopard_2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

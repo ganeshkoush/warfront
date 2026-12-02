@@ -22,12 +22,70 @@
     {
       "label": "Ships",
       "value": "3"
+    },
+    {
+      "label": "Displacement",
+      "value": "7,000 tonne (7,716 short tons) full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "18.6 m (61 ft) maximum",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "5.17 m (17 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "Combined diesel or gas (CODOG) arrangement; 2 × General Electric Marine model 7LM2500-SA-MLG38 gas turbines, 17,500 kW (23,468 hp) each; 2 × Caterpillar Bravo 16 V Bravo diesel engines, 5,650 kW…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "Over 5,000 nmi (9,260 km) at 18 kn (33.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "186 + 16 aircrew; Accommodation for 234",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Aegis combat system; Lockheed Martin AN/SPY-1D(V) S-band radar; Northrop Grumman AN/SPQ-9B X-band pulse Doppler horizon search radar; Raytheon Mark 99 fire-control system with two AN/SPG-62…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 × MH-60R Seahawk",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Hobart-class destroyer",
-      "url": "https://en.wikipedia.org/wiki/Hobart-class_destroyer"
+      "url": "https://en.wikipedia.org/wiki/Hobart-class_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -31,7 +31,9 @@
     },
     {
       "label": "Wikipedia — Global Positioning System",
-      "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+      "url": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -58,12 +58,35 @@
     {
       "label": "Entered service",
       "value": "9 Jun 1996"
+    },
+    {
+      "label": "Combat radius",
+      "value": "800 km (497 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,200 km (1,988 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "3,000 L (793 US gal) (2340 kg) (internal); 3,500 L (925 US gal) (2730 kg) (external)",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Saab JAS 39 Gripen",
-      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen"
+      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "status": "in-service",

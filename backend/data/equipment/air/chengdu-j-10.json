@@ -47,12 +47,42 @@
     {
       "label": "Entered service",
       "value": "2004"
+    },
+    {
+      "label": "Combat radius",
+      "value": "1,240 km (771 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "2,950 km (1,833 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "300 m/s (59,055 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "4000 L (3120 kg, 6,878 lbs, 1,056 US gallons, 879 imp gallons) external with 3 drop tanks (2 × 1600L (422 US gallons, 352 imp gallons) + 1 × 800L (211 US gallons, 176 imp gallons)",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Chengdu J-10",
-      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10"
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "status": "in-service",

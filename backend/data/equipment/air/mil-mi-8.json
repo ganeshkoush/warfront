@@ -30,12 +30,63 @@
     {
       "label": "Entered service",
       "value": "1967"
+    },
+    {
+      "label": "Height",
+      "value": "5.5 m (18 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "7,100 kg (15,653 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "240 km/h (149 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "960 km (597 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "5,000 m (16,404 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "3,700 L (977 US gal)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Klimov TV3-117MT turboshaft engines, 1,454 kW (1,950 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Mil Mi-8",
-      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

@@ -26,12 +26,49 @@
     {
       "label": "Road speed",
       "value": "c. 70 km/h"
+    },
+    {
+      "label": "Width",
+      "value": "MK1: 3.85 m (12.6 ft); MK1A: 3.95 m (13 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "MK1: 2.32 m (7.61 ft); MK1A: ~2.8 m (9.19 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "MK1: ~70 km/h (43.5 mph); 40 km/h (24.9 mph) cross country",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "141 (as of 2021)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "MK1: MTU MB 838 Ka-501 V10; 1,400 hp (1,030 kW) liquid-cooled turbocharged diesel engine; MK1A: DATRAN; 1,500 hp (1,118 kW) V12 engine",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Arjun (tank)",
-      "url": "https://en.wikipedia.org/wiki/Arjun_(tank)"
+      "url": "https://en.wikipedia.org/wiki/Arjun_(tank)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

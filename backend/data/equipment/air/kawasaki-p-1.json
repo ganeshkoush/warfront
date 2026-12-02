@@ -30,12 +30,56 @@
     {
       "label": "Entered service",
       "value": "2013"
+    },
+    {
+      "label": "Height",
+      "value": "12.1 m (39.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "79,700 kg (175,708 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "833 km/h (518 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "2,500 km (1,553 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "13,520 m (44,357 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × IHI F7-10 turbofan engines, 60 kN (13,489 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Kawasaki P-1",
-      "url": "https://en.wikipedia.org/wiki/Kawasaki_P-1"
+      "url": "https://en.wikipedia.org/wiki/Kawasaki_P-1",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

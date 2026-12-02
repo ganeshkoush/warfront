@@ -22,12 +22,77 @@
     {
       "label": "Primary role",
       "value": "Area air defence"
+    },
+    {
+      "label": "Displacement",
+      "value": "7,350 to 8,500 t (9,370 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "21.2 m (69.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "7.4 m (24.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "2 shafts integrated electric propulsion with; 2 × GE Power Conversion Advanced Induction Motors and VDM25000 Drives, 20 MW each",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "In excess of 30 kn (55.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "In excess of 7,000 nmi (12,964 km) at 18 kn (33.3 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "191 (accommodation for up to 285)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "SAMPSON multi-function air tracking radar (Type 1045); S1850M 3-D air surveillance radar (Type 1046); Raytheon Integrated Bridge and Navigation System; 2 × Raytheon AHRS INS (MINS 2); …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "1 or 2 × Wildcat HMA2, armed with; 4 × Sea Venom anti-ship missiles (initial operating capability from October 2025; full operating capability projected from 2026), or; 2 × Sting Ray…",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Type 45 destroyer",
-      "url": "https://en.wikipedia.org/wiki/Type_45_destroyer"
+      "url": "https://en.wikipedia.org/wiki/Type_45_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

@@ -17,12 +17,70 @@
     {
       "label": "Amphibious",
       "value": "Yes"
+    },
+    {
+      "label": "Weight",
+      "value": "13.2 t (14.6 short tons)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.74 m (22.1 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "2.94 m (9.65 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.07 m (6.78 ft); 1.88 m (6.17 ft) to turret top",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "65 km/h (40.4 mph) road; 45 km/h (28 mph) off-road; 7–8 km/h (4.35–4.97 mph) water",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "More than 20,000 of all variants (Soviet Union); More than 3,000 of all variants (PRC); 18,000 (Czechoslovakia); ≈800 (India)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "UTD-20 V6 diesel engine",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1966",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — BMP-1",
-      "url": "https://en.wikipedia.org/wiki/BMP-1"
+      "url": "https://en.wikipedia.org/wiki/BMP-1",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

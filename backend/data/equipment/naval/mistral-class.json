@@ -18,12 +18,77 @@
     {
       "label": "Displacement",
       "value": "c. 21,000 t (full load)"
+    },
+    {
+      "label": "Beam",
+      "value": "32 m (105 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "6.3 m (20.7 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "2 Rolls-Royce Mermaid azimuth thrusters (2 × 7 MW), 2 five-bladed propellers",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed",
+      "value": "18.8 kn (34.8 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "10,800 km (6,711 mi) at 18 kn (33.3 km/h); 19,800 km (12,303 mi) at 15 kn (27.8 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "20 officers, 80 petty officers, 60 quarter-masters",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "DRBN-38A Decca Bridgemaster E250 navigation radar; MRR3D-NG air/surface sentry radar; 2 optronic fire control systems",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "2 uncrewed helicopters Schiebel Camcopter S-100; 16 heavy or 35 light helicopters",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "5 planned, 5 completed, 5 active",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Mistral-class landing helicopter dock",
-      "url": "https://en.wikipedia.org/wiki/Mistral-class_landing_helicopter_dock"
+      "url": "https://en.wikipedia.org/wiki/Mistral-class_landing_helicopter_dock",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

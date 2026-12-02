@@ -58,12 +58,28 @@
     {
       "label": "Entered service",
       "value": "17 Jan 2015"
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,000 km (1,864 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "2,458 kg (5,419 lb)3,060 L (808 US gal) internal; 2 × 1,200 L (317 US gal), 800 L (211 US gal) drop tank inboard, 725 L (192 US gal) drop tank under fuselage",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — HAL Tejas",
-      "url": "https://en.wikipedia.org/wiki/HAL_Tejas"
+      "url": "https://en.wikipedia.org/wiki/HAL_Tejas",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "status": "in-service",

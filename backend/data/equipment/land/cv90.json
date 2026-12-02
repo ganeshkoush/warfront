@@ -18,12 +18,63 @@
     {
       "label": "Designed for",
       "value": "Sub-Arctic conditions"
+    },
+    {
+      "label": "Weight",
+      "value": "23–38 tonnes (Mk 0 to Mk IV)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "6.8 m (22.3 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.2 m (10.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.8 m (9.19 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "70 km/h (43.5 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "1,400",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1994",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — CV90",
-      "url": "https://en.wikipedia.org/wiki/CV90"
+      "url": "https://en.wikipedia.org/wiki/CV90",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

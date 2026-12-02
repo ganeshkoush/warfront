@@ -30,12 +30,63 @@
     {
       "label": "Entered service",
       "value": "30 Mar 2007"
+    },
+    {
+      "label": "Height",
+      "value": "9.8 m (32.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "136 m² (1,462 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "25,630 kg (56,504 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "47,700 kg (105,160 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "480 km/h (298 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "7,195 m (23,606 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × Rolls-Royce AE 2100J turboprop, 3,424 kW (4,592 hp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — ShinMaywa US-2",
-      "url": "https://en.wikipedia.org/wiki/ShinMaywa_US-2"
+      "url": "https://en.wikipedia.org/wiki/ShinMaywa_US-2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

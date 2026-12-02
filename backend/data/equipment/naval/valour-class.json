@@ -22,12 +22,77 @@
     {
       "label": "Ships",
       "value": "4"
+    },
+    {
+      "label": "Displacement",
+      "value": "3,700 tons",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "16.3 m (53.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "5.95 m (19.5 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "CODAG WARP; 2 MTU 16V 1163 TB93 diesel engines, 5,920 kW (7,939 hp) each, 2 shafts for cruise; 1 General Electric LM2500, 20,000 kW (26,820 hp); 1 waterjet",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "8,000 nmi (14,816 km) at 16 kn (29.6 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "28 days",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "152 (incl aircrew)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "Combat management systems: Thales TAVITAC; Surveillance radar: Thales Naval France MRR-3D NG G-band multi-role radar; Optical radar tracker: 2 Reutech RTS 6400 monopulse X band (I/J bands)…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "2 SuperLynx 300, 1 Atlas Oryx, 2 AgustaWestland AW109, 1 Denel Rooivalk or various UAVs (Planned)",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Valour-class frigate",
-      "url": "https://en.wikipedia.org/wiki/Valour-class_frigate"
+      "url": "https://en.wikipedia.org/wiki/Valour-class_frigate",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

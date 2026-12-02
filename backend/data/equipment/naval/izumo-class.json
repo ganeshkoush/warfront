@@ -22,12 +22,63 @@
     {
       "label": "Ships",
       "value": "Izumo, Kaga"
+    },
+    {
+      "label": "Displacement",
+      "value": "19,500 tons standard; 26,000 tons full load",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "38 m (125 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "7.5 m (24.6 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Propulsion",
+      "value": "COGAG, two shafts; 4 × GE/IHI LM2500IEC gas turbine",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "520 including flag staff",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Sensors",
+      "value": "ATECS (advanced technology command system); OYQ-12 combat direction system; OPS-50 AESA radar; OPS-28 surface-search radar; …",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Aircraft carried",
+      "value": "7 ASW helicopters and 2 SAR helicopters; 12 or more F-35B; 28 aircraft V/STOL maximum",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Izumo-class destroyer",
-      "url": "https://en.wikipedia.org/wiki/Izumo-class_destroyer"
+      "url": "https://en.wikipedia.org/wiki/Izumo-class_destroyer",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

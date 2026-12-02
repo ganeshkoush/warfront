@@ -22,12 +22,77 @@
     {
       "label": "Retired",
       "value": "2008"
+    },
+    {
+      "label": "Length",
+      "value": "19.8 m (65 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "13.1 m (43 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.66 m (12 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "72.5 m² (780 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "13,381 kg (29,500 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "23,814 kg (52,500 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "13,716 m (45,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "Mach 0.92",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × General Electric F404-F1D2 turbofan engines, 40.2 kN (9,040 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Lockheed F-117 Nighthawk",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

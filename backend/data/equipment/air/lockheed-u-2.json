@@ -22,12 +22,84 @@
     {
       "label": "Entered service",
       "value": "1956"
+    },
+    {
+      "label": "Length",
+      "value": "19.2 m (63 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "31.4 m (103 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "4.88 m (16 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "92.9 m² (1,000 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "7,257 kg (16,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "18,144 kg (40,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "45.7 m/s (9,000 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "11,167 L (2,950 US gal)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Endurance",
+      "value": "12 hours",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × General Electric F118-101 turbofan engine, 75.6 kN (17,000 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Lockheed U-2",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_U-2"
+      "url": "https://en.wikipedia.org/wiki/Lockheed_U-2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

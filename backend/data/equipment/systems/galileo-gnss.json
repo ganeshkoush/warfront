@@ -22,7 +22,9 @@
   "sources": [
     {
       "label": "Wikipedia — Galileo (satellite navigation)",
-      "url": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)"
+      "url": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ]
 }

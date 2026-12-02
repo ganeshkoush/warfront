@@ -21,6 +21,7 @@ def test_validator_catches_problems(tmp_path: Path):
     e["operators"].append(dict(e["operators"][0]))                       # duplicate operator
     e["related"] = ["no-such-entry"]                                     # broken link
     e["milestones"] = [{"date": "2010", "text": "b"}, {"date": "1990", "text": "a"}]  # out of order
+    e["sources"][0].pop("read", None)                                    # source without a date read
     e["lastVerified"] = "2 Dec 2026"                                     # now the full bar applies
     f.write_text(json.dumps(e), encoding="utf-8")
     rules = {(i.level, i.rule) for i in validate(d) if i.where == "air/dassault-rafale"}

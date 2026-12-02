@@ -28,12 +28,91 @@
     {
       "label": "Entered service",
       "value": "2017"
+    },
+    {
+      "label": "Height",
+      "value": "4.69 m (15.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "73 m² (786 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "17,000 kg (37,479 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "37,000 kg (81,571 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "2,000 km (1,243 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "20,000 m (65,617 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "304 m/s (59,842 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max speed",
+      "value": "2.0, 2,130 km/h (1,324 mph) at altitude",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "12,000 kg (26,455 lb) internally",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9/-3",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × Shenyang WS-10C afterburning turbofan",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Chengdu J-20",
-      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20"
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

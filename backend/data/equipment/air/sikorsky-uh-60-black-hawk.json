@@ -26,12 +26,70 @@
     {
       "label": "Entered service",
       "value": "1979"
+    },
+    {
+      "label": "Height",
+      "value": "4.88 m (16 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "5,675 kg (12,511 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "9,979 kg (22,000 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "320 nmi (593 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "1,199 nmi (2,221 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "5,791 m (19,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Climb rate",
+      "value": "8.36 m/s (1,646 ft/min)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × General Electric T700-GE-701C/D turboshaft engines, 1,418 kW (1,902 shp) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Sikorsky UH-60 Black Hawk",
-      "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

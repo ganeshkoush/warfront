@@ -30,6 +30,83 @@
     {
       "label": "Entered service",
       "value": "2015 (F-35B, USMC)"
+    },
+    {
+      "label": "Length",
+      "value": "15.7 m (51.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wingspan",
+      "value": "10.7 m (35 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "4.39 m (14.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Wing area",
+      "value": "42.7 m² (460 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "13,290 kg (29,300 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "29,900 kg (65,918 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "669 nmi (1,239 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "15,240 m (50,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "8,278 kg (18,250 lb) internal",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "g limits",
+      "value": "+9.0",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × Pratt & Whitney F135-PW-100 afterburning turbofan, 125 kN (28,101 lbf) each; 191 kN (42,939 lbf) with afterburner",
+      "refs": [
+        0
+      ]
     }
   ],
   "facts": [
@@ -39,7 +116,9 @@
   "sources": [
     {
       "label": "Wikipedia — Lockheed Martin F-35 Lightning II",
-      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     },
     {
       "label": "U.S. Air Force — Fact Sheets",

@@ -26,12 +26,63 @@
     {
       "label": "Propulsion",
       "value": "Parsons steam turbines"
+    },
+    {
+      "label": "Displacement",
+      "value": "18,411 t (18,120 long tons) (normal load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Beam",
+      "value": "25 m (82 ft 1 in)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Draught",
+      "value": "9.03 m (29 ft 7.5 in) (deep load)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Range",
+      "value": "6,620 nmi (12,260 km) at 10 kn (18.5 km/h)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Complement",
+      "value": "700 (1907); 810 (1916)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ships",
+      "value": "1 completed",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1906",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — HMS Dreadnought (1906)",
-      "url": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)"
+      "url": "https://en.wikipedia.org/wiki/HMS_Dreadnought_(1906)",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

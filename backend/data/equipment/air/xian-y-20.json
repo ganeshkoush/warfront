@@ -30,12 +30,63 @@
     {
       "label": "Entered service",
       "value": "6 Jul 2016"
+    },
+    {
+      "label": "Height",
+      "value": "15 m (49.2 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "100,000 kg (220,462 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "220,000 kg (485,016 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Cruise speed",
+      "value": "630 km/h (391 mph)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "10,000 km (6,214 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "13,000 m (42,651 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "4 × Shenyang WS-20 turbofan engines, 138 kN (31,000 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Xi'an Y-20",
-      "url": "https://en.wikipedia.org/wiki/Xi'an_Y-20"
+      "url": "https://en.wikipedia.org/wiki/Xi'an_Y-20",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

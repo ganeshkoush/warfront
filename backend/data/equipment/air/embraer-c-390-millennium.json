@@ -30,12 +30,63 @@
     {
       "label": "Entered service",
       "value": "2019"
+    },
+    {
+      "label": "Height",
+      "value": "11.8 m (38.8 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "35,000 kg (77,162 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "86,999 kg (191,800 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Ferry range",
+      "value": "3,370 nmi (6,241 km)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "10,973 m (36,000 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "22,997 kg (50,700 lb) with 3 aux. fuel tanks",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "2 × IAE V2500-E5 turbofan, 139 kN (31,330 lbf) each",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Embraer C-390 Millennium",
-      "url": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium"
+      "url": "https://en.wikipedia.org/wiki/Embraer_C-390_Millennium",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

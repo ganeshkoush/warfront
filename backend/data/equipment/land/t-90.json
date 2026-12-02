@@ -18,12 +18,70 @@
     {
       "label": "Main gun",
       "value": "125 mm smoothbore with autoloader"
+    },
+    {
+      "label": "Weight",
+      "value": "46 t (50.7 short tons) (T-90); 46.5 t (51.3 short tons) (T-90A); 48 t (52.9 short tons) (T-90SM)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Length",
+      "value": "9.63 m (31.6 ft) 6.86 m (22.5 ft) (hull)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.78 m (12.4 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.22 m (7.28 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "60 km/h (37.3 mph) (T-90A and T-90MS)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Number built",
+      "value": "≈4,000 (2023, see Operators); 1,400 units of T-90S/SM built in India under license; >1000 delivered to other countries",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "V-84MS 12-cyl. diesel (T-90); V-92S2 12-cyl. diesel (T-90A); V-92S2F",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1992",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — T-90",
-      "url": "https://en.wikipedia.org/wiki/T-90"
+      "url": "https://en.wikipedia.org/wiki/T-90",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

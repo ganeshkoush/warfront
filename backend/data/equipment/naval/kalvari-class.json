@@ -27,7 +27,9 @@
   "sources": [
     {
       "label": "Wikipedia — Kalvari-class submarine",
-      "url": "https://en.wikipedia.org/wiki/Kalvari-class_submarine"
+      "url": "https://en.wikipedia.org/wiki/Kalvari-class_submarine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [

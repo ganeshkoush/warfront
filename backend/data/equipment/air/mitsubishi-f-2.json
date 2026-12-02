@@ -30,12 +30,63 @@
     {
       "label": "Entered service",
       "value": "2000"
+    },
+    {
+      "label": "Wing area",
+      "value": "34.8 m² (375 sq ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Empty weight",
+      "value": "9,527 kg (21,003 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Max take-off weight",
+      "value": "22,100 kg (48,722 lb)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Combat radius",
+      "value": "833 km (518 mi)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Service ceiling",
+      "value": "18,000 m (59,055 ft)",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "4,637 L (1,225 US gal) maximum internal fuel 4,588 L (1,212 US gal) usable; F-2B 3,948 L (1,043 US gal) maximum internal fuel 3,903 L (1,031 US gal) usable; External Fuel capacity: 5,678 L (1,500…",
+      "refs": [
+        0
+      ]
+    },
+    {
+      "label": "Engines",
+      "value": "1 × General Electric F110-IHI-129 afterburning turbofan, 75.6 kN (17,000 lbf) each; 131 kN (29,500 lbf) with afterburner",
+      "refs": [
+        0
+      ]
     }
   ],
   "sources": [
     {
       "label": "Wikipedia — Mitsubishi F-2",
-      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2"
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
