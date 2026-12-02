@@ -6,27 +6,77 @@
   "country": "United States",
   "manufacturer": "General Dynamics Land Systems",
   "year": 2003,
-  "milestone": "Fielded 2003",
+  "milestone": "First production vehicles delivered by 2003",
   "image": "wolverine",
   "summary": "A heavy assault bridge launcher built on an Abrams tank chassis.",
-  "significance": "Rivers and ditches remain among the oldest obstacles in war. Vehicle-launched bridges let armoured units cross gaps without waiting for slower engineering work.",
+  "significance": "Rivers, ditches and damaged bridges remain obstacles for armoured units. The Wolverine lets the heaviest vehicles cross gaps without waiting for engineers to build a bridge.",
   "specs": [
     {
-      "label": "Chassis",
-      "value": "M1 Abrams"
+      "label": "Configuration",
+      "value": "M1A2 Abrams chassis and hull with a bridge in place of the turret",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Role",
-      "value": "Gap crossing"
+      "label": "Bridge",
+      "value": "Laid horizontally in front of the vehicle, not scissor-folded",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
+      "label": "US Army — Anniston Army Depot to reset Wolverines (2011)",
+      "url": "https://www.army.mil/article/63796/anniston_army_depot_to_reset_wolverines",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — M104 Wolverine",
-      "url": "https://en.wikipedia.org/wiki/M104_Wolverine"
+      "url": "https://en.wikipedia.org/wiki/M104_Wolverine",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "engineering",
+  "imageAlt": "An M104 Wolverine on a concrete pad, its folded bridge carried flat on top of an Abrams tank hull.",
+  "description": [
+    "The M104 Wolverine is an armoured bridge-layer built on an M1A2 Abrams tank chassis and hull, with a bridge in place of the turret. The Army notes that it is the only bridge system in its inventory to lay its bridge horizontally, sliding it out in front of the vehicle rather than unfolding it in a scissor motion — which keeps the operation lower and harder to see from a distance.",
+    "The bridge is carried in two stacked sections. At the gap, the vehicle anchors itself, joins the sections, extends the bridge across and sets it down; afterwards it drives across and recovers the bridge from the far side. Wikipedia describes the bridge (the German-designed Leguan) as 26 m long and able to carry a 70-ton vehicle.",
+    "According to Wikipedia, the Army received 44 Wolverines before production ended in 2003, far fewer than the 465 once planned; the Joint Assault Bridge was later developed as a further armoured bridge system."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Used by US Army engineer units.",
+  "milestones": [
+    {
+      "date": "2003",
+      "text": "Production ends after 44 vehicles delivered to the Army (Wikipedia)."
+    },
+    {
+      "date": "2009",
+      "text": "Wolverines fielded in Southwest Asia."
+    },
+    {
+      "date": "2011",
+      "text": "Anniston Army Depot begins resetting Wolverines returned from service."
+    }
+  ],
+  "related": [
+    "m1-abrams",
+    "assault-breacher-vehicle"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

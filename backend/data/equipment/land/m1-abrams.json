@@ -9,28 +9,184 @@
   "milestone": "Entered service 1980",
   "image": "abrams",
   "summary": "The US Army’s main battle tank, powered by a gas-turbine engine.",
-  "significance": "The Abrams introduced composite armour and a turbine power plant to US armour. Its performance in the 1991 Gulf War made it a symbol of the era’s combined-arms warfare.",
+  "significance": "The Abrams brought composite (“special”) armour and a gas-turbine engine to US tanks. It saw its first large-scale combat in the 1991 Gulf War and has been upgraded in stages ever since.",
   "specs": [
     {
       "label": "Crew",
-      "value": "4"
+      "value": "4",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Main gun",
-      "value": "120 mm smoothbore (M1A1 onwards)"
+      "label": "Length",
+      "value": "9.77 m (32 ft 0.5 in) with gun forward",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Width",
+      "value": "3.66 m (12 ft)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "2.44 m (8 ft)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Original M1: 2.37 m (7.79 ft)"
+    },
+    {
+      "label": "Armour",
+      "value": "Composite (“special armour”)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Main armament",
+      "value": "120 mm smoothbore gun (M1A1 onward); 105 mm rifled gun (M1)",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
       "label": "Engine",
-      "value": "AGT1500 gas turbine, 1,500 hp"
+      "value": "AGT1500 gas turbine, 1,500 hp",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "67–72 km/h (42–45 mph), governed",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Army: 45 mph (M1), 42 mph (M1A2 SEP)"
+    },
+    {
+      "label": "Entered service",
+      "value": "1980",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
+      "label": "US Army Fact Files — Abrams (archived 2013)",
+      "url": "https://web.archive.org/web/20131115181622/http://www.army.mil/factfiles/equipment/tracked/abrams.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — M1 Abrams",
-      "url": "https://en.wikipedia.org/wiki/M1_Abrams"
+      "url": "https://en.wikipedia.org/wiki/M1_Abrams",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
+  ],
+  "subcategory": "MBT",
+  "status": "in-service",
+  "enteredService": "1980",
+  "imageAlt": "A tan M1A2 SEPv3 Abrams tank on a dirt track, its long gun pointing to the left.",
+  "description": [
+    "The M1 Abrams has been the US Army’s main battle tank since 1980. Its four-person crew — commander, gunner, loader and driver — fights from a heavily armoured hull and turret, and it is powered by a 1,500 hp gas-turbine engine.",
+    "The original M1 carried a 105 mm gun; from the M1A1 onward the Abrams mounts a 120 mm smoothbore gun, together with heavier armour, suspension improvements and protection against nuclear, biological and chemical contamination. The M1A2 added a commander’s independent thermal viewer, improved fire control and digital systems, and the System Enhancement Package (SEP) brought second-generation thermal sights and common Army command-and-control software.",
+    "According to the Army’s fact file, the weight grew from about 61 short tons for the first M1 to about 69.5 short tons for the M1A2 SEP as armour and equipment were added."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    },
+    {
+      "iso3": "USA",
+      "service": "US Marine Corps",
+      "role": "former",
+      "notes": "The Marine Corps began divesting its Abrams tanks in 2020 (Wikipedia)"
+    }
+  ],
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "variants": [
+    {
+      "name": "M1 / IPM1",
+      "years": "1980",
+      "note": "105 mm rifled gun."
+    },
+    {
+      "name": "M1A1",
+      "note": "120 mm smoothbore gun, increased armour, suspension improvements and NBC protection."
+    },
+    {
+      "name": "M1A1D",
+      "note": "M1A1 with an integrated computer and far-target designation."
+    },
+    {
+      "name": "M1A2",
+      "note": "Commander’s independent thermal viewer, improved commander’s weapon station, navigation equipment, digital data architecture and improved fire control."
+    },
+    {
+      "name": "M1A2 SEP",
+      "note": "System Enhancement Package: second-generation thermal sensors, thermal management and the Army’s common command-and-control software."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1980",
+      "text": "Enters US Army service."
+    },
+    {
+      "date": "1991",
+      "text": "First large-scale combat use, in the Gulf War."
+    }
+  ],
+  "combatHistory": [
+    {
+      "conflict": "Gulf War",
+      "years": "1991",
+      "summary": "First large-scale combat use of the Abrams.",
+      "refs": [
+        1
+      ]
+    }
+  ],
+  "images": [
+    {
+      "key": "abrams-1991",
+      "commons": "M1A1 Abrams National Victory Celebration.jpg",
+      "alt": "An M1A1 Abrams tank driving in the National Victory Celebration parade in Washington, 1991.",
+      "matchNote": "Commons title identifies an M1A1 Abrams in the 1991 National Victory Celebration."
+    }
+  ],
+  "related": [
+    "m2-bradley",
+    "m104-wolverine",
+    "assault-breacher-vehicle",
+    "leopard-2"
+  ],
+  "lastVerified": "2 Dec 2026",
+  "armamentTypes": [
+    "120 mm M256 smoothbore gun (105 mm M68 on the M1)",
+    ".50 calibre M2 heavy machine gun",
+    "7.62 mm M240 machine guns"
   ]
 }

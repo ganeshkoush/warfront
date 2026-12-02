@@ -38,6 +38,18 @@ const STATUS_LABEL: Record<string, string> = {
 };
 const QTY_LABEL = { number_built: 'Number built', number_planned: 'Number planned', unit_cost: 'Unit cost' } as const;
 
+/**
+ * Key specifications per domain. On a verified entry, any of these without a two-source figure is shown as "—", so a
+ * reader can tell "no reliable public figure" apart from "not covered". Armament is skipped for unarmed vehicles.
+ */
+const KEY_SPECS: Record<string, string[]> = {
+  air: ['Crew', 'Length', 'Wingspan', 'Max take-off weight', 'Max speed', 'Entered service'],
+  naval: ['Displacement', 'Length', 'Beam', 'Propulsion', 'Speed', 'Complement', 'Entered service'],
+  land: ['Crew', 'Weight', 'Length', 'Main armament', 'Engine', 'Speed (road)', 'Range (road)', 'Entered service'],
+  systems: [],
+};
+const UNARMED = new Set(['engineering', 'logistics']);
+
 export default async function TechDetail({ params }: PageProps<'/technology/[domain]/[slug]'>) {
   const { domain, slug } = await params;
   const e = libraryEntry(slug);
@@ -61,6 +73,13 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
     ...e.quantities.map((q) => ({ label: QTY_LABEL[q.kind], value: `${q.value}${q.label ? ` (${q.label})` : ''}`, estimate: q.estimate, refs: q.sourceRef != null ? [q.sourceRef] : undefined, note: `as of ${q.asOf}` })),
     ...e.specs.map((s) => ({ ...s, note: [s.note, s.asOf && `as of ${s.asOf}`].filter(Boolean).join(' · ') || undefined })),
   ];
+  if (e.lastVerified) {
+    const have = new Set(e.specs.map((s) => s.label.replace(/^Engines$/, 'Engine')));
+    for (const label of KEY_SPECS[e.domain] ?? []) {
+      if (have.has(label) || (label === 'Main armament' && UNARMED.has(e.subcategory ?? ''))) continue;
+      facts.push({ label, value: '—', note: 'No figure confirmed by two sources' });
+    }
+  }
 
   return (
     <article>

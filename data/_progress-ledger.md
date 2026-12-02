@@ -22,14 +22,14 @@ Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profi
 
 | domain | slug | country | specs now | sources now | status | date | notes / open questions |
 |---|---|---|---|---|---|---|---|
-| land | m113 | United States | 2 | 1 | not started | | |
-| land | m1-abrams | United States | 3 | 1 | not started | | |
-| land | m2-bradley | United States | 2 | 1 | not started | | |
-| land | stryker | United States | 2 | 1 | not started | | |
-| land | hemtt | United States | 2 | 1 | not started | | |
-| land | jltv | United States | 1 | 1 | not started | | |
-| land | m104-wolverine | United States | 2 | 1 | not started | | |
-| land | assault-breacher-vehicle | United States | 2 | 1 | not started | | |
+| land | m113 | United States | 2 | 1 | published | 2 Dec 2026 | 5 specs (crew, passengers, armour, engine, service); Army Fact File (2013 archive) + Wikipedia; no dimensions (Army file has none) — shown as —; no safe gallery image found (search results showed weapons firing) |
+| land | m1-abrams | United States | 3 | 1 | published | 2 Dec 2026 | 9 specs; weight only in Army file — given in text with source; 5 variants; gallery 1991 parade (PD) |
+| land | m2-bradley | United States | 2 | 1 | published | 2 Dec 2026 | 11 specs; weight, height, range differ between sources — both shown; no safe gallery image found |
+| land | stryker | United States | 2 | 1 | published | 2 Dec 2026 | 7 specs; armour described generally (no protection levels, safety boundary); dimensions/engine one source only — shown as —; gallery M1126 (PD) |
+| land | hemtt | United States | 2 | 1 | published | 2 Dec 2026 | 12 specs; Oshkosh A4 datasheet + Army Fact File + Wikipedia; engine 500 vs 515 hp shown; gallery M978 1984 (PD) |
+| land | jltv | United States | 1 | 1 | published | 2 Dec 2026 | 2 specs only — weight, size, engine are on Wikipedia only (shown as —); army.mil + Oshkosh; quantities planned (Dec 2018); no gallery image found |
+| land | m104-wolverine | United States | 2 | 1 | published | 2 Dec 2026 | 2 descriptive specs; 26 m bridge and 44 built are Wikipedia-only (in text, attributed); PEO bridging page unreachable; no gallery image found |
+| land | assault-breacher-vehicle | United States | 2 | 1 | published | 2 Dec 2026 | 2 specs; crew/length Wikipedia-only (—); army.mil article (Mar 2012); 'full-width plough' removed from summary (unconfirmed); no gallery image found |
 | naval | gerald-r-ford-class | United States | 4 | 2 | published | 2 Dec 2026 | 8 specs; sources All Hands + Navy CVN fact file + Wikipedia; no draught (one source only); 6 ships; gallery CVN-79 (PD) |
 | naval | nimitz-class | United States | 4 | 2 | published | 2 Dec 2026 | 9 specs; displacement sources differ (97,000 short tons vs >100,000 long tons) — both shown; 10 ships; gallery CVN-76 (PD) |
 | naval | uss-enterprise-cvn-65 | United States | 3 | 1 | published | 2 Dec 2026 | 8 specs; DANFS + Wikipedia; reactor count omitted (Wikipedia only); length/displacement differ by era — both shown; gallery 1962 (PD) |
@@ -140,7 +140,7 @@ Baseline (1 Dec 2026): 108 library entries; 46 countries with an editorial profi
 
 | tier | country | air | naval | land | systems | history | notes / open questions |
 |---|---|---|---|---|---|---|---|
-| 1 | United States | not started | drafted (7/7 existing classes verified; new classes not started) | not started | not started | not started | |
+| 1 | United States | not started | drafted (7/7 existing classes verified; new classes not started) | drafted (8/8 existing entries verified; new entries not started) | not started | not started | |
 | 1 | China | not started | not started | not started | not started | not started | |
 | 1 | Russia | not started | not started | not started | not started | not started | |
 | 1 | India | not started | not started | not started | not started | not started | |

@@ -9,24 +9,191 @@
   "milestone": "Entered service 1982",
   "image": "hemtt",
   "summary": "The Heavy Expanded Mobility Tactical Truck: an eight-wheel-drive family of heavy cargo, fuel and recovery trucks.",
-  "significance": "Armies move on fuel, ammunition and spare parts. Off-road heavy trucks like HEMTT are the unglamorous backbone that lets armoured formations operate far from railheads and ports.",
+  "significance": "The US Army itself calls the HEMTT the backbone of its logistics: cargo, fuel, recovery and load-handling versions carry the ammunition, fuel and parts that let armoured units operate far from ports and railheads.",
   "specs": [
     {
-      "label": "Drive",
-      "value": "8×8"
+      "label": "Crew",
+      "value": "2",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Roles",
-      "value": "Cargo, fuel tanker, recovery, load handling"
+      "label": "Configuration",
+      "value": "8×8",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "18,943 kg (41,762 lb) kerb (M977A4)",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 42,500 lb unladen"
+    },
+    {
+      "label": "Payload",
+      "value": "9,780 kg (21,561 lb) (M977A4)",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: rated at 10 short tons"
+    },
+    {
+      "label": "Length",
+      "value": "10.39 m (409 in) (M977A4)",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Army fact file (A0/A2 cargo): 401 in"
+    },
+    {
+      "label": "Width",
+      "value": "2.44 m (96 in)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.0 m (118 in) over the spare tyre (M977A4)",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Caterpillar C15 diesel, 500 hp (A4)",
+      "refs": [
+        0,
+        2
+      ],
+      "note": "Wikipedia: 515 hp; Army fact file (earlier models): 445 or 450 hp"
+    },
+    {
+      "label": "Speed (road)",
+      "value": "100 km/h (62 mph)",
+      "refs": [
+        0,
+        2
+      ]
+    },
+    {
+      "label": "Range (road)",
+      "value": "483 km (300 mi)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Fording",
+      "value": "1.22 m (48 in)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "1982",
+      "refs": [
+        1,
+        2
+      ]
     }
   ],
   "sources": [
     {
+      "label": "Oshkosh Defense — HEMTT A4 M977A4 cargo truck datasheet (2015)",
+      "url": "https://oshkoshdefense.com/wp-content/uploads/2018/12/17311_HEMTT-A4-Cargo_LowRes_4.29.2015.pdf",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
+      "label": "US Army Fact Files — Heavy Expanded Mobility Tactical Trucks (archived 2013)",
+      "url": "https://web.archive.org/web/20131119183644/http://www.army.mil/factfiles/equipment/wheeled/hemtt.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — Heavy Expanded Mobility Tactical Truck",
-      "url": "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck"
+      "url": "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "logistics",
+  "status": "in-production",
+  "enteredService": "1982",
+  "imageAlt": "A line of tan HEMTT heavy trucks with load-handling flatracks on a gravel area.",
+  "description": [
+    "The Heavy Expanded Mobility Tactical Truck is an eight-wheel-drive family of 10-ton-class trucks built by Oshkosh and in US Army service since 1982. It was designed to resupply combat vehicles and weapon systems across rough country, in any climate where the Army operates.",
+    "The family includes cargo trucks with a loading crane, a 2,500-gallon fuel tanker, a tractor, a wrecker for recovering vehicles, and a load-handling version that picks up and sets down whole flatrack cargo beds on its own. The trucks can be carried by C-130 aircraft and ford water about 1.2 m deep.",
+    "The current A4 version has a 500 hp engine, an armour-ready cab, anti-lock brakes and air suspension."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "variants": [
+    {
+      "name": "M977 / M985 cargo",
+      "note": "Cargo trucks with a materiel-handling crane."
+    },
+    {
+      "name": "M978 tanker",
+      "note": "2,500-gallon fuel tanker."
+    },
+    {
+      "name": "M983 tractor",
+      "note": "Tractor for semi-trailers."
+    },
+    {
+      "name": "M984 wrecker",
+      "note": "Recovery vehicle."
+    },
+    {
+      "name": "Load Handling System (LHS)",
+      "note": "Self-loads and unloads demountable flatrack cargo beds."
+    },
+    {
+      "name": "A4 generation",
+      "note": "500 hp Caterpillar C15 engine, armour-ready cab, anti-lock brakes and air-ride suspension."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1982",
+      "text": "Enters US Army service."
+    }
+  ],
+  "images": [
+    {
+      "key": "hemtt-m978-1984",
+      "commons": "M978 tactical fuel truck (1984).JPEG",
+      "alt": "An early HEMTT M978 fuel tanker truck in 1984.",
+      "matchNote": "Commons title identifies an M978 tactical fuel truck, a HEMTT variant."
+    }
+  ],
+  "related": [
+    "jltv"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

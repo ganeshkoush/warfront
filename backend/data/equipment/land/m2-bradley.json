@@ -9,24 +9,160 @@
   "milestone": "Entered service 1981",
   "image": "bradley",
   "summary": "A tracked infantry fighting vehicle armed with a 25 mm cannon and anti-tank missiles.",
-  "significance": "The Bradley was designed to keep pace with the Abrams and carry an infantry squad into combat alongside it — the US answer to the Soviet BMP.",
+  "significance": "The Bradley carries an infantry squad into battle alongside Abrams tanks and supports the soldiers with its own weapons once they dismount; the M3 cavalry version scouts and screens ahead of the main force.",
   "specs": [
     {
       "label": "Crew",
-      "value": "3 + 6 infantry"
+      "value": "3",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Passengers",
+      "value": "6 (M2A3); 2 (M3A3 cavalry)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 7 in M2A2 ODS, M2A3 and M2A4"
+    },
+    {
+      "label": "Weight",
+      "value": "30.4 t (67,000 lb) combat loaded",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Army: 50,000 lb (22.7 t) unloaded; Wikipedia gives 27.6 short tons (25 t)"
+    },
+    {
+      "label": "Length",
+      "value": "6.45 m (21 ft 2 in)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 21.49 ft (6.55 m)"
+    },
+    {
+      "label": "Width",
+      "value": "3.61 m (11 ft 10 in) with armour tiles",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Height",
+      "value": "3.6 m (11 ft 10 in)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 9.78 ft (2.98 m) — probably measured to a different point"
     },
     {
       "label": "Main armament",
-      "value": "25 mm M242 chain gun"
+      "value": "25 mm M242 Bushmaster cannon",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Secondary armament",
+      "value": "TOW anti-tank missile launcher; 7.62 mm M240C machine gun",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Cummins VTA-903T diesel, 600 hp",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Range (road)",
+      "value": "400 km (250 mi)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 300 mi (480 km)"
+    },
+    {
+      "label": "Entered service",
+      "value": "1981",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
+      "label": "US Army Fact Files — Bradley Fighting Vehicle (M2A3/M3A3) (archived 2013)",
+      "url": "https://web.archive.org/web/20131202054553/http://www.army.mil/factfiles/equipment/tracked/bradley.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — M2 Bradley",
-      "url": "https://en.wikipedia.org/wiki/M2_Bradley"
+      "url": "https://en.wikipedia.org/wiki/M2_Bradley",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "IFV",
+  "status": "in-service",
+  "enteredService": "1981",
+  "imageAlt": "An early M2A1 Bradley fighting vehicle on sand in Saudi Arabia in 1990, with two crew in the turret.",
+  "description": [
+    "The Bradley Fighting Vehicle entered US Army service in 1981 in two versions: the M2 infantry fighting vehicle, which carries a squad of six soldiers in the back, and the M3 cavalry fighting vehicle, used for reconnaissance, security and flank guard with two scouts.",
+    "Its two-person turret mounts a 25 mm Bushmaster cannon, a 7.62 mm machine gun and a launcher for TOW anti-tank missiles. The M2A3/M3A3 standard added second-generation thermal sights for both gunner and commander — allowing the commander to find a target and hand it to the gunner — plus digital command-and-control and GPS navigation.",
+    "Bradleys have been used in the Gulf War, the Iraq War and, supplied by the United States, in the Russo-Ukrainian War."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "variants": [
+    {
+      "name": "M2 (infantry)",
+      "note": "Carries an infantry squad; closes with the enemy by fire and manoeuvre."
+    },
+    {
+      "name": "M3 (cavalry)",
+      "note": "Reconnaissance, security and flank-guard version carrying two scouts."
+    },
+    {
+      "name": "M2A3 / M3A3",
+      "note": "Second-generation thermal sights for gunner and commander, digital command and control, GPS and inertial navigation."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1981",
+      "text": "Enters US Army service."
+    }
+  ],
+  "related": [
+    "m1-abrams",
+    "bmp-1",
+    "cv90"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

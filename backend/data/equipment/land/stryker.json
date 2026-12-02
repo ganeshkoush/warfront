@@ -9,24 +9,136 @@
   "milestone": "Entered service 2002",
   "image": "stryker",
   "summary": "An eight-wheeled armoured vehicle family derived from the Canadian LAV III.",
-  "significance": "Stryker brigades were built to deploy faster than heavy armour while offering more protection than light infantry — a deliberate middle path in army design.",
+  "significance": "Stryker was fielded to equip brigades that can be flown into a theatre by large transport aircraft and moved within it by C-130, and that can manoeuvre more easily than tracked armour in close and urban terrain.",
   "specs": [
     {
       "label": "Configuration",
-      "value": "8×8 wheeled"
+      "value": "8×8 wheeled",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Crew",
-      "value": "2 + 9 infantry (ICV)"
+      "label": "Passengers",
+      "value": "9 (infantry or engineer squad)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Weight",
+      "value": "17.2 t (19 short tons)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 16.47 t (Infantry Carrier Vehicle)"
+    },
+    {
+      "label": "Armour",
+      "value": "Integral armour, with add-on armour kits",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Speed (road)",
+      "value": "97+ km/h (60+ mph)",
+      "refs": [
+        0,
+        1
+      ]
+    },
+    {
+      "label": "Range (road)",
+      "value": "480+ km (300+ mi)",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 500 km"
+    },
+    {
+      "label": "Entered service",
+      "value": "May 2002",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
+      "label": "US Army Fact Files — Stryker (archived 2013)",
+      "url": "https://web.archive.org/web/20131130224339/http://www.army.mil/factfiles/equipment/wheeled/stryker.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — Stryker",
-      "url": "https://en.wikipedia.org/wiki/Stryker"
+      "url": "https://en.wikipedia.org/wiki/Stryker",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "APC",
+  "status": "in-service",
+  "enteredService": "May 2002",
+  "imageAlt": "A green eight-wheeled Stryker infantry carrier with a remote weapon station on its roof.",
+  "description": [
+    "Stryker is an eight-wheeled armoured vehicle family that equips the US Army’s Stryker Brigade Combat Teams. It entered service in May 2002, and its design is derived from the Canadian LAV III.",
+    "The basic version, the Infantry Carrier Vehicle, carries a nine-soldier infantry or engineer squad. Other configurations share the same chassis: reconnaissance, mortar carrier, commander’s vehicle, fire support, engineer squad, medical evacuation, anti-tank guided missile and nuclear-biological-chemical reconnaissance vehicles, plus a Mobile Gun System.",
+    "Protection comes from the vehicle’s integral armour, which can be supplemented with add-on armour kits. Stryker vehicles were deployed to the Iraq War from November 2003."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "variants": [
+    {
+      "name": "Infantry Carrier Vehicle (ICV)",
+      "note": "The base version, carrying a nine-soldier squad."
+    },
+    {
+      "name": "ICV configurations",
+      "note": "Reconnaissance, mortar carrier, commander’s vehicle, fire support, engineer squad, medical evacuation, anti-tank guided missile and NBC reconnaissance vehicles."
+    },
+    {
+      "name": "Mobile Gun System (MGS)",
+      "note": "Version armed with a 105 mm gun."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "Feb 2002",
+      "text": "First systems delivered."
+    },
+    {
+      "date": "May 2002",
+      "text": "Enters US Army service."
+    }
+  ],
+  "images": [
+    {
+      "key": "stryker-top",
+      "commons": "M1126 Stryker top close.jpg",
+      "alt": "Close view from above of an M1126 Stryker infantry carrier, showing its roof hatches and weapon station.",
+      "matchNote": "Commons title identifies an M1126 Stryker."
+    }
+  ],
+  "related": [
+    "boxer",
+    "m113"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

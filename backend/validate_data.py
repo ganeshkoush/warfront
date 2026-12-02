@@ -39,7 +39,8 @@ VOCAB = {
     "naval": {"Displacement", "Length", "Beam", "Draught", "Propulsion", "Speed", "Range", "Endurance", "Complement",
               "Aircraft carried", "Sensors", "Combat system", "Entered service", "Ships", "Test depth"},
     "land": {"Crew", "Passengers", "Weight", "Length", "Width", "Height", "Armour", "Main armament", "Secondary armament",
-             "Engine", "Power-to-weight", "Speed (road)", "Range (road)", "Fording", "Entered service", "Number built", "Calibre"},
+             "Engine", "Power-to-weight", "Speed (road)", "Range (road)", "Fording", "Entered service", "Number built", "Calibre",
+             "Payload", "Configuration", "Bridge"},
     "systems": {"Introduced", "Role", "Guidance type", "Range class", "Platforms", "Calibre", "Length", "Weight", "Developer"},
 }
 DATE_RE = re.compile(r"^(\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}|(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{4}|\d{4}s?|\d{4}[–-]\d{4})$")
@@ -227,6 +228,7 @@ def summary(issues: list[Issue]) -> list[str]:
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to a legacy code page
     issues = validate()
     errors = [i for i in issues if i.level == "error"]
     print("\n".join(summary(issues)) or "no issues")

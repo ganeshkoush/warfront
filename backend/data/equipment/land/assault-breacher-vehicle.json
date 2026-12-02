@@ -4,29 +4,93 @@
   "domain": "land",
   "category": "Engineering",
   "country": "United States",
-  "manufacturer": "US Army / USMC programme",
+  "manufacturer": "Anniston Army Depot (with US Marine Corps Systems Command)",
   "year": 2009,
-  "milestone": "Fielded late 2000s",
+  "milestone": "First combat use Dec 2009",
   "image": "abv",
-  "summary": "A combat engineering vehicle on an Abrams chassis, fitted with a full-width plough.",
-  "significance": "Engineering vehicles clear obstacles so other forces can move. The ABV continues a lineage that began with specialised engineer tanks in the Second World War.",
+  "summary": "A combat engineering vehicle on an Abrams chassis, fitted with a mine plough and line-charge launchers for clearing lanes through obstacles.",
+  "significance": "The ABV was developed by the US Marine Corps together with Anniston Army Depot — an unusual depot-led programme that, according to the Army, went from concept to a mission-ready vehicle in about five years.",
   "specs": [
     {
-      "label": "Chassis",
-      "value": "M1 Abrams"
+      "label": "Configuration",
+      "value": "M1 Abrams tank chassis with a new turret, a mine plough and line-charge launchers",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Role",
-      "value": "Obstacle clearing"
+      "label": "Entered service",
+      "value": "2009",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Army: first combat use in December 2009"
     }
   ],
   "sources": [
     {
+      "label": "US Army — Anniston completes first ABV production run for Marines (Mar 2012)",
+      "url": "https://www.army.mil/article/74809/anniston_completes_first_abv_production_run_for_marines",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — Assault Breacher Vehicle",
-      "url": "https://en.wikipedia.org/wiki/Assault_Breacher_Vehicle"
+      "url": "https://en.wikipedia.org/wiki/Assault_Breacher_Vehicle",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "engineering",
+  "status": "in-service",
+  "enteredService": "2009",
+  "imageAlt": "An Assault Breacher Vehicle pushing a wide plough through earth at the edge of a forest.",
+  "description": [
+    "The Assault Breacher Vehicle is a tracked combat engineer vehicle built on an M1 Abrams tank chassis with a new, specially designed turret. Its job is to open lanes through minefields and other complex obstacles so that the rest of a force can move through them.",
+    "It does this with two kinds of equipment: a mine plough at the front and line-charge launchers. The Marine Corps developed the vehicle with Anniston Army Depot in Alabama, which built six test vehicles between 2002 and 2007 before starting full production in November 2007.",
+    "The first ABVs saw combat in December 2009 and were used in Afghanistan. The Army has since adopted the vehicle as well."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    },
+    {
+      "iso3": "USA",
+      "service": "US Marine Corps",
+      "role": "former",
+      "years": "2009–c. 2023",
+      "notes": "Years from Wikipedia"
+    }
+  ],
+  "operatorsNote": "Developed for the US Marine Corps and later adopted by the US Army.",
+  "milestones": [
+    {
+      "date": "2002",
+      "text": "First of six test vehicles built at Anniston Army Depot (2002–2007)."
+    },
+    {
+      "date": "Nov 2007",
+      "text": "Full production begins on 52 vehicles ordered by the Marine Corps."
+    },
+    {
+      "date": "Dec 2009",
+      "text": "First combat use."
+    },
+    {
+      "date": "16 Feb 2012",
+      "text": "Final vehicle of the first production run for the Marine Corps completed."
+    }
+  ],
+  "related": [
+    "m1-abrams",
+    "m104-wolverine"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

@@ -8,21 +8,109 @@
   "year": 2019,
   "milestone": "Entered service 2019",
   "image": "jltv",
-  "summary": "A protected light vehicle selected to partially replace the Humvee.",
-  "significance": "The JLTV was designed after experience with roadside bombs showed that light vehicles needed far better underbody protection without losing off-road mobility.",
+  "summary": "A protected light vehicle selected to replace many of the US Army’s and Marine Corps’ Humvees.",
+  "significance": "The JLTV was designed to restore the payload and performance that light tactical vehicles had lost when protection was added during recent conflicts, and was the first such vehicle built from the start for modern battlefield networks.",
   "specs": [
     {
-      "label": "Configuration",
-      "value": "4×4"
+      "label": "Payload",
+      "value": "2,313 kg (5,100 lb) two-door; 1,588 kg (3,500 lb) four-door",
+      "refs": [
+        1,
+        2
+      ]
+    },
+    {
+      "label": "Entered service",
+      "value": "Jan 2019",
+      "refs": [
+        0,
+        2
+      ]
     }
   ],
   "sources": [
     {
+      "label": "US Army — First Joint Light Tactical Vehicles rolling to the field (Dec 2018)",
+      "url": "https://www.army.mil/article/215402/first_joint_light_tactical_vehicles_rolling_to_the_field",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
+      "label": "Oshkosh Defense — JLTV",
+      "url": "https://oshkoshdefense.com/vehicles/light-tactical-vehicles/jltv/",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — Joint Light Tactical Vehicle",
-      "url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle"
+      "url": "https://en.wikipedia.org/wiki/Joint_Light_Tactical_Vehicle",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "logistics",
+  "status": "in-production",
+  "enteredService": "Jan 2019",
+  "imageAlt": "A tan Oshkosh L-ATV light tactical vehicle with a roof-mounted weapon station, mountains behind it.",
+  "description": [
+    "The Joint Light Tactical Vehicle is a protected light vehicle for the US Army and Marine Corps, built by Oshkosh Defense and intended to replace many of the High Mobility Multipurpose Wheeled Vehicles (Humvees). The first unit, an armoured brigade of the 3rd Infantry Division, began receiving its vehicles in January 2019.",
+    "It comes in two-seat and four-seat versions and four mission packages: General Purpose, Close Combat Weapons Carrier, Heavy Guns Carrier and Utility. An independent suspension that adjusts its ride height helps it cross rough ground and fit into transport aircraft, helicopters and ships.",
+    "In late 2018 the Army expected to buy 49,099 vehicles and the Marine Corps more than 9,000."
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    },
+    {
+      "iso3": "USA",
+      "service": "US Marine Corps",
+      "role": "operator"
+    }
+  ],
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "variants": [
+    {
+      "name": "M1278 Heavy Guns Carrier",
+      "note": "Four-seat mission package for heavier weapons."
+    },
+    {
+      "name": "M1279 Utility",
+      "note": "Two-seat version with a cargo bed."
+    },
+    {
+      "name": "M1280 General Purpose",
+      "note": "Four-seat general-purpose version."
+    },
+    {
+      "name": "M1281 Close Combat Weapons Carrier",
+      "note": "Four-seat version for anti-armour teams."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "Dec 2018",
+      "text": "Army review approves fielding to the first unit."
+    },
+    {
+      "date": "Jan 2019",
+      "text": "1st Armored Brigade Combat Team, 3rd Infantry Division begins receiving the first JLTVs."
+    }
+  ],
+  "quantities": [
+    {
+      "kind": "number_planned",
+      "value": "49,099 (US Army) and 9,000+ (US Marine Corps)",
+      "asOf": "Dec 2018",
+      "ref": 0
+    }
+  ],
+  "related": [
+    "hemtt"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

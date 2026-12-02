@@ -9,24 +9,124 @@
   "milestone": "Entered service 1960",
   "image": "m113",
   "summary": "A tracked armoured personnel carrier with an aluminium hull.",
-  "significance": "Light enough to be air-transported and simple to adapt, the M113 family became one of the most widely used armoured vehicles of all time, with tens of thousands built in many variants.",
+  "significance": "Air-transportable, air-droppable and able to swim, the M113 let commanders use armoured infantry in situations that heavier vehicles could not reach — and its simple box-shaped hull became the basis for a whole family of vehicles. Wikipedia estimates about 80,000 were built across all variants.",
   "specs": [
     {
       "label": "Crew",
-      "value": "2 + 11 passengers"
+      "value": "2",
+      "refs": [
+        0,
+        1
+      ]
     },
     {
-      "label": "Hull",
-      "value": "Aluminium armour"
+      "label": "Passengers",
+      "value": "11",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: 11–15 depending on version"
+    },
+    {
+      "label": "Armour",
+      "value": "Aluminium alloy hull",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "label": "Engine",
+      "value": "Diesel; 212 hp on the M113A1",
+      "refs": [
+        0,
+        1
+      ],
+      "note": "Wikipedia: Detroit Diesel 6V53T, 275 hp (later versions)"
+    },
+    {
+      "label": "Entered service",
+      "value": "1960",
+      "refs": [
+        0,
+        1
+      ]
     }
   ],
   "sources": [
     {
+      "label": "US Army Fact Files — M113 Family of Vehicles (archived 2013)",
+      "url": "https://web.archive.org/web/20131006184001/http://www.army.mil/factfiles/equipment/tracked/m113.html",
+      "read": "2 Dec 2026",
+      "kind": "official"
+    },
+    {
       "label": "Wikipedia — M113 armored personnel carrier",
-      "url": "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier"
+      "url": "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier",
+      "read": "2 Dec 2026",
+      "kind": "wikipedia"
     }
   ],
   "origin": [
     "USA"
-  ]
+  ],
+  "subcategory": "APC",
+  "status": "in-service",
+  "enteredService": "1960",
+  "imageAlt": "A tan M113 armoured personnel carrier on a snowy track, with soldiers standing in its open hatches.",
+  "description": [
+    "The M113 entered US Army service in 1960 as an armoured personnel carrier: a tracked aluminium box that carried eleven soldiers, plus a driver and a commander, under armour. Because it could be flown in, dropped by parachute and could swim across water, it changed how and where mechanised infantry could be used.",
+    "It was quickly adapted into other roles — command post, mortar carrier, cargo carrier and anti-tank missile vehicle among them. The 1964 M113A1 replaced the original petrol engine with a diesel, removing the risk of fuel-tank fires; the A2 (1979) improved suspension and cooling, and the A3 RISE package added a turbocharged engine, a new transmission, spall liners and mountings for extra armour.",
+    "More than four decades after it first appeared the family was still in US Army service, and it has been used by many other armies."
+  ],
+  "armamentTypes": [
+    "M2 .50 calibre machine gun (typical)"
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "service": "US Army",
+      "role": "primary"
+    }
+  ],
+  "operatorsNote": "Wikipedia lists other countries as users or customers; they mix current operators, past users and captured vehicles, so they are not shown until each is checked.",
+  "variants": [
+    {
+      "name": "M113A1",
+      "years": "1964",
+      "note": "Diesel engine in place of the original petrol engine."
+    },
+    {
+      "name": "M113A2",
+      "years": "1979",
+      "note": "Suspension and cooling improvements."
+    },
+    {
+      "name": "M113A3 (RISE)",
+      "note": "Turbocharged engine, new transmission, improved driver controls, external fuel tanks, spall liners and provision for add-on armour."
+    },
+    {
+      "name": "Derivatives",
+      "note": "Including the M577 command post carrier, M106 and M1064 mortar carriers, M548 cargo carrier and M901 Improved TOW Vehicle."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1960",
+      "text": "Enters US Army service."
+    },
+    {
+      "date": "1964",
+      "text": "M113A1 introduces a diesel engine."
+    },
+    {
+      "date": "1979",
+      "text": "M113A2 package of suspension and cooling improvements."
+    }
+  ],
+  "related": [
+    "bmp-1",
+    "m2-bradley"
+  ],
+  "lastVerified": "2 Dec 2026"
 }

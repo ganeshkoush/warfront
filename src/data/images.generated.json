@@ -3005,6 +3005,75 @@
    "h": 1040
   }
  },
+ "hemtt-m978-1984": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/M978_tactical_fuel_truck_%281984%29.JPEG/1920px-M978_tactical_fuel_truck_%281984%29.JPEG",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/M978_tactical_fuel_truck_%281984%29.JPEG/960px-M978_tactical_fuel_truck_%281984%29.JPEG",
+  "w": 2850,
+  "h": 1900,
+  "credit": "SSG Richard Hart",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:M978_tactical_fuel_truck_(1984).JPEG",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/3/31/M978_tactical_fuel_truck_%281984%29.JPEG",
+  "title": "M978 tactical fuel truck (1984)",
+  "date": "1984-08-15",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "hemtt-m978-1984.f2d66e0b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280
+  }
+ },
+ "abrams-1991": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/M1A1_Abrams_National_Victory_Celebration.jpg/1920px-M1A1_Abrams_National_Victory_Celebration.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/M1A1_Abrams_National_Victory_Celebration.jpg/960px-M1A1_Abrams_National_Victory_Celebration.jpg",
+  "w": 3000,
+  "h": 2010,
+  "credit": "Michael E. Buchanan",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:M1A1_Abrams_National_Victory_Celebration.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/d/dd/M1A1_Abrams_National_Victory_Celebration.jpg",
+  "title": "M1A1 Abrams National Victory Celebration",
+  "date": "1991-06-08",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "abrams-1991.81581a3b",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1286
+  }
+ },
+ "stryker-top": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/M1126_Stryker_top_close.jpg/1920px-M1126_Stryker_top_close.jpg",
+  "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/M1126_Stryker_top_close.jpg/960px-M1126_Stryker_top_close.jpg",
+  "w": 2587,
+  "h": 1716,
+  "credit": "TSGT MIKE BUYTAS, USAF",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:M1126_Stryker_top_close.jpg",
+  "file": "https://upload.wikimedia.org/wikipedia/commons/8/81/M1126_Stryker_top_close.jpg",
+  "title": "M1126 Stryker top close",
+  "date": "2005-03-31",
+  "read": "2 Dec 2026",
+  "local": {
+   "base": "stryker-top.e9350812",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1274
+  }
+ },
  "burke-flight3": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/DDG-125_acceptance_trials.jpg/1920px-DDG-125_acceptance_trials.jpg",
   "srcSmall": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/DDG-125_acceptance_trials.jpg/960px-DDG-125_acceptance_trials.jpg",
