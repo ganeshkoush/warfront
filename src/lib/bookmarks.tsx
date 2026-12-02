@@ -44,6 +44,9 @@ const subscribe = (cb: () => void) => {
   };
 };
 
+/** Non-React access for account sync (src/lib/sync.tsx). */
+export const bookmarkStore = { get: read, set: write, subscribe };
+
 interface Ctx {
   items: string[];
   has: (k: string) => boolean;

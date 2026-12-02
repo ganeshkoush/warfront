@@ -4,6 +4,7 @@ import './globals.css';
 import { Nav } from '@/components/layout/Nav';
 import { Footer } from '@/components/layout/Footer';
 import { BookmarkProvider } from '@/lib/bookmarks';
+import { AccountSync } from '@/lib/sync';
 import { ExperienceProvider } from '@/lib/experience/Experience';
 import { Cursor } from '@/components/experience/Cursor';
 import { LaunchOverlay } from '@/components/experience/LaunchOverlay';
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <LaunchOverlay />
             <Toaster />
             <Cursor />
+            <AccountSync />
           </BookmarkProvider>
         </ExperienceProvider>
       </body>

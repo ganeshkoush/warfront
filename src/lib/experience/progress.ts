@@ -30,7 +30,7 @@ const sanitize = (v: unknown): Progress => {
     tech: strArr(o.tech),
     eras: strArr(o.eras),
     chapters: strArr(o.chapters),
-    games: rec(o.games) as Record<string, number>,
+    games: Object.fromEntries(Object.entries(rec(o.games)).filter(([, val]) => typeof val === 'number' && Number.isFinite(val))) as Record<string, number>,
     badges: strArr(o.badges),
     regions: rec(o.regions) as Record<string, string>,
     compared: o.compared === true,
@@ -38,6 +38,26 @@ const sanitize = (v: unknown): Progress => {
 };
 
 export const progressStore = createStore<Progress>('warfront:progress:v1', EMPTY_PROGRESS, sanitize);
+
+const union = (a: string[], b: string[]) => [...new Set([...a, ...b])];
+
+/** Combine two copies of progress (this browser + the account) without losing anything: lists are united, best scores kept. */
+export function mergeProgress(a: unknown, b: unknown): Progress {
+  const x = sanitize(a);
+  const y = sanitize(b);
+  const games: Record<string, number> = { ...x.games };
+  for (const [k, v] of Object.entries(y.games)) games[k] = Math.max(games[k] ?? 0, v);
+  return {
+    countries: union(x.countries, y.countries),
+    tech: union(x.tech, y.tech),
+    eras: union(x.eras, y.eras),
+    chapters: union(x.chapters, y.chapters),
+    games,
+    badges: union(x.badges, y.badges),
+    regions: { ...y.regions, ...x.regions },
+    compared: x.compared || y.compared,
+  };
+}
 
 export interface Badge {
   id: string;

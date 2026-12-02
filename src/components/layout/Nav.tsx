@@ -8,6 +8,7 @@ import { useBookmarks } from '@/lib/bookmarks';
 import { cls } from '@/lib/format';
 import { SettingsMenu } from '@/components/experience/SettingsMenu';
 import { CommandPalette } from './CommandPalette';
+import { AccountButton } from '@/components/account/AccountButton';
 
 export const NAV_LINKS = [
   { href: '/countries', label: 'World' },
@@ -111,6 +112,7 @@ export function Nav() {
               Saved <span className="tabular-nums text-paper">{items.length}</span>
             </Link>
             <SettingsMenu />
+            <AccountButton className="hidden sm:inline-flex" />
             <button
               type="button"
               className="mono-sm flex items-center gap-3 text-paper lg:hidden"
@@ -159,6 +161,7 @@ export function Nav() {
                 <Link href="/explore" className="mono-sm text-sand">Search</Link>
                 <Link href="/explore?tab=saved" className="mono-sm text-sand">Saved · {items.length}</Link>
                 <Link href="/field-log" className="mono-sm text-sand">Field log</Link>
+                <AccountButton />
               </span>
               <span className="mono-sm hidden text-steel sm:inline">The world. The technology. The history.</span>
             </div>

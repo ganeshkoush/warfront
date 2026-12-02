@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+  // Database drivers load native/WASM files at runtime; keep them out of the server bundle.
+  serverExternalPackages: ['@electric-sql/pglite', 'pg'],
   async redirects() {
     return [
       // The sources page became the fuller /data-sources catalogue.
