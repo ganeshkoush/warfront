@@ -25,7 +25,7 @@ export default function PrivacyPage() {
           <h2>Accounts (optional)</h2>
           <ul>
             <li>
-              <strong>What we receive.</strong> When you sign in with Google or GitHub, the provider sends your name, email address and profile picture. We never see your password, and we ask for no other permissions.
+              <strong>What we receive.</strong> When you sign in with GitHub, GitHub sends your name, email address and profile picture. We never see your password, and we ask for no other permissions.
             </li>
             <li>
               <strong>What we store.</strong> That profile, which provider you used, a session record (with the browser’s user agent and IP address, used to keep you signed in and to detect misuse), and your saved items and Field Log progress so they sync across devices.
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
           <h2>Third-party requests</h2>
           <ul>
             <li>None while you read. Photographs are downloaded from Wikimedia Commons at build time and served from this site; fonts are self-hosted by the framework.</li>
-            <li>Signing in sends you to Google or GitHub and back. Once signed in, your profile picture is loaded from the provider’s image server.</li>
+            <li>Signing in sends you to GitHub and back. Once signed in, your profile picture is loaded from GitHub’s image server.</li>
             <li>Outbound links (sources, Commons pages) only contact those sites if you follow them.</li>
           </ul>
           <h2>Data on this site</h2>

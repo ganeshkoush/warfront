@@ -1,6 +1,6 @@
 import { getAuth } from '@/lib/auth';
 
-/** Better Auth endpoints: /api/auth/sign-in/social, /api/auth/callback/{google,github}, /api/auth/get-session … */
+/** Better Auth endpoints: /api/auth/sign-in/social, /api/auth/callback/github, /api/auth/get-session … */
 export async function GET(req: Request) {
   return (await getAuth()).handler(req);
 }

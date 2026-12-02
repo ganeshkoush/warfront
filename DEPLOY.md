@@ -38,9 +38,9 @@ should create, and production data is never touched without you.
    - `SITE_URL`: the public site address, used by `sitemap.xml` and `robots.txt`.
 3. Deploy. The footer of `/technology` says which source was used ("WARFRONT API" or "built-in copy").
 
-## 4. Sign-in (Google and GitHub)
+## 4. Sign-in with GitHub
 
-Sign-in is optional for visitors and stays switched off until the keys below are set.
+Sign-in is optional for visitors and stays switched off until the GitHub keys below are set.
 
 1. **Account database.** In the same Neon project, create a second database named `warfront_auth` and copy its
    connection string. Keep accounts separate from the library database: Alembic manages only the library tables.
@@ -52,31 +52,22 @@ Sign-in is optional for visitors and stays switched off until the keys below are
    ```
 
    Run it again whenever `drizzle/` gains a new migration.
-2. **Google.** In console.cloud.google.com, create a project, then go to **APIs & Services → OAuth consent screen**:
-   - Set the app name, support email and the authorised domain of your site.
-   - Use only the default scopes: openid, email and profile.
-   - When ready, switch the publishing status to **In production**. While it is "Testing", only listed test users can sign in.
-
-   Then go to **Credentials → Create credentials → OAuth client ID → Web application**:
-   - Authorised JavaScript origins: `https://<your-site>` and `http://localhost:3210`
-   - Authorised redirect URIs: `https://<your-site>/api/auth/callback/google` and
-     `http://localhost:3210/api/auth/callback/google`
-3. **GitHub.** Go to github.com → Settings → Developer settings → **OAuth Apps → New OAuth App**:
+2. **GitHub OAuth app.** Go to github.com → Settings → Developer settings → **OAuth Apps → New OAuth App**:
    - Homepage URL: `https://<your-site>`
    - Authorization callback URL: `https://<your-site>/api/auth/callback/github`
 
-   GitHub allows one callback URL per app, so make a second app ("WARFRONT (local)") with
+   GitHub allows one callback URL per app, so keep a second app ("WARFRONT (local)") with
    `http://localhost:3210/api/auth/callback/github` for development.
-4. **Vercel environment variables:**
+3. **Vercel environment variables:**
    - `BETTER_AUTH_SECRET`: a new long random value. Do not reuse the local one. Generate it with
      `node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"`.
    - `BETTER_AUTH_URL`: `https://<your-site>`
    - `AUTH_DATABASE_URL`: the `warfront_auth` connection string.
-   - `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET`, `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET`
+   - `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET`: from the live GitHub app.
 
-   Then redeploy. The sign-in page shows only the providers whose keys are present.
-5. **Local development:** put the same names in `.env.local`. Leave `AUTH_DATABASE_URL` out there, and a local database is
-   created in `.data/auth` automatically.
+   Then redeploy. Without the GitHub keys, the sign-in page says sign-in is not set up.
+4. **Local development:** put `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` from the local app in `.env.local`. Leave
+   `AUTH_DATABASE_URL` out there, and a local database is created in `.data/auth` automatically.
 
 ## 5. After launch
 
