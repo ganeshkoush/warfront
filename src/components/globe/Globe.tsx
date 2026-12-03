@@ -538,7 +538,7 @@ export function Globe({ countries, initial }: { countries: GlobeCountry[]; initi
                 <img src={`/flags/${sel.iso2}.svg`} alt={`Flag of ${sel.name}`} width={64} height={48} className="h-12 w-16 border border-[var(--line)] object-cover" />
                 <div>
                   <p className="mono-sm text-signal">{sel.region}</p>
-                  <h3 className="font-display text-[clamp(36px,3vw,52px)] leading-[0.95]">{sel.name}</h3>
+                  <h2 className="font-display text-[clamp(36px,3vw,52px)] leading-[0.95]">{sel.name}</h2>
                 </div>
               </div>
               <dl className="mt-6 grid grid-cols-2 border-t border-[var(--line)]">
@@ -573,7 +573,7 @@ export function Globe({ countries, initial }: { countries: GlobeCountry[]; initi
           ) : (
             <div>
               <p className="mono-sm text-signal">World explorer</p>
-              <h3 className="mt-2 font-display text-[clamp(32px,2.6vw,44px)] leading-[1]">Select any country</h3>
+              <h2 className="mt-2 font-display text-[clamp(32px,2.6vw,44px)] leading-[1]">Select any country</h2>
               <p className="mt-4 text-[15px] leading-relaxed text-sand">
                 Every UN member state is here, plus the two UN observer states, Kosovo and Taiwan. Click a country on the globe, search above, or choose a
                 region. Countries are shown with equal weight; shading by data availability shows where public figures exist.

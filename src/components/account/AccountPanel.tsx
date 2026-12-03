@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useState } from 'react';
-import { supabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
+import { getSupabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
 import { useBookmarks } from '@/lib/bookmarks';
 import { Notice } from './Form';
 
@@ -32,15 +32,14 @@ export function AccountPanel() {
     );
   }
 
-  const sb = supabase();
   const onSignOut = async () => {
     setBusy(true);
-    await sb.auth.signOut();
+    await (await getSupabase()).auth.signOut();
     router.push('/');
   };
   const onExport = async () => {
     setError(null);
-    const { data, error: err } = await sb.from('user_data').select('bookmarks, progress, updated_at').eq('user_id', user.id).maybeSingle();
+    const { data, error: err } = await (await getSupabase()).from('user_data').select('bookmarks, progress, updated_at').eq('user_id', user.id).maybeSingle();
     if (err) {
       setError('Your data could not be loaded. Please try again.');
       return;
@@ -62,13 +61,13 @@ export function AccountPanel() {
   const onDelete = async () => {
     setBusy(true);
     setError(null);
-    const { error: err } = await sb.rpc('delete_my_account');
+    const { error: err } = await (await getSupabase()).rpc('delete_my_account');
     if (err) {
       setError('The account could not be deleted. Please try again.');
       setBusy(false);
       return;
     }
-    await sb.auth.signOut({ scope: 'local' }).catch(() => {});
+    await (await getSupabase()).auth.signOut({ scope: 'local' }).catch(() => {});
     router.push('/');
   };
 

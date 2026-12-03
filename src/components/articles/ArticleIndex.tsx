@@ -47,6 +47,7 @@ export function ArticleIndex({ articles, categories }: { articles: Article[]; ca
         </div>
       ) : (
         <>
+          <h2 className="sr-only">All explainers</h2>
           {lead && <ArticleCard a={lead} size="lg" className="mt-10 lg:w-3/4" />}
           <div className="mt-16 grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
             {rest.map((a) => (

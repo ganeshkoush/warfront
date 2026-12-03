@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { callbackUrl, githubEnabled, supabase } from '@/lib/supabase/client';
+import { callbackUrl, githubEnabled, getSupabase } from '@/lib/supabase/client';
 
 function GitHubIcon() {
   return (
@@ -29,7 +29,7 @@ export function SignInButtons() {
   const go = async () => {
     setBusy(true);
     setError(null);
-    const { error: err } = await supabase().auth.signInWithOAuth({ provider: 'github', options: { redirectTo: callbackUrl('/account') } });
+    const { error: err } = await (await getSupabase()).auth.signInWithOAuth({ provider: 'github', options: { redirectTo: callbackUrl('/account') } });
     if (err) {
       setError(err.message);
       setBusy(false);

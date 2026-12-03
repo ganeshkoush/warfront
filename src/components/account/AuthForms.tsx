@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
-import { callbackUrl, supabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
+import { callbackUrl, getSupabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
 import { authMessage, Field, Notice, SubmitButton } from './Form';
 import { SignInButtons } from './SignInButtons';
 
@@ -35,7 +35,7 @@ export function SignInForm() {
     e.preventDefault();
     setBusy(true);
     setError(null);
-    const { error: err } = await supabase().auth.signInWithPassword({ email: email.trim(), password });
+    const { error: err } = await (await getSupabase()).auth.signInWithPassword({ email: email.trim(), password });
     if (err) {
       setError(authMessage(err.message));
       setBusy(false);
@@ -88,7 +88,7 @@ export function SignUpForm() {
     }
     setBusy(true);
     setError(null);
-    const { data, error: err } = await supabase().auth.signUp({
+    const { data, error: err } = await (await getSupabase()).auth.signUp({
       email: email.trim(),
       password,
       options: { data: { full_name: name.trim() }, emailRedirectTo: callbackUrl('/account') },
@@ -144,7 +144,7 @@ export function ForgotPasswordForm() {
     e.preventDefault();
     setBusy(true);
     setError(null);
-    const { error: err } = await supabase().auth.resetPasswordForEmail(email.trim(), { redirectTo: callbackUrl('/account/new-password') });
+    const { error: err } = await (await getSupabase()).auth.resetPasswordForEmail(email.trim(), { redirectTo: callbackUrl('/account/new-password') });
     setBusy(false);
     if (err) setError(authMessage(err.message));
     else setSent(true);
@@ -185,7 +185,7 @@ export function NewPasswordForm() {
     }
     setBusy(true);
     setError(null);
-    const { error: err } = await supabase().auth.updateUser({ password });
+    const { error: err } = await (await getSupabase()).auth.updateUser({ password });
     setBusy(false);
     if (err) setError(authMessage(err.message));
     else router.push('/account?password=changed');

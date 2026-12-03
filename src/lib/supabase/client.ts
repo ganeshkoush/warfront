@@ -1,6 +1,5 @@
 'use client';
 
-import { createBrowserClient } from '@supabase/ssr';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { useSyncExternalStore } from 'react';
 
@@ -13,12 +12,24 @@ const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
 export const SUPABASE_ENABLED = Boolean(URL && KEY);
 
-let client: SupabaseClient | null = null;
-export function supabase(): SupabaseClient {
-  if (!SUPABASE_ENABLED) throw new Error('Supabase is not configured (NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY).');
-  client ??= createBrowserClient(URL!, KEY!);
+/**
+ * The Supabase client, loaded on demand: the library (~70 KB compressed) is downloaded only on the account
+ * pages or when a sign-in cookie exists, never for the many visitors who are not signed in.
+ */
+let client: Promise<SupabaseClient> | null = null;
+export function getSupabase(): Promise<SupabaseClient> {
+  if (!SUPABASE_ENABLED) return Promise.reject(new Error('Supabase is not configured (NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY).'));
+  client ??= import('@supabase/ssr').then(({ createBrowserClient }) => {
+    const sb = createBrowserClient(URL!, KEY!);
+    listen(sb);
+    return sb;
+  });
   return client;
 }
+
+/** Supabase keeps the session in a readable cookie named sb-<project ref>-auth-token (possibly split as .0, .1…). */
+const REF = URL ? new globalThis.URL(URL).hostname.split('.')[0] : '';
+const hasSessionCookie = () => document.cookie.split(/;\s*/).some((c) => c.startsWith(`sb-${REF}-auth-token`));
 
 /** The narrow user shape the UI needs. */
 export interface AccountUser {
@@ -51,18 +62,26 @@ let state: SessionState = { user: null, loading: true };
 const listeners = new Set<() => void>();
 let started = false;
 
-function start() {
-  if (started || typeof window === 'undefined') return;
-  started = true;
-  if (!SUPABASE_ENABLED) {
-    state = { user: null, loading: false };
-    return;
-  }
-  const sb = supabase();
+function listen(sb: SupabaseClient) {
   sb.auth.onAuthStateChange((_event, session) => {
     const user = session?.user ? toAccountUser(session.user) : null;
     if (user?.id === state.user?.id && user?.name === state.user?.name && user?.image === state.user?.image && !state.loading) return;
     state = { user, loading: false };
+    listeners.forEach((l) => l());
+  });
+}
+
+function start() {
+  if (started || typeof window === 'undefined') return;
+  started = true;
+  // No account configured, or no sign-in cookie: signed out, and the library is not downloaded.
+  // (Signing in on this page loads it through getSupabase(), whose listener then reports the new user.)
+  if (!SUPABASE_ENABLED || !hasSessionCookie()) {
+    state = { user: null, loading: false };
+    return;
+  }
+  void getSupabase().catch(() => {
+    state = { user: null, loading: false };
     listeners.forEach((l) => l());
   });
 }

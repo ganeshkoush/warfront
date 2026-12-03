@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { supabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
+import { getSupabase, SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
 import { bookmarkStore } from '@/lib/bookmarks';
 import { mergeProgress, progressStore } from '@/lib/experience/progress';
 
@@ -18,7 +18,7 @@ export function AccountSync() {
 
   useEffect(() => {
     if (!userId || !SUPABASE_ENABLED) return;
-    const sb = supabase();
+    const sbReady = getSupabase();
     let cancelled = false;
     let ready = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -27,14 +27,15 @@ export function AccountSync() {
       if (!ready) return;
       clearTimeout(timer);
       timer = setTimeout(() => {
-        void sb
-          .from('user_data')
-          .upsert({ user_id: userId, bookmarks: bookmarkStore.get(), progress: progressStore.get(), updated_at: new Date().toISOString() })
-          .then(() => {});
+        void sbReady
+          .then((sb) => sb.from('user_data')
+          .upsert({ user_id: userId, bookmarks: bookmarkStore.get(), progress: progressStore.get(), updated_at: new Date().toISOString() }))
+          .catch(() => {});
       }, 1500);
     };
 
     (async () => {
+      const sb = await sbReady;
       const { data, error } = await sb.from('user_data').select('bookmarks, progress').eq('user_id', userId).maybeSingle();
       if (error || cancelled) return; // offline or not reachable: try again on the next page load
       const remote = (data ?? { bookmarks: [], progress: {} }) as { bookmarks: unknown; progress: unknown };

@@ -33,8 +33,9 @@ export default function GlobalDefencePage() {
         short
       />
 
-      <section id="map" className="scroll-mt-24 bg-ink-0 py-16">
+      <section id="map" className="scroll-mt-24 bg-ink-0 py-16" aria-labelledby="map-h">
         <div className="wrap">
+          <h2 id="map-h" className="sr-only">World map of defence data</h2>
           <WorldMap />
         </div>
       </section>

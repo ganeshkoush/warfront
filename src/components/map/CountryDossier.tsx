@@ -129,6 +129,7 @@ export function CountryDossier({ country: c, rank, total, compactMode }: { count
 
         {!compactMode && (
           <Sources
+            idPrefix="dossier-ref"
             className="mt-6 text-paper"
             title="Sources"
             sources={[...(c.spendUsd ? [SRC.wbSpend] : []), ...(c.personnel ? [SRC.wbPers] : []), ...(p?.sources ?? [])]}

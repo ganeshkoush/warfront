@@ -106,7 +106,7 @@ export function Timeline({ eras }: { eras: Era[] }) {
                 <p className="mt-3 font-display text-[22px] italic leading-snug text-ink-1">{era.interpretation}</p>
               </aside>
 
-              <Sources sources={era.sources} className="mt-10 text-ink-1" />
+              <Sources sources={era.sources} className="mt-10 text-ink-1" idPrefix={`ref-${era.id}`} />
             </div>
           </div>
         </section>
