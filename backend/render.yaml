@@ -4,6 +4,7 @@ services:
     name: warfront-api
     runtime: python
     plan: free
+    region: singapore    # nearest Render region to the Supabase database (Mumbai, ap-south-1)
     rootDir: backend
     buildCommand: pip install -r requirements.txt
     # migrations run on every start (safe: only missing ones are applied). Seeding production is a manual step.
