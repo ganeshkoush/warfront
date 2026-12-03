@@ -67,7 +67,7 @@
     },
     {
       "label": "Sensors",
-      "value": "Radar :-; IAI EL/M-2248 MF-STAR S-band AESA multi-function radar; Thales LW-08 D-band air search radar; Indra - TASL Lanza-N L-band air surveillance radar (INS Kolkata); …",
+      "value": "Radar: IAI EL/M-2248 MF-STAR S-band AESA multi-function radar; Thales LW-08 D-band air search radar; Indra - TASL Lanza-N L-band air surveillance radar (INS Kolkata); …",
       "refs": [
         0
       ]
