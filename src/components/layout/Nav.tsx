@@ -23,9 +23,11 @@ export const NAV_LINKS = [
 export function Logo({ className }: { className?: string }) {
   return (
     <span className={cls('inline-flex items-center gap-2.5', className)}>
-      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-        <rect x="0.5" y="0.5" width="17" height="17" fill="none" stroke="currentColor" />
-        <path d="M4 5l2.5 8L9 7l2.5 6L14 5" fill="none" stroke="var(--signal)" strokeWidth="1.4" />
+      {/* Same geometry as the master logo, public/logo.svg, without its ink background */}
+      <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="9" y="9" width="46" height="46" fill="none" stroke="currentColor" strokeWidth="3" />
+        <path d="M32 3v11M32 50v11M3 32h11M50 32h11" stroke="currentColor" strokeWidth="3" />
+        <path d="M17 21l7.5 22L32 28l7.5 15L47 21" fill="none" stroke="var(--signal)" strokeWidth="6" strokeMiterlimit="10" />
       </svg>
       <span className="font-display text-[22px] leading-none tracking-[0.06em]">WARFRONT</span>
     </span>
@@ -59,7 +61,8 @@ export function Nav() {
   }, [open]);
 
   // Pages that open on a light "paper" surface need a solid bar from the start.
-  const lightTop = pathname.startsWith('/articles') || pathname === '/privacy' || pathname === '/challenges';
+  const lightTop =
+    pathname.startsWith('/articles') || ['/privacy', '/challenges', '/account', '/sign-in', '/sign-up', '/forgot-password'].includes(pathname);
   const isActive = (href: string) => pathname === href || pathname.startsWith(href + '/');
 
   return (

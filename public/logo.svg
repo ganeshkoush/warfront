@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>WARFRONT</title>
+  <!-- The WARFRONT mark: a sighting frame (sand) with range ticks, around a chevron "W" (signal red), on ink.
+       Master file: favicon.ico, the app icons and the header logo are all drawn from this geometry. -->
+  <rect width="64" height="64" fill="#080b09"/>
+  <rect x="9" y="9" width="46" height="46" fill="none" stroke="#c9c0a9" stroke-width="2.5"/>
+  <path d="M32 3v11M32 50v11M3 32h11M50 32h11" stroke="#c9c0a9" stroke-width="2.5"/>
+  <path d="M17 21l7.5 22L32 28l7.5 15L47 21" fill="none" stroke="#d55d51" stroke-width="5" stroke-linejoin="miter" stroke-miterlimit="10"/>
+</svg>
