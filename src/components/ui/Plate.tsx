@@ -34,14 +34,17 @@ export function Plate({ id, alt, sizes = '100vw', className, imgClassName, prior
   );
 }
 
+/** Some Commons credits are whole sentences; keep the caption to one line (the full text is in the tooltip and on Commons). */
+const shortCredit = (c: string) => (c.length > 60 ? c.slice(0, 57).replace(/\s+\S*$/, '') + '…' : c);
+
 /** Caption line: credit + licence + link to the Commons source page. */
 export function Credit({ id, label, className }: { id: string; label?: string; className?: string }) {
   const im = getImage(id);
   return (
     <p className={cls('mono-sm text-steel', className)}>
       {label && <span className="text-sand">{label} · </span>}
-      <a href={im.page} target="_blank" rel="noopener noreferrer" className="link-u hover:text-paper">
-        {im.credit} — {im.license}
+      <a href={im.page} target="_blank" rel="noopener noreferrer" className="link-u hover:text-paper" title={`${im.credit} — ${im.license}`}>
+        {shortCredit(im.credit)} — {im.license}
       </a>
     </p>
   );

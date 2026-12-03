@@ -52,6 +52,36 @@ const KEY_SPECS: Record<string, string[]> = {
 };
 const UNARMED = new Set(['engineering', 'logistics']);
 
+/** Up to four headline figures for the strip under the hero, picked by domain from the entry's own specs. */
+const GLANCE: Record<string, string[][]> = {
+  air: [['Max speed'], ['Combat radius', 'Ferry range'], ['Crew'], ['Engines', 'Engine']],
+  naval: [['Displacement'], ['Length'], ['Speed'], ['Complement', 'Ships']],
+  land: [['Weight'], ['Main armament', 'Calibre'], ['Crew'], ['Speed (road)', 'Range (road)']],
+  systems: [['Role'], ['Platforms', 'Coverage', 'Orbit'], ['Developer', 'Operator'], ['Range class', 'Layer']],
+};
+
+/** "In excess of 30 kn (55.6 km/h); 2 shafts…" → "In excess of 30 kn": first clause, no bracketed conversion, kept short. */
+function shortValue(v: string) {
+  let s = v.split(/;\s/)[0].replace(/\s*\([^)]*\)/g, '').trim();
+  if (s.length > 26) s = s.slice(0, 25).replace(/[\s,·-]+\S*$/, '') + '…';
+  return s;
+}
+
+function atAGlance(e: LibraryEntry) {
+  const byLabel = new Map(e.specs.map((s) => [s.label, s.value]));
+  // The year means whatever the milestone says it means (first flight, commissioning, start of construction…).
+  const m = e.milestone.toLowerCase();
+  const yearLabel = /first flight|flew/.test(m) ? 'First flight' : /commission/.test(m) ? 'Commissioned' : /construction|laid down/.test(m) ? 'Construction began' : /launch/.test(m) ? 'Launched' : /shown|unveiled/.test(m) ? 'First shown' : /production/.test(m) ? 'Production from' : 'Entered service';
+  const out: { label: string; value: string; full: string }[] = [{ label: yearLabel, value: String(e.year || '—'), full: e.milestone }];
+  for (const group of GLANCE[e.domain] ?? []) {
+    const label = group.find((l) => byLabel.has(l) && byLabel.get(l) !== '—');
+    if (label) out.push({ label, value: shortValue(byLabel.get(label)!), full: byLabel.get(label)! });
+    if (out.length === 4) break;
+  }
+  // a strip of just the year says little: show it only when at least two figures exist
+  return out.length >= 3 ? out : [];
+}
+
 export default async function TechDetail({ params }: PageProps<'/technology/[domain]/[slug]'>) {
   const { domain, slug } = await params;
   const e = libraryEntry(slug);
@@ -84,6 +114,8 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
     }
   }
 
+  const glance = atAGlance(e);
+
   return (
     <article>
       <Discover kind="tech" id={`${e.domain}/${e.slug}`} />
@@ -110,6 +142,21 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
           </div>
         </div>
       </header>
+
+      {glance.length > 0 && (
+        <section aria-label="At a glance" className="border-b border-[var(--line)] bg-ink-0">
+          <dl className="wrap grid grid-cols-2 md:grid-cols-4">
+            {glance.map((g, k) => (
+              <div key={g.label} className={cls('border-[var(--line)] py-6 md:py-8', k % 2 === 1 && 'border-l pl-5', k >= 2 && 'border-t md:border-t-0', k > 0 && 'md:border-l md:pl-6')}>
+                <dt className="mono-sm text-steel">{g.label}</dt>
+                <dd className="mt-2 font-display text-[clamp(26px,2.6vw,40px)] leading-[1.05] text-paper" title={g.full}>
+                  {g.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       <div className="bg-ink-0 py-[clamp(56px,8vw,112px)]">
         <div className="wrap grid gap-14 lg:grid-cols-12">
@@ -170,7 +217,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
           </div>
 
           <aside className="min-w-0 lg:col-span-4 lg:col-start-9">
-            <div className="lg:sticky lg:top-[calc(var(--nav-h)+24px)]">
+            <div data-lenis-prevent className="lg:sticky lg:top-[calc(var(--nav-h)+24px)] lg:max-h-[calc(100svh-var(--nav-h)-48px)] lg:overflow-y-auto lg:pr-2 lg:[scrollbar-width:thin]">
               <h2 className="mono text-steel">Documented specifications</h2>
               <dl className="mt-4 border-t border-[var(--line)]">
                 {facts.map((s) => (

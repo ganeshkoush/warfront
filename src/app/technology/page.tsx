@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Plate } from '@/components/ui/Plate';
 import { Reveal } from '@/components/ui/Reveal';
@@ -75,7 +76,9 @@ export default async function TechnologyPage() {
               Every aircraft, vessel, vehicle and system on WARFRONT in one searchable index. Search by name, country, maker, year or concept.
             </p>
           </div>
-          <TechLibrary items={items} />
+          <Suspense fallback={<p className="mono-sm py-10 text-steel">Loading the library…</p>}>
+            <TechLibrary items={items} />
+          </Suspense>
           <p className="mono-sm mt-6 text-steel">
             {lib ? `Library data: WARFRONT API · ${lib.total} entries` : `Library data: built-in copy · ${items.length} entries (API not reachable at build time)`}
           </p>

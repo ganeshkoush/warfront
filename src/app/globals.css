@@ -642,3 +642,18 @@ html[data-motion='off'] .btn-start {
   transition: none;
   transform: none;
 }
+
+/* ---------- Technology library cards ---------- */
+.lib-card {
+  transition: transform 0.45s var(--ease), border-color 0.45s var(--ease), box-shadow 0.45s var(--ease);
+}
+.lib-card:hover,
+.lib-card:focus-within {
+  transform: translateY(-3px);
+  border-color: rgba(213, 93, 81, 0.45);
+  box-shadow: 0 22px 50px -28px rgba(0, 0, 0, 0.9);
+}
+html[data-motion='off'] .lib-card {
+  transition: none;
+  transform: none;
+}
