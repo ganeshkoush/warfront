@@ -1,6 +1,7 @@
 # Going live (Phase E)
 
-The site and API are ready to deploy. Nothing below has been run yet. Each step needs an account and keys that only you
+The site and API are ready to deploy. Step 1 is done (3 December 2026): the library is in Supabase Postgres, row
+counts match the local copy, and the public key reads nothing. Steps 2 onwards have not been run yet. Each step needs an account and keys that only you
 should create, and production data is never touched without you.
 
 ## 1. Database: Supabase Postgres (the same project as the accounts)
