@@ -1,6 +1,6 @@
 """Bring the database to the newest structure with Alembic.
 
-Used by seed.py, the tests and the Render start command, so every database (local SQLite, test, Neon) is built
+Used by seed.py, the tests and the Render start command, so every database (local SQLite, test, Supabase) is built
 by the SAME migration files — never by `create_all()`, which cannot change an existing table.
 
 Example:

@@ -4,7 +4,7 @@ A small FastAPI service that stores the WARFRONT equipment library (aircraft, sh
 in a real database instead of hard-coded files.
 
 ```
-backend/data/**/*.json  ──seed.py──▶  database (SQLite locally, PostgreSQL/Neon in production)  ◀──  FastAPI  ◀──  Next.js (build time)
+backend/data/**/*.json  ──seed.py──▶  database (SQLite locally, Supabase Postgres in production)  ◀──  FastAPI  ◀──  Next.js (build time)
  (source of truth, in git)                (runtime copy, rebuildable)
 ```
 
@@ -60,19 +60,16 @@ JSON uses camelCase (like the TypeScript types). Example: `/api/equipment?operat
 
 ## 3. Free hosting (about 20 minutes)
 
-### a) Database - Neon (free PostgreSQL)
-1. Sign up at neon.com (no card needed), create a project.
-2. Copy the **connection string** (`postgresql://...?sslmode=require`).
-3. Load your data into it from your PC:
-   ```bash
-   set DATABASE_URL=postgresql://...your string...      # Windows cmd  (PowerShell: $env:DATABASE_URL="...")
-   python seed.py
-   ```
+### a) Database - Supabase Postgres
+1. Supabase → **Connect → Session pooler**: copy the string (port 5432) and put it in `backend/.env.production` as
+   `DATABASE_URL=...` with your database password filled in (the file is git-ignored).
+2. Build the tables and load the data from your PC: `.venv/Scripts/python tools/remote_db.py`.
+   Row-level security (migration 0004) keeps the tables closed to Supabase's public key.
 
 ### b) API - Render (free web service)
 1. Push the project to GitHub (the `backend/` folder must be included; `.env` and `*.db` are git-ignored).
 2. On render.com: **New → Blueprint** → pick your repo (it reads `backend/render.yaml`).
-3. In the Render dashboard set `DATABASE_URL` (Neon string) and `CORS_ORIGINS` (your website address).
+3. In the Render dashboard set `DATABASE_URL` (the session pooler string) and `CORS_ORIGINS` (your website address).
 4. Your API will be at `https://warfront-api.onrender.com` - check `/health`.
 
 > Free Render services go to sleep after ~15 minutes without visitors and take about a minute to wake.
@@ -96,11 +93,11 @@ into the JSON files — they are the source of truth.
 
 ## 6. Migrations (Alembic)
 
-`migrations/versions/0001_baseline.py` (the original three tables) and `0002_content_model.py` (everything else). To change the
+`migrations/versions/0001_baseline.py` (the original three tables) and `0002_content_model.py` (everything else), `0003_operators_note.py`, and `0004_row_level_security.py` (PostgreSQL only: closes every table to Supabase's public key; add any new table to its list). To change the
 schema: edit `app/models.py`, then `alembic revision --autogenerate -m "what changed"`, review the file, and run `python seed.py`.
 `tests/test_migrations.py` fails if models and migrations ever disagree. A database created before Alembic is stamped at
 0001 automatically. Never run destructive commands against production without the owner's say-so.
 
 ## Security notes
-- Never commit `.env` or paste your Neon string / admin token in public places.
+- Never commit `.env` or paste your database string / admin token in public places.
 - Keep `ADMIN_TOKEN` long and random; only the owner needs it.

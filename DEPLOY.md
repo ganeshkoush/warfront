@@ -3,30 +3,40 @@
 The site and API are ready to deploy. Nothing below has been run yet. Each step needs an account and keys that only you
 should create, and production data is never touched without you.
 
-## 1. Database: Neon (PostgreSQL)
+## 1. Database: Supabase Postgres (the same project as the accounts)
 
-1. Create a free project at neon.tech and copy its connection string
-   (`postgresql://USER:PASSWORD@HOST/DBNAME?sslmode=require`).
-2. Keep it secret. It goes only into the Render dashboard (step 2) and your local `backend/.env`, never into git.
+The library tables live in the `warfront` Supabase project, next to `user_data`. Migration 0004 turns on row-level
+security on every library table with no policies, so the site's public key can't read or change them through
+Supabase's Data API. Only the API, which connects as the table owner, can. Any table added later needs the same line.
+
+1. In Supabase open **Connect → Session pooler** and copy that string (port 5432, user `postgres.<project-ref>`).
+   Don't use the direct connection, which is IPv6-only, or the transaction pooler on 6543.
+2. Put it in `backend/.env.production` as `DATABASE_URL=...` with your database password filled in. That file is
+   git-ignored. Then build and fill the tables:
+
+   ```
+   cd backend
+   .venv\Scripts\python tools
+emote_db.py           # migrations + upsert, then row counts
+   .venv\Scripts\python tools
+emote_db.py --check   # row counts only
+   ```
+
+3. Keep the string secret. It goes only into `backend/.env.production` and the Render dashboard, never into git.
+
+Neon or any other PostgreSQL host also works: only `DATABASE_URL` changes.
 
 ## 2. API: Render
 
 1. On render.com choose **New → Blueprint** and point it at this repository. It reads `backend/render.yaml`.
 2. Fill in the two values Render asks for:
-   - `DATABASE_URL`: the Neon connection string.
+   - `DATABASE_URL`: the Supabase session pooler string from step 1.
    - `CORS_ORIGINS`: your website address, for example `https://warfront.vercel.app`.
 
    `ADMIN_TOKEN` is generated for you.
-3. On start, Render runs `python -m app.migrate`, which creates the tables on the empty Neon database.
-4. Load the data once, from your machine. It is an upsert, so running it twice is safe:
-
-   ```
-   cd backend
-   set DATABASE_URL=<your Neon string>      (PowerShell: $env:DATABASE_URL="...")
-   .venv\Scripts\python seed.py
-   ```
-
-   Never run `seed.py --reset` against Neon. The script refuses to anyway.
+3. On start, Render runs `python -m app.migrate`, which applies any missing migrations. The tables and data are
+   already there from step 1.
+4. Never run `seed.py --reset` against production. The script refuses to anyway.
 5. Check `https://<your-api>.onrender.com/health` and `/api/equipment?limit=5`.
 
 ## 3. Website: Vercel
@@ -64,7 +74,7 @@ migration is `user_data_and_account_deletion`.
 
 ## 5. After launch
 
-- To update data: edit `backend/data/**`, run `npm run data:library` locally, commit, then run `seed.py` against Neon and
+- To update data: edit `backend/data/**`, run `npm run data:library` locally, commit, then run `tools/remote_db.py` and
   redeploy the site.
 - Images are self-hosted in `public/plates/` and ship with the site. Nothing is hotlinked.
 - The free Render plan sleeps when idle, so the first API call after a pause is slow. The site is unaffected because it

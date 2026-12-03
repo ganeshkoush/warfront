@@ -1,7 +1,7 @@
 """Database connection.
 
 Local development: SQLite file (zero setup).
-Production: PostgreSQL (e.g. Neon) via the DATABASE_URL environment variable.
+Production: PostgreSQL (Supabase, or any host) via the DATABASE_URL environment variable.
 """
 import os
 
