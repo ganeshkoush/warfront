@@ -102,6 +102,7 @@ export interface OperatedItem {
   year: number;
   role: LibOperator['role'];
   notes?: string;
+  image: string;
 }
 
 /** Library entries that list this country as an operator (country page "What it operates"), newest first. */
@@ -110,6 +111,6 @@ export function operatedBy(iso3: string): OperatedItem[] {
     e.operators
       .filter((o) => o.iso3 === iso3)
       .slice(0, 1)
-      .map((o) => ({ slug: e.slug, name: e.name, domain: e.domain, category: e.category, year: e.year, role: o.role, notes: o.notes })),
+      .map((o) => ({ slug: e.slug, name: e.name, domain: e.domain, category: e.category, year: e.year, role: o.role, notes: o.notes, image: e.image })),
   ).sort((a, b) => b.year - a.year);
 }

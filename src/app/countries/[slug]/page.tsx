@@ -20,6 +20,7 @@ import { ConflictRecord } from '@/components/country/ConflictRecord';
 import { ViolenceRecord } from '@/components/country/ViolenceRecord';
 import { violenceFor } from '@/data/violence';
 import { NuclearPanel } from '@/components/country/NuclearPanel';
+import { SectionNav } from '@/components/country/SectionNav';
 import type { Figure, Source, TechEntry } from '@/lib/types';
 
 export const instant = false;
@@ -123,6 +124,11 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
   const tech = techFor(c.iso3);
   const events = eventsFor(c.iso3);
   const operates = operatedBy(c.iso3);
+  // Signature equipment for the photo row: designs from this country first, then the newest in service.
+  const featured = [...operates]
+    .filter((o) => o.role !== 'former')
+    .sort((a, b) => Number(b.role === 'primary') - Number(a.role === 'primary') || b.year - a.year)
+    .slice(0, 4);
   const byDomain = (d: TechEntry['domain']) => tech.filter((t) => t.domain === d);
 
   const tagsFor = (fig: Figure, extra: string[] = []) => [...extra, ...(fig.year < LATEST_YEAR ? [`Older figure · ${fig.year}`] : [])];
@@ -198,6 +204,8 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
           </div>
         </div>
       </header>
+
+      <SectionNav />
 
       {/* Introduction */}
       <section className="border-t border-[var(--line)] bg-ink-0 py-14" aria-labelledby="intro-h">
@@ -334,7 +342,24 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
                 Wikipedia and have not been cross-checked; “former” means no longer in service.
               </p>
             </div>
-            <div className="grid gap-10 sm:grid-cols-2 md:col-span-8">
+            <div className="md:col-span-8">
+              {featured.length > 0 && (
+                <ul className="mb-12 grid grid-cols-2 gap-3 lg:grid-cols-4">
+                  {featured.map((o) => (
+                    <li key={o.slug}>
+                      <Link href={`/technology/${o.domain}/${o.slug}`} className="lib-card group relative block overflow-hidden border border-[var(--line)] bg-ink-0" data-cursor="card" data-cursor-label="Open">
+                        <Plate id={o.image} alt="" sizes="(min-width:1024px) 16vw, 45vw" className="aspect-[4/5]" imgClassName="transition-transform duration-[900ms] group-hover:scale-[1.06]" />
+                        <span className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink-0 via-ink-0/20 to-transparent" />
+                        <span className="absolute inset-x-0 bottom-0 p-3">
+                          <span className="mono-sm block text-signal">{o.role === 'primary' ? 'Built here' : o.category}</span>
+                          <span className="mt-1 block font-display text-[20px] leading-[1.05] text-paper">{o.name}</span>
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <div className="grid gap-10 sm:grid-cols-2">
               {(['air', 'naval', 'land', 'systems'] as const).map((d) => {
                 const rows = operates.filter((o) => o.domain === d);
                 if (!rows.length) return null;
@@ -359,6 +384,7 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
                   </div>
                 );
               })}
+              </div>
             </div>
           </div>
         </section>

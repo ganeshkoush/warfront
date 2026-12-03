@@ -657,3 +657,8 @@ html[data-motion='off'] .lib-card {
   transition: none;
   transform: none;
 }
+
+/* Country pages: sections reached by the "Jump to" bar (or a #link) clear both sticky bars. */
+article section[aria-labelledby] {
+  scroll-margin-top: calc(var(--nav-h) + 48px);
+}
