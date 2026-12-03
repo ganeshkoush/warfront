@@ -1,7 +1,8 @@
 # Going live (Phase E)
 
 The site and API are ready to deploy. Step 1 is done (3 December 2026): the library is in Supabase Postgres, row
-counts match the local copy, and the public key reads nothing. Steps 2 onwards have not been run yet. Each step needs an account and keys that only you
+counts match the local copy, and the public key reads nothing. Step 2 is done too: the API is live at
+https://warfront-api.onrender.com (Singapore, free plan). Steps 3 onwards have not been run yet. Each step needs an account and keys that only you
 should create, and production data is never touched without you.
 
 ## 1. Database: Supabase Postgres (the same project as the accounts)
@@ -38,7 +39,7 @@ Neon or any other PostgreSQL host also works: only `DATABASE_URL` changes.
 3. On start, Render runs `python -m app.migrate`, which applies any missing migrations. The tables and data are
    already there from step 1.
 4. Never run `seed.py --reset` against production. The script refuses to anyway.
-5. Check `https://<your-api>.onrender.com/health` and `/api/equipment?limit=5`.
+5. Check `https://warfront-api.onrender.com/health` and `/api/equipment?limit=5`.
 
 ## 3. Website: Vercel
 
