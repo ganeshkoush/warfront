@@ -35,10 +35,10 @@ export function AircraftExplorer({ items, layout = 'rail' }: { items: TechEntry[
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-5">
-          <label className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+          <label className="flex min-w-0 items-center gap-3">
             <span className="mono-sm text-steel">Country</span>
-            <select className="field !w-auto !py-1.5 text-[14px]" value={country} onChange={(e) => setCountry(e.target.value)}>
+            <select className="field !w-auto max-w-[11rem] !py-1.5 text-[14px]" value={country} onChange={(e) => setCountry(e.target.value)}>
               {countries.map((c) => (
                 <option key={c} value={c}>
                   {c}

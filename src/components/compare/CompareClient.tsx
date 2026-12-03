@@ -221,10 +221,10 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
 
           <EquipmentGap uid={uid} />
 
-          <section aria-labelledby={`${uid}-trend`}>
+          <section aria-labelledby={`${uid}-trend`} className="min-w-0">
             <div className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--line)] pb-3">
               <h2 id={`${uid}-trend`} className="font-display text-[clamp(30px,3vw,48px)] leading-none">Expenditure trend</h2>
-              <div className="flex gap-2" role="group" aria-label="Trend scale">
+              <div className="flex flex-wrap gap-2" role="group" aria-label="Trend scale">
                 <button type="button" className="chip" aria-pressed={trendMode === 'index'} onClick={() => setTrendMode('index')}>Indexed (first year = 100)</button>
                 <button type="button" className="chip" aria-pressed={trendMode === 'abs'} onClick={() => setTrendMode('abs')}>Current US$</button>
               </div>
@@ -235,7 +235,7 @@ export function CompareClient({ all }: { all: CompareCountry[] }) {
             <p className="mono-sm mt-3 text-steel">Nominal values, not adjusted for inflation or exchange rates. Indexing shows relative growth regardless of size. SIPRI via World Bank.</p>
           </section>
 
-          <section aria-labelledby={`${uid}-cat`}>
+          <section aria-labelledby={`${uid}-cat`} className="min-w-0">
             <div className="border-b border-[var(--line)] pb-3">
               <h2 id={`${uid}-cat`} className="font-display text-[clamp(30px,3vw,48px)] leading-none">Categories, side by side</h2>
               <p className="mono-sm mt-2 text-steel">Qualitative editorial overviews — not inventories. Blank where nothing has been documented.</p>

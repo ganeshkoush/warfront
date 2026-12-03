@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { GAMES as SIMS } from '@/components/games/catalog';
+import { SUPABASE_ENABLED, useAccount } from '@/lib/supabase/client';
 import { useExperience } from '@/lib/experience/Experience';
 import { BADGES } from '@/lib/experience/progress';
 import { cls } from '@/lib/format';
@@ -11,13 +13,18 @@ export interface LogTech { key: string; name: string; domain: string; category: 
 export interface LogEra { id: string; name: string; index: string }
 
 const REGIONS = ['Asia', 'Europe', 'Middle East', 'Africa', 'North America', 'South America', 'Oceania'];
-const GAME_NAMES: Record<string, string> = {
+const QUIZ_NAMES: Record<string, string> = {
   silhouette: 'Identify the silhouette',
   origin: 'Country of origin',
   era: 'Place it in time',
   chronology: 'Order the timeline',
   region: 'Where in the world?',
 };
+/** Quick quizzes and simulations, with where each one is played. Daily-challenge keys are not counted. */
+const CHALLENGES: { id: string; name: string; href: string }[] = [
+  ...Object.entries(QUIZ_NAMES).map(([id, name]) => ({ id, name, href: '/challenges' })),
+  ...SIMS.map((g) => ({ id: g.id, name: g.title, href: `/challenges?play=${g.id}#simulations` })),
+];
 
 function Ring({ value, label, detail }: { value: number; label: string; detail: string }) {
   const r = 52, c = 2 * Math.PI * r;
@@ -38,19 +45,28 @@ function Ring({ value, label, detail }: { value: number; label: string; detail: 
 
 export function FieldLog({ countries, tech, eras }: { countries: LogCountry[]; tech: LogTech[]; eras: LogEra[] }) {
   const { progress, resetProgress } = useExperience();
+  const { user, loading } = useAccount();
   const [confirm, setConfirm] = useState(false);
   const seenC = new Set(progress.countries);
   const seenT = new Set(progress.tech);
   const seenE = new Set(progress.eras);
-  const games = Object.keys(GAME_NAMES);
+  const done = CHALLENGES.filter((g) => progress.games[g.id] !== undefined).length;
 
   return (
     <div className="space-y-20">
+      {SUPABASE_ENABLED && !loading && !user && (
+        <p className="flex flex-wrap items-center gap-x-4 gap-y-2 border-l-2 border-signal pl-4 text-[15px] text-sand">
+          This log lives in this browser only.
+          <Link href="/sign-in" className="mono-sm link-u text-paper hover:text-signal">
+            Sign in to keep it on every device →
+          </Link>
+        </p>
+      )}
       <section aria-label="Overall progress" className="grid gap-10 sm:grid-cols-2 xl:grid-cols-4">
         <Ring value={seenC.size / countries.length} label="Countries" detail={`${seenC.size} of ${countries.length} profiles opened`} />
         <Ring value={seenT.size / tech.length} label="Technology" detail={`${seenT.size} of ${tech.length} entries opened`} />
         <Ring value={seenE.size / eras.length} label="History" detail={`${seenE.size} of ${eras.length} eras viewed`} />
-        <Ring value={Object.keys(progress.games).length / games.length} label="Challenges" detail={`${Object.keys(progress.games).length} of ${games.length} completed`} />
+        <Ring value={done / CHALLENGES.length} label="Challenges" detail={`${done} of ${CHALLENGES.length} quizzes and simulations`} />
       </section>
 
       <section aria-labelledby="badges-h">
@@ -141,10 +157,10 @@ export function FieldLog({ countries, tech, eras }: { countries: LogCountry[]; t
           </ol>
           <h3 className="mono mt-10 text-steel">Challenge results</h3>
           <ul className="mt-3">
-            {games.map((g) => (
-              <li key={g} className="flex justify-between border-b border-[var(--line)] py-2.5 text-[15px]">
-                <Link href="/challenges" className="link-u text-sand hover:text-paper">{GAME_NAMES[g]}</Link>
-                <span className="mono-sm text-paper">{progress.games[g] !== undefined ? `Best ${Math.round(progress.games[g] * 100)}%` : '—'}</span>
+            {CHALLENGES.map((g) => (
+              <li key={g.id} className="flex justify-between gap-4 border-b border-[var(--line)] py-2.5 text-[15px]">
+                <Link href={g.href} className="link-u text-sand hover:text-paper">{g.name}</Link>
+                <span className="mono-sm shrink-0 text-paper">{progress.games[g.id] !== undefined ? `Best ${Math.round(progress.games[g.id] * 100)}%` : '—'}</span>
               </li>
             ))}
           </ul>

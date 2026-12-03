@@ -1,17 +1,26 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Era } from '@/lib/types';
 import { Plate, Credit } from '@/components/ui/Plate';
 import { Sources } from '@/components/ui/Sources';
 import { Reveal } from '@/components/ui/Reveal';
 import { cls } from '@/lib/format';
 import { useExperience } from '@/lib/experience/Experience';
+import { centreInBar, jumpBelowBars } from '@/lib/motion/lenis';
 
 /** Documentary timeline with a sticky era index that tracks the reader's position. */
 export function Timeline({ eras }: { eras: Era[] }) {
   const [active, setActive] = useState(eras[0].id);
   const { discover } = useExperience();
+  const nav = useRef<HTMLElement>(null);
+  const list = useRef<HTMLOListElement>(null);
+
+  // On narrow screens the era index scrolls sideways: keep the current era's link in view.
+  useEffect(() => {
+    const item = list.current?.querySelector<HTMLElement>(`[data-era="${active}"]`);
+    if (list.current && item) centreInBar(list.current, item);
+  }, [active]);
 
   useEffect(() => {
     const io = new IntersectionObserver(
@@ -33,13 +42,22 @@ export function Timeline({ eras }: { eras: Era[] }) {
   return (
     <div className="relative">
       {/* Sticky era index */}
-      <nav aria-label="Eras" className="sticky top-[var(--nav-h)] z-20 border-b border-[var(--line-dark)] bg-paper/95 backdrop-blur">
-        <ol className="wrap no-scrollbar flex gap-1 overflow-x-auto py-3">
+      <nav ref={nav} aria-label="Eras" className="sticky top-[var(--nav-h)] z-20 border-b border-[var(--line-dark)] bg-paper/95 backdrop-blur">
+        <ol ref={list} className="wrap no-scrollbar flex gap-1 overflow-x-auto py-3">
           {eras.map((e) => (
             <li key={e.id}>
               <a
                 href={`#${e.id}`}
+                data-era={e.id}
                 aria-current={active === e.id ? 'true' : undefined}
+                onClick={(ev) => {
+                  const section = document.getElementById(e.id);
+                  if (!section) return;
+                  ev.preventDefault();
+                  ev.stopPropagation();
+                  jumpBelowBars(section, nav.current);
+                  history.replaceState(history.state, '', `#${e.id}`);
+                }}
                 className={cls(
                   'mono-sm flex items-center gap-2 whitespace-nowrap px-3 py-2 transition-colors',
                   active === e.id ? 'bg-ink-1 text-paper' : 'text-[#4a4e47] hover:text-ink-1',

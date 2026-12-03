@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { cls } from '@/lib/format';
-import { scrollToTarget } from '@/lib/motion/lenis';
+import { centreInBar, jumpBelowBars } from '@/lib/motion/lenis';
 
 /** Sections of a country page, by the id of their heading, in page order. Missing ones are skipped. */
 const SECTIONS: { id: string; label: string }[] = [
@@ -50,7 +50,7 @@ export function SectionNav() {
     if (!active || !bar.current) return;
     const el = bar.current.querySelector<HTMLElement>(`[data-target="${active}"]`);
     // Scroll only the bar sideways (never the page) so the current section's link stays visible.
-    if (el) bar.current.scrollTo({ left: el.offsetLeft - bar.current.clientWidth / 2 + el.clientWidth / 2, behavior: 'smooth' });
+    if (el) centreInBar(bar.current, el);
   }, [active]);
 
   return (
@@ -71,9 +71,7 @@ export function SectionNav() {
               ev.preventDefault();
               // Lenis has its own handler for #anchor links (fixed 80px offset, aimed at the heading): skip it.
               ev.stopPropagation();
-              const navH = document.querySelector('nav[aria-label="Primary"]')?.getBoundingClientRect().height ?? 64;
-              const y = window.scrollY + section.getBoundingClientRect().top - navH - (bar.current?.offsetHeight ?? 48);
-              scrollToTarget(Math.max(0, Math.round(y)), 0);
+              jumpBelowBars(section, bar.current?.parentElement);
               history.replaceState(history.state, '', `#${s.id}`);
             }}
             className={cls(

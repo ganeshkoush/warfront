@@ -354,9 +354,9 @@ export default function DataSourcesPage() {
         </div>
         <ul className="mt-10 grid gap-x-10 md:grid-cols-2">
           {images.map(([id, im]) => (
-            <li key={id} className="grid grid-cols-[7rem_1fr] gap-4 border-b border-[var(--line)] py-3 text-[13px]">
-              <span className="mono-sm pt-0.5 text-steel">{id}</span>
-              <a href={im.page} target="_blank" rel="noopener noreferrer" className="link-u text-sand hover:text-paper">
+            <li key={id} className="grid grid-cols-[minmax(0,7rem)_minmax(0,1fr)] gap-4 border-b border-[var(--line)] py-3 text-[13px]">
+              <span className="mono-sm break-all pt-0.5 text-steel">{id}</span>
+              <a href={im.page} target="_blank" rel="noopener noreferrer" className="link-u break-words text-sand [overflow-wrap:anywhere] hover:text-paper">
                 {im.credit} <span className="text-steel">— {im.license}</span>
               </a>
             </li>

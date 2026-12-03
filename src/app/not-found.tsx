@@ -3,6 +3,8 @@ import Link from 'next/link';
 export default function NotFound() {
   return (
     <div className="flex min-h-[80svh] items-end bg-ink-0">
+      {/* React hoists this into <head>, so the tab doesn't show the home page title on a 404 */}
+      <title>Page not found · WARFRONT</title>
       <div className="wrap pb-20 pt-[calc(var(--nav-h)+64px)]">
         <p className="mono text-signal">Error 404 — No record</p>
         <h1 className="display mt-4 text-[clamp(64px,12vw,220px)]">Off the map</h1>
