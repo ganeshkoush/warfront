@@ -463,7 +463,7 @@ export function Globe({ countries, initial }: { countries: GlobeCountry[]; initi
                     className={cls('flex cursor-pointer items-center gap-3 px-4 py-2.5', i === active && 'bg-olive/60')}
                   >
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/flags/${c.iso2}.svg`} alt="" width={24} height={18} className="h-[14px] w-[19px] object-cover" />
+                    <img src={`/flags/${c.iso2}.svg`} alt="" width={24} height={18} loading="lazy" className="h-[14px] w-[19px] object-cover" />
                     <span className="text-[15px]">{c.name}</span>
                     <span className="mono-sm ml-auto text-steel">{c.region}</span>
                   </li>

@@ -314,7 +314,7 @@ function OperatorRow({ o }: { o: LibraryEntry['operators'][number] }) {
     <li>
       <Link href={`/countries/${c.slug}`} className="flex flex-wrap items-center gap-x-2 gap-y-1 border border-current/20 px-3 py-2 text-[14px] hover:border-current/60">
         {/* eslint-disable-next-line @next/next/no-img-element -- static flag SVG */}
-        <img src={`/flags/${c.iso2}.svg`} alt="" width={20} height={15} className="h-[13px] w-[18px] object-cover shadow-[0_0_0_1px_rgba(0,0,0,.15)]" />
+        <img src={`/flags/${c.iso2}.svg`} alt="" width={20} height={15} loading="lazy" className="h-[13px] w-[18px] object-cover shadow-[0_0_0_1px_rgba(0,0,0,.15)]" />
         <span>{c.name}</span>
         {o.service && <span className="opacity-70">· {o.service}</span>}
         <span className="mono-sm opacity-60">· {o.role === 'primary' ? 'primary operator' : o.role === 'former' ? 'former operator' : 'operator'}{o.years ? `, ${o.years}` : ''}</span>

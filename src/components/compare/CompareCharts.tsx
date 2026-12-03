@@ -28,7 +28,7 @@ const EQUIPMENT = ['Combat aircraft', 'Major surface ships & submarines', 'Main 
 
 function Flag({ iso2 }: { iso2: string }) {
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src={`/flags/${iso2}.svg`} alt="" width={24} height={18} className="h-3 w-4 object-cover shadow-[0_0_0_1px_rgba(233,232,224,.15)]" />;
+  return <img src={`/flags/${iso2}.svg`} alt="" width={24} height={18} loading="lazy" className="h-3 w-4 object-cover shadow-[0_0_0_1px_rgba(233,232,224,.15)]" />;
 }
 
 /** Runs `animate` once when `el` scrolls into view, and again whenever `key` changes. */

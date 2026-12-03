@@ -15,7 +15,8 @@ export interface RailChapter {
 
 /**
  * Fixed chapter index for long pages: shows scroll progress, the current chapter, and plays a brief
- * "unlocked" cue the first time each chapter is reached. Driven by ScrollTrigger, so it stays correct
+ * "unlocked" cue the first time each chapter is reached. Labels show on hover or focus only, so they never sit over
+ * a full-width paragraph. Driven by ScrollTrigger, so it stays correct
  * across pinned sections and Lenis smooth scroll. Hidden below the lg breakpoint.
  */
 export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
@@ -91,7 +92,7 @@ export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
             const visited = progress.chapters.includes(`home:${c.id}`);
             return (
               <a key={c.id} href={`#${c.id}`} className="group pointer-events-auto relative grid h-4 w-4 place-items-center" aria-current={on ? 'true' : undefined} aria-label={`Chapter ${c.n}: ${c.label}`}>
-                <span className={cls('mono-sm pointer-events-none absolute right-6 whitespace-nowrap bg-ink-0/70 px-1.5 py-0.5 transition-all duration-300', on ? 'text-paper opacity-100' : 'translate-x-1 text-sand opacity-0 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:opacity-100')}>
+                <span className={cls('mono-sm pointer-events-none absolute right-6 whitespace-nowrap bg-ink-0/70 px-1.5 py-0.5 transition-all duration-300 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:opacity-100', on ? 'text-paper' : 'translate-x-1 text-sand')}>
                   {c.n} {c.label}
                 </span>
                 <span className={cls('block h-1.5 w-1.5 rotate-45 border transition-colors', on ? 'border-signal bg-signal' : visited ? 'border-sand bg-sand/60' : 'border-steel')} />
@@ -104,7 +105,7 @@ export function ChapterRail({ chapters }: { chapters: RailChapter[] }) {
         {flash && (
           <motion.div
             key={flash.id}
-            className="pointer-events-none fixed right-12 top-[calc(50%+150px)] z-40 hidden border-r-2 border-signal bg-ink-0/80 px-3 py-2 text-right backdrop-blur lg:block"
+            className="pointer-events-none fixed right-12 top-[calc(50%+150px)] z-40 hidden border-r-2 border-signal bg-ink-0/80 px-3 py-2 text-right backdrop-blur xl:block"
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: 10 }}

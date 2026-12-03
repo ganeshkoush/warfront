@@ -23,10 +23,13 @@ export function GalleryViewer({ items, label }: { items: GalleryItem[]; label: s
   const dialog = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLButtonElement | null>(null);
   const [index, setIndex] = useState(0);
+  // the full-size photo is only rendered while the viewer is open, so it isn't downloaded with the page
+  const [shown, setShown] = useState(false);
 
   const open = (i: number, el: HTMLButtonElement) => {
     opener.current = el;
     setIndex(i);
+    setShown(true);
     dialog.current?.showModal();
   };
   const step = useCallback((d: number) => setIndex((i) => (i + d + items.length) % items.length), [items.length]);
@@ -38,7 +41,10 @@ export function GalleryViewer({ items, label }: { items: GalleryItem[]; label: s
       if (ev.key === 'ArrowRight') step(1);
       if (ev.key === 'ArrowLeft') step(-1);
     };
-    const onClose = () => opener.current?.focus();
+    const onClose = () => {
+      setShown(false);
+      opener.current?.focus();
+    };
     dlg.addEventListener('keydown', onKey);
     dlg.addEventListener('close', onClose);
     return () => {
@@ -91,7 +97,7 @@ export function GalleryViewer({ items, label }: { items: GalleryItem[]; label: s
           if (ev.target === ev.currentTarget) dialog.current?.close();
         }}
       >
-        {cur && (
+        {shown && cur && (
           <div className="flex h-full flex-col">
             <div className="flex items-center justify-between gap-4 px-4 py-3">
               <p className="mono-sm text-steel" aria-live="polite">

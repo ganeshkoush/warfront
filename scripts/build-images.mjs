@@ -204,7 +204,7 @@ for (const [id, f] of Object.entries(FILES)) {
     w: b.width,
     h: b.height,
     credit:
-      strip(m.Artist?.value).replace(/^Unknown authorUnknown author$/, 'Unknown author').slice(0, 120) || 'See source page',
+      fixCredit(strip(m.Artist?.value).replace(/^Unknown authorUnknown author$/, 'Unknown author')).slice(0, 120) || 'See source page',
     license: strip(m.LicenseShortName?.value) || 'See source page',
     licenseUrl: clean(strip(m.LicenseUrl?.value)) || undefined,
     page: b.descriptionurl,
@@ -213,6 +213,10 @@ for (const [id, f] of Object.entries(FILES)) {
     date: strip(m.DateTimeOriginal?.value).slice(0, 40) || undefined,
     read: READ,
   };
+}
+/** Spelling slips in Commons author fields, corrected so they don't show on our pages. */
+function fixCredit(s) {
+  return s.replace(/Goverrnment/g, 'Government');
 }
 for (const [id, im] of Object.entries(images)) {
   for (const u of new Set([im.src, im.srcSmall])) {

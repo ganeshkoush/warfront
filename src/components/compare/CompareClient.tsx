@@ -39,7 +39,7 @@ const PRESETS: { label: string; iso: string[] }[] = [
 
 function Flag({ iso2, className }: { iso2: string; className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src={`/flags/${iso2}.svg`} alt="" width={24} height={18} className={cls('object-cover shadow-[0_0_0_1px_rgba(233,232,224,.15)]', className)} />;
+  return <img src={`/flags/${iso2}.svg`} alt="" width={24} height={18} loading="lazy" className={cls('object-cover shadow-[0_0_0_1px_rgba(233,232,224,.15)]', className)} />;
 }
 
 function TrendCompare({ rows, mode }: { rows: CompareCountry[]; mode: 'abs' | 'index' }) {

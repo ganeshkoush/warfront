@@ -113,7 +113,7 @@ export function FieldLog({ countries, tech, eras }: { countries: LogCountry[]; t
                       <li key={c.iso3}>
                         <Link href={`/countries/${c.slug}`} className="chip inline-flex items-center gap-1.5">
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={`/flags/${c.iso2}.svg`} alt="" width={16} height={12} className="h-[10px] w-[14px] object-cover" />
+                          <img src={`/flags/${c.iso2}.svg`} alt="" width={16} height={12} loading="lazy" className="h-[10px] w-[14px] object-cover" />
                           {c.name}
                         </Link>
                       </li>

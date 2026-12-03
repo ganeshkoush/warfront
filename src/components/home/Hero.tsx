@@ -48,7 +48,7 @@ const PLATES = [
 ];
 
 /** Same plates for the WebGL haze layer, with the CSS object-position of each <img>. */
-const HAZE: HazePlate[] = PLATES.map((p) => (p.id === 'hero-f22' ? { id: p.id, pos: [0.7, 0.7], posLg: [0.5, 0.7] } : { id: p.id, pos: [0.5, 0.5] }));
+const HAZE: HazePlate[] = PLATES.map((p) => (p.id === 'hero-f22' ? { id: p.id, pos: [0.3, 0.7], posLg: [0.5, 0.7] } : { id: p.id, pos: [0.5, 0.5] }));
 
 export function Hero() {
   const root = useRef<HTMLElement>(null);
@@ -195,7 +195,7 @@ export function Hero() {
                 priority={i === 0}
                 sizes="100vw"
                 className={`!absolute inset-0 h-full w-full !bg-ink-0 transition-opacity duration-[1800ms] ${i === plate ? 'opacity-100' : 'opacity-0'}`}
-                imgClassName={i === 0 ? 'object-[70%_70%] lg:object-[50%_70%]' : 'object-center'}
+                imgClassName={i === 0 ? 'object-[30%_70%] lg:object-[50%_70%]' : 'object-center'}
               />
             ))}
             {/* Heat haze + atmosphere (WebGL), only with Motion = full and Quality = high. */}
