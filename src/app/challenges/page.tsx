@@ -9,6 +9,7 @@ import { Simulations } from '@/components/games/Simulations';
 import { GAMES } from '@/components/games/catalog';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/challenges' },
   title: 'Challenges',
   description: 'Educational simulations and quizzes: radar operator, aircraft recognition, projectile physics, carrier deck operations, timelines and a Battle of Britain scenario — plus a daily challenge.',
 };

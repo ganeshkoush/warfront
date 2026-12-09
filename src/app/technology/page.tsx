@@ -12,6 +12,7 @@ import { cls } from '@/lib/format';
 import type { TechEntry } from '@/lib/types';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/technology' },
   title: 'Military Technology',
   description: 'Air power, naval power, land systems and defence technology — an illustrated, sourced library.',
 };

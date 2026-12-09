@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Suspense } from 'react';
 import { Hero } from '@/components/home/Hero';
@@ -32,6 +33,7 @@ import { NavalScale } from '@/components/showpieces/NavalScale';
 import { TankCutaway } from '@/components/showpieces/TankCutaway';
 import { INDICATOR_META, INDICATOR_RANGE, worldSeries, countrySeries, type IndicatorKey } from '@/data/indicators';
 import type { TrendSource } from '@/components/home/SpendTrend';
+import { JsonLd, websiteLd } from '@/lib/jsonld';
 
 /** Source line for an indicator: compiler via the World Bank, licence, update date. */
 function sourceOf(k: IndicatorKey): TrendSource {
@@ -69,6 +71,8 @@ function SectionHead({ index, label, id }: { index: string; label: string; id: s
     </div>
   );
 }
+
+export const metadata: Metadata = { alternates: { canonical: '/' } };
 
 export default function Home() {
   const ranked = rankedBySpend();
@@ -108,6 +112,7 @@ export default function Home() {
 
   return (
     <>
+      <JsonLd data={websiteLd()} />
       {/* Each chapter below the hero sits in its own Suspense boundary. React then hydrates and runs
           effects chapter by chapter (selective hydration) instead of in one long task, which keeps
           the page responsive while dozens of scroll scenes are set up. */}

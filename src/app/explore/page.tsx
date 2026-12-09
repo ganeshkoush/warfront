@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import { ExploreClient } from '@/components/explore/ExploreClient';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/explore' },
   title: 'Explore',
   description: 'Search every aircraft, vessel, system, historical event, country and explainer on WARFRONT — and revisit what you saved.',
 };

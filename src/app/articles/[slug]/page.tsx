@@ -8,6 +8,7 @@ import { ArticleCard, ArticleMeta } from '@/components/articles/ArticleCard';
 import { ReadingProgress } from '@/components/articles/ReadingProgress';
 import { Glossed } from '@/components/ui/Glossed';
 import { ARTICLES, articleBySlug } from '@/data/articles';
+import { JsonLd, breadcrumbs, abs } from '@/lib/jsonld';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -19,7 +20,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/articles/[slug]'>): Promise<Metadata> {
   const { slug } = await params;
   const a = articleBySlug(slug);
-  return a ? { title: a.title, description: a.dek } : {};
+  return a
+    ? {
+        title: a.title,
+        description: a.dek,
+        alternates: { canonical: `/articles/${a.slug}` },
+        openGraph: { type: 'article', title: a.title, description: a.dek, publishedTime: a.date, authors: [a.author], siteName: 'WARFRONT' },
+      }
+    : {};
 }
 
 export default async function ArticlePage({ params }: PageProps<'/articles/[slug]'>) {
@@ -30,6 +38,20 @@ export default async function ArticlePage({ params }: PageProps<'/articles/[slug
 
   return (
     <article className="paper">
+      <JsonLd data={[
+          breadcrumbs(['Articles', '/articles'], [a.title, `/articles/${a.slug}`]),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: a.title,
+            description: a.dek,
+            datePublished: a.date,
+            author: { '@type': 'Organization', name: a.author },
+            publisher: { '@type': 'Organization', name: 'WARFRONT', logo: { '@type': 'ImageObject', url: abs('/logo.svg') } },
+            image: abs(`/articles/${a.slug}/opengraph-image`),
+            mainEntityOfPage: abs(`/articles/${a.slug}`),
+          },
+        ]} />
       <ReadingProgress />
       <header className="wrap pb-10 pt-[calc(var(--nav-h)+64px)]">
         <nav aria-label="Breadcrumb" className="mono-sm flex gap-2 text-[#5b5f57]">

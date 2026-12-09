@@ -5,6 +5,7 @@ import { TECH } from '@/data/tech';
 import { ERAS } from '@/data/history';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/field-log' },
   title: 'Field log',
   description: 'Your exploration progress across WARFRONT — countries, technology, history and challenges. Stored only in your browser.',
 };

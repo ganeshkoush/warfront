@@ -10,6 +10,7 @@ import { NUCLEAR, NUCLEAR_SOURCE } from '@/data/nuclear';
 import { VIOLENCE_SOURCE, VIOLENCE_RANGE, VIOLENCE_GENERATED } from '@/data/violence';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/data-sources' },
   title: 'Data sources',
   description: 'Every dataset, licence and last-updated date behind WARFRONT, with full image credits and the methodology for estimates and missing data.',
 };

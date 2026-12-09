@@ -16,6 +16,7 @@ import { Glossed } from '@/components/ui/Glossed';
 import { cls } from '@/lib/format';
 import { GalleryViewer, type GalleryItem } from '@/components/ui/GalleryViewer';
 import { getImage, srcSet, defaultSrc } from '@/lib/images';
+import { JsonLd, breadcrumbs, abs } from '@/lib/jsonld';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -27,7 +28,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/technology/[domain]/[slug]'>): Promise<Metadata> {
   const { slug } = await params;
   const t = techBySlug(slug);
-  return t ? { title: t.name, description: t.summary } : {};
+  return t ? { title: t.name, description: t.summary, alternates: { canonical: `/technology/${t.domain}/${t.slug}` } } : {};
 }
 
 const STATUS_LABEL: Record<string, string> = {
@@ -118,6 +119,7 @@ export default async function TechDetail({ params }: PageProps<'/technology/[dom
 
   return (
     <article>
+      <JsonLd data={breadcrumbs(['Technology', '/technology'], [d.title, `/technology/${d.id}`], [e.name, `/technology/${e.domain}/${e.slug}`])} />
       <Discover kind="tech" id={`${e.domain}/${e.slug}`} />
       <header className="relative min-h-[88svh] overflow-hidden bg-ink-0">
         <DriftPlate id={e.image} alt={primaryAlt} bank={e.domain === 'air'} className="absolute inset-0" />

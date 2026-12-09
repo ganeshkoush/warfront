@@ -6,6 +6,7 @@ import { Glossed } from '@/components/ui/Glossed';
 import { cls } from '@/lib/format';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/treaties' },
   title: 'Arms-control treaties',
   description: 'The major arms-control treaties from the 1963 test ban to the 2017 nuclear-weapons ban: what each does, when it was signed, who joined and whether it is still in force.',
 };

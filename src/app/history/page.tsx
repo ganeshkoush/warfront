@@ -4,6 +4,7 @@ import { Timeline } from '@/components/history/Timeline';
 import { ERAS } from '@/data/history';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/history' },
   title: 'History of Warfare',
   description: 'A documentary timeline from ancient warfare to modern military technology — dated events, clearly separated from interpretation.',
 };

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacy' },
   title: 'Privacy',
   description: 'What WARFRONT stores: nothing unless you choose to sign in. Accounts are optional and can be downloaded or deleted at any time.',
 };

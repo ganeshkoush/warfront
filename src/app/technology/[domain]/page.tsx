@@ -11,6 +11,7 @@ import { SystemsIndex } from '@/components/tech/SystemsIndex';
 import { RadarDiagram } from '@/components/tech/RadarDiagram';
 import { DOMAINS, domainById } from '@/data/domains';
 import { techByDomain } from '@/data/tech';
+import { JsonLd, breadcrumbs, abs } from '@/lib/jsonld';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -22,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/technology/[domain]'>): Promise<Metadata> {
   const { domain } = await params;
   const d = domainById(domain);
-  return d ? { title: d.title, description: d.intro } : {};
+  return d ? { title: d.title, description: d.intro, alternates: { canonical: `/technology/${d.id}` } } : {};
 }
 
 export default async function DomainPage({ params }: PageProps<'/technology/[domain]'>) {
@@ -36,6 +37,7 @@ export default async function DomainPage({ params }: PageProps<'/technology/[dom
 
   return (
     <>
+      <JsonLd data={breadcrumbs(['Technology', '/technology'], [d.title, `/technology/${d.id}`])} />
       <PageHeader kicker={`Chapter ${d.index} — Military technology`} title={first} italic={restTitle.join(' ')} intro={d.kicker} image={d.image} imageAlt={d.title} plate={`Chapter ${d.index}`} />
 
       <section className="bg-ink-0 py-[clamp(64px,9vw,128px)]">

@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { GLOSSARY, type Term } from '@/data/glossary';
+import { JsonLd, abs } from '@/lib/jsonld';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/glossary' },
   title: 'Glossary',
   description: 'Plain-language definitions of the aircraft, naval, sensor, data, codebreaking and arms-control terms used across WARFRONT.',
 };
@@ -12,6 +14,13 @@ export default function GlossaryPage() {
   const sorted = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term));
   return (
     <div className="min-h-screen bg-ink-0 pb-24">
+      <JsonLd data={{
+          '@context': 'https://schema.org',
+          '@type': 'DefinedTermSet',
+          name: 'WARFRONT glossary',
+          url: abs('/glossary'),
+          hasDefinedTerm: sorted.map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.short, url: abs(`/glossary#${t.slug}`) })),
+        }} />
       <header className="wrap pb-10 pt-[calc(var(--nav-h)+64px)]">
         <p className="mono text-signal">Reference</p>
         <h1 className="display mt-4 text-[clamp(64px,10vw,180px)]">Glossary</h1>

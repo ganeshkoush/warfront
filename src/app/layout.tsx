@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import type { Metadata, Viewport } from 'next';
 import { Instrument_Serif, Inter_Tight, IBM_Plex_Mono } from 'next/font/google';
 import './globals.css';
@@ -17,6 +18,8 @@ const sans = Inter_Tight({ subsets: ['latin'], variable: '--font-inter', display
 const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-plex-mono', display: 'swap' });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  openGraph: { siteName: 'WARFRONT', type: 'website', locale: 'en_GB' },
   title: { default: 'WARFRONT — The world. The technology. The history. The power.', template: '%s · WARFRONT' },
   description:
     'An interactive, educational atlas of the world’s armed forces, military technology and military history — every country, every figure sourced.',

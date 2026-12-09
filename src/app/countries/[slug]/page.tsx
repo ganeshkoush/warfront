@@ -22,6 +22,7 @@ import { violenceFor } from '@/data/violence';
 import { NuclearPanel } from '@/components/country/NuclearPanel';
 import { SectionNav } from '@/components/country/SectionNav';
 import type { Figure, Source, TechEntry } from '@/lib/types';
+import { JsonLd, breadcrumbs, abs } from '@/lib/jsonld';
 
 export const instant = false;
 
@@ -34,6 +35,7 @@ export async function generateMetadata({ params }: PageProps<'/countries/[slug]'
   if (!c) return {};
   return {
     title: `${c.name} — Country profile`,
+    alternates: { canonical: `/countries/${c.slug}` },
     description: `${c.name} (${c.region}): defence expenditure, personnel estimates, air, naval and land overview where documented, history and sources.`,
   };
 }
@@ -163,6 +165,7 @@ export default async function CountryProfilePage({ params }: PageProps<'/countri
 
   return (
     <article>
+      <JsonLd data={[breadcrumbs(['World', '/countries'], [c.name, `/countries/${c.slug}`]), { '@context': 'https://schema.org', '@type': 'Country', name: c.name, url: abs(`/countries/${c.slug}`) }]} />
       <Discover kind="country" id={c.iso3} label={c.name} region={c.region} />
       <header className="relative overflow-hidden bg-ink-0">
         <div className="pointer-events-none absolute inset-0 opacity-[0.07]" style={{ backgroundImage: `url(${flagSrc(c.iso2)})`, backgroundSize: 'cover', backgroundPosition: 'center', filter: 'grayscale(1) blur(40px)' }} />
