@@ -34,6 +34,7 @@ import { TankCutaway } from '@/components/showpieces/TankCutaway';
 import { INDICATOR_META, INDICATOR_RANGE, worldSeries, countrySeries, type IndicatorKey } from '@/data/indicators';
 import type { TrendSource } from '@/components/home/SpendTrend';
 import { JsonLd, websiteLd } from '@/lib/jsonld';
+import { cardEntry } from '@/lib/tech-card';
 
 /** Source line for an indicator: compiler via the World Bank, licence, update date. */
 function sourceOf(k: IndicatorKey): TrendSource {
@@ -138,7 +139,7 @@ export default function Home() {
         <section id="air" aria-label="Air power" className="bg-ink-0">
           <SectionHead index="03" label="Air power" id="air" />
           <AirShowpiece fighters={airShowcase()} />
-          <AircraftExplorer items={techByDomain('air')} />
+          <AircraftExplorer items={techByDomain('air').map((t) => cardEntry(t))} />
           <div className="wrap pb-10">
             <p className="mono-sm text-steel">
               Aircraft from {airCountries} countries of origin. For scale: the United States accounted for about {Math.round((usa.spendUsd!.value / total) * 100)}% of world military expenditure in {year} (SIPRI), so many widely used types are American — but most of the world’s air forces fly a mix from several suppliers.
@@ -159,7 +160,7 @@ export default function Home() {
               <h3 className="font-display text-[clamp(32px,3.4vw,56px)] leading-none">The ship register</h3>
               <Link href="/technology/naval" className="mono-sm link-u text-sand hover:text-paper">Naval chapter →</Link>
             </div>
-            <NavalExplorer items={techByDomain('naval')} />
+            <NavalExplorer items={techByDomain('naval').map((t) => cardEntry(t))} />
           </div>
         </section>
 
@@ -171,7 +172,7 @@ export default function Home() {
         <section id="land" aria-label="Land systems" className="bg-[#0e120d]">
           <SectionHead index="05" label="Land systems" id="land" />
           <TankCutaway tanks={tankShowcase()} />
-          <LandEvolution items={techByDomain('land').filter((t) => LAND_MILESTONES.includes(t.slug))} />
+          <LandEvolution items={techByDomain('land').filter((t) => LAND_MILESTONES.includes(t.slug)).map((t) => cardEntry(t, 6))} />
           <div className="wrap pb-20 pt-10">
             <Link href="/technology/land" className="btn">All {techByDomain('land').length} land systems — the full chapter →</Link>
           </div>
@@ -196,7 +197,7 @@ export default function Home() {
             <div className="lg:col-span-7">
               <p className="lede max-w-2xl text-paper/90">{domainById('systems')!.intro}</p>
               <div className="mt-12">
-                <SystemsIndex items={techByDomain('systems')} />
+                <SystemsIndex items={techByDomain('systems').map((t) => cardEntry(t))} />
               </div>
               <Link href="/technology/systems" className="btn mt-10">Defence technology chapter →</Link>
             </div>

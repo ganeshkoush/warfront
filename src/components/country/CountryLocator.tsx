@@ -31,7 +31,7 @@ export function CountryLocator({ iso3, name }: { iso3: string; name: string }) {
       )}
       <div className="absolute bottom-0 right-0 w-[34%] border border-[var(--line)] bg-ink-0/85 p-1.5 backdrop-blur-sm">
         <svg viewBox={`0 0 ${globe.w} ${globe.h}`} className="h-auto w-full" aria-hidden="true">
-          <path d={globe.land} fill="#2d3627" />
+          <image href="/maps/world-locator.svg" width={globe.w} height={globe.h} />
           {globe.target && <path d={globe.target} fill="var(--signal)" />}
           {globe.dot && <circle cx={globe.dot[0]} cy={globe.dot[1]} r={9} fill="none" stroke="var(--signal)" strokeWidth={1.2} />}
         </svg>
