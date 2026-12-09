@@ -22,7 +22,8 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Type check
-        run: npx tsc --noEmit
+        # next typegen writes the route types (PageProps etc.) that `next dev` and `next build` normally create
+        run: npx next typegen && npx tsc --noEmit
       - name: Lint
         run: npm run lint
       - name: Unit and data tests
