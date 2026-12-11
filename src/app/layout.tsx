@@ -20,7 +20,7 @@ const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variabl
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   openGraph: { siteName: 'WARFRONT', type: 'website', locale: 'en_GB' },
-  title: { default: 'WARFRONT — The world. The technology. The history. The power.', template: '%s · WARFRONT' },
+  title: { default: 'WARFRONT — Interactive Military Atlas: 197 Countries, Technology & History', template: '%s · WARFRONT' },
   description:
     'An interactive, educational atlas of the world’s armed forces, military technology and military history — every country, every figure sourced.',
 };

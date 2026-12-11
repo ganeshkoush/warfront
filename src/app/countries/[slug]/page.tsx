@@ -34,9 +34,9 @@ export async function generateMetadata({ params }: PageProps<'/countries/[slug]'
   const c = BY_SLUG[(await params).slug];
   if (!c) return {};
   return {
-    title: `${c.name} — Country profile`,
+    title: `${c.name} Military: Defence Spending, Armed Forces & History`,
     alternates: { canonical: `/countries/${c.slug}` },
-    description: `${c.name} (${c.region}): defence expenditure, personnel estimates, air, naval and land overview where documented, history and sources.`,
+    description: `${c.name}'s military at a glance: defence spending, armed forces personnel, air force, navy and army equipment where documented, and military history — every figure sourced.`,
   };
 }
 

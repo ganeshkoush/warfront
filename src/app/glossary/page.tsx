@@ -4,7 +4,7 @@ import { JsonLd, abs } from '@/lib/jsonld';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/glossary' },
-  title: 'Glossary',
+  title: 'Military Glossary: Defence Terms Explained',
   description: 'Plain-language definitions of the aircraft, naval, sensor, data, codebreaking and arms-control terms used across WARFRONT.',
 };
 

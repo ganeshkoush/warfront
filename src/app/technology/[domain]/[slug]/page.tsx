@@ -16,7 +16,7 @@ import { Glossed } from '@/components/ui/Glossed';
 import { cls } from '@/lib/format';
 import { GalleryViewer, type GalleryItem } from '@/components/ui/GalleryViewer';
 import { getImage, srcSet, defaultSrc } from '@/lib/images';
-import { JsonLd, breadcrumbs, abs } from '@/lib/jsonld';
+import { JsonLd, breadcrumbs } from '@/lib/jsonld';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -28,7 +28,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<'/technology/[domain]/[slug]'>): Promise<Metadata> {
   const { slug } = await params;
   const t = techBySlug(slug);
-  return t ? { title: t.name, description: t.summary, alternates: { canonical: `/technology/${t.domain}/${t.slug}` } } : {};
+  return t ? { title: `${t.name} — ${t.category}, ${t.country}`, description: `${t.summary} ${t.milestone}. Specifications, history and operators, with sources.`, alternates: { canonical: `/technology/${t.domain}/${t.slug}` } } : {};
 }
 
 const STATUS_LABEL: Record<string, string> = {

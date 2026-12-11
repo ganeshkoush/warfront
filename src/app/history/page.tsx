@@ -5,7 +5,7 @@ import { ERAS } from '@/data/history';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/history' },
-  title: 'History of Warfare',
+  title: 'History of Warfare: Timeline from Ancient to Modern',
   description: 'A documentary timeline from ancient warfare to modern military technology — dated events, clearly separated from interpretation.',
 };
 

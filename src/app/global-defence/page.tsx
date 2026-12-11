@@ -16,7 +16,7 @@ import { violenceWorld, VIOLENCE_SOURCE, VIOLENCE_RANGE } from '@/data/violence'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/global-defence' },
-  title: 'Global Defence',
+  title: 'Military Spending by Country: Interactive World Map',
   description: 'An interactive world map of publicly documented, country-level defence data: expenditure, share of GDP and personnel — with sources.',
 };
 

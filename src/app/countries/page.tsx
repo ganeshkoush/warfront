@@ -10,7 +10,7 @@ import { cls } from '@/lib/format';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/countries' },
-  title: 'World explorer — every country',
+  title: 'World Military Atlas: Armed Forces of All 197 Countries',
   description: 'An interactive globe and directory of all 197 countries covered by WARFRONT, with sourced defence statistics and clear data-availability states.',
 };
 

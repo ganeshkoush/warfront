@@ -13,7 +13,7 @@ import { METRICS, percentiles, type MetricId, type Fig } from '@/components/comp
 
 export const metadata: Metadata = {
   alternates: { canonical: '/compare' },
-  title: 'Compare countries',
+  title: 'Compare Countries: Military Spending & Personnel',
   description: 'Compare defence expenditure, personnel estimates, capability categories and history for two or more countries — each metric with its year and source.',
 };
 

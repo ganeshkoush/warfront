@@ -11,7 +11,7 @@ import { SystemsIndex } from '@/components/tech/SystemsIndex';
 import { RadarDiagram } from '@/components/tech/RadarDiagram';
 import { DOMAINS, domainById } from '@/data/domains';
 import { techByDomain } from '@/data/tech';
-import { JsonLd, breadcrumbs, abs } from '@/lib/jsonld';
+import { JsonLd, breadcrumbs } from '@/lib/jsonld';
 
 // Every valid param is prerendered by generateStaticParams; unknown params 404. Blocking is acceptable here.
 export const instant = false;
@@ -20,10 +20,18 @@ export function generateStaticParams() {
   return DOMAINS.map((d) => ({ domain: d.id }));
 }
 
+/** Search-friendly titles: the words people type ("military aircraft", "warships"), with the section name kept in the page. */
+const DOMAIN_TITLES: Record<string, string> = {
+  air: 'Military Aircraft: Fighters, Bombers, Helicopters & Drones',
+  naval: 'Warships: Aircraft Carriers, Destroyers, Frigates & Submarines',
+  land: 'Tanks & Armoured Vehicles: Military Land Systems',
+  systems: 'Defence Technology: Radar, Satellites, EW & Cyber',
+};
+
 export async function generateMetadata({ params }: PageProps<'/technology/[domain]'>): Promise<Metadata> {
   const { domain } = await params;
   const d = domainById(domain);
-  return d ? { title: d.title, description: d.intro, alternates: { canonical: `/technology/${d.id}` } } : {};
+  return d ? { title: DOMAIN_TITLES[d.id] ?? d.title, description: d.intro, alternates: { canonical: `/technology/${d.id}` } } : {};
 }
 
 export default async function DomainPage({ params }: PageProps<'/technology/[domain]'>) {

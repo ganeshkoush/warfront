@@ -4,7 +4,7 @@ import { ARTICLES, ARTICLE_CATEGORIES } from '@/data/articles';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/articles' },
-  title: 'Articles',
+  title: 'Military History & Technology Articles',
   description: 'Long-form explainers on military technology, history, aerospace, naval technology and global defence — fully sourced.',
 };
 
