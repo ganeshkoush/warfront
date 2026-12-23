@@ -1,10 +1,12 @@
 # Render's free plan puts the API to sleep after 15 minutes without requests, and the next visitor waits about a
-# minute. This pings /health to wake it and keep it warm. One always-on service fits in Render's free 750 hours a
-# month.
+# minute. One always-on service fits in Render's free 750 hours a month.
+#
+# The main keep-awake is UptimeRobot (dashboard.uptimerobot.com, signed in with Google): it requests /health every
+# 5 minutes and emails if the API goes down. This job is only a backup in case that monitor is ever paused.
 #
 # Two things to know:
-# - GitHub throttles scheduled jobs: '*/10' is a request, and in practice runs come hours apart. So a ping often
-#   finds the API asleep. That is fine: the job's job is to wake it, not to fail.
+# - GitHub throttles scheduled jobs: in practice runs come hours apart, so this ping often finds the API asleep.
+#   That is fine: the job's job is to wake it, not to fail.
 # - While a sleeping service boots, Render answers at once with 502, then 429 if asked again within seconds. So the
 #   ping keeps trying every 20 seconds for up to ~4 minutes, and only fails if the API never comes up — which is
 #   the one case worth an email.
@@ -12,7 +14,7 @@ name: Keep API awake
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch: {}
 
 permissions: {}
