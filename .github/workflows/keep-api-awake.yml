@@ -1,6 +1,13 @@
 # Render's free plan puts the API to sleep after 15 minutes without requests, and the next visitor waits about a
-# minute. This pings /health every 10 minutes so it stays awake. One always-on service fits in Render's free
-# 750 hours a month. GitHub may delay scheduled runs by a few minutes; that is fine here.
+# minute. This pings /health to wake it and keep it warm. One always-on service fits in Render's free 750 hours a
+# month.
+#
+# Two things to know:
+# - GitHub throttles scheduled jobs: '*/10' is a request, and in practice runs come hours apart. So a ping often
+#   finds the API asleep. That is fine: the job's job is to wake it, not to fail.
+# - While a sleeping service boots, Render answers at once with 502, then 429 if asked again within seconds. So the
+#   ping keeps trying every 20 seconds for up to ~4 minutes, and only fails if the API never comes up — which is
+#   the one case worth an email.
 name: Keep API awake
 
 on:
@@ -13,7 +20,15 @@ permissions: {}
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 6
     steps:
-      - name: Ping /health
-        run: curl --fail --silent --show-error --max-time 90 --retry 2 https://warfront-api.onrender.com/health
+      - name: Wake the API and wait for /health
+        run: |
+          for attempt in $(seq 1 12); do
+            code=$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 60 https://warfront-api.onrender.com/health || echo 000)
+            echo "attempt $attempt: HTTP $code"
+            if [ "$code" = 200 ]; then exit 0; fi
+            sleep 20
+          done
+          echo "::error::The API did not answer /health with 200 after about 4 minutes."
+          exit 1
